@@ -2,6 +2,7 @@ import logging
 from logging.config import fileConfig
 
 from flask import current_app
+from sqlalchemy import text
 
 from alembic import context
 
@@ -97,6 +98,57 @@ def run_migrations_online():
     connectable = get_engine()
 
     with connectable.connect() as connection:
+        # SEC40-F-06: Validação de Identidade e Privilégios na Conexão Efetiva do Alembic
+        auth_sql = text("""
+            SELECT
+                current_database(),
+                session_user,
+                current_user,
+                r.rolbypassrls
+            FROM pg_roles r
+            WHERE r.rolname = current_user;
+        """)
+        try:
+            auth_result = connection.execute(auth_sql).fetchone()
+        except Exception as exc:
+            raise RuntimeError(f"ERR_ALEMBIC_AUTH_LOOKUP: Falha ao executar consulta de identidade na conexão do Alembic: {exc}") from exc
+
+        if not auth_result or len(auth_result) < 4:
+            raise RuntimeError("ERR_ALEMBIC_AUTH_INCOMPLETE: Consulta de identidade retornou resultado incompleto ou vazio.")
+
+        curr_db, sess_user, curr_user, is_bypass = auth_result
+
+        # Normalização e validação contra None, vazios ou espaços em branco
+        if not curr_db or not isinstance(curr_db, str) or not curr_db.strip():
+            raise RuntimeError("ERR_ALEMBIC_AUTH_DB_EMPTY: current_database() nulo, vazio ou inválido.")
+        if not sess_user or not isinstance(sess_user, str) or not sess_user.strip():
+            raise RuntimeError("ERR_ALEMBIC_AUTH_SESSION_USER_EMPTY: session_user nulo, vazio ou inválido.")
+        if not curr_user or not isinstance(curr_user, str) or not curr_user.strip():
+            raise RuntimeError("ERR_ALEMBIC_AUTH_USER_EMPTY: current_user nulo, vazio ou inválido.")
+
+        curr_db = curr_db.strip()
+        sess_user = sess_user.strip()
+        curr_user = curr_user.strip()
+
+        if curr_db != "postgres":
+            raise RuntimeError(f"ERR_ALEMBIC_AUTH_DB: current_database()='{curr_db}', esperado 'postgres'.")
+        if curr_user != "postgres":
+            raise RuntimeError(f"ERR_ALEMBIC_AUTH_USER: current_user='{curr_user}', esperado 'postgres'.")
+        if is_bypass is not True:
+            raise RuntimeError(f"ERR_ALEMBIC_AUTH_BYPASS: current_user não possui rolbypassrls=True (obtido: {is_bypass}).")
+
+        allowed_session_users = {"postgres", "postgres.ropnzcaeyveakxlvnimo"}
+        if sess_user not in allowed_session_users:
+            raise RuntimeError(f"ERR_ALEMBIC_AUTH_SESSION_USER: session_user='{sess_user}' não autorizado. Whitelist permitida: {allowed_session_users}")
+
+        # Encerramento seguro da transação implícita de leitura antes do início da transação do Alembic
+        try:
+            connection.rollback()
+        except Exception as exc:
+            raise RuntimeError(f"ERR_ALEMBIC_AUTH_ROLLBACK: Falha ao executar rollback na conexão após validação de identidade: {exc}") from exc
+
+        logger.info(f"SEC40-F-06: Identidade validada na conexão física do Alembic (db='{curr_db}', session_user='{sess_user}', current_user='{curr_user}', rolbypassrls={is_bypass}).")
+
         context.configure(
             connection=connection,
             target_metadata=get_metadata(),
