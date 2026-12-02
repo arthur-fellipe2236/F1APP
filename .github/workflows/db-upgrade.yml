@@ -1,0 +1,569 @@
+name: Apply Database Migration
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: supabase-migration-production
+  cancel-in-progress: false
+
+jobs:
+  migrate:
+    name: Run Alembic Upgrade (RLS)
+    runs-on: ubuntu-latest
+    if: github.ref == 'refs/heads/main'
+    environment: Production
+    timeout-minutes: 10
+
+    steps:
+      - name: Validate Trigger Event Context
+        env:
+          EVENT_REF: ${{ github.ref }}
+          EVENT_SHA: ${{ github.sha }}
+        run: |
+          echo "Auditing workflow dispatch event context..."
+          if [ "$EVENT_REF" != "refs/heads/main" ]; then
+            echo "::error::Trigger rejected: event was dispatched from '$EVENT_REF', expected 'refs/heads/main'."
+            exit 1
+          fi
+          if ! [[ "$EVENT_SHA" =~ ^[0-9a-f]{40}$ ]]; then
+            echo "::error::Trigger rejected: event SHA ($EVENT_SHA) format is invalid."
+            exit 1
+          fi
+          echo "Trigger context verified: event originates strictly from refs/heads/main ($EVENT_SHA)."
+
+      - name: Checkout repository
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          ref: ${{ github.sha }}
+          fetch-depth: 0
+          persist-credentials: false
+
+      - name: Validate Working Copy and Detect Initial Remote Drift
+        env:
+          EVENT_SHA: ${{ github.sha }}
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          if ! [[ "$EVENT_SHA" =~ ^[0-9a-f]{40}$ ]]; then
+            echo "::error::Checkout verification failed: invalid EVENT_SHA format ($EVENT_SHA)."
+            exit 1
+          fi
+
+          ACTUAL_SHA="$(git rev-parse HEAD)"
+          if [ "$ACTUAL_SHA" != "$EVENT_SHA" ]; then
+            echo "::error::Checkout corruption: HEAD ($ACTUAL_SHA) does not match event target ($EVENT_SHA)."
+            exit 1
+          fi
+
+          echo "Querying live remote HEAD for refs/heads/main..."
+          REMOTE_OUTPUT="$(git -c http.extraHeader="Authorization: Bearer $GH_TOKEN" ls-remote origin refs/heads/main)" || {
+            echo "::error::Remote inquiry failed: unable to query remote repository."
+            exit 1
+          }
+          REF_COUNT="$(echo "$REMOTE_OUTPUT" | grep -c 'refs/heads/main$' || true)"
+          if [ "$REF_COUNT" -ne 1 ]; then
+            echo "::error::Remote inquiry failed: expected exactly 1 reference for refs/heads/main, got $REF_COUNT."
+            exit 1
+          fi
+
+          REMOTE_SHA="$(echo "$REMOTE_OUTPUT" | awk '{print $1}')"
+          if ! [[ "$REMOTE_SHA" =~ ^[0-9a-f]{40}$ ]]; then
+            echo "::error::Remote inquiry failed: invalid SHA-1 format received from remote."
+            exit 1
+          fi
+
+          if [ "$REMOTE_SHA" != "$EVENT_SHA" ]; then
+            echo "Remote divergence detected: live main ($REMOTE_SHA) does not match event commit ($EVENT_SHA)."
+            echo "Fetching complete history of refs/heads/main to investigate commit lineage..."
+            FETCH_ARGS=""
+            if [ "$(git rev-parse --is-shallow-repository 2>/dev/null)" = "true" ]; then
+              FETCH_ARGS="--unshallow"
+            fi
+            if ! git -c http.extraHeader="Authorization: Bearer $GH_TOKEN" fetch $FETCH_ARGS origin refs/heads/main; then
+              echo "::error::Remote inquiry failed: unable to fetch remote branch history for ancestry verification."
+              exit 1
+            fi
+
+            if ! git cat-file -e "$EVENT_SHA^{commit}" 2>/dev/null; then
+              echo "::error::Integrity check failed: event commit object $EVENT_SHA is missing from local repository."
+              exit 1
+            fi
+            if ! git cat-file -e "$REMOTE_SHA^{commit}" 2>/dev/null; then
+              echo "::error::Integrity check failed: remote commit object $REMOTE_SHA is missing from local repository."
+              exit 1
+            fi
+
+            MERGE_BASE_STATUS=0
+            git merge-base --is-ancestor "$EVENT_SHA" "$REMOTE_SHA" || MERGE_BASE_STATUS=$?
+
+            if [ "$MERGE_BASE_STATUS" -eq 0 ]; then
+              echo "::error::Concurrent update detected: live main has progressed to $REMOTE_SHA after event $EVENT_SHA was dispatched. Aborting to prevent race condition."
+            elif [ "$MERGE_BASE_STATUS" -eq 1 ]; then
+              echo "::error::Integrity violation: event commit $EVENT_SHA does not belong to the history of refs/heads/main ($REMOTE_SHA). Execution blocked."
+            else
+              echo "::error::Ancestry verification failed: git merge-base encountered an operational error (exit code $MERGE_BASE_STATUS)."
+            fi
+            exit 1
+          fi
+          echo "Remote HEAD integrity confirmed: live branch is strictly at $EVENT_SHA."
+
+      - name: Set up Python
+        uses: actions/setup-python@42375524e23c412d93fb67b49958b491fce71c38 # v5.4.0
+        with:
+          python-version: "3.13"
+          cache: "pip"
+          cache-dependency-path: f1-api/requirements.txt
+
+      - name: Install dependencies
+        working-directory: f1-api
+        run: |
+          pip install -r requirements.txt
+
+      - name: Deploy Ephemeral Migration Guard Module to Runner Temp
+        env:
+          TARGET_DIR: ${{ runner.temp }}
+          EXPECTED_GUARD_SHA: "5068ea92f8a050343e8f82f308240065ad9531594021f57b572956e73a1332ee"
+        run: |
+          umask 077
+          cat << 'EOF' > "$TARGET_DIR/db_migration_guard.py"
+          import sys
+          import os
+          import re
+          from urllib.parse import urlsplit, unquote_to_bytes
+          from sqlalchemy.engine import URL, Engine
+          from sqlalchemy import create_engine, text
+
+          EXPECTED_PROJECT_REF = "ropnzcaeyveakxlvnimo"
+          DNS_LABEL_REGEX = re.compile(r"^[a-z0-9]([a-z0-9-]{0,61}[a-z0-9])?$")
+          SUPAVISOR_REGION_REGEX = re.compile(r"^aws-0-[a-z]{2}-[a-z]+-[0-9]+$")
+
+          def _validate_dns_hostname(hostname: str) -> None:
+              if not hostname:
+                  raise ValueError("ERR_URI_HOST: Hostname vazio.")
+              if len(hostname) > 253:
+                  raise ValueError("ERR_URI_HOST: Comprimento total do hostname excede 253 caracteres.")
+              if hostname.endswith("."):
+                  raise ValueError("ERR_URI_HOST: Trailing dot não é permitido no hostname.")
+              if "%" in hostname:
+                  raise ValueError("ERR_URI_HOST: Escapes percentuais são proibidos no hostname.")
+              labels = hostname.split(".")
+              if len(labels) < 2:
+                  raise ValueError("ERR_URI_HOST: Hostname deve conter ao menos dois labels.")
+              for label in labels:
+                  if not label:
+                      raise ValueError("ERR_URI_HOST: Label DNS vazio detectado.")
+                  if len(label) > 63:
+                      raise ValueError("ERR_URI_HOST: Label DNS excede 63 caracteres.")
+                  if not DNS_LABEL_REGEX.match(label):
+                      raise ValueError(f"ERR_URI_HOST: Label DNS '{label}' contém caracteres inválidos ou hífens nas extremidades.")
+
+          def _validate_supavisor_pooler_host(hostname: str, approved_host: str) -> None:
+              if not approved_host:
+                  raise ValueError("ERR_POOLER_PENDING: SUPABASE_APPROVED_POOLER_HOST não configurada.")
+              if approved_host != approved_host.strip() or any(c.isupper() or c.isspace() for c in approved_host):
+                  raise ValueError("ERR_POOLER_VAR_FORMAT: SUPABASE_APPROVED_POOLER_HOST contém maiúsculas, espaços ou formato não canônico.")
+              _validate_dns_hostname(approved_host)
+              approved_labels = approved_host.split(".")
+              if len(approved_labels) != 4 or approved_labels[1:] != ["pooler", "supabase", "com"]:
+                  raise ValueError("ERR_POOLER_VAR_STRUCTURE: SUPABASE_APPROVED_POOLER_HOST não possui sufixo '.pooler.supabase.com'.")
+              if not SUPAVISOR_REGION_REGEX.match(approved_labels[0]):
+                  raise ValueError(f"ERR_POOLER_VAR_PREFIX: Label regional '{approved_labels[0]}' não obedece ao padrão 'aws-0-<region>'.")
+              if hostname != approved_host:
+                  raise ValueError("ERR_POOLER_MISMATCH: Hostname da URI diverge do pooler regional aprovado.")
+
+          def _validate_and_decode_credentials(userinfo_raw: str, expected_username: str) -> tuple[str, str]:
+              if not userinfo_raw:
+                  raise ValueError("ERR_URI_AUTH: Bloco de credenciais ausente na autoridade.")
+              if "@" in userinfo_raw:
+                  raise ValueError("ERR_URI_AUTH: Caractere '@' não codificado dentro de userinfo.")
+              pos = 0
+              while True:
+                  pos = userinfo_raw.find('%', pos)
+                  if pos == -1:
+                      break
+                  if pos + 2 >= len(userinfo_raw) or not all(c in "0123456789abcdefABCDEF" for c in userinfo_raw[pos+1:pos+3]):
+                      raise ValueError("ERR_URI_AUTH: Sequência de escape percentual malformada.")
+                  pos += 3
+              if ":" not in userinfo_raw:
+                  raise ValueError("ERR_URI_AUTH: Delimitador ':' entre usuário e senha ausente.")
+              user_raw, pass_raw = userinfo_raw.split(":", 1)
+              if not pass_raw:
+                  raise ValueError("ERR_URI_AUTH: Senha ausente ou vazia na autoridade.")
+              try:
+                  user_decoded = unquote_to_bytes(user_raw).decode("utf-8")
+                  pass_decoded = unquote_to_bytes(pass_raw).decode("utf-8")
+              except UnicodeDecodeError as exc:
+                  raise ValueError("ERR_URI_AUTH: Credenciais não são sequências UTF-8 válidas.") from exc
+              if user_decoded != expected_username:
+                  raise ValueError(f"ERR_URI_USER: Usuário '{user_decoded}' diverge do esperado ('{expected_username}').")
+              if not pass_decoded:
+                  raise ValueError("ERR_URI_PASS: Senha decodificada não pode ser vazia.")
+              return user_decoded, pass_decoded
+
+          def _validate_strict_query_string(query_raw: str) -> str:
+              if not query_raw:
+                  raise ValueError("ERR_URI_QUERY: Query string ausente. Parâmetro 'sslmode' obrigatório.")
+              allowed_queries = {
+                  "sslmode=require": "require",
+                  "sslmode=verify-ca": "verify-ca",
+                  "sslmode=verify-full": "verify-full"
+              }
+              if query_raw not in allowed_queries:
+                  raise ValueError("ERR_URI_QUERY: Query string contém parâmetros não autorizados, duplicados ou sslmode inseguro.")
+              return allowed_queries[query_raw]
+
+          def build_validated_sqlalchemy_engine(raw_uri: str) -> tuple[Engine, dict]:
+              if not raw_uri or not isinstance(raw_uri, str):
+                  raise ValueError("ERR_URI_INIT: F1_DATABASE_URI ausente ou nula.")
+              if raw_uri != raw_uri.strip():
+                  raise ValueError("ERR_URI_FORMAT: F1_DATABASE_URI contém espaços externos (início/fim).")
+              if any(c.isspace() or ord(c) < 32 or ord(c) == 127 for c in raw_uri):
+                  raise ValueError("ERR_URI_FORMAT: F1_DATABASE_URI contém espaços internos ou caracteres de controle.")
+              if "#" in raw_uri:
+                  raise ValueError("ERR_URI_FORMAT: Fragmentos ('#') são estritamente proibidos em URIs de banco.")
+              try:
+                  parsed = urlsplit(raw_uri)
+              except Exception as exc:
+                  raise ValueError("ERR_URI_SYNTAX: Sintaxe de URI não compatível com RFC 3986.") from exc
+              valid_schemes = ("postgres", "postgresql", "postgresql+psycopg2")
+              if parsed.scheme not in valid_schemes:
+                  raise ValueError("ERR_URI_SCHEME: Esquema inválido ou com maiúsculas.")
+              if parsed.path != "/postgres":
+                  raise ValueError("ERR_URI_PATH: Caminho deve ser estritamente '/postgres'.")
+              target_sslmode = _validate_strict_query_string(parsed.query)
+              netloc = parsed.netloc
+              if netloc.count("@") != 1:
+                  raise ValueError("ERR_URI_NETLOC: Autoridade deve conter exatamente um delimitador '@'.")
+              userinfo_raw, hostport_raw = netloc.split("@")
+              if ":" in hostport_raw:
+                  host_raw, port_raw = hostport_raw.split(":", 1)
+                  if not re.fullmatch(r"[0-9]+", port_raw):
+                      raise ValueError("ERR_URI_PORT: Porta deve conter exclusivamente dígitos ASCII.")
+                  if len(port_raw) > 1 and port_raw.startswith("0"):
+                      raise ValueError("ERR_URI_PORT: Porta não está em representação canônica (zeros à esquerda).")
+                  port = int(port_raw)
+                  if not (1 <= port <= 65535):
+                      raise ValueError("ERR_URI_PORT: Porta fora da faixa válida (1-65535).")
+              else:
+                  host_raw = hostport_raw
+                  port = None
+              hostname = host_raw
+              _validate_dns_hostname(hostname)
+              is_direct = (
+                  hostname == f"db.{EXPECTED_PROJECT_REF}.supabase.co"
+                  and port in (5432, None)
+              )
+              approved_pooler_host = os.environ.get("SUPABASE_APPROVED_POOLER_HOST", "")
+              is_pooler = (
+                  hostname.endswith(".pooler.supabase.com")
+                  and port in (5432, 6543)
+              )
+              if is_direct:
+                  expected_user = "postgres"
+                  mode_label = "Direct Connection (Port 5432)"
+              elif is_pooler:
+                  expected_user = f"postgres.{EXPECTED_PROJECT_REF}"
+                  _validate_supavisor_pooler_host(hostname, approved_pooler_host)
+                  mode_label = f"Supavisor Pooler (Port {port})"
+              else:
+                  raise ValueError("ERR_TOPOLOGY_MISMATCH: Destino não corresponde à topologia aprovada (Direct ou Supavisor Homologado).")
+              username, password = _validate_and_decode_credentials(userinfo_raw, expected_username=expected_user)
+              db_url = URL.create(
+                  drivername="postgresql+psycopg2",
+                  username=username,
+                  password=password,
+                  host=hostname,
+                  port=port or 5432,
+                  database="postgres",
+                  query={"sslmode": target_sslmode}
+              )
+              connect_args = {
+                  "connect_timeout": 10,
+                  "options": "-c lock_timeout=10s -c statement_timeout=30s"
+              }
+              engine = create_engine(db_url, connect_args=connect_args)
+              meta = {
+                  "mode": mode_label,
+                  "hostname": hostname,
+                  "username": username,
+                  "port": port or 5432,
+                  "dbname": "postgres",
+                  "sslmode": target_sslmode
+              }
+              return engine, meta
+
+          def run_catalog_audit(engine: Engine, expected_revision: str, stage_name: str, expected_rls: bool = True) -> None:
+              conn = engine.connect()
+              try:
+                  auth_sql = text("""
+                      SELECT
+                          current_database(),
+                          session_user,
+                          current_user,
+                          r.rolbypassrls
+                      FROM pg_roles r
+                      WHERE r.rolname = current_user;
+                  """)
+                  auth_row = conn.execute(auth_sql).fetchone()
+                  if not auth_row:
+                      raise RuntimeError(f"[{stage_name}] ERR_AUTH_LOOKUP: Falha ao consultar identificadores.")
+                  curr_db, sess_user, curr_user, is_bypass = auth_row
+                  print(f"[{stage_name}] Auth: database='{curr_db}', session_user='{sess_user}', current_user='{curr_user}', rolbypassrls={is_bypass}")
+                  if curr_db != "postgres":
+                      raise RuntimeError(f"[{stage_name}] ERR_AUTH_DB: current_database()='{curr_db}', esperado 'postgres'.")
+                  if curr_user != "postgres":
+                      raise RuntimeError(f"[{stage_name}] ERR_AUTH_USER: current_user='{curr_user}', esperado 'postgres'.")
+                  if is_bypass is not True:
+                      raise RuntimeError(f"[{stage_name}] ERR_AUTH_BYPASS: current_user não possui rolbypassrls=true.")
+                  if not sess_user or not isinstance(sess_user, str) or not sess_user.strip():
+                      raise RuntimeError(f"[{stage_name}] ERR_AUTH_SESSION_USER_EMPTY: session_user nulo, vazio ou inválido.")
+                  sess_user = sess_user.strip()
+                  allowed_session_users = {"postgres", f"postgres.{EXPECTED_PROJECT_REF}"}
+                  if sess_user not in allowed_session_users:
+                      raise RuntimeError(f"[{stage_name}] ERR_AUTH_SESSION_USER: session_user='{sess_user}', esperado um de {allowed_session_users}.")
+                  table_sql = text("""
+                      SELECT
+                          c.relname,
+                          c.relkind,
+                          c.relrowsecurity,
+                          c.relforcerowsecurity,
+                          u.usename AS owner_name,
+                          (SELECT count(*) FROM pg_policy p WHERE p.polrelid = c.oid) AS policy_count
+                      FROM pg_class c
+                      JOIN pg_namespace n ON n.oid = c.relnamespace
+                      JOIN pg_user u ON u.usesysid = c.relowner
+                      WHERE n.nspname = 'public' AND c.relname = 'cron_execution_logs';
+                  """)
+                  table_rows = conn.execute(table_sql).fetchall()
+                  if len(table_rows) != 1:
+                      raise RuntimeError(f"[{stage_name}] ERR_TABLE_COUNT: Esperado 1 objeto, encontrado {len(table_rows)}.")
+                  relname, relkind, rls_active, force_rls, owner_name, policy_count = table_rows[0]
+                  print(f"[{stage_name}] Tabela: name='{relname}', kind='{relkind}', owner='{owner_name}', rls={rls_active}, force={force_rls}, policies={policy_count}")
+                  if relkind != 'r':
+                      raise RuntimeError(f"[{stage_name}] ERR_TABLE_KIND: Objeto não é tabela ordinária.")
+                  if owner_name != "postgres":
+                      raise RuntimeError(f"[{stage_name}] ERR_TABLE_OWNER: Owner é '{owner_name}', esperado 'postgres'.")
+                  if rls_active != expected_rls:
+                      raise RuntimeError(f"[{stage_name}] ERR_TABLE_RLS: relrowsecurity={rls_active}, esperado {expected_rls}.")
+                  if force_rls:
+                      raise RuntimeError(f"[{stage_name}] ERR_TABLE_FORCE: relforcerowsecurity=True, esperado False.")
+                  if policy_count != 0:
+                      raise RuntimeError(f"[{stage_name}] ERR_TABLE_POLICIES: Quantidade de policies={policy_count}, esperado 0.")
+                  alembic_rows = conn.execute(text("SELECT version_num FROM public.alembic_version;")).fetchall()
+                  if len(alembic_rows) != 1:
+                      raise RuntimeError(f"[{stage_name}] ERR_ALEMBIC_COUNT: public.alembic_version contém {len(alembic_rows)} linhas, esperado 1.")
+                  actual_revision = alembic_rows[0][0]
+                  print(f"[{stage_name}] Alembic Version: '{actual_revision}'")
+                  if actual_revision != expected_revision:
+                      raise RuntimeError(f"[{stage_name}] ERR_ALEMBIC_REVISION: Versão '{actual_revision}', esperado '{expected_revision}'.")
+              finally:
+                  try:
+                      conn.close()
+                  finally:
+                      engine.dispose()
+          EOF
+
+          ACTUAL_SHA="$(sha256sum "$TARGET_DIR/db_migration_guard.py" | awk '{print $1}')"
+          if [ "$ACTUAL_SHA" != "$EXPECTED_GUARD_SHA" ]; then
+            echo "::error::Integrity check failed: guard module SHA mismatch (calculated: $ACTUAL_SHA, expected: $EXPECTED_GUARD_SHA)."
+            exit 1
+          fi
+          echo "Migration Guard integrity verified ($ACTUAL_SHA) and deployed to $TARGET_DIR."
+
+      - name: Preflight — Database & Schema Validation
+        env:
+          F1_DATABASE_URI: ${{ secrets.F1_DATABASE_URI }}
+          SUPABASE_APPROVED_POOLER_HOST: ${{ vars.SUPABASE_APPROVED_POOLER_HOST }}
+          RUNNER_TEMP_DIR: ${{ runner.temp }}
+        run: |
+          python - << 'EOF'
+          import sys
+          import os
+          sys.path.insert(0, os.environ["RUNNER_TEMP_DIR"])
+          from db_migration_guard import build_validated_sqlalchemy_engine, run_catalog_audit
+
+          raw_uri = os.environ.get("F1_DATABASE_URI", "")
+          try:
+              engine, meta = build_validated_sqlalchemy_engine(raw_uri)
+              print(f"Preflight: Topologia validada como {meta['mode']}.")
+              run_catalog_audit(engine, expected_revision="d4f8a91c2e03", stage_name="Preflight", expected_rls=True)
+              print("Preflight: Pré-condições de banco validadas com sucesso.")
+          except Exception:
+              print("::error::Preflight failed: ERR_PREFLIGHT_VALIDATION_OR_CATALOG_MISMATCH", file=sys.stderr)
+              sys.exit(1)
+          EOF
+
+      - name: Pre-Upgrade Remote Drift Check
+        env:
+          EVENT_SHA: ${{ github.sha }}
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          if ! [[ "$EVENT_SHA" =~ ^[0-9a-f]{40}$ ]]; then
+            echo "::error::Pre-upgrade check failed: invalid EVENT_SHA format ($EVENT_SHA)."
+            exit 1
+          fi
+
+          echo "Re-auditing live remote HEAD immediately before execution..."
+          REMOTE_OUTPUT="$(git -c http.extraHeader="Authorization: Bearer $GH_TOKEN" ls-remote origin refs/heads/main)" || {
+            echo "::error::Pre-upgrade check failed: unable to query remote repository."
+            exit 1
+          }
+          REF_COUNT="$(echo "$REMOTE_OUTPUT" | grep -c 'refs/heads/main$' || true)"
+          if [ "$REF_COUNT" -ne 1 ]; then
+            echo "::error::Pre-upgrade check failed: ambiguous remote ref count ($REF_COUNT)."
+            exit 1
+          fi
+
+          REMOTE_SHA="$(echo "$REMOTE_OUTPUT" | awk '{print $1}')"
+          if ! [[ "$REMOTE_SHA" =~ ^[0-9a-f]{40}$ ]]; then
+            echo "::error::Pre-upgrade check failed: invalid SHA-1 format received from remote."
+            exit 1
+          fi
+
+          if [ "$REMOTE_SHA" != "$EVENT_SHA" ]; then
+            echo "::error::Pre-upgrade abort: remote branch drifted to $REMOTE_SHA before upgrade step. Execution blocked."
+            exit 1
+          fi
+          echo "Pre-upgrade check confirmed: remote main is strictly at authorized commit $EVENT_SHA."
+
+      - name: Execute Alembic Migration (flask db upgrade e4f9b2c8a170)
+        working-directory: f1-api
+        env:
+          FLASK_APP: run.py
+          F1_DATABASE_URI: ${{ secrets.F1_DATABASE_URI }}
+          DATABASE_URL: ""
+          POSTGRES_URL: ""
+          NO_BACKGROUND_SYNC: "1"
+          F1_SKIP_CREATE_ALL: "1"
+          PGCONNECT_TIMEOUT: "10"
+          PGOPTIONS: "-c lock_timeout=10s -c statement_timeout=30s"
+          TEMP_DIR: ${{ runner.temp }}
+        run: |
+          # 1. Validação estrita do diretório temporário antes de qualquer operação (P3)
+          if [ -z "${TEMP_DIR:-}" ] || [ ! -d "$TEMP_DIR" ] || [ ! -w "$TEMP_DIR" ] || [ ! -x "$TEMP_DIR" ]; then
+            echo "::error::Execution aborted: invalid or inaccessible temporary directory." || :
+            exit 1
+          fi
+
+          # 2. Definir máscara estrita de criação (acesso exclusivo ao proprietário) (P2)
+          umask 077
+
+          # 3. Captura defensiva e isolamento de RUNNER_TRACKING_ID (P5)
+          ORIGINAL_RUNNER_TRACKING_ID="${RUNNER_TRACKING_ID-}"
+          RUNNER_TRACKING_ID_WAS_SET=0
+          if [ "${RUNNER_TRACKING_ID+x}" = "x" ]; then
+            RUNNER_TRACKING_ID_WAS_SET=1
+          fi
+
+          # 4. Alocar arquivo temporário com supressão de stderr e captura de status (P1 / P4)
+          MKTEMP_STATUS=0
+          LOG_FILE="$(mktemp --tmpdir="$TEMP_DIR" 'alembic_upgrade.XXXXXX' 2>/dev/null)" || MKTEMP_STATUS=$?
+
+          # 5. Avaliar falha de criação antes de armar os traps ou executar o Flask (P4)
+          if [ "$MKTEMP_STATUS" -ne 0 ] || [ -z "$LOG_FILE" ] || [ ! -f "$LOG_FILE" ]; then
+            echo "::error::Execution aborted: failed to allocate secure temporary file." || :
+            exit 1
+          fi
+
+          # 6. Configuração canônica de traps e rotina de limpeza (P5-R23, P6-R2, P7-R4)
+          cleanup() {
+            local exit_code=$?
+            # Desvinculação atômica imediata dos traps para impedir reentrância
+            trap - EXIT HUP INT QUIT TERM
+
+            # Restauração estrita de RUNNER_TRACKING_ID ao estado inicial (P5)
+            if [ "$RUNNER_TRACKING_ID_WAS_SET" -eq 1 ]; then
+              export RUNNER_TRACKING_ID="$ORIGINAL_RUNNER_TRACKING_ID"
+            else
+              unset RUNNER_TRACKING_ID
+            fi
+            if [ -n "${RUNNER_TRACKING_LOG_FILE:-}" ]; then
+              printf '%s\n' "RUNNER_TRACKING_ID=${RUNNER_TRACKING_ID-<UNSET>}" > "$RUNNER_TRACKING_LOG_FILE" 2>/dev/null || :
+            fi
+
+            # Verificação física e remoção via Python / os.lstat (P6-R2 / P7-R4)
+            local absence_status
+            absence_status=$(python3 -c '
+          import os, sys
+          path = sys.argv[1]
+          try:
+              os.unlink(path)
+          except FileNotFoundError:
+              pass
+          except OSError:
+              pass
+
+          try:
+              os.lstat(path)
+              print("ENTRADA_PRESENTE")
+          except FileNotFoundError:
+              print("ENTRADA_AUSENTE")
+          except OSError:
+              print("ESTADO_INDETERMINADO")
+          ' "$LOG_FILE" 2>/dev/null || { printf '%s\n' "ESTADO_INDETERMINADO" || :; })
+
+            # Tratamento do status com blindagem total contra aborto sob set -e
+            if [ "$absence_status" = "ENTRADA_AUSENTE" ]; then
+              : # Sucesso confirmado na remoção física do log
+            else
+              echo "::error::Falha de seguranca: o arquivo temporario de log nao pode ser removido com certeza comprovada (status: $absence_status)." || :
+              # Precedência estrita: se a migration já falhou (exit_code != 0), o erro primário PREVALECE;
+              # se exit_code == 0, promove para 1 para denunciar a falha de limpeza.
+              if [ "$exit_code" -eq 0 ]; then
+                exit_code=1
+              fi
+            fi
+
+            exit "$exit_code"
+          }
+
+          # Registro dos traps de saída e sinais (P5-R23)
+          trap cleanup EXIT
+          trap 'exit 129' HUP
+          trap 'exit 130' INT
+          trap 'exit 131' QUIT
+          trap 'exit 143' TERM
+
+          # 7. Assegurar propagação de RUNNER_TRACKING_ID para o processo Flask e descendentes (P5)
+          if [ "$RUNNER_TRACKING_ID_WAS_SET" -eq 1 ]; then
+            export RUNNER_TRACKING_ID="$ORIGINAL_RUNNER_TRACKING_ID"
+          fi
+
+          # 8. Execução protegida da migration com contenção rigorosa de stdout/stderr (P7-R4)
+          migration_rc=0
+          flask db upgrade e4f9b2c8a170 > "$LOG_FILE" 2>&1 || migration_rc=$?
+
+          # 9. Diagnóstico blindado contra falhas de I/O e encerramento controlado
+          if [ "$migration_rc" -ne 0 ]; then
+            echo "::error::Falha na execucao da migration do banco de dados (codigo de saida: $migration_rc). O log detalhado foi descartado com seguranca para evitar vazamento de credenciais." || :
+            exit "$migration_rc"
+          fi
+
+          echo "Migration command executed successfully (Exit code: 0)."
+          exit 0
+
+      - name: Post-validation — Migration Integrity Check
+        env:
+          F1_DATABASE_URI: ${{ secrets.F1_DATABASE_URI }}
+          SUPABASE_APPROVED_POOLER_HOST: ${{ vars.SUPABASE_APPROVED_POOLER_HOST }}
+          RUNNER_TEMP_DIR: ${{ runner.temp }}
+        run: |
+          python - << 'EOF'
+          import sys
+          import os
+          sys.path.insert(0, os.environ["RUNNER_TEMP_DIR"])
+          from db_migration_guard import build_validated_sqlalchemy_engine, run_catalog_audit
+
+          raw_uri = os.environ.get("F1_DATABASE_URI", "")
+          try:
+              engine, meta = build_validated_sqlalchemy_engine(raw_uri)
+              print(f"Post-validation: Topologia revalidada como {meta['mode']}.")
+              run_catalog_audit(engine, expected_revision="e4f9b2c8a170", stage_name="Post-validation", expected_rls=True)
+              print("Post-validation: Migração e4f9b2c8a170 atestada com sucesso.")
+          except Exception:
+              print("::error::Post-validation failed: ERR_POST_VALIDATION_CATALOG_MISMATCH", file=sys.stderr)
+              sys.exit(1)
+          EOF
