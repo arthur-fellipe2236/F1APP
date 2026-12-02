@@ -59,10 +59,14 @@ jobs:
           fi
 
           echo "Querying live remote HEAD for refs/heads/main..."
-          REMOTE_OUTPUT="$(git -c http.extraHeader="Authorization: Basic $(printf 'x-access-token:%s' "$GH_TOKEN" | base64 -w0)" ls-remote origin refs/heads/main)" || {
+          BASIC_AUTH="$(printf 'x-access-token:%s' "$GH_TOKEN" | base64 -w0)"
+          REMOTE_STATUS=0
+          REMOTE_OUTPUT="$(GIT_CONFIG_COUNT=1 GIT_CONFIG_KEY_0="http.https://github.com/.extraHeader" GIT_CONFIG_VALUE_0="Authorization: Basic $BASIC_AUTH" git ls-remote origin refs/heads/main)" || REMOTE_STATUS=$?
+          unset BASIC_AUTH GIT_CONFIG_COUNT GIT_CONFIG_KEY_0 GIT_CONFIG_VALUE_0
+          if [ "$REMOTE_STATUS" -ne 0 ]; then
             echo "::error::Remote inquiry failed: unable to query remote repository."
             exit 1
-          }
+          fi
           REF_COUNT="$(echo "$REMOTE_OUTPUT" | grep -c 'refs/heads/main$' || true)"
           if [ "$REF_COUNT" -ne 1 ]; then
             echo "::error::Remote inquiry failed: expected exactly 1 reference for refs/heads/main, got $REF_COUNT."
@@ -82,7 +86,11 @@ jobs:
             if [ "$(git rev-parse --is-shallow-repository 2>/dev/null)" = "true" ]; then
               FETCH_ARGS="--unshallow"
             fi
-            if ! git -c http.extraHeader="Authorization: Basic $(printf 'x-access-token:%s' "$GH_TOKEN" | base64 -w0)" fetch $FETCH_ARGS origin refs/heads/main; then
+            BASIC_AUTH="$(printf 'x-access-token:%s' "$GH_TOKEN" | base64 -w0)"
+            FETCH_STATUS=0
+            GIT_CONFIG_COUNT=1 GIT_CONFIG_KEY_0="http.https://github.com/.extraHeader" GIT_CONFIG_VALUE_0="Authorization: Basic $BASIC_AUTH" git fetch $FETCH_ARGS origin refs/heads/main || FETCH_STATUS=$?
+            unset BASIC_AUTH GIT_CONFIG_COUNT GIT_CONFIG_KEY_0 GIT_CONFIG_VALUE_0
+            if [ "$FETCH_STATUS" -ne 0 ]; then
               echo "::error::Remote inquiry failed: unable to fetch remote branch history for ancestry verification."
               exit 1
             fi
@@ -407,10 +415,14 @@ jobs:
           fi
 
           echo "Re-auditing live remote HEAD immediately before execution..."
-          REMOTE_OUTPUT="$(git -c http.extraHeader="Authorization: Basic $(printf 'x-access-token:%s' "$GH_TOKEN" | base64 -w0)" ls-remote origin refs/heads/main)" || {
+          BASIC_AUTH="$(printf 'x-access-token:%s' "$GH_TOKEN" | base64 -w0)"
+          REMOTE_STATUS=0
+          REMOTE_OUTPUT="$(GIT_CONFIG_COUNT=1 GIT_CONFIG_KEY_0="http.https://github.com/.extraHeader" GIT_CONFIG_VALUE_0="Authorization: Basic $BASIC_AUTH" git ls-remote origin refs/heads/main)" || REMOTE_STATUS=$?
+          unset BASIC_AUTH GIT_CONFIG_COUNT GIT_CONFIG_KEY_0 GIT_CONFIG_VALUE_0
+          if [ "$REMOTE_STATUS" -ne 0 ]; then
             echo "::error::Pre-upgrade check failed: unable to query remote repository."
             exit 1
-          }
+          fi
           REF_COUNT="$(echo "$REMOTE_OUTPUT" | grep -c 'refs/heads/main$' || true)"
           if [ "$REF_COUNT" -ne 1 ]; then
             echo "::error::Pre-upgrade check failed: ambiguous remote ref count ($REF_COUNT)."
