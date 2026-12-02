@@ -125,7 +125,7 @@ jobs:
       - name: Deploy Ephemeral Migration Guard Module to Runner Temp
         env:
           TARGET_DIR: ${{ runner.temp }}
-          EXPECTED_GUARD_SHA: "5068ea92f8a050343e8f82f308240065ad9531594021f57b572956e73a1332ee"
+          EXPECTED_GUARD_SHA: "a37d61136c6781afc4e374782ee576fd1cc979425b95513d4981e9136028e351"
         run: |
           umask 077
           cat << 'EOF' > "$TARGET_DIR/db_migration_guard.py"
@@ -296,8 +296,10 @@ jobs:
               return engine, meta
 
           def run_catalog_audit(engine: Engine, expected_revision: str, stage_name: str, expected_rls: bool = True) -> None:
-              conn = engine.connect()
+              conn = None
+              primary_exc = None
               try:
+                  conn = engine.connect()
                   auth_sql = text("""
                       SELECT
                           current_database(),
@@ -359,11 +361,30 @@ jobs:
                   print(f"[{stage_name}] Alembic Version: '{actual_revision}'")
                   if actual_revision != expected_revision:
                       raise RuntimeError(f"[{stage_name}] ERR_ALEMBIC_REVISION: Versão '{actual_revision}', esperado '{expected_revision}'.")
+              except BaseException as exc:
+                  primary_exc = exc
+                  raise
               finally:
+                  cleanup_errors = []
+                  if conn is not None:
+                      try:
+                          conn.close()
+                      except Exception as exc:
+                          cleanup_errors.append(("conn.close", exc))
                   try:
-                      conn.close()
-                  finally:
                       engine.dispose()
+                  except Exception as exc:
+                      cleanup_errors.append(("engine.dispose", exc))
+                  if cleanup_errors:
+                      if primary_exc is None:
+                          first_exc = cleanup_errors[0][1]
+                          if len(cleanup_errors) > 1 and hasattr(first_exc, "add_note"):
+                              second_op, second_exc = cleanup_errors[1]
+                              first_exc.add_note(f"[{stage_name}] secondary_cleanup_error({second_op})={type(second_exc).__name__}")
+                          raise first_exc
+                      elif hasattr(primary_exc, "add_note"):
+                          for op_name, cleanup_exc in cleanup_errors:
+                              primary_exc.add_note(f"[{stage_name}] cleanup_error({op_name})={type(cleanup_exc).__name__}")
           EOF
 
           ACTUAL_SHA="$(sha256sum "$TARGET_DIR/db_migration_guard.py" | awk '{print $1}')"
@@ -379,18 +400,37 @@ jobs:
           SUPABASE_APPROVED_POOLER_HOST: ${{ vars.SUPABASE_APPROVED_POOLER_HOST }}
           RUNNER_TEMP_DIR: ${{ runner.temp }}
         run: |
-          python - << 'EOF'
-          import sys
+          python -B - << 'EOF'
+          import importlib.util
           import os
-          sys.path.insert(0, os.environ["RUNNER_TEMP_DIR"])
-          from db_migration_guard import build_validated_sqlalchemy_engine, run_catalog_audit
+          import sys
+          import uuid
 
+          def _run_with_ephemeral_guard(guard_path, callback):
+              mod_name = f"_ephemeral_db_migration_guard_{uuid.uuid4().hex}"
+              spec = importlib.util.spec_from_file_location(mod_name, guard_path)
+              if spec is None or spec.loader is None:
+                  raise RuntimeError("ERR_GUARD_SPEC: Falha ao criar spec para o modulo Guard.")
+              mod = importlib.util.module_from_spec(spec)
+              sys.modules[mod_name] = mod
+              try:
+                  spec.loader.exec_module(mod)
+                  build_engine = getattr(mod, "build_validated_sqlalchemy_engine")
+                  audit_catalog = getattr(mod, "run_catalog_audit")
+                  return callback(build_engine, audit_catalog)
+              finally:
+                  if sys.modules.get(mod_name) is mod:
+                      sys.modules.pop(mod_name, None)
+
+          guard_path = os.path.join(os.environ["RUNNER_TEMP_DIR"], "db_migration_guard.py")
           raw_uri = os.environ.get("F1_DATABASE_URI", "")
           try:
-              engine, meta = build_validated_sqlalchemy_engine(raw_uri)
-              print(f"Preflight: Topologia validada como {meta['mode']}.")
-              run_catalog_audit(engine, expected_revision="d4f8a91c2e03", stage_name="Preflight", expected_rls=True)
-              print("Preflight: Pré-condições de banco validadas com sucesso.")
+              def _execute_stage(build_validated_sqlalchemy_engine, run_catalog_audit):
+                  engine, meta = build_validated_sqlalchemy_engine(raw_uri)
+                  print(f"Preflight: Topologia validada como {meta['mode']}.")
+                  run_catalog_audit(engine, expected_revision="d4f8a91c2e03", stage_name="Preflight", expected_rls=False)
+                  print("Preflight: Pré-condições de banco validadas com sucesso.")
+              _run_with_ephemeral_guard(guard_path, _execute_stage)
           except Exception:
               print("::error::Preflight failed: ERR_PREFLIGHT_VALIDATION_OR_CATALOG_MISMATCH", file=sys.stderr)
               sys.exit(1)
@@ -551,18 +591,37 @@ jobs:
           SUPABASE_APPROVED_POOLER_HOST: ${{ vars.SUPABASE_APPROVED_POOLER_HOST }}
           RUNNER_TEMP_DIR: ${{ runner.temp }}
         run: |
-          python - << 'EOF'
-          import sys
+          python -B - << 'EOF'
+          import importlib.util
           import os
-          sys.path.insert(0, os.environ["RUNNER_TEMP_DIR"])
-          from db_migration_guard import build_validated_sqlalchemy_engine, run_catalog_audit
+          import sys
+          import uuid
 
+          def _run_with_ephemeral_guard(guard_path, callback):
+              mod_name = f"_ephemeral_db_migration_guard_{uuid.uuid4().hex}"
+              spec = importlib.util.spec_from_file_location(mod_name, guard_path)
+              if spec is None or spec.loader is None:
+                  raise RuntimeError("ERR_GUARD_SPEC: Falha ao criar spec para o modulo Guard.")
+              mod = importlib.util.module_from_spec(spec)
+              sys.modules[mod_name] = mod
+              try:
+                  spec.loader.exec_module(mod)
+                  build_engine = getattr(mod, "build_validated_sqlalchemy_engine")
+                  audit_catalog = getattr(mod, "run_catalog_audit")
+                  return callback(build_engine, audit_catalog)
+              finally:
+                  if sys.modules.get(mod_name) is mod:
+                      sys.modules.pop(mod_name, None)
+
+          guard_path = os.path.join(os.environ["RUNNER_TEMP_DIR"], "db_migration_guard.py")
           raw_uri = os.environ.get("F1_DATABASE_URI", "")
           try:
-              engine, meta = build_validated_sqlalchemy_engine(raw_uri)
-              print(f"Post-validation: Topologia revalidada como {meta['mode']}.")
-              run_catalog_audit(engine, expected_revision="e4f9b2c8a170", stage_name="Post-validation", expected_rls=True)
-              print("Post-validation: Migração e4f9b2c8a170 atestada com sucesso.")
+              def _execute_stage(build_validated_sqlalchemy_engine, run_catalog_audit):
+                  engine, meta = build_validated_sqlalchemy_engine(raw_uri)
+                  print(f"Post-validation: Topologia revalidada como {meta['mode']}.")
+                  run_catalog_audit(engine, expected_revision="e4f9b2c8a170", stage_name="Post-validation", expected_rls=True)
+                  print("Post-validation: Migração e4f9b2c8a170 atestada com sucesso.")
+              _run_with_ephemeral_guard(guard_path, _execute_stage)
           except Exception:
               print("::error::Post-validation failed: ERR_POST_VALIDATION_CATALOG_MISMATCH", file=sys.stderr)
               sys.exit(1)
