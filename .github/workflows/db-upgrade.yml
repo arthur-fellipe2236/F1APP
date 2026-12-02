@@ -58,57 +58,69 @@ jobs:
             exit 1
           fi
 
-          echo "Querying live remote HEAD for refs/heads/main..."
-          REMOTE_OUTPUT="$(git -c http.extraHeader="Authorization: Bearer $GH_TOKEN" ls-remote origin refs/heads/main)" || {
-            echo "::error::Remote inquiry failed: unable to query remote repository."
-            exit 1
-          }
-          REF_COUNT="$(echo "$REMOTE_OUTPUT" | grep -c 'refs/heads/main$' || true)"
-          if [ "$REF_COUNT" -ne 1 ]; then
-            echo "::error::Remote inquiry failed: expected exactly 1 reference for refs/heads/main, got $REF_COUNT."
-            exit 1
-          fi
+          echo "Querying live remote HEAD for refs/heads/main via GitHub REST API..."
+          python3 - << 'EOF'
+          import json
+          import os
+          import re
+          import sys
+          import urllib.request
 
-          REMOTE_SHA="$(echo "$REMOTE_OUTPUT" | awk '{print $1}')"
-          if ! [[ "$REMOTE_SHA" =~ ^[0-9a-f]{40}$ ]]; then
-            echo "::error::Remote inquiry failed: invalid SHA-1 format received from remote."
-            exit 1
-          fi
+          event_sha = os.environ.get("EVENT_SHA", "")
+          token = os.environ.get("GH_TOKEN", "")
+          if not re.fullmatch(r"[0-9a-f]{40}", event_sha):
+              print("::error::Remote inquiry failed: invalid EVENT_SHA format.", file=sys.stderr)
+              sys.exit(1)
+          if not token:
+              print("::error::Remote inquiry failed: authentication token missing.", file=sys.stderr)
+              sys.exit(1)
 
-          if [ "$REMOTE_SHA" != "$EVENT_SHA" ]; then
-            echo "Remote divergence detected: live main ($REMOTE_SHA) does not match event commit ($EVENT_SHA)."
-            echo "Fetching complete history of refs/heads/main to investigate commit lineage..."
-            FETCH_ARGS=""
-            if [ "$(git rev-parse --is-shallow-repository 2>/dev/null)" = "true" ]; then
-              FETCH_ARGS="--unshallow"
-            fi
-            if ! git -c http.extraHeader="Authorization: Bearer $GH_TOKEN" fetch $FETCH_ARGS origin refs/heads/main; then
-              echo "::error::Remote inquiry failed: unable to fetch remote branch history for ancestry verification."
-              exit 1
-            fi
+          req = urllib.request.Request(
+              "https://api.github.com/repos/arthur-fellipe2236/F1APP/git/ref/heads/main",
+              headers={
+                  "Authorization": f"Bearer {token}",
+                  "Accept": "application/vnd.github+json",
+                  "X-GitHub-Api-Version": "2022-11-28",
+                  "User-Agent": "f1app-db-upgrade-drift-check",
+              },
+              method="GET",
+          )
+          try:
+              with urllib.request.urlopen(req, timeout=15) as resp:
+                  if getattr(resp, "status", None) != 200:
+                      print("::error::Remote inquiry failed: unexpected HTTP status.", file=sys.stderr)
+                      sys.exit(1)
+                  raw_body = resp.read(65536)
+          except Exception:
+              print("::error::Remote inquiry failed: unable to query GitHub REST API.", file=sys.stderr)
+              sys.exit(1)
 
-            if ! git cat-file -e "$EVENT_SHA^{commit}" 2>/dev/null; then
-              echo "::error::Integrity check failed: event commit object $EVENT_SHA is missing from local repository."
-              exit 1
-            fi
-            if ! git cat-file -e "$REMOTE_SHA^{commit}" 2>/dev/null; then
-              echo "::error::Integrity check failed: remote commit object $REMOTE_SHA is missing from local repository."
-              exit 1
-            fi
+          try:
+              payload = json.loads(raw_body.decode("utf-8"))
+          except Exception:
+              print("::error::Remote inquiry failed: invalid JSON payload.", file=sys.stderr)
+              sys.exit(1)
 
-            MERGE_BASE_STATUS=0
-            git merge-base --is-ancestor "$EVENT_SHA" "$REMOTE_SHA" || MERGE_BASE_STATUS=$?
+          if not isinstance(payload, dict) or payload.get("ref") != "refs/heads/main":
+              print("::error::Remote inquiry failed: unexpected reference in API response.", file=sys.stderr)
+              sys.exit(1)
 
-            if [ "$MERGE_BASE_STATUS" -eq 0 ]; then
-              echo "::error::Concurrent update detected: live main has progressed to $REMOTE_SHA after event $EVENT_SHA was dispatched. Aborting to prevent race condition."
-            elif [ "$MERGE_BASE_STATUS" -eq 1 ]; then
-              echo "::error::Integrity violation: event commit $EVENT_SHA does not belong to the history of refs/heads/main ($REMOTE_SHA). Execution blocked."
-            else
-              echo "::error::Ancestry verification failed: git merge-base encountered an operational error (exit code $MERGE_BASE_STATUS)."
-            fi
-            exit 1
-          fi
-          echo "Remote HEAD integrity confirmed: live branch is strictly at $EVENT_SHA."
+          obj = payload.get("object")
+          if not isinstance(obj, dict) or obj.get("type") != "commit":
+              print("::error::Remote inquiry failed: reference target is not a commit object.", file=sys.stderr)
+              sys.exit(1)
+
+          remote_sha = obj.get("sha")
+          if not isinstance(remote_sha, str) or not re.fullmatch(r"[0-9a-f]{40}", remote_sha):
+              print("::error::Remote inquiry failed: invalid commit SHA format in API response.", file=sys.stderr)
+              sys.exit(1)
+
+          if remote_sha != event_sha:
+              print(f"::error::Remote divergence detected: live main ({remote_sha}) does not match event commit ({event_sha}). Execution blocked.", file=sys.stderr)
+              sys.exit(1)
+
+          print(f"Remote HEAD integrity confirmed via REST API: live branch is strictly at {event_sha}.")
+          EOF
 
       - name: Set up Python
         uses: actions/setup-python@42375524e23c412d93fb67b49958b491fce71c38 # v5.4.0
@@ -406,28 +418,69 @@ jobs:
             exit 1
           fi
 
-          echo "Re-auditing live remote HEAD immediately before execution..."
-          REMOTE_OUTPUT="$(git -c http.extraHeader="Authorization: Bearer $GH_TOKEN" ls-remote origin refs/heads/main)" || {
-            echo "::error::Pre-upgrade check failed: unable to query remote repository."
-            exit 1
-          }
-          REF_COUNT="$(echo "$REMOTE_OUTPUT" | grep -c 'refs/heads/main$' || true)"
-          if [ "$REF_COUNT" -ne 1 ]; then
-            echo "::error::Pre-upgrade check failed: ambiguous remote ref count ($REF_COUNT)."
-            exit 1
-          fi
+          echo "Re-auditing live remote HEAD immediately before execution via GitHub REST API..."
+          python3 - << 'EOF'
+          import json
+          import os
+          import re
+          import sys
+          import urllib.request
 
-          REMOTE_SHA="$(echo "$REMOTE_OUTPUT" | awk '{print $1}')"
-          if ! [[ "$REMOTE_SHA" =~ ^[0-9a-f]{40}$ ]]; then
-            echo "::error::Pre-upgrade check failed: invalid SHA-1 format received from remote."
-            exit 1
-          fi
+          event_sha = os.environ.get("EVENT_SHA", "")
+          token = os.environ.get("GH_TOKEN", "")
+          if not re.fullmatch(r"[0-9a-f]{40}", event_sha):
+              print("::error::Pre-upgrade check failed: invalid EVENT_SHA format.", file=sys.stderr)
+              sys.exit(1)
+          if not token:
+              print("::error::Pre-upgrade check failed: authentication token missing.", file=sys.stderr)
+              sys.exit(1)
 
-          if [ "$REMOTE_SHA" != "$EVENT_SHA" ]; then
-            echo "::error::Pre-upgrade abort: remote branch drifted to $REMOTE_SHA before upgrade step. Execution blocked."
-            exit 1
-          fi
-          echo "Pre-upgrade check confirmed: remote main is strictly at authorized commit $EVENT_SHA."
+          req = urllib.request.Request(
+              "https://api.github.com/repos/arthur-fellipe2236/F1APP/git/ref/heads/main",
+              headers={
+                  "Authorization": f"Bearer {token}",
+                  "Accept": "application/vnd.github+json",
+                  "X-GitHub-Api-Version": "2022-11-28",
+                  "User-Agent": "f1app-db-upgrade-drift-check",
+              },
+              method="GET",
+          )
+          try:
+              with urllib.request.urlopen(req, timeout=15) as resp:
+                  if getattr(resp, "status", None) != 200:
+                      print("::error::Pre-upgrade check failed: unexpected HTTP status.", file=sys.stderr)
+                      sys.exit(1)
+                  raw_body = resp.read(65536)
+          except Exception:
+              print("::error::Pre-upgrade check failed: unable to query GitHub REST API.", file=sys.stderr)
+              sys.exit(1)
+
+          try:
+              payload = json.loads(raw_body.decode("utf-8"))
+          except Exception:
+              print("::error::Pre-upgrade check failed: invalid JSON payload.", file=sys.stderr)
+              sys.exit(1)
+
+          if not isinstance(payload, dict) or payload.get("ref") != "refs/heads/main":
+              print("::error::Pre-upgrade check failed: unexpected reference in API response.", file=sys.stderr)
+              sys.exit(1)
+
+          obj = payload.get("object")
+          if not isinstance(obj, dict) or obj.get("type") != "commit":
+              print("::error::Pre-upgrade check failed: reference target is not a commit object.", file=sys.stderr)
+              sys.exit(1)
+
+          remote_sha = obj.get("sha")
+          if not isinstance(remote_sha, str) or not re.fullmatch(r"[0-9a-f]{40}", remote_sha):
+              print("::error::Pre-upgrade check failed: invalid commit SHA format in API response.", file=sys.stderr)
+              sys.exit(1)
+
+          if remote_sha != event_sha:
+              print(f"::error::Pre-upgrade abort: remote branch drifted to {remote_sha} before upgrade step. Execution blocked.", file=sys.stderr)
+              sys.exit(1)
+
+          print(f"Pre-upgrade check confirmed via REST API: remote main is strictly at authorized commit {event_sha}.")
+          EOF
 
       - name: Execute Alembic Migration (flask db upgrade e4f9b2c8a170)
         working-directory: f1-api
