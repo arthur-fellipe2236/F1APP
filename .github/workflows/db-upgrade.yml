@@ -59,7 +59,7 @@ jobs:
           fi
 
           echo "Querying live remote HEAD for refs/heads/main..."
-          REMOTE_OUTPUT="$(git -c http.extraHeader="Authorization: Bearer $GH_TOKEN" ls-remote origin refs/heads/main)" || {
+          REMOTE_OUTPUT="$(git -c http.extraHeader="Authorization: Basic $(printf 'x-access-token:%s' "$GH_TOKEN" | base64 -w0)" ls-remote origin refs/heads/main)" || {
             echo "::error::Remote inquiry failed: unable to query remote repository."
             exit 1
           }
@@ -82,7 +82,7 @@ jobs:
             if [ "$(git rev-parse --is-shallow-repository 2>/dev/null)" = "true" ]; then
               FETCH_ARGS="--unshallow"
             fi
-            if ! git -c http.extraHeader="Authorization: Bearer $GH_TOKEN" fetch $FETCH_ARGS origin refs/heads/main; then
+            if ! git -c http.extraHeader="Authorization: Basic $(printf 'x-access-token:%s' "$GH_TOKEN" | base64 -w0)" fetch $FETCH_ARGS origin refs/heads/main; then
               echo "::error::Remote inquiry failed: unable to fetch remote branch history for ancestry verification."
               exit 1
             fi
@@ -407,7 +407,7 @@ jobs:
           fi
 
           echo "Re-auditing live remote HEAD immediately before execution..."
-          REMOTE_OUTPUT="$(git -c http.extraHeader="Authorization: Bearer $GH_TOKEN" ls-remote origin refs/heads/main)" || {
+          REMOTE_OUTPUT="$(git -c http.extraHeader="Authorization: Basic $(printf 'x-access-token:%s' "$GH_TOKEN" | base64 -w0)" ls-remote origin refs/heads/main)" || {
             echo "::error::Pre-upgrade check failed: unable to query remote repository."
             exit 1
           }
