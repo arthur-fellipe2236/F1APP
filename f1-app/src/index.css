@@ -377,6 +377,75 @@ html.theme-active [data-theme-accent] {
   background-size: 100% 100%, 100% 100%, 24px 24px, 24px 24px;
 }
 
+/* ============================================================================
+   EDITORIAL PREMIUM SCOPE (OP-29.65 — Etapa A)
+   Tokens e utilitários estritamente escopados sob .editorial-premium-scope
+   para não afetar :root, .dark, Tailwind, Shadcn, Radix ou demais rotas.
+   ============================================================================ */
 
+.editorial-premium-scope {
+  --bg-deep: #0C0D10;
+  --bg-surface: #13151A;
+  --bg-card: #13151A;
+  --bg-surface-elevated: #1A1D24;
+  --bg-header: rgba(12, 13, 16, 0.94);
+  --bg-page-aura: radial-gradient(ellipse 85% 42% at 50% 0%, rgba(217, 20, 20, 0.11), transparent 72%);
 
+  --border-fine: rgba(255, 255, 255, 0.08);
+  --border-medium: rgba(255, 255, 255, 0.14);
+  --border-accent: rgba(217, 20, 20, 0.3);
 
+  --text-headline: #F4F4F6;
+  --text-body: #C2C6D0;
+  --text-secondary: #C2C6D0;
+  --text-muted: #8E93A0;
+
+  --font-editorial-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-editorial-serif: 'Instrument Serif', Georgia, serif;
+
+  --theme-primary: #D91414;
+  --theme-glow-subtle: rgba(217, 20, 20, 0.15);
+
+  --card-radius: 12px;
+  --card-shadow: 0 10px 28px rgba(0, 0, 0, 0.28);
+
+  background-color: var(--bg-deep);
+  background-image: var(--bg-page-aura);
+  color: var(--text-body);
+  font-family: var(--font-editorial-sans);
+}
+
+.editorial-premium-scope .editorial-title-sans {
+  font-family: var(--font-editorial-sans);
+  color: var(--text-headline);
+  letter-spacing: -0.02em;
+}
+
+.editorial-premium-scope .editorial-title-serif {
+  font-family: var(--font-editorial-serif);
+  color: var(--text-headline);
+  font-weight: 400;
+  letter-spacing: -0.01em;
+}
+
+.editorial-premium-scope .editorial-surface {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-fine);
+  border-radius: var(--card-radius);
+  box-shadow: var(--card-shadow);
+}
+
+.editorial-premium-scope .editorial-surface-elevated {
+  background-color: var(--bg-surface-elevated);
+  border: 1px solid var(--border-medium);
+  border-radius: var(--card-radius);
+}
+
+.editorial-premium-scope .editorial-kicker {
+  font-family: var(--font-mono), 'JetBrains Mono', monospace;
+  font-size: 0.6875rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--theme-primary);
+}
