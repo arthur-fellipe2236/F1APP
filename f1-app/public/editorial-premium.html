@@ -2665,6 +2665,10 @@
     #acervo-season-gallery[hidden] {
       display: none;
     }
+    #acervo-season-gallery:not([hidden]) ~ .hist-1950-legend,
+    #acervo-season-gallery:not([hidden]) ~ .hist-1950-grid {
+      display: none;
+    }
     .acervo-season-gallery {
       margin-top: 0;
       margin-bottom: 24px;
@@ -6658,22 +6662,34 @@
       if (editorialNextRacePromise) return editorialNextRacePromise;
       if (typeof fetch !== 'function') return Promise.resolve(null);
       const controller = typeof AbortController !== 'undefined' ? new AbortController() : null;
-      const timer = controller ? setTimeout(() => controller.abort(), 3000) : null;
-      editorialNextRacePromise = fetch('/api/v1/next-race', {
+      const timer = controller ? setTimeout(() => controller.abort(), 8000) : null;
+      let requestPromise = null;
+      requestPromise = fetch('/api/v1/next-race', {
         headers: { Accept: 'application/json' },
         signal: controller ? controller.signal : undefined
       })
         .then(async (res) => {
-          if (!res.ok) return null;
+          if (!res.ok) {
+            if (editorialNextRacePromise === requestPromise) editorialNextRacePromise = null;
+            return null;
+          }
           const payload = await res.json();
           const race = payload && (payload.data || payload);
-          editorialNextRaceData = race || null;
+          if (!race) {
+            if (editorialNextRacePromise === requestPromise) editorialNextRacePromise = null;
+            return null;
+          }
+          editorialNextRaceData = race;
           return editorialNextRaceData;
         })
-        .catch(() => null)
+        .catch(() => {
+          if (editorialNextRacePromise === requestPromise) editorialNextRacePromise = null;
+          return null;
+        })
         .finally(() => {
           if (timer) clearTimeout(timer);
         });
+      editorialNextRacePromise = requestPromise;
       return editorialNextRacePromise;
     }
 
@@ -6730,8 +6746,6 @@
         }
       } catch (e) {
         // API indisponível no modo estático: mantém dados verificados de schedule_seed_2026.json sem erro
-      } finally {
-        if (timer) clearTimeout(timer);
       }
     }
 
