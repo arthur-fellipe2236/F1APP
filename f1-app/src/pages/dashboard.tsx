@@ -10,6 +10,8 @@ import { VirtualDataTable } from "@/components/virtual-table"
 import { ErrorState } from "@/components/error-state"
 import { LiveContextBanner } from "@/components/live-context-banner"
 import { BroadcastHero } from "@/components/broadcast-hero"
+import { EditorialHistoricalGallery } from "@/components/editorial/editorial-historical-gallery"
+import { EditorialSidebar } from "@/components/editorial/editorial-sidebar"
 import { RaceHighlightsCards } from "@/components/race-highlights-cards"
 import { PageHeader } from "@/components/page-header"
 import { PositionBadge } from "@/components/position-badge"
@@ -21,7 +23,7 @@ import { Skeleton } from "@/components/ui/skeleton"
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs"
 import { useApi } from "@/hooks/use-api"
 import { useSeasons } from "@/hooks/use-seasons"
-import { api, type DriverStanding, type TeamStanding } from "@/lib/api"
+import { api, type DriverStanding, type NextRace, type TeamStanding } from "@/lib/api"
 import { teamLogo, displayTeamName, driverPhoto } from "@/lib/assets"
 import { formatPoints } from "@/lib/format"
 import { mediaUrl } from "@/lib/media"
@@ -31,6 +33,7 @@ import {
   resolveEffectiveSeason,
   seasonProgressPollInterval,
 } from "@/lib/season-progress"
+import type { SeriesCategory } from "@/lib/series"
 import { cn } from "@/lib/utils"
 
 const getDriverColumns = (seasonParam?: number): TableColumn<DriverStanding>[] => [
@@ -463,6 +466,26 @@ const F1_2021_TEAMS = [
 
 
 
+const NEXT_RACE_TIMEOUT_MS = 8000
+
+function withTimeout<T>(promise: Promise<T>, timeoutMs = NEXT_RACE_TIMEOUT_MS): Promise<T> {
+  return new Promise<T>((resolve, reject) => {
+    const timer = window.setTimeout(() => {
+      reject(new Error("Tempo limite de 8s excedido ao consultar dados."))
+    }, timeoutMs)
+    promise.then(
+      (value) => {
+        window.clearTimeout(timer)
+        resolve(value)
+      },
+      (err: unknown) => {
+        window.clearTimeout(timer)
+        reject(err)
+      },
+    )
+  })
+}
+
 export function DashboardPage() {
   const { series, setSeries, season, setSeason } = useAppStore()
   const seasons = useSeasons(series)
@@ -642,15 +665,30 @@ export function DashboardPage() {
     resultsPending,
   } = seasonProgress
 
+  const editorialSeries: SeriesCategory =
+    series === "f2" || series === "f3" ? series : "f1"
+
+  const nextRaceState = useApi<NextRace>(
+    () =>
+      withTimeout(
+        editorialSeries === "f2"
+          ? api.nextF2Race()
+          : editorialSeries === "f3"
+            ? api.nextF3Race()
+            : api.nextRace(),
+      ),
+    [editorialSeries],
+  )
+
   return (
-    <div className="space-y-10 sm:space-y-12">
+    <div className="editorial-premium-scope rounded-2xl p-4 sm:p-6 lg:p-8 space-y-10 sm:space-y-12">
       {/* 1. Banner contextual AO VIVO (renderizado somente quando houver sessão confirmada) */}
       <LiveContextBanner series={series} />
 
       {/* 2. HERO CINEMATOGRÁFICO BROADCAST MASTER (PROPOSTA A+) */}
-      <BroadcastHero series={series} />
+      <BroadcastHero series={series} nextRaceData={nextRaceState.data ?? null} />
 
-      {/* 3. GRID PRINCIPAL A+ BROADCAST (2/3 CONTEÚDO + 1/3 CLASSIFICAÇÃO ENRIQUECIDA) */}
+      {/* 3. GRID EDITORIAL PRINCIPAL (2/3 CONTEÚDO + 1/3 SIDEBAR EDITORIAL) */}
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
         {/* COLUNA ESQUERDA — 2/3 (8 colunas) */}
         <div className="lg:col-span-8 space-y-8 min-w-0">
@@ -659,15 +697,29 @@ export function DashboardPage() {
             <RaceNewsCards series={series} />
           </section>
 
-          {/* 2. Destaques em Vídeo e Melhores Momentos */}
+          {/* 2. Destaques em Vídeo e Melhores Momentos (preservado integralmente) */}
           <section id="highlights-heading" className="scroll-mt-24 space-y-4">
             <RaceHighlightsCards />
           </section>
+
+          {/* 3. Classificação Enriquecida */}
+          <WorldStandingsEnriched series={series} season={effectiveSeason} />
         </div>
 
-        {/* COLUNA DIREITA — 1/3 (4 colunas, sticky no desktop) */}
+        {/* COLUNA DIREITA — 1/3 (4 colunas, sidebar editorial sticky no desktop) */}
         <div className="lg:col-span-4 space-y-6 lg:sticky lg:top-24 min-w-0">
-          <WorldStandingsEnriched series={series} season={effectiveSeason} />
+          <EditorialSidebar
+            series={editorialSeries}
+            effectiveSeason={effectiveSeason}
+            driverStandings={driverStandingsData}
+            teamStandings={teamStandingsData}
+            standingsLoading={driverStandings.loading || teamStandings.loading}
+            standingsError={driverStandings.error ?? teamStandings.error}
+            nextRaceData={nextRaceState.data ?? null}
+            nextRaceLoading={nextRaceState.loading}
+            nextRaceError={nextRaceState.error}
+            onRetryNextRace={nextRaceState.reload}
+          />
         </div>
       </div>
 
@@ -968,6 +1020,9 @@ export function DashboardPage() {
         </TabsContent>
       </Tabs>
       </section>
+
+      {/* 7. Acervo Histórico Editorial */}
+      <EditorialHistoricalGallery series={editorialSeries} />
     </div>
   )
 }

@@ -7,27 +7,39 @@ import { cn } from "@/lib/utils"
 
 interface BroadcastHeroProps {
   series?: string
+  /** Opcional: reutiliza dados já carregados pelo DashboardPage sem chamada duplicada. */
+  nextRaceData?: NextRace | null
 }
 
-export function BroadcastHero({ series = "f1" }: BroadcastHeroProps) {
+export function BroadcastHero({ series = "f1", nextRaceData }: BroadcastHeroProps) {
   const navigate = useNavigate()
-  const [nextRace, setNextRace] = useState<NextRace | null>(null)
+  const [internalNextRace, setInternalNextRace] = useState<NextRace | null>(null)
   const [liveTower, setLiveTower] = useState<LiveTower | null>(null)
+  const hasExternalNextRace = nextRaceData !== undefined
+  const nextRace = hasExternalNextRace ? nextRaceData : internalNextRace
 
   useEffect(() => {
     let active = true
 
     const loadData = async () => {
       try {
+        const nextRacePromise = hasExternalNextRace
+          ? Promise.resolve(null)
+          : series === "f2"
+            ? api.nextF2Race()
+            : series === "f3"
+              ? api.nextF3Race()
+              : api.nextRace()
+
         const [raceData, towerData] = await Promise.allSettled([
-          series === "f2" ? api.nextF2Race() : series === "f3" ? api.nextF3Race() : api.nextRace(),
+          nextRacePromise,
           api.liveTower(undefined, { series }),
         ])
 
         if (!active) return
 
-        if (raceData.status === "fulfilled") {
-          setNextRace(raceData.value)
+        if (!hasExternalNextRace && raceData.status === "fulfilled") {
+          setInternalNextRace(raceData.value)
         }
         if (towerData.status === "fulfilled") {
           setLiveTower(towerData.value)
@@ -41,7 +53,7 @@ export function BroadcastHero({ series = "f1" }: BroadcastHeroProps) {
     return () => {
       active = false
     }
-  }, [series])
+  }, [series, hasExternalNextRace])
 
   // Ações dos CTAs
   const handleScrollToHighlights = () => {
