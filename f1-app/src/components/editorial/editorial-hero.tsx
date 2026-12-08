@@ -1,6 +1,5 @@
 import { useEffect, useState } from "react"
-import { useNavigate } from "react-router-dom"
-import { AlertCircle, Play, Radio, Timer } from "lucide-react"
+import { AlertCircle, Radio } from "lucide-react"
 
 import { EditorialTrackPanel } from "@/components/editorial/editorial-track-panel"
 import { api, type LiveTower, type NextRace } from "@/lib/api"
@@ -32,7 +31,6 @@ export function EditorialHero({
   onRetryNextRace,
   className,
 }: EditorialHeroProps) {
-  const navigate = useNavigate()
   const [liveTower, setLiveTower] = useState<LiveTower | null>(null)
   const [photoSrc, setPhotoSrc] = useState("/backgrounds/bg-mclaren.webp")
 
@@ -52,17 +50,6 @@ export function EditorialHero({
       active = false
     }
   }, [series])
-
-  const handleScrollToHighlights = () => {
-    const el = document.getElementById("highlights-heading")
-    if (el) {
-      el.scrollIntoView({ behavior: "smooth" })
-    }
-  }
-
-  const handleGoToLiveTiming = () => {
-    navigate("/live")
-  }
 
   const isLive = Boolean(liveTower?.session?.live)
   const currentLap = liveTower?.current_lap
@@ -178,28 +165,6 @@ export function EditorialHero({
                   os destaques oficiais da temporada {seasonYear}.
                 </p>
               )}
-            </div>
-
-            <div className="editorial-hero-footer">
-              <div className="editorial-hero-actions">
-                <button
-                  type="button"
-                  onClick={handleScrollToHighlights}
-                  className="editorial-hero-cta-primary"
-                >
-                  <Play className="size-3.5 fill-current shrink-0" aria-hidden="true" />
-                  <span>Assistir Destaques da Corrida</span>
-                </button>
-
-                <button
-                  type="button"
-                  onClick={handleGoToLiveTiming}
-                  className="editorial-hero-cta-secondary"
-                >
-                  <Timer className="size-3.5 shrink-0" aria-hidden="true" />
-                  <span>Live Timing Completo</span>
-                </button>
-              </div>
             </div>
           </div>
         </article>

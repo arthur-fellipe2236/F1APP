@@ -15,7 +15,6 @@ import { EditorialSidebar } from "@/components/editorial/editorial-sidebar"
 import { RaceHighlightsCards } from "@/components/race-highlights-cards"
 import { PositionBadge } from "@/components/position-badge"
 import { RaceNewsCards } from "@/components/race-news-cards"
-import { WorldStandingsEnriched } from "@/components/world-standings-enriched"
 import { TeamInline, TeamName } from "@/components/team-name"
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card"
 import { Skeleton } from "@/components/ui/skeleton"
@@ -885,13 +884,6 @@ export function DashboardPage() {
           <section id="noticias" className="scroll-mt-[152px] md:scroll-mt-[176px] space-y-4">
             <RaceNewsCards series={series} />
           </section>
-
-          {/* 2. Classificação Enriquecida */}
-          <WorldStandingsEnriched
-            series={series}
-            season={effectiveSeason}
-            variant="editorial"
-          />
         </div>
 
         {/* COLUNA DIREITA — 1/3 (4 colunas, sidebar editorial sticky no desktop) */}
