@@ -565,7 +565,7 @@ export function RadioPlayer() {
 
   return (
     <>
-      <div className="fixed bottom-4 right-4 z-50 flex flex-col items-end gap-2 max-w-[95vw] sm:max-w-[460px]">
+      <div className="fixed bottom-4 left-4 right-4 sm:left-auto z-50 flex flex-col items-end gap-2 sm:w-full sm:max-w-[460px]">
         {/* Top Mode & Switcher Bar */}
         <div className="flex items-center justify-between w-full bg-black/90 backdrop-blur-md border border-white/10 px-2.5 py-1 rounded-xl shadow-lg gap-2">
           <div className="flex items-center gap-1">

@@ -6,6 +6,8 @@ apenas parte do historico (ex.: starting_grid). Erros 429 sao
 novamente tentados com backoff exponencial.
 """
 
+from contextlib import contextmanager
+from contextvars import ContextVar
 import os
 import time
 from urllib.parse import quote
@@ -18,6 +20,23 @@ REQUEST_INTERVAL_SECONDS = float(os.environ.get("F1_SYNC_INTERVAL", "0.25"))
 MAX_RETRIES = int(os.environ.get("F1_SYNC_RETRIES", "5"))
 
 _session = requests.Session()
+_request_budget: ContextVar[tuple[float | None, int | None, float | None]] = ContextVar(
+    "openf1_request_budget", default=(None, None, None)
+)
+
+
+@contextmanager
+def request_budget(
+    timeout: float | None = None,
+    max_retries: int | None = None,
+    deadline: float | None = None,
+):
+    """Escopo opcional de timeout, retries e deadline por chamada sem alterar defaults globais."""
+    token = _request_budget.set((timeout, max_retries, deadline))
+    try:
+        yield
+    finally:
+        _request_budget.reset(token)
 
 
 class OpenF1Error(Exception):
@@ -47,12 +66,26 @@ def get(path, **params):
             for key, value in clean.items()
         )
 
-    for attempt in range(MAX_RETRIES + 1):
+    budget_timeout, budget_retries, budget_deadline = _request_budget.get()
+    effective_timeout = TIMEOUT_SECONDS if budget_timeout is None else budget_timeout
+    effective_max_retries = MAX_RETRIES if budget_retries is None else budget_retries
+
+    for attempt in range(effective_max_retries + 1):
+        call_timeout = effective_timeout
+        if budget_deadline is not None:
+            remaining = budget_deadline - time.monotonic()
+            if remaining <= 0:
+                raise OpenF1Error(
+                    f"Orcamento de tempo esgotado antes de consultar OpenF1 em /{path}",
+                    status_code=504,
+                    reason="timeout",
+                )
+            call_timeout = min(effective_timeout, remaining)
         try:
-            response = _session.get(url, timeout=TIMEOUT_SECONDS)
+            response = _session.get(url, timeout=call_timeout)
         except requests.exceptions.Timeout as exc:
             raise OpenF1Error(
-                f"Tempo limite ({TIMEOUT_SECONDS}s) esgotado ao consultar OpenF1 em /{path}",
+                f"Tempo limite ({call_timeout:.2f}s) esgotado ao consultar OpenF1 em /{path}",
                 status_code=504,
                 reason="timeout",
             ) from exc
@@ -70,7 +103,7 @@ def get(path, **params):
             ) from exc
 
         if response.status_code == 429:
-            if attempt >= MAX_RETRIES:
+            if attempt >= effective_max_retries:
                 raise OpenF1Error(
                     f"OpenF1 limitou as requisições (429) em /{path}",
                     status_code=429,

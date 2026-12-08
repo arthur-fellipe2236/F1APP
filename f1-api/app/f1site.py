@@ -90,16 +90,17 @@ def parse_schedule(html):
     return entries
 
 
-def _fetch_html(url):
+def _fetch_html(url, timeout=None):
     if "/en/latest/article/" in url:
         from .ssrf import safe_fetch_html, SSRFError, UpstreamFetchError
         try:
             return safe_fetch_html(url)
         except (SSRFError, UpstreamFetchError) as exc:
             raise F1SiteError(str(exc)) from exc
+    effective_timeout = TIMEOUT_SECONDS if timeout is None else timeout
     try:
         response = requests.get(
-            url, headers=HEADERS, timeout=TIMEOUT_SECONDS
+            url, headers=HEADERS, timeout=effective_timeout
         )
     except requests.RequestException as exc:
         raise F1SiteError(f"Falha ao ler formula1.com: {exc}") from exc
@@ -281,7 +282,7 @@ def fetch_article(url):
     }
 
 
-def upcoming_rounds(ref=None):
+def upcoming_rounds(ref=None, timeout=None):
     """Rodadas do calendario oficial com fim de semana em ou depois de hoje."""
     ref = ref or date.today()
     entries = []
@@ -297,7 +298,7 @@ def upcoming_rounds(ref=None):
                         "weekend_end": e["weekend_end"].isoformat(),
                     }
                     for e in parse_schedule(
-                        _fetch_html(SCHEDULE_URL.format(year=y))
+                        _fetch_html(SCHEDULE_URL.format(year=y), timeout=timeout)
                     )
                 ],
             )
@@ -310,4 +311,6 @@ def upcoming_rounds(ref=None):
             entry["weekend_start"] = date.fromisoformat(entry["weekend_start"])
             entry["weekend_end"] = date.fromisoformat(entry["weekend_end"])
             entries.append(entry)
+        if any(e["weekend_end"] >= ref for e in entries):
+            break
     return [e for e in entries if e["weekend_end"] >= ref]

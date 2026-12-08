@@ -1,5 +1,8 @@
 from datetime import date, datetime, timedelta, timezone
+import os
 import re
+import threading
+import time
 import unicodedata
 import xml.etree.ElementTree as ET
 
@@ -26,6 +29,17 @@ from ..f2_f3_data import get_series_meetings, get_series_sessions, get_series_se
 bp = Blueprint("races", __name__)
 
 NEXT_RACE_TTL = 300
+NEXT_RACE_STALE_TTL = 7 * 24 * 3600
+NEXT_RACE_F1SITE_TIMEOUT = 2.0
+NEXT_RACE_OPENF1_TIMEOUT = 2.5
+NEXT_RACE_OPENF1_RETRIES = 0
+NEXT_RACE_TOTAL_BUDGET_SECONDS = 6.0
+NEXT_RACE_SINGLEFLIGHT_WAIT = 7.0
+
+_next_race_sf_lock = threading.Lock()
+_next_race_inflight: dict[str, dict] = {}
+_next_race_bg_lock = threading.Lock()
+_next_race_bg_active: set[str] = set()
 
 def _meeting_to_race_dict(m, series):
     return {
@@ -199,9 +213,26 @@ def _schedule_info(year):
         return None
 
 
+def _is_serverless_runtime() -> bool:
+    return bool(os.environ.get("VERCEL") or os.environ.get("VERCEL_ENV"))
+
+
 def _dynamic_next_race_payload(now):
+    deadline = time.monotonic() + NEXT_RACE_TOTAL_BUDGET_SECONDS
+    with openf1.request_budget(
+        timeout=NEXT_RACE_OPENF1_TIMEOUT,
+        max_retries=NEXT_RACE_OPENF1_RETRIES,
+        deadline=deadline,
+    ):
+        return _dynamic_next_race_payload_impl(now, deadline)
+
+
+def _dynamic_next_race_payload_impl(now, deadline: float | None = None):
     sessions_cache = {}
     meetings_cache = {}
+
+    def _remaining() -> float | None:
+        return None if deadline is None else deadline - time.monotonic()
 
     def sessions(year):
         if year not in sessions_cache:
@@ -223,19 +254,38 @@ def _dynamic_next_race_payload(now):
             }
         return meetings_cache[year].get(meeting_key)
 
-    try:
-        try:
-            upcoming = f1site.upcoming_rounds(ref=now.date() - timedelta(days=1))
-        except TypeError:
-            upcoming = f1site.upcoming_rounds()
-    except f1site.F1SiteError:
+    remaining = _remaining()
+    if remaining is not None and remaining <= 0:
         upcoming = []
+    else:
+        f1site_timeout = (
+            NEXT_RACE_F1SITE_TIMEOUT
+            if remaining is None
+            else min(NEXT_RACE_F1SITE_TIMEOUT, remaining)
+        )
+        try:
+            try:
+                upcoming = f1site.upcoming_rounds(
+                    ref=now.date() - timedelta(days=1),
+                    timeout=f1site_timeout,
+                )
+            except TypeError:
+                try:
+                    upcoming = f1site.upcoming_rounds(ref=now.date() - timedelta(days=1))
+                except TypeError:
+                    upcoming = f1site.upcoming_rounds()
+        except f1site.F1SiteError:
+            upcoming = []
     openf1_failed = False
 
     # Seleciona sempre a proxima corrida cronologica em UTC e associa ao
     # registro do formula1.com quando houver correspondencia de fim de semana.
     earliest_future = None
     for year in (now.year, now.year + 1):
+        rem = _remaining()
+        if rem is not None and rem <= 0:
+            openf1_failed = True
+            break
         try:
             future_in_year = [s for s in sessions(year) if _parse_dt(s["date_start"]) > now]
         except openf1.OpenF1Error:
@@ -271,6 +321,11 @@ def _dynamic_next_race_payload(now):
 
     fallback = []
     for year in (now.year, now.year + 1):
+        if year not in sessions_cache:
+            rem = _remaining()
+            if rem is not None and rem <= 0:
+                openf1_failed = True
+                break
         try:
             fallback += [
                 s for s in sessions(year) if _parse_dt(s["date_start"]) > now
@@ -313,6 +368,158 @@ def _dynamic_next_race_payload(now):
             "race_start": None,
         }
     return None
+
+
+def _is_valid_next_race_payload(payload) -> bool:
+    return isinstance(payload, dict) and bool(
+        payload.get("source") and (payload.get("name") or payload.get("offseason"))
+    )
+
+
+def _parse_aware_utc(value) -> datetime | None:
+    if not isinstance(value, str) or not value.strip():
+        return None
+    text = value.strip()
+    if text.endswith(("Z", "z")):
+        text = text[:-1] + "+00:00"
+    try:
+        parsed = datetime.fromisoformat(text)
+    except ValueError:
+        return None
+    if parsed.tzinfo is None or parsed.utcoffset() is None:
+        return None
+    return parsed.astimezone(timezone.utc)
+
+
+def _parse_weekend_end_cutoff(value) -> datetime | None:
+    if not isinstance(value, str) or not value.strip():
+        return None
+    text = value.strip()
+    if "T" not in text and " " not in text:
+        try:
+            d = date.fromisoformat(text)
+        except ValueError:
+            return None
+        # Fim do dia no fuso mais ocidental (UTC-12): dia seguinte 12:00 UTC.
+        return datetime(d.year, d.month, d.day, 12, 0, 0, tzinfo=timezone.utc) + timedelta(days=1)
+    return _parse_aware_utc(text)
+
+
+def _is_stale_next_race_usable(payload, now: datetime | None = None) -> bool:
+    if not _is_valid_next_race_payload(payload):
+        return False
+    if payload.get("offseason"):
+        return True
+
+    current = now if now is not None else datetime.now(timezone.utc)
+    if current.tzinfo is None:
+        current = current.replace(tzinfo=timezone.utc)
+    else:
+        current = current.astimezone(timezone.utc)
+
+    weekend_cutoff = _parse_weekend_end_cutoff(payload.get("weekend_end"))
+    if weekend_cutoff is None:
+        return False
+
+    sessions = payload.get("sessions")
+    if isinstance(sessions, list) and sessions:
+        session_ends: list[datetime] = []
+        for s in sessions:
+            if not isinstance(s, dict):
+                return False
+            end_dt = _parse_aware_utc(s.get("date_end") or s.get("date_start"))
+            if end_dt is None:
+                return False
+            session_ends.append(end_dt)
+        return max(session_ends) > current and current < weekend_cutoff
+
+    return current < weekend_cutoff
+
+
+def _compute_next_race_payload(series: str) -> dict:
+    if series in {"f2", "f3"}:
+        return _next_race_f2_f3_payload(series)
+    try:
+        payload = _next_race_payload()
+    except (f1site.F1SiteError, openf1.OpenF1Error) as exc:
+        raise ApiError(
+            f"Fontes de calendario indisponiveis: {exc}", status_code=503
+        )
+    if payload is None:
+        raise ApiError("Nenhuma proxima corrida encontrada", 404)
+    return payload
+
+
+def _store_next_race_cache(cache_key: str, series: str, payload: dict) -> None:
+    app_cache.set(cache_key, payload, NEXT_RACE_TTL)
+    if _is_valid_next_race_payload(payload):
+        app_cache.set(f"{cache_key}:stale", payload, NEXT_RACE_STALE_TTL)
+    if series == "f1":
+        app_cache.set("next-race", payload, NEXT_RACE_TTL)
+
+
+def _run_singleflight_next_race(cache_key: str, series: str) -> dict:
+    with _next_race_sf_lock:
+        entry = _next_race_inflight.get(cache_key)
+        if entry is None:
+            entry = {"event": threading.Event(), "result": None, "error": None}
+            _next_race_inflight[cache_key] = entry
+            is_leader = True
+        else:
+            is_leader = False
+
+    if not is_leader:
+        finished = entry["event"].wait(timeout=NEXT_RACE_SINGLEFLIGHT_WAIT)
+        if not finished:
+            cached = app_cache.get(cache_key)
+            if _is_valid_next_race_payload(cached):
+                return dict(cached)
+            raise ApiError(
+                "Tempo limite ao aguardar atualizacao do calendario", status_code=503
+            )
+        if entry["error"] is not None:
+            raise entry["error"]
+        return dict(entry["result"])
+
+    try:
+        payload = _compute_next_race_payload(series)
+        _store_next_race_cache(cache_key, series, payload)
+        entry["result"] = payload
+        return dict(payload)
+    except Exception as exc:
+        entry["error"] = exc
+        raise
+    finally:
+        with _next_race_sf_lock:
+            if _next_race_inflight.get(cache_key) is entry:
+                _next_race_inflight.pop(cache_key, None)
+            entry["event"].set()
+
+
+def _trigger_background_next_race_refresh(cache_key: str, series: str) -> None:
+    with _next_race_bg_lock:
+        if cache_key in _next_race_bg_active:
+            return
+        _next_race_bg_active.add(cache_key)
+
+    app_obj = current_app._get_current_object()
+
+    def _worker():
+        try:
+            with app_obj.app_context():
+                _run_singleflight_next_race(cache_key, series)
+        except Exception:  # noqa: BLE001 - falha em refresh assincrono nao deve derrubar worker
+            pass
+        finally:
+            with _next_race_bg_lock:
+                _next_race_bg_active.discard(cache_key)
+
+    thread = threading.Thread(
+        target=_worker,
+        name=f"next-race-refresh-{series}",
+        daemon=True,
+    )
+    thread.start()
 
 
 @bp.get("/next-race")
@@ -376,21 +583,23 @@ def next_race():
     if cached is not None:
         return jsonify(cached)
 
-    if series in {"f2", "f3"}:
-        payload = _next_race_f2_f3_payload(series)
-        app_cache.set(cache_key, payload, NEXT_RACE_TTL)
-        return jsonify(payload)
+    stale = app_cache.get(f"{cache_key}:stale")
+    stale_usable = _is_stale_next_race_usable(stale)
 
-    try:
-        payload = _next_race_payload()
-    except (f1site.F1SiteError, openf1.OpenF1Error) as exc:
-        raise ApiError(
-            f"Fontes de calendario indisponiveis: {exc}", status_code=503
-        )
-    if payload is None:
-        raise ApiError("Nenhuma proxima corrida encontrada", 404)
-    app_cache.set(cache_key, payload, NEXT_RACE_TTL)
-    app_cache.set("next-race", payload, NEXT_RACE_TTL)
+    if _is_serverless_runtime():
+        try:
+            payload = _run_singleflight_next_race(cache_key, series)
+            return jsonify(payload)
+        except ApiError:
+            if stale_usable:
+                return jsonify({**stale, "stale": True})
+            raise
+
+    if stale_usable:
+        _trigger_background_next_race_refresh(cache_key, series)
+        return jsonify({**stale, "stale": True})
+
+    payload = _run_singleflight_next_race(cache_key, series)
     return jsonify(payload)
 
 
