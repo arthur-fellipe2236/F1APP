@@ -12,12 +12,14 @@ import { cn } from "@/lib/utils"
 interface WorldStandingsEnrichedProps {
   series?: string
   season?: string | number
+  variant?: "default" | "editorial"
   className?: string
 }
 
 export function WorldStandingsEnriched({
   series = "f1",
   season,
+  variant = "default",
   className,
 }: WorldStandingsEnrichedProps) {
   const [activeTab, setActiveTab] = useState<"drivers" | "teams">("drivers")
@@ -74,15 +76,19 @@ export function WorldStandingsEnriched({
   const seriesLabel = series.toUpperCase()
   const teamTabLabel = series === "f1" ? "Construtores" : "Equipes"
 
-  const seriesColorBadge =
-    series === "f2"
+  const isEditorial = variant === "editorial"
+
+  const seriesColorBadge = isEditorial
+    ? "text-[var(--theme-primary)] bg-[var(--theme-glow-subtle)] border-[var(--border-accent)]"
+    : series === "f2"
       ? "text-[#0090D0] bg-[#0090D0]/10 border-[#0090D0]/40"
       : series === "f3"
       ? "text-[#F9A01B] bg-[#F9A01B]/10 border-[#F9A01B]/40"
       : "text-[#00F2FE] bg-[#00F2FE]/10 border-[#00F2FE]/30"
 
-  const tabActiveColor =
-    series === "f2"
+  const tabActiveColor = isEditorial
+    ? "bg-[var(--theme-primary)] text-white"
+    : series === "f2"
       ? "bg-[#0090D0] text-white shadow-[0_0_10px_rgba(0,144,208,0.4)]"
       : series === "f3"
       ? "bg-[#F9A01B] text-black shadow-[0_0_10px_rgba(249,160,27,0.4)]"
@@ -90,21 +96,37 @@ export function WorldStandingsEnriched({
 
   return (
     <Card className={cn(
-      "border-border/50 bg-[#07080c]/90 backdrop-blur-xl shadow-2xl rounded-2xl overflow-hidden relative",
-      "before:absolute before:inset-x-0 before:top-0 before:h-[2px] before:bg-gradient-to-r before:from-transparent before:via-[#00F2FE]/50 before:to-transparent",
+      isEditorial
+        ? "editorial-surface overflow-hidden relative"
+        : cn(
+            "border-border/50 bg-[#07080c]/90 backdrop-blur-xl shadow-2xl rounded-2xl overflow-hidden relative",
+            "before:absolute before:inset-x-0 before:top-0 before:h-[2px] before:bg-gradient-to-r before:from-transparent before:via-[#00F2FE]/50 before:to-transparent",
+          ),
       className
     )}>
-      {/* Header com identidade Broadcast Master */}
-      <CardHeader className="pb-3 pt-5 px-5 border-b border-border/30 bg-white/[0.02]">
-        <div className="flex items-center justify-between gap-3">
+      {/* Header */}
+      <CardHeader className={cn(
+        "pb-3 pt-5 px-5 border-b",
+        isEditorial ? "border-[var(--border-fine)] bg-white/[0.02]" : "border-border/30 bg-white/[0.02]"
+      )}>
+        <div className="flex flex-wrap items-center justify-between gap-3">
           <div className="flex items-center gap-2.5">
-            <span className="flex size-7 items-center justify-center rounded-lg bg-[#FFD700]/15 text-[#FFD700] border border-[#FFD700]/30 shadow-[0_0_12px_rgba(255,215,0,0.2)]">
+            <span className={cn(
+              "flex size-7 items-center justify-center rounded-lg border",
+              isEditorial
+                ? "bg-[var(--bg-surface-elevated)] text-[var(--theme-primary)] border-[var(--border-medium)]"
+                : "bg-[#FFD700]/15 text-[#FFD700] border-[#FFD700]/30 shadow-[0_0_12px_rgba(255,215,0,0.2)]"
+            )}>
               <Trophy className="size-4" />
             </span>
             <div>
               <div className="flex items-center gap-2">
-                <CardTitle className="text-base font-racing tracking-wider text-white">
-                  CLASSIFICAÇÃO MUNDIAL
+                <CardTitle className={cn(
+                  isEditorial
+                    ? "editorial-title-serif text-xl font-normal"
+                    : "text-base font-racing tracking-wider text-white"
+                )}>
+                  {isEditorial ? "Classificação Mundial" : "CLASSIFICAÇÃO MUNDIAL"}
                 </CardTitle>
                 <Badge variant="outline" className={cn("text-[10px] font-mono-num uppercase px-1.5 py-0 border", seriesColorBadge)}>
                   {seriesLabel} · {currentSeason}
@@ -346,7 +368,12 @@ export function WorldStandingsEnriched({
                     </div>
 
                     {/* Barra de dominância proporcional ao líder */}
-                    <div className="w-full h-1.5 rounded-full bg-white/10 overflow-hidden pl-1.5">
+                    <div
+                      className={cn(
+                        "w-full h-1.5 rounded-full bg-white/10 overflow-hidden pl-1.5",
+                        isEditorial && "hidden md:block",
+                      )}
+                    >
                       <div
                         className="h-full rounded-full transition-all duration-700 shadow-sm"
                         style={{
@@ -370,7 +397,10 @@ export function WorldStandingsEnriched({
           <button
             type="button"
             onClick={scrollToFullStandings}
-            className="flex items-center gap-1 font-tech font-bold text-[#00F2FE] hover:text-white transition-colors cursor-pointer group"
+            className={cn(
+              "flex items-center gap-1 font-tech font-bold transition-colors cursor-pointer group",
+              isEditorial ? "text-[var(--theme-primary)] hover:text-white" : "text-[#00F2FE] hover:text-white"
+            )}
           >
             <span>Ver tabela completa</span>
             <ChevronRight className="size-3.5 transition-transform group-hover:translate-x-0.5" />

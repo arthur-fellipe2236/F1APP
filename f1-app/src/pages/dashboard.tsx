@@ -1,19 +1,18 @@
 import { useAppStore } from "@/store"
 import { SeasonSelector } from "@/components/season-selector"
-import { useEffect, useMemo, useState, type ReactNode } from "react"
+import { useCallback, useEffect, useMemo, useRef, useState, type ReactNode } from "react"
 import type { TableColumn } from "react-data-table-component"
-import { Flag, Shield, Trophy, CheckCircle2, Clock, Gauge } from "lucide-react"
+import { Flag, Shield, Trophy, CheckCircle2, Clock, Gauge, ChevronRight } from "lucide-react"
 
 import { CodeBadge } from "@/components/driver-code"
 import { F1DataTable } from "@/components/data-table"
 import { VirtualDataTable } from "@/components/virtual-table"
 import { ErrorState } from "@/components/error-state"
 import { LiveContextBanner } from "@/components/live-context-banner"
-import { BroadcastHero } from "@/components/broadcast-hero"
+import { EditorialHero } from "@/components/editorial/editorial-hero"
 import { EditorialHistoricalGallery } from "@/components/editorial/editorial-historical-gallery"
 import { EditorialSidebar } from "@/components/editorial/editorial-sidebar"
 import { RaceHighlightsCards } from "@/components/race-highlights-cards"
-import { PageHeader } from "@/components/page-header"
 import { PositionBadge } from "@/components/position-badge"
 import { RaceNewsCards } from "@/components/race-news-cards"
 import { WorldStandingsEnriched } from "@/components/world-standings-enriched"
@@ -33,10 +32,41 @@ import {
   resolveEffectiveSeason,
   seasonProgressPollInterval,
 } from "@/lib/season-progress"
-import type { SeriesCategory } from "@/lib/series"
+import { SERIES_NAMES, type SeriesCategory } from "@/lib/series"
 import { cn } from "@/lib/utils"
 
-const getDriverColumns = (seasonParam?: number): TableColumn<DriverStanding>[] => [
+function renderEditorialPointsCell(
+  points: number,
+  maxPoints: number,
+  barColor?: string | null,
+) {
+  const numericPoints = typeof points === "number" && Number.isFinite(points) ? points : 0
+  const showBar = maxPoints > 0 && numericPoints >= 0
+  const pct = showBar ? Math.max(4, Math.min(100, Math.round((numericPoints / maxPoints) * 100))) : 0
+
+  return (
+    <div className="op29-pts-wrap">
+      <span className="op29-pts-num text-sm">{formatPoints(points)}</span>
+      {showBar && (
+        <div className="op29-mini-bar" aria-hidden="true">
+          <div
+            className="op29-mini-fill"
+            style={{
+              width: `${pct}%`,
+              background: barColor || "var(--theme-primary)",
+            }}
+          />
+        </div>
+      )}
+    </div>
+  )
+}
+
+const getDriverColumns = (
+  seasonParam?: number,
+  maxPoints = 0,
+  favoriteTeamName?: string | null,
+): TableColumn<DriverStanding>[] => [
   {
     name: "Pos",
     width: "76px",
@@ -67,7 +97,19 @@ const getDriverColumns = (seasonParam?: number): TableColumn<DriverStanding>[] =
     minWidth: "220px",
     grow: 1.5,
     wrap: true,
-    cell: (row) => <TeamInline name={row.team_name} season={seasonParam} />,
+    cell: (row) => {
+      const isFavoriteTeam = Boolean(
+        favoriteTeamName &&
+        row.team_name &&
+        row.team_name.toLowerCase() === favoriteTeamName.toLowerCase(),
+      )
+      return (
+        <div className="flex flex-wrap items-center gap-2">
+          <TeamInline name={row.team_name} season={seasonParam} />
+          {isFavoriteTeam && <span className="op29-fav-badge">Favorita</span>}
+        </div>
+      )
+    },
   },
   {
     name: "Corridas",
@@ -112,19 +154,24 @@ const getDriverColumns = (seasonParam?: number): TableColumn<DriverStanding>[] =
   },
   {
     name: "Pontos",
-    width: "110px",
+    width: "156px",
     right: true,
     sortable: true,
     selector: (row) => row.points,
-    cell: (row) => (
-      <span className="font-mono font-bold text-foreground text-sm tabular-nums bg-secondary/70 px-2.5 py-1 rounded-md border border-border/40">
-        {formatPoints(row.points)}
-      </span>
-    ),
+    cell: (row) =>
+      renderEditorialPointsCell(
+        row.points,
+        maxPoints,
+        row.team_name ? teamLogo(row.team_name, seasonParam)?.color : null,
+      ),
   },
 ]
 
-const getTeamColumns = (seasonParam?: number): TableColumn<TeamStanding>[] => [
+const getTeamColumns = (
+  seasonParam?: number,
+  maxPoints = 0,
+  favoriteTeamId?: number | null,
+): TableColumn<TeamStanding>[] => [
   {
     name: "Pos",
     width: "76px",
@@ -141,7 +188,15 @@ const getTeamColumns = (seasonParam?: number): TableColumn<TeamStanding>[] => [
     minWidth: "220px",
     grow: 1.5,
     wrap: true,
-    cell: (row) => <TeamName name={row.team_name} season={seasonParam} />,
+    cell: (row) => {
+      const isFavoriteTeam = Boolean(favoriteTeamId != null && row.team_id === favoriteTeamId)
+      return (
+        <div className="flex flex-wrap items-center gap-2">
+          <TeamName name={row.team_name} season={seasonParam} />
+          {isFavoriteTeam && <span className="op29-fav-badge">Favorita</span>}
+        </div>
+      )
+    },
   },
   {
     name: "Corridas",
@@ -186,15 +241,16 @@ const getTeamColumns = (seasonParam?: number): TableColumn<TeamStanding>[] => [
   },
   {
     name: "Pontos",
-    width: "110px",
+    width: "156px",
     right: true,
     sortable: true,
     selector: (row) => row.points,
-    cell: (row) => (
-      <span className="font-mono font-bold text-foreground text-sm tabular-nums bg-secondary/70 px-2.5 py-1 rounded-md border border-border/40">
-        {formatPoints(row.points)}
-      </span>
-    ),
+    cell: (row) =>
+      renderEditorialPointsCell(
+        row.points,
+        maxPoints,
+        row.team_name ? teamLogo(row.team_name, seasonParam)?.color : null,
+      ),
   },
 ]
 
@@ -667,6 +723,34 @@ export function DashboardPage() {
 
   const editorialSeries: SeriesCategory =
     series === "f2" || series === "f3" ? series : "f1"
+  const editorialSeriesName = SERIES_NAMES[editorialSeries] ?? editorialSeries.toUpperCase()
+
+  const maxDriverPoints = useMemo(
+    () =>
+      driverStandingsData.reduce(
+        (max, row) =>
+          typeof row.points === "number" && Number.isFinite(row.points) && row.points > max
+            ? row.points
+            : max,
+        0,
+      ),
+    [driverStandingsData],
+  )
+  const maxTeamPoints = useMemo(
+    () =>
+      teamStandingsData.reduce(
+        (max, row) =>
+          typeof row.points === "number" && Number.isFinite(row.points) && row.points > max
+            ? row.points
+            : max,
+        0,
+      ),
+    [teamStandingsData],
+  )
+  const favoriteTeamName = useMemo(() => {
+    if (user?.favorite_team_id == null) return null
+    return teamStandingsData.find((t) => t.team_id === user.favorite_team_id)?.team_name ?? null
+  }, [teamStandingsData, user?.favorite_team_id])
 
   const nextRaceState = useApi<NextRace>(
     () =>
@@ -680,30 +764,134 @@ export function DashboardPage() {
     [editorialSeries],
   )
 
+  const navListRef = useRef<HTMLUListElement | null>(null)
+  const [navScrollState, setNavScrollState] = useState({ canLeft: false, canRight: false })
+
+  const updateNavScrollState = useCallback(() => {
+    const el = navListRef.current
+    if (!el) return
+    const canLeft = el.scrollLeft > 4
+    const canRight = el.scrollLeft + el.clientWidth < el.scrollWidth - 4
+    setNavScrollState((prev) =>
+      prev.canLeft === canLeft && prev.canRight === canRight ? prev : { canLeft, canRight },
+    )
+  }, [])
+
+  useEffect(() => {
+    updateNavScrollState()
+    const el = navListRef.current
+    window.addEventListener("resize", updateNavScrollState)
+    let observer: ResizeObserver | null = null
+    if (el && typeof ResizeObserver !== "undefined") {
+      observer = new ResizeObserver(updateNavScrollState)
+      observer.observe(el)
+    }
+    return () => {
+      window.removeEventListener("resize", updateNavScrollState)
+      observer?.disconnect()
+    }
+  }, [updateNavScrollState])
+
   return (
     <div className="editorial-premium-scope rounded-2xl p-4 sm:p-6 lg:p-8 space-y-10 sm:space-y-12">
+      {/* 0. Faixa Superior Editorial Premium (OP-29.88) */}
+      <header className="editorial-masthead" aria-label="Cabeçalho Editorial Além da Pista">
+        <div className="editorial-masthead-top">
+          <div className="editorial-brand-group">
+            <p className="editorial-brand-title">
+              Além da <span>Pista</span>
+            </p>
+            <span className="editorial-brand-tagline">
+              Edição Editorial &bull; O esporte não termina na linha de chegada
+            </span>
+          </div>
+
+          <div className="editorial-series-pill" aria-live="polite">
+            <span
+              className="size-2 rounded-full shrink-0"
+              style={{ backgroundColor: "var(--theme-primary)" }}
+              aria-hidden="true"
+            />
+            <span>
+              {editorialSeriesName} ({editorialSeries.toUpperCase()}) &bull; Temporada {effectiveSeason}
+            </span>
+          </div>
+        </div>
+
+        <nav
+          className="editorial-nav-strip"
+          aria-label="Atalhos editoriais do painel"
+          data-scroll-left={navScrollState.canLeft ? "true" : "false"}
+          data-scroll-right={navScrollState.canRight ? "true" : "false"}
+        >
+          <ul
+            ref={navListRef}
+            onScroll={updateNavScrollState}
+            className="editorial-nav-links"
+          >
+            <li>
+              <a href="#noticias" className="editorial-nav-link">
+                Notícias
+              </a>
+            </li>
+            <li>
+              <a href="#highlights-heading" className="editorial-nav-link">
+                Melhores Momentos
+              </a>
+            </li>
+            <li>
+              <a href="#standings-heading" className="editorial-nav-link">
+                Classificação
+              </a>
+            </li>
+            <li>
+              <a href="#acervo-historico" className="editorial-nav-link">
+                Acervo Histórico
+              </a>
+            </li>
+          </ul>
+          {navScrollState.canRight && (
+            <button
+              type="button"
+              className="editorial-nav-scroll-hint"
+              onClick={() => navListRef.current?.scrollBy({ left: 160, behavior: "smooth" })}
+              aria-label="Deslizar para ver mais atalhos editoriais"
+              title="Deslize para ver mais opções"
+            >
+              <ChevronRight className="size-4" aria-hidden="true" />
+            </button>
+          )}
+        </nav>
+      </header>
+
       {/* 1. Banner contextual AO VIVO (renderizado somente quando houver sessão confirmada) */}
       <LiveContextBanner series={series} />
 
-      {/* 2. HERO CINEMATOGRÁFICO BROADCAST MASTER (PROPOSTA A+) */}
-      <BroadcastHero series={series} nextRaceData={nextRaceState.data ?? null} />
+      {/* 2. MANCHETE EDITORIAL PREMIUM (OP-29.89) */}
+      <EditorialHero
+        series={editorialSeries}
+        effectiveSeason={effectiveSeason}
+        nextRace={nextRaceState.data ?? null}
+        nextRaceLoading={nextRaceState.loading}
+        nextRaceError={nextRaceState.error}
+        onRetryNextRace={nextRaceState.reload}
+      />
 
       {/* 3. GRID EDITORIAL PRINCIPAL (2/3 CONTEÚDO + 1/3 SIDEBAR EDITORIAL) */}
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
         {/* COLUNA ESQUERDA — 2/3 (8 colunas) */}
         <div className="lg:col-span-8 space-y-8 min-w-0">
           {/* 1. Últimas Notícias e Análises do Paddock */}
-          <section id="noticias" className="scroll-mt-24 space-y-4">
+          <section id="noticias" className="scroll-mt-[152px] md:scroll-mt-[176px] space-y-4">
             <RaceNewsCards series={series} />
           </section>
 
-          {/* 2. Destaques em Vídeo e Melhores Momentos (preservado integralmente) */}
-          <section id="highlights-heading" className="scroll-mt-24 space-y-4">
-            <RaceHighlightsCards />
-          </section>
-
-          {/* 3. Classificação Enriquecida */}
-          <WorldStandingsEnriched series={series} season={effectiveSeason} />
+          {/* 2. Classificação Enriquecida */}
+          <WorldStandingsEnriched
+            series={series}
+            season={effectiveSeason}
+            variant="editorial"
+          />
         </div>
 
         {/* COLUNA DIREITA — 1/3 (4 colunas, sidebar editorial sticky no desktop) */}
@@ -723,17 +911,25 @@ export function DashboardPage() {
         </div>
       </div>
 
+      {/* 4. Destaques em Vídeo e Melhores Momentos (largura integral, ED-04) */}
+      <section id="highlights-heading" className="scroll-mt-[152px] md:scroll-mt-[176px] space-y-4">
+        <RaceHighlightsCards />
+      </section>
+
       {/* 6. Classificação da Temporada */}
-      <section aria-labelledby="standings-heading" className="space-y-4">
-        <div className="flex items-center justify-between flex-wrap gap-3">
-          <div id="standings-heading" className="scroll-mt-24">
-            <PageHeader
-              title="Classificação do Campeonato"
-              description="Tabelas consolidadas com aplicação do critério oficial de desempate FIA"
-            />
+      <section aria-labelledby="standings-heading" className="space-y-5">
+        <div className="editorial-standings-header flex items-end justify-between flex-wrap gap-3">
+          <div id="standings-heading" className="scroll-mt-[152px] md:scroll-mt-[176px] space-y-1">
+            <span className="editorial-kicker">Classificação Oficial FIA</span>
+            <h2 className="editorial-title-serif text-2xl sm:text-3xl">
+              Classificação do Campeonato
+            </h2>
+            <p className="text-xs sm:text-sm text-[var(--text-muted)]">
+              Tabelas consolidadas com aplicação do critério oficial de desempate FIA
+            </p>
           </div>
           <div className="flex items-center gap-2 ml-auto">
-            <span className="text-sm text-muted-foreground">Temporada</span>
+            <span className="text-sm text-[var(--text-muted)]">Temporada</span>
             <SeasonSelector value={effectiveSeason} onValueChange={setSeason} />
           </div>
         </div>
@@ -877,6 +1073,7 @@ export function DashboardPage() {
         </SummaryCard>
       </div>
 
+      <div className="editorial-standings-scope">
       <Tabs defaultValue="drivers" className="space-y-4">
         <div className="flex flex-wrap items-center justify-between gap-3 pb-1">
           <TabsList className="bg-secondary/40 border border-border/40 p-1 rounded-xl">
@@ -910,8 +1107,9 @@ export function DashboardPage() {
               onRetry={driverStandings.reload}
             />
           ) : (isF22026 || isF32026) ? (
+            <div className="editorial-table-shell rounded-xl overflow-hidden">
             <VirtualDataTable
-              columns={getDriverColumns(seasonParam)}
+              columns={getDriverColumns(seasonParam, maxDriverPoints, favoriteTeamName)}
               data={driverStandingsData}
               renderMobileCard={(row) => (
                 <div className="flex flex-col gap-2">
@@ -934,13 +1132,14 @@ export function DashboardPage() {
                 return logo?.color || undefined;
               }}
             />
+            </div>
           ) : (
             <div
               className={isF12021 ? "f1-2021-isolated-standings" : ""}
               style={isF12021 ? { maxHeight: "280px", overflowY: "auto" } : {}}
             >
               <F1DataTable
-                columns={getDriverColumns(seasonParam)}
+                columns={getDriverColumns(seasonParam, maxDriverPoints, favoriteTeamName)}
                 data={driverStandingsData}
                 keyField="driver_id"
                 progressPending={driverStandings.loading}
@@ -948,6 +1147,23 @@ export function DashboardPage() {
                 pagination={false}
                 fixedHeader={isF12021}
                 fixedHeaderScrollHeight={isF12021 ? "280px" : undefined}
+                conditionalRowStyles={
+                  favoriteTeamName
+                    ? [
+                        {
+                          when: (row) =>
+                            Boolean(
+                              row.team_name &&
+                                row.team_name.toLowerCase() === favoriteTeamName.toLowerCase(),
+                            ),
+                          style: {
+                            backgroundColor: "var(--theme-glow-subtle)",
+                            borderLeft: "3px solid var(--theme-primary)",
+                          },
+                        },
+                      ]
+                    : undefined
+                }
                 renderMobileCard={(row) => (
                   <div className="flex items-center justify-between gap-3">
                     <div className="flex items-center gap-3 min-w-0">
@@ -988,7 +1204,7 @@ export function DashboardPage() {
             />
           ) : (
             <F1DataTable
-              columns={getTeamColumns(seasonParam)}
+              columns={getTeamColumns(seasonParam, maxTeamPoints, user?.favorite_team_id)}
               data={teamStandingsData}
               keyField="team_name"
               progressPending={teamStandings.loading}
@@ -997,6 +1213,19 @@ export function DashboardPage() {
               paginationResetDefaultPage={resetPaginationToggle}
               paginationPerPage={20}
               paginationRowsPerPageOptions={[10, 20, 50, 100]}
+              conditionalRowStyles={
+                user?.favorite_team_id != null
+                  ? [
+                      {
+                        when: (row) => row.team_id === user.favorite_team_id,
+                        style: {
+                          backgroundColor: "var(--theme-glow-subtle)",
+                          borderLeft: "3px solid var(--theme-primary)",
+                        },
+                      },
+                    ]
+                  : undefined
+              }
               renderMobileCard={(row) => (
                 <div className="flex items-center justify-between gap-3">
                   <div className="flex items-center gap-3 min-w-0">
@@ -1019,10 +1248,13 @@ export function DashboardPage() {
           )}
         </TabsContent>
       </Tabs>
+      </div>
       </section>
 
       {/* 7. Acervo Histórico Editorial */}
-      <EditorialHistoricalGallery series={editorialSeries} />
+      <div id="acervo-historico" className="scroll-mt-[152px] md:scroll-mt-[176px]">
+        <EditorialHistoricalGallery series={editorialSeries} />
+      </div>
     </div>
   )
 }
