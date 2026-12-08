@@ -25,7 +25,6 @@ import { Tabs as TabsPrimitive } from "radix-ui"
 import { useAppStore } from "@/store"
 import { RadioPlayer } from "@/components/radio-player"
 import { AlemDaPistaLogo } from "@/components/alem-da-pista-logo"
-import { CockpitTicker } from "@/components/cockpit-ticker"
 
 const navItems = [
   { to: "/pilotos", label: "Pilotos", icon: Users },
@@ -207,9 +206,6 @@ export function Layout() {
           boxShadow: isThemed ? "0 4px 30px var(--team-glow)" : "none"
         }}
       >
-        {/* COCKPIT LIVE TICKER (BROADCAST MASTER) */}
-        <CockpitTicker />
-
         {/* DESKTOP HEADER (MD+) — EDITORIAL SLIM */}
         <div className="mx-auto hidden md:flex items-center justify-between h-16 max-w-7xl px-4 lg:px-6 relative z-10 w-full gap-4">
           {/* LOGO OFICIAL APEX MASTER E NOME OFICIAL */}
