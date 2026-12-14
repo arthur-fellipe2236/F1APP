@@ -1670,6 +1670,27 @@ export const HISTORICAL_REGISTRY: readonly TeamLogoRecord[] = [
     priority: 100
   },
   {
+    team_id: "TALBOT_LAGO",
+    team_name: "Talbot-Lago",
+    constructor_name: "Talbot-Lago",
+    official_entrant_name: "Automobiles Talbot-Darracq SA",
+    lineage_id: "PIONEER-TALBOT-LAGO",
+    season_start: 1950,
+    season_end: 1951,
+    logo_id: "TAL-1950-HIST",
+    asset_path: "/teams/historical/1950_talbot_lago.png",
+    asset_format: "PNG",
+    source_url: "https://en.wikipedia.org/wiki/Automobiles_Talbot-Darracq",
+    source_description: "Automobile Club de France / Talbot-Darracq Archives",
+    historical_evidence: "Automobiles Talbot-Darracq SA (Talbot-Lago T26C) no Mundial de F1 em 1950 e 1951.",
+    rights_class: "Classe A",
+    rights_basis: "Domínio público histórico.",
+    verification_status: "VERIFICADO",
+    fallback_allowed: false,
+    variant: "primary_official",
+    priority: 100
+  },
+  {
     team_id: "ECURIE_BELGE",
     team_name: "Écurie Belge",
     constructor_name: "Écurie Belge",
