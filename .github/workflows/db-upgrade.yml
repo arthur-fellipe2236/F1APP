@@ -402,7 +402,7 @@ jobs:
               category = type(exc).__name__
               safe_code = None
               if isinstance(exc, (ValueError, RuntimeError)):
-                  match = re.search(r"\\b(ERR_[A-Z0-9_]+)\\b", str(exc))
+                  match = re.search(r"\b(ERR_[A-Z0-9_]+)\b", str(exc))
                   if match:
                       safe_code = match.group(1)
 
