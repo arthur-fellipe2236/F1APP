@@ -12,6 +12,7 @@ import { LiveContextBanner } from "@/components/live-context-banner"
 import { EditorialHero } from "@/components/editorial/editorial-hero"
 import { EditorialHistoricalGallery } from "@/components/editorial/editorial-historical-gallery"
 import { EditorialSidebar } from "@/components/editorial/editorial-sidebar"
+import { HallOfChampions } from "@/components/editorial/hall-of-champions"
 import { RaceHighlightsCards } from "@/components/race-highlights-cards"
 import { PositionBadge } from "@/components/position-badge"
 import { RaceNewsCards } from "@/components/race-news-cards"
@@ -1145,7 +1146,10 @@ export function DashboardPage() {
       </div>
       </section>
 
-      {/* 7. Acervo Histórico Editorial */}
+      {/* 7. Hall dos Campeões */}
+      <HallOfChampions className="scroll-mt-[116px] md:scroll-mt-[124px]" />
+
+      {/* 8. Acervo Histórico Editorial */}
       <div id="acervo-historico" className="scroll-mt-[116px] md:scroll-mt-[124px]">
         <EditorialHistoricalGallery series={editorialSeries} />
       </div>
