@@ -385,17 +385,44 @@ jobs:
           python - << 'EOF'
           import sys
           import os
+          import re
           sys.path.insert(0, os.environ["RUNNER_TEMP_DIR"])
           from db_migration_guard import build_validated_sqlalchemy_engine, run_catalog_audit
 
           raw_uri = os.environ.get("F1_DATABASE_URI", "")
+          phase = "URI_VALIDATION"
           try:
               engine, meta = build_validated_sqlalchemy_engine(raw_uri)
               print(f"Preflight: Topologia validada como {meta['mode']}.")
+              phase = "CATALOG_AUDIT"
               run_catalog_audit(engine, expected_revision="d4f8a91c2e03", stage_name="Preflight", expected_rls=True)
               print("Preflight: Pré-condições de banco validadas com sucesso.")
-          except Exception:
-              print("::error::Preflight failed: ERR_PREFLIGHT_VALIDATION_OR_CATALOG_MISMATCH", file=sys.stderr)
+          except Exception as exc:
+              # Nunca registrar mensagem bruta, URI, parâmetros SQL ou traceback.
+              category = type(exc).__name__
+              safe_code = None
+              if isinstance(exc, (ValueError, RuntimeError)):
+                  match = re.search(r"\\b(ERR_[A-Z0-9_]+)\\b", str(exc))
+                  if match:
+                      safe_code = match.group(1)
+
+              sqlstate = None
+              original = getattr(exc, "orig", None)
+              candidate_sqlstate = (
+                  getattr(original, "sqlstate", None)
+                  or getattr(original, "pgcode", None)
+                  or getattr(exc, "sqlstate", None)
+                  or getattr(exc, "pgcode", None)
+              )
+              if isinstance(candidate_sqlstate, str) and re.fullmatch(r"[0-9A-Z]{5}", candidate_sqlstate):
+                  sqlstate = candidate_sqlstate
+
+              diagnostic = f"phase={phase}, category={category}"
+              if safe_code:
+                  diagnostic += f", code={safe_code}"
+              if sqlstate:
+                  diagnostic += f", sqlstate={sqlstate}"
+              print(f"::error::Preflight failed: {diagnostic}", file=sys.stderr)
               sys.exit(1)
           EOF
 
