@@ -1,5 +1,7 @@
 import { useId, useMemo, useState } from "react"
+import { Trophy } from "lucide-react"
 
+import { Card } from "@/components/ui/card"
 import { buildHallOfChampionsTable, type ChampionCategory, type HallOfChampionsRow } from "@/lib/champions"
 import { cn } from "@/lib/utils"
 
@@ -36,7 +38,7 @@ function ChampionTable({
       </div>
 
       <div className="overflow-hidden rounded-xl border border-[var(--border-fine)] bg-[var(--bg-surface)]">
-        <div className="max-h-[23.5rem] overflow-auto lg:max-h-[24.25rem]">
+        <div className="max-h-[24rem] overflow-auto lg:max-h-[29.625rem]">
           <table className="w-full border-collapse text-left text-xs sm:text-sm">
             <thead className="sticky top-0 z-10 bg-[var(--bg-elevated)] backdrop-blur-sm">
               <tr className="border-b border-[var(--border-fine)]">
@@ -113,31 +115,26 @@ export function HallOfChampions({ className }: HallOfChampionsProps) {
     <section
       id="hall-dos-campeoes"
       aria-labelledby={headingId}
-      className={cn(
-        "editorial-surface space-y-4 p-4 sm:p-5",
-        className,
-      )}
+      className={cn("space-y-4", className)}
     >
-      <div className="space-y-2">
-        <div className="flex flex-wrap items-center gap-2">
-          <span className="editorial-kicker">
-            Acervo Oficial FIA
-          </span>
-          <span className="rounded-full border border-[var(--border-fine)] bg-[var(--bg-elevated)] px-2.5 py-0.5 font-mono text-[10px] tabular-nums text-[var(--text-muted)]">
-            {summary.firstDriverSeason}–{summary.lastSeason}
-          </span>
-        </div>
-        <div className="space-y-1">
-          <h2 id={headingId} className="editorial-title-serif text-xl sm:text-2xl">
+      <div className="flex items-center justify-between gap-2">
+        <div className="flex items-center gap-2">
+          <div className="h-4 w-1 rounded-full bg-red-600" />
+          <h2
+            id={headingId}
+            className="flex items-center gap-2 text-base font-bold tracking-tight text-foreground uppercase"
+          >
+            <Trophy className="size-4 text-red-500" aria-hidden="true" />
             Hall dos Campeões
           </h2>
-          <p className="text-xs leading-relaxed text-[var(--text-muted)]">
-            Títulos mundiais oficiais de Pilotos e Construtores em categorias separadas.
-          </p>
         </div>
+        <span className="rounded-full border border-[var(--border-fine)] bg-[var(--bg-elevated)] px-2.5 py-0.5 font-mono text-[10px] tabular-nums text-[var(--text-muted)]">
+          {summary.firstDriverSeason}–{summary.lastSeason}
+        </span>
       </div>
 
-      <div className="grid grid-cols-3 gap-2">
+      <Card className="gap-4 rounded-xl border border-border/50 bg-card/85 p-4 backdrop-blur-md sm:p-5">
+        <div className="grid grid-cols-3 gap-2">
         <div className="rounded-xl border border-[var(--border-fine)] bg-[var(--bg-elevated)]/55 p-2.5">
           <p className="font-mono text-[9px] font-bold uppercase tracking-[0.12em] text-[var(--text-muted)]">
             Pilotos
@@ -225,7 +222,8 @@ export function HallOfChampions({ className }: HallOfChampionsProps) {
               : `${summary.firstConstructorSeason}–${summary.lastSeason}`
           }
         />
-      </div>
+        </div>
+      </Card>
     </section>
   )
 }
