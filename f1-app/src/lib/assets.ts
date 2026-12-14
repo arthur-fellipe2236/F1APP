@@ -806,9 +806,9 @@ export const TEAM_SEASON_LOGOS: Record<string, Record<number, TeamLogoAsset>> = 
     1952: { url: "/teams/deidt.svg", color: "#081E42", className: "object-contain p-0.5 filter-none" },
   },
   "ERA": {
-    1950: { url: "/teams/era.svg", color: "#042817", className: "object-contain p-0.5 filter-none" },
-    1951: { url: "/teams/era.svg", color: "#042817", className: "object-contain p-0.5 filter-none" },
-    1952: { url: "/teams/era.svg", color: "#042817", className: "object-contain p-0.5 filter-none" },
+    1950: { url: "/teams/historical/1950_era.png", color: "#042817", className: "object-contain p-0.5 filter-none" },
+    1951: { url: "/teams/historical/1950_era.png", color: "#042817", className: "object-contain p-0.5 filter-none" },
+    1952: { url: "/teams/historical/1950_era.png", color: "#042817", className: "object-contain p-0.5 filter-none" },
   },
   "Sherman": {
     1951: { url: "/teams/sherman.svg", color: "#200407", className: "object-contain p-0.5 filter-none" },
