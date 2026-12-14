@@ -316,11 +316,97 @@ export function NewsCard({
   )
 }
 
-export function RaceNewsCards({ series }: { series?: string }) {
-  const { user } = useAppStore()
+export type PrioritizedNewsItem = NewsItem & { badgeLabel?: string }
 
-  const query = useApi(() => api.latestNews(series), [series])
-  if (query.error) return null
+function getNewsIdentity(item: Pick<NewsItem, "id" | "url">): string {
+  const id = typeof item.id === "string" ? item.id.trim() : ""
+  if (id) return `id:${id}`
+  const url = typeof item.url === "string" ? item.url.trim() : ""
+  return url ? `url:${url}` : ""
+}
+
+export function prioritizeNewsItems(
+  items: readonly NewsItem[],
+  user?: { favorite_driver?: string | null; favorite_team?: string | null } | null,
+): PrioritizedNewsItem[] {
+  if (!user || (!user.favorite_driver && !user.favorite_team)) {
+    return items.map((item) => ({ ...item }))
+  }
+
+  const terms = [user.favorite_driver?.toLowerCase(), user.favorite_team?.toLowerCase()].filter(
+    Boolean,
+  ) as string[]
+  if (terms.length === 0) {
+    return items.map((item) => ({ ...item }))
+  }
+
+  const matched: PrioritizedNewsItem[] = []
+  const others: PrioritizedNewsItem[] = []
+  for (const item of items) {
+    const title = item.title.toLowerCase()
+    const desc = (item.meta_description || "").toLowerCase()
+    if (terms.some((t) => title.includes(t) || desc.includes(t))) {
+      matched.push({ ...item, badgeLabel: "⭐️ Favorito" })
+    } else {
+      others.push({ ...item })
+    }
+  }
+  return [...matched, ...others]
+}
+
+export function splitHeadlineAndCards(
+  orderedItems: readonly PrioritizedNewsItem[],
+  cardLimit = 3,
+): {
+  headline: PrioritizedNewsItem | null
+  cards: PrioritizedNewsItem[]
+} {
+  if (orderedItems.length === 0) {
+    return { headline: null, cards: [] }
+  }
+
+  const headline = orderedItems[0]
+  const seen = new Set<string>()
+  const headlineKey = getNewsIdentity(headline)
+  if (headlineKey) seen.add(headlineKey)
+
+  const cards: PrioritizedNewsItem[] = []
+  for (let i = 1; i < orderedItems.length; i++) {
+    const item = orderedItems[i]
+    const key = getNewsIdentity(item)
+    if (key && seen.has(key)) continue
+    if (key) seen.add(key)
+    cards.push(item)
+    if (cards.length >= cardLimit) break
+  }
+
+  return { headline, cards }
+}
+
+export interface RaceNewsCardsProps {
+  series?: string
+  items?: readonly PrioritizedNewsItem[]
+  loading?: boolean
+  error?: string
+}
+
+export function RaceNewsCards({ series, items, loading, error }: RaceNewsCardsProps) {
+  const { user } = useAppStore()
+  const useExternalItems = items !== undefined
+
+  const query = useApi(
+    () => (useExternalItems ? Promise.resolve({ data: [] as NewsItem[] }) : api.latestNews(series)),
+    [series, useExternalItems],
+  )
+
+  const resolvedError = useExternalItems ? error : query.error
+  const resolvedLoading = useExternalItems ? Boolean(loading) : query.loading || !query.data
+
+  if (resolvedError) return null
+
+  const cardsToRender: PrioritizedNewsItem[] = useExternalItems
+    ? [...(items ?? [])].slice(0, 3)
+    : prioritizeNewsItems(query.data?.data ?? [], user).slice(0, 3)
 
   return (
     <section className="space-y-4">
@@ -334,7 +420,7 @@ export function RaceNewsCards({ series }: { series?: string }) {
         </div>
       </div>
       <div className="grid gap-4 sm:grid-cols-2 md:grid-cols-3">
-        {query.loading || !query.data
+        {resolvedLoading
           ? [0, 1, 2].map((i) => (
               <Card key={i} size="sm" className="overflow-hidden rounded-xl border border-border/40">
                 <Skeleton className="aspect-[16/10] w-full rounded-none" />
@@ -345,27 +431,13 @@ export function RaceNewsCards({ series }: { series?: string }) {
                 </div>
               </Card>
             ))
-          : (() => {
-            let newsItems = query.data.data;
-            if (user && (user.favorite_driver || user.favorite_team)) {
-              const terms = [user.favorite_driver?.toLowerCase(), user.favorite_team?.toLowerCase()].filter(Boolean) as string[];
-              const matched = [];
-              const others = [];
-              for (const item of newsItems) {
-                const title = item.title.toLowerCase();
-                const desc = (item.meta_description || '').toLowerCase();
-                if (terms.some(t => title.includes(t) || desc.includes(t))) {
-                  matched.push({...item, badgeLabel: "⭐️ Favorito"});
-                } else {
-                  others.push(item);
-                }
-              }
-              newsItems = [...matched, ...others];
-            }
-            return newsItems.slice(0, 3).map((item: any) => (
-              <NewsCard key={item.id} item={item} badgeLabel={item.badgeLabel} />
-            ))
-          })()}
+          : cardsToRender.map((item, idx) => (
+              <NewsCard
+                key={getNewsIdentity(item) || `${item.title}-${idx}`}
+                item={item}
+                badgeLabel={item.badgeLabel}
+              />
+            ))}
       </div>
     </section>
   )

@@ -48,12 +48,16 @@ export interface SelectHighlightsOptions {
 //   - Round 19 (México, 01/11/2026): "tIiRK7hKScU" (8:08) — Race Highlights | 2026 Mexico City Grand Prix
 //   - Round 20 (São Paulo, 08/11/2026): "lkb5kqDJYXk" (8:11) — Race Highlights | 2026 Sao Paulo Grand Prix
 //   - Round 21 (Las Vegas, 21/11/2026): "Vyk_6bNm7lo" (8:13) — Race Highlights | 2026 Las Vegas Grand Prix
+//   - Round 22 (Catar, 29/11/2026): "G_FfByX4QBI" — Race Highlights | 2026 Qatar Grand Prix
+//   - Round 23 (Abu Dhabi, 06/12/2026): "gYVEQWkpIMA" — Race Highlights | 2026 Abu Dhabi Grand Prix
 export const OFFICIAL_2026_F1_HIGHLIGHTS_REGISTRY: Record<number, { youtubeId: string; duration?: string }> = {
   17: { youtubeId: "ohgEehLtucc", duration: "8:01" },
   18: { youtubeId: "srLm23RUAH0", duration: "8:02" },
   19: { youtubeId: "tIiRK7hKScU", duration: "8:08" },
   20: { youtubeId: "lkb5kqDJYXk", duration: "8:11" },
   21: { youtubeId: "Vyk_6bNm7lo", duration: "8:13" },
+  22: { youtubeId: "G_FfByX4QBI" },
+  23: { youtubeId: "gYVEQWkpIMA" },
 }
 
 // Metadados editoriais oficiais curados da Temporada 2026 (formula1.com)
@@ -63,6 +67,8 @@ export const OFFICIAL_2026_RACE_METADATA: Record<number, { name: string; country
   19: { name: "Grande Prêmio da Cidade do México", country: "México", dateStr: "01 de Novembro de 2026" },
   20: { name: "Grande Prêmio de São Paulo", country: "Brasil", dateStr: "08 de Novembro de 2026" },
   21: { name: "Grande Prêmio de Las Vegas", country: "Estados Unidos", dateStr: "21 de Novembro de 2026" },
+  22: { name: "Grande Prêmio do Catar", country: "Catar", dateStr: "29 de Novembro de 2026" },
+  23: { name: "Grande Prêmio de Abu Dhabi", country: "Emirados Árabes Unidos", dateStr: "06 de Dezembro de 2026" },
 }
 
 const GP_NAME_PT_BY_KEYWORD: ReadonlyArray<readonly [string, { name: string; country: string }]> = [
@@ -276,8 +282,34 @@ export function selectRaceHighlights(
 }
 
 // Três corridas principais mais recentes efetivamente concluídas da temporada 2026 da Fórmula 1
-// com vídeo oficial disponível (Rounds 21, 20 e 19 - Ordem cronológica decrescente)
+// com vídeo oficial disponível (Rounds 23, 22 e 21 - Ordem cronológica decrescente)
 export const DEFAULT_2026_HIGHLIGHTS: HighlightVideo[] = [
+  {
+    id: "f1-2026-r23",
+    round: 23,
+    gpName: "Grande Prêmio de Abu Dhabi",
+    country: "Emirados Árabes Unidos",
+    season: 2026,
+    date: "06 de Dezembro de 2026",
+    youtubeId: OFFICIAL_2026_F1_HIGHLIGHTS_REGISTRY[23]?.youtubeId ?? null,
+    youtubeUrl: OFFICIAL_2026_F1_HIGHLIGHTS_REGISTRY[23]?.youtubeId
+      ? `https://www.youtube.com/watch?v=${OFFICIAL_2026_F1_HIGHLIGHTS_REGISTRY[23].youtubeId}`
+      : null,
+    duration: OFFICIAL_2026_F1_HIGHLIGHTS_REGISTRY[23]?.duration,
+  },
+  {
+    id: "f1-2026-r22",
+    round: 22,
+    gpName: "Grande Prêmio do Catar",
+    country: "Catar",
+    season: 2026,
+    date: "29 de Novembro de 2026",
+    youtubeId: OFFICIAL_2026_F1_HIGHLIGHTS_REGISTRY[22]?.youtubeId ?? null,
+    youtubeUrl: OFFICIAL_2026_F1_HIGHLIGHTS_REGISTRY[22]?.youtubeId
+      ? `https://www.youtube.com/watch?v=${OFFICIAL_2026_F1_HIGHLIGHTS_REGISTRY[22].youtubeId}`
+      : null,
+    duration: OFFICIAL_2026_F1_HIGHLIGHTS_REGISTRY[22]?.duration,
+  },
   {
     id: "f1-2026-r21",
     round: 21,
@@ -290,31 +322,5 @@ export const DEFAULT_2026_HIGHLIGHTS: HighlightVideo[] = [
       ? `https://www.youtube.com/watch?v=${OFFICIAL_2026_F1_HIGHLIGHTS_REGISTRY[21].youtubeId}`
       : null,
     duration: OFFICIAL_2026_F1_HIGHLIGHTS_REGISTRY[21]?.duration,
-  },
-  {
-    id: "f1-2026-r20",
-    round: 20,
-    gpName: "Grande Prêmio de São Paulo",
-    country: "Brasil",
-    season: 2026,
-    date: "08 de Novembro de 2026",
-    youtubeId: OFFICIAL_2026_F1_HIGHLIGHTS_REGISTRY[20]?.youtubeId ?? null,
-    youtubeUrl: OFFICIAL_2026_F1_HIGHLIGHTS_REGISTRY[20]?.youtubeId
-      ? `https://www.youtube.com/watch?v=${OFFICIAL_2026_F1_HIGHLIGHTS_REGISTRY[20].youtubeId}`
-      : null,
-    duration: OFFICIAL_2026_F1_HIGHLIGHTS_REGISTRY[20]?.duration,
-  },
-  {
-    id: "f1-2026-r19",
-    round: 19,
-    gpName: "Grande Prêmio da Cidade do México",
-    country: "México",
-    season: 2026,
-    date: "01 de Novembro de 2026",
-    youtubeId: OFFICIAL_2026_F1_HIGHLIGHTS_REGISTRY[19]?.youtubeId ?? null,
-    youtubeUrl: OFFICIAL_2026_F1_HIGHLIGHTS_REGISTRY[19]?.youtubeId
-      ? `https://www.youtube.com/watch?v=${OFFICIAL_2026_F1_HIGHLIGHTS_REGISTRY[19].youtubeId}`
-      : null,
-    duration: OFFICIAL_2026_F1_HIGHLIGHTS_REGISTRY[19]?.duration,
   },
 ]

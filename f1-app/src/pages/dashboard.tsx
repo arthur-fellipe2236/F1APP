@@ -14,7 +14,11 @@ import { EditorialHistoricalGallery } from "@/components/editorial/editorial-his
 import { HallOfChampions } from "@/components/editorial/hall-of-champions"
 import { RaceHighlightsCards } from "@/components/race-highlights-cards"
 import { PositionBadge } from "@/components/position-badge"
-import { RaceNewsCards } from "@/components/race-news-cards"
+import {
+  RaceNewsCards,
+  prioritizeNewsItems,
+  splitHeadlineAndCards,
+} from "@/components/race-news-cards"
 import { TeamInline, TeamName } from "@/components/team-name"
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card"
 import { Skeleton } from "@/components/ui/skeleton"
@@ -762,6 +766,21 @@ export function DashboardPage() {
     [editorialSeries],
   )
 
+  const newsState = useApi(
+    () => withTimeout(api.latestNews(series, 4)),
+    [series],
+  )
+
+  const orderedNews = useMemo(
+    () => prioritizeNewsItems(newsState.data?.data ?? [], user),
+    [newsState.data?.data, user],
+  )
+
+  const { headline: headlineNews, cards: newsCardItems } = useMemo(
+    () => splitHeadlineAndCards(orderedNews, 3),
+    [orderedNews],
+  )
+
   return (
     <div className="editorial-premium-scope rounded-2xl p-4 sm:p-6 lg:p-8 space-y-10 sm:space-y-12">
 
@@ -776,6 +795,8 @@ export function DashboardPage() {
         nextRaceLoading={nextRaceState.loading}
         nextRaceError={nextRaceState.error}
         onRetryNextRace={nextRaceState.reload}
+        headlineNews={headlineNews}
+        headlineNewsLoading={newsState.loading}
       />
 
       {/* 3. GRID EDITORIAL PRINCIPAL (2/3 CONTEÚDO + 1/3 SIDEBAR EDITORIAL) */}
@@ -784,7 +805,12 @@ export function DashboardPage() {
         <div className="lg:col-span-8 space-y-8 min-w-0">
           {/* 1. Últimas Notícias e Análises do Paddock */}
           <section id="noticias" className="scroll-mt-[116px] md:scroll-mt-[124px] space-y-4">
-            <RaceNewsCards series={series} />
+            <RaceNewsCards
+              series={series}
+              items={newsCardItems}
+              loading={newsState.loading}
+              error={newsState.error}
+            />
           </section>
 
           {/* 2. Destaques em Vídeo e Melhores Momentos (imediatamente abaixo das notícias, mesma largura e grid) */}
