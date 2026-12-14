@@ -128,7 +128,7 @@ jobs:
       - name: Deploy Ephemeral Migration Guard Module to Runner Temp
         env:
           TARGET_DIR: ${{ runner.temp }}
-          EXPECTED_GUARD_SHA: "08911083dd759b1e22fa65d0cb5c8a5b64a0806438104585169a1c9505e7269a"
+          EXPECTED_GUARD_SHA: "fff9912d3d273d1fe5fa02c8efbba5895e356669c5f5e861485f7640cf7a3801"
         run: |
           umask 077
           cat << 'EOF' > "$TARGET_DIR/db_migration_guard.py"
@@ -412,7 +412,7 @@ jobs:
                       return code
               return "UNKNOWN_LIBPQ_OPERATIONAL_ERROR"
 
-          def probe_postgres_connectivity(hostname: str, port: int, timeout: float = 10.0) -> dict:
+          def probe_postgres_connectivity(hostname: str, port: int, timeout: float = 10.0, sslmode: str = "verify-full") -> dict:
               result = {"dns": "SKIPPED", "tcp": "SKIPPED", "tls": "SKIPPED", "errno": None}
               try:
                   socket.getaddrinfo(hostname, port, type=socket.SOCK_STREAM)
@@ -443,6 +443,15 @@ jobs:
                   ssl_reply = sock.recv(1)
                   if ssl_reply == b"S":
                       ctx = ssl.create_default_context()
+                      if sslmode == "require":
+                          ctx.check_hostname = False
+                          ctx.verify_mode = ssl.CERT_NONE
+                      elif sslmode == "verify-ca":
+                          ctx.check_hostname = False
+                          ctx.verify_mode = ssl.CERT_REQUIRED
+                      else:
+                          ctx.check_hostname = True
+                          ctx.verify_mode = ssl.CERT_REQUIRED
                       tls_sock = ctx.wrap_socket(sock, server_hostname=hostname)
                       result["tls"] = "OK"
                   elif ssl_reply == b"N":
@@ -534,7 +543,12 @@ jobs:
 
               probe_errno = None
               if phase == "CATALOG_CONNECT" and meta is not None:
-                  probe = probe_postgres_connectivity(meta["hostname"], meta["port"], timeout=10.0)
+                  probe = probe_postgres_connectivity(
+                      meta["hostname"],
+                      meta["port"],
+                      timeout=10.0,
+                      sslmode=meta["sslmode"],
+                  )
                   reason = classify_libpq_operational_error(exc)
                   diagnostic += f", dns={probe['dns']}, tcp={probe['tcp']}, tls={probe['tls']}, reason={reason}"
                   probe_errno = probe.get("errno")

@@ -168,6 +168,33 @@ class TestOp07ConnectDiagnostics(unittest.TestCase):
             self.assertEqual(res["tls"], expected_tls)
             mock_sock.close.assert_called_once()
 
+    def test_probe_tls_sslmode_modes(self):
+        mode_expectations = (
+            ("require", False, ssl.CERT_NONE),
+            ("verify-ca", False, ssl.CERT_REQUIRED),
+            ("verify-full", True, ssl.CERT_REQUIRED),
+        )
+        for mode, expected_check_hostname, expected_verify_mode in mode_expectations:
+            mock_sock = MagicMock()
+            mock_sock.recv.return_value = b"S"
+            mock_tls_sock = MagicMock()
+            mock_ctx = MagicMock()
+            mock_ctx.wrap_socket.return_value = mock_tls_sock
+
+            with patch.object(self.guard.socket, "getaddrinfo", return_value=[object()]):
+                with patch.object(self.guard.socket, "create_connection", return_value=mock_sock):
+                    with patch.object(self.guard.ssl, "create_default_context", return_value=mock_ctx):
+                        res = self.guard.probe_postgres_connectivity(
+                            "pooler.example.com", 5432, timeout=10.0, sslmode=mode
+                        )
+
+            self.assertEqual(res, {"dns": "OK", "tcp": "OK", "tls": "OK", "errno": None})
+            self.assertIs(mock_ctx.check_hostname, expected_check_hostname)
+            self.assertEqual(mock_ctx.verify_mode, expected_verify_mode)
+            mock_ctx.wrap_socket.assert_called_once_with(mock_sock, server_hostname="pooler.example.com")
+            mock_tls_sock.close.assert_called_once()
+            mock_sock.close.assert_called_once()
+
 
 if __name__ == "__main__":
     unittest.main(verbosity=2)
