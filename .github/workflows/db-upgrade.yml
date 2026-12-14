@@ -128,7 +128,7 @@ jobs:
       - name: Deploy Ephemeral Migration Guard Module to Runner Temp
         env:
           TARGET_DIR: ${{ runner.temp }}
-          EXPECTED_GUARD_SHA: "5b1aec4d81b13ebf4c64ba74d5e6a2e170fd25b29ab71295e037458173a61465"
+          EXPECTED_GUARD_SHA: "19552e544416e4a8cc987fb459eb4f007c04cd403ec667ba0b120823c2d105aa"
         run: |
           umask 077
           cat << 'EOF' > "$TARGET_DIR/db_migration_guard.py"
