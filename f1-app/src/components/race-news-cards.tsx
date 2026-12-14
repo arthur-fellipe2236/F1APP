@@ -227,14 +227,12 @@ export function NewsCard({
 
             <div className="flex flex-col gap-1.5 p-3.5 flex-1 justify-between">
               <div>
-                <h3 className="line-clamp-2 text-sm font-bold leading-snug group-hover:text-red-500 transition-colors">
+                <h3 className="line-clamp-2 min-h-[2.75em] text-sm font-bold leading-snug group-hover:text-red-500 transition-colors">
                   {item.title}
                 </h3>
-                {item.meta_description ? (
-                  <p className="line-clamp-2 text-xs text-muted-foreground mt-1.5 leading-relaxed">
-                    {item.meta_description}
-                  </p>
-                ) : null}
+                <p className="line-clamp-2 min-h-[3.25em] text-xs text-muted-foreground mt-1.5 leading-relaxed">
+                  {item.meta_description || ""}
+                </p>
               </div>
 
               <div className="pt-2 mt-auto border-t border-border/30 flex items-center justify-between text-[11px] text-muted-foreground font-medium">
