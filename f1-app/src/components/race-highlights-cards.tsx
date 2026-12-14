@@ -1,6 +1,6 @@
 import { useState, useEffect } from "react"
 import { Play, ExternalLink, VideoOff, Calendar, Flame } from "lucide-react"
-import { Card, CardContent } from "@/components/ui/card"
+import { Card } from "@/components/ui/card"
 import { Badge } from "@/components/ui/badge"
 import { PageHeader } from "@/components/page-header"
 import { api } from "@/lib/api"
@@ -32,12 +32,15 @@ function HighlightCardItem({ item }: { item: HighlightVideo }) {
     : null
 
   return (
-    <Card className="group relative overflow-hidden rounded-xl border border-border/50 bg-card/85 backdrop-blur-md hover:border-red-600/50 hover:shadow-xl hover:shadow-red-950/15 transition-all duration-300 flex flex-col">
+    <Card
+      size="sm"
+      className="group relative h-full overflow-hidden rounded-xl border border-border/50 bg-card/85 backdrop-blur-md hover:border-red-600/50 hover:shadow-xl hover:shadow-red-950/15 transition-all duration-300 flex flex-col justify-between"
+    >
       {/* Top red accent racing line on hover */}
       <div className="absolute top-0 inset-x-0 h-[2px] bg-gradient-to-r from-red-600/70 via-red-500 to-transparent z-20 opacity-0 group-hover:opacity-100 transition-opacity" />
 
-      {/* Container de Vídeo / Miniatura com Aspect Ratio 16:9 estrito */}
-      <div className="relative aspect-video w-full overflow-hidden bg-muted/80">
+      {/* Container de Vídeo / Miniatura com mesma proporção 16:10 dos cards de notícias */}
+      <div className="relative aspect-[16/10] w-full overflow-hidden bg-muted/80">
         {hasVideo && thumbUrl && !imgError ? (
           <>
             <img
@@ -116,21 +119,21 @@ function HighlightCardItem({ item }: { item: HighlightVideo }) {
         )}
       </div>
 
-      {/* Conteúdo do Card */}
-      <CardContent className="p-4 flex flex-col justify-between flex-1 gap-3">
+      {/* Conteúdo do Card (mesmos tokens de espaçamento, tipografia e altura dos cards de notícias) */}
+      <div className="flex flex-col gap-1.5 p-3.5 flex-1 justify-between">
         <div>
-          <div className="text-[11px] font-semibold uppercase tracking-wider text-muted-foreground flex items-center gap-1.5">
-            <span>{item.country}</span>
-            <span>•</span>
-            <span>Fórmula 1</span>
-          </div>
-          <h3 className="font-bold text-base text-foreground leading-snug group-hover:text-red-500 transition-colors line-clamp-1 mt-0.5">
+          <h3 className="line-clamp-2 min-h-[2.75em] text-sm font-bold leading-snug text-foreground group-hover:text-red-500 transition-colors">
             {item.gpName}
           </h3>
-          <p className="text-xs text-muted-foreground mt-1 flex items-center gap-1.5 font-mono">
-            <Calendar className="size-3.5 opacity-70 text-red-500" />
-            <span>{item.date}</span>
-          </p>
+          <div className="min-h-[3.25em] mt-1.5 text-xs text-muted-foreground leading-relaxed">
+            <div className="font-semibold uppercase tracking-wider text-[10px] leading-[1.95]">
+              {item.country} &bull; Fórmula 1
+            </div>
+            <p className="flex items-center gap-1.5 font-mono leading-[1.625]">
+              <Calendar className="size-3.5 opacity-70 text-red-500 shrink-0" />
+              <span>{item.date}</span>
+            </p>
+          </div>
         </div>
 
         {/* Botão de Ação Externo em conformidade com as diretrizes FOM */}
@@ -139,7 +142,7 @@ function HighlightCardItem({ item }: { item: HighlightVideo }) {
             href={item.youtubeUrl!}
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex items-center justify-between w-full text-xs font-semibold text-muted-foreground hover:text-red-400 pt-2.5 border-t border-border/40 transition-colors"
+            className="pt-2 mt-auto border-t border-border/30 flex items-center justify-between text-[11px] font-medium text-muted-foreground hover:text-red-400 transition-colors"
           >
             <span className="flex items-center gap-1.5">
               <Flame className="size-3 text-red-500" />
@@ -148,14 +151,14 @@ function HighlightCardItem({ item }: { item: HighlightVideo }) {
             <ExternalLink className="size-3.5" />
           </a>
         ) : (
-          <div className="pt-2.5 border-t border-border/40 text-[11px] text-muted-foreground flex items-center justify-between">
+          <div className="pt-2 mt-auto border-t border-border/30 text-[11px] text-muted-foreground flex items-center justify-between">
             <span className="font-medium">Vídeo oficial ainda não disponível</span>
             <span className="text-[10px] uppercase font-mono px-1.5 py-0.5 rounded bg-muted/60 text-muted-foreground border border-border/40">
               Indisponível
             </span>
           </div>
         )}
-      </CardContent>
+      </div>
     </Card>
   )
 }

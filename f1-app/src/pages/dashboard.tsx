@@ -1,8 +1,8 @@
 import { useAppStore } from "@/store"
 import { SeasonSelector } from "@/components/season-selector"
-import { useCallback, useEffect, useMemo, useRef, useState, type ReactNode } from "react"
+import { useEffect, useMemo, useState, type ReactNode } from "react"
 import type { TableColumn } from "react-data-table-component"
-import { Flag, Shield, Trophy, CheckCircle2, Clock, Gauge, ChevronRight } from "lucide-react"
+import { Flag, Shield, Trophy, CheckCircle2, Clock, Gauge } from "lucide-react"
 
 import { CodeBadge } from "@/components/driver-code"
 import { F1DataTable } from "@/components/data-table"
@@ -31,7 +31,7 @@ import {
   resolveEffectiveSeason,
   seasonProgressPollInterval,
 } from "@/lib/season-progress"
-import { SERIES_NAMES, type SeriesCategory } from "@/lib/series"
+import { type SeriesCategory } from "@/lib/series"
 import { cn } from "@/lib/utils"
 
 function renderEditorialPointsCell(
@@ -722,7 +722,6 @@ export function DashboardPage() {
 
   const editorialSeries: SeriesCategory =
     series === "f2" || series === "f3" ? series : "f1"
-  const editorialSeriesName = SERIES_NAMES[editorialSeries] ?? editorialSeries.toUpperCase()
 
   const maxDriverPoints = useMemo(
     () =>
@@ -763,105 +762,8 @@ export function DashboardPage() {
     [editorialSeries],
   )
 
-  const navListRef = useRef<HTMLUListElement | null>(null)
-  const [navScrollState, setNavScrollState] = useState({ canLeft: false, canRight: false })
-
-  const updateNavScrollState = useCallback(() => {
-    const el = navListRef.current
-    if (!el) return
-    const canLeft = el.scrollLeft > 4
-    const canRight = el.scrollLeft + el.clientWidth < el.scrollWidth - 4
-    setNavScrollState((prev) =>
-      prev.canLeft === canLeft && prev.canRight === canRight ? prev : { canLeft, canRight },
-    )
-  }, [])
-
-  useEffect(() => {
-    updateNavScrollState()
-    const el = navListRef.current
-    window.addEventListener("resize", updateNavScrollState)
-    let observer: ResizeObserver | null = null
-    if (el && typeof ResizeObserver !== "undefined") {
-      observer = new ResizeObserver(updateNavScrollState)
-      observer.observe(el)
-    }
-    return () => {
-      window.removeEventListener("resize", updateNavScrollState)
-      observer?.disconnect()
-    }
-  }, [updateNavScrollState])
-
   return (
     <div className="editorial-premium-scope rounded-2xl p-4 sm:p-6 lg:p-8 space-y-10 sm:space-y-12">
-      {/* 0. Faixa Superior Editorial Premium (OP-29.88) */}
-      <header className="editorial-masthead" aria-label="Cabeçalho Editorial Além da Pista">
-        <div className="editorial-masthead-top">
-          <div className="editorial-brand-group">
-            <p className="editorial-brand-title">
-              Além da <span>Pista</span>
-            </p>
-            <span className="editorial-brand-tagline">
-              Edição Editorial &bull; O esporte não termina na linha de chegada
-            </span>
-          </div>
-
-          <div className="editorial-series-pill" aria-live="polite">
-            <span
-              className="size-2 rounded-full shrink-0"
-              style={{ backgroundColor: "var(--theme-primary)" }}
-              aria-hidden="true"
-            />
-            <span>
-              {editorialSeriesName} ({editorialSeries.toUpperCase()}) &bull; Temporada {effectiveSeason}
-            </span>
-          </div>
-        </div>
-
-        <nav
-          className="editorial-nav-strip"
-          aria-label="Atalhos editoriais do painel"
-          data-scroll-left={navScrollState.canLeft ? "true" : "false"}
-          data-scroll-right={navScrollState.canRight ? "true" : "false"}
-        >
-          <ul
-            ref={navListRef}
-            onScroll={updateNavScrollState}
-            className="editorial-nav-links"
-          >
-            <li>
-              <a href="#noticias" className="editorial-nav-link">
-                Notícias
-              </a>
-            </li>
-            <li>
-              <a href="#highlights-heading" className="editorial-nav-link">
-                Melhores Momentos
-              </a>
-            </li>
-            <li>
-              <a href="#standings-heading" className="editorial-nav-link">
-                Classificação
-              </a>
-            </li>
-            <li>
-              <a href="#acervo-historico" className="editorial-nav-link">
-                Acervo Histórico
-              </a>
-            </li>
-          </ul>
-          {navScrollState.canRight && (
-            <button
-              type="button"
-              className="editorial-nav-scroll-hint"
-              onClick={() => navListRef.current?.scrollBy({ left: 160, behavior: "smooth" })}
-              aria-label="Deslizar para ver mais atalhos editoriais"
-              title="Deslize para ver mais opções"
-            >
-              <ChevronRight className="size-4" aria-hidden="true" />
-            </button>
-          )}
-        </nav>
-      </header>
 
       {/* 1. Banner contextual AO VIVO (renderizado somente quando houver sessão confirmada) */}
       <LiveContextBanner series={series} />
@@ -884,6 +786,11 @@ export function DashboardPage() {
           <section id="noticias" className="scroll-mt-[152px] md:scroll-mt-[176px] space-y-4">
             <RaceNewsCards series={series} />
           </section>
+
+          {/* 2. Destaques em Vídeo e Melhores Momentos (imediatamente abaixo das notícias, mesma largura e grid) */}
+          <section id="highlights-heading" className="scroll-mt-[152px] md:scroll-mt-[176px] space-y-4">
+            <RaceHighlightsCards />
+          </section>
         </div>
 
         {/* COLUNA DIREITA — 1/3 (4 colunas, sidebar editorial sticky no desktop) */}
@@ -902,11 +809,6 @@ export function DashboardPage() {
           />
         </div>
       </div>
-
-      {/* 4. Destaques em Vídeo e Melhores Momentos (largura integral, ED-04) */}
-      <section id="highlights-heading" className="scroll-mt-[152px] md:scroll-mt-[176px] space-y-4">
-        <RaceHighlightsCards />
-      </section>
 
       {/* 6. Classificação da Temporada */}
       <section aria-labelledby="standings-heading" className="space-y-5">

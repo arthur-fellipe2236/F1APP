@@ -23,8 +23,18 @@ import { ModeToggle } from "@/components/mode-toggle"
 import { TeamThemeSelector, THEMES } from "@/components/team-theme-selector"
 import { Tabs as TabsPrimitive } from "radix-ui"
 import { useAppStore } from "@/store"
+import { useSeasons } from "@/hooks/use-seasons"
+import { resolveEffectiveSeason } from "@/lib/season-progress"
+import { SERIES_NAMES, type SeriesCategory } from "@/lib/series"
 import { RadioPlayer } from "@/components/radio-player"
 import { AlemDaPistaLogo } from "@/components/alem-da-pista-logo"
+
+const editorialAnchors = [
+  { href: "#noticias", label: "Notícias" },
+  { href: "#highlights-heading", label: "Melhores Momentos" },
+  { href: "#standings-heading", label: "Classificação" },
+  { href: "#acervo-historico", label: "Acervo Histórico" },
+]
 
 const navItems = [
   { to: "/pilotos", label: "Pilotos", icon: Users },
@@ -124,9 +134,16 @@ function F3Logo({ className }: { className?: string }) {
 }
 
 export function Layout() {
-  const { series, setSeries, teamTheme, user } = useAppStore()
+  const { series, setSeries, season, teamTheme, user } = useAppStore()
   const { resolvedTheme } = useTheme()
   const location = useLocation()
+  const isHomePage = location.pathname === "/"
+  const editorialSeries: SeriesCategory =
+    series === "f2" || series === "f3" ? series : "f1"
+  const editorialSeriesName =
+    SERIES_NAMES[editorialSeries] ?? editorialSeries.toUpperCase()
+  const seasons = useSeasons(editorialSeries)
+  const effectiveSeason = resolveEffectiveSeason(season, series, seasons)
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false)
   const [prevPathname, setPrevPathname] = useState(location.pathname)
 
@@ -395,12 +412,38 @@ export function Layout() {
           </div>
         )}
 
-        {/* DESKTOP (MD+): SELETOR DE CATEGORIAS CENTRALIZADO (SEM ASA DECORATIVA) */}
-        <div className="hidden md:flex w-full max-w-5xl mx-auto relative px-2 items-center justify-center py-2 select-none">
+        {/* DESKTOP (MD+): FAIXA INTEGRADA — SELETOR DE CATEGORIAS + IDENTIDADE & ATALHOS EDITORIAIS NA HOME */}
+        <div
+          className={cn(
+            "hidden md:flex w-full mx-auto relative items-center py-2 select-none",
+            isHomePage
+              ? "max-w-7xl px-4 lg:px-6 border-t border-white/10 justify-between gap-3 flex-wrap"
+              : "max-w-5xl px-2 justify-center"
+          )}
+        >
+          {isHomePage && (
+            <div
+              className="inline-flex items-center gap-2 rounded-full border border-white/12 bg-white/5 px-3 py-1 text-[11px] font-medium text-white/85 whitespace-nowrap"
+              aria-live="polite"
+            >
+              <span
+                className="size-2 rounded-full shrink-0"
+                style={{ backgroundColor: "var(--theme-primary, #E10600)" }}
+                aria-hidden="true"
+              />
+              <span>
+                Edição Editorial &bull; {editorialSeriesName} ({editorialSeries.toUpperCase()}) &bull; Temporada {effectiveSeason}
+              </span>
+            </div>
+          )}
+
           <TabsPrimitive.Root 
             value={series} 
             onValueChange={setSeries} 
-            className="w-[380px] lg:w-[420px] pointer-events-auto"
+            className={cn(
+              "pointer-events-auto shrink-0",
+              isHomePage ? "w-[300px] lg:w-[340px]" : "w-[380px] lg:w-[420px]"
+            )}
           >
             <TabsPrimitive.List className="h-9.5 lg:h-10 grid w-full grid-cols-3 p-1 rounded-xl bg-black/60 border border-white/15 shadow-xl backdrop-blur-md">
               <TabsPrimitive.Trigger
@@ -438,10 +481,24 @@ export function Layout() {
               </TabsPrimitive.Trigger>
             </TabsPrimitive.List>
           </TabsPrimitive.Root>
+
+          {isHomePage && (
+            <nav aria-label="Atalhos editoriais do painel" className="flex items-center gap-1.5 flex-wrap">
+              {editorialAnchors.map((anchor) => (
+                <a
+                  key={anchor.href}
+                  href={anchor.href}
+                  className="rounded-full border border-white/12 bg-white/5 px-2.5 lg:px-3 py-1 text-[11px] font-medium text-white/80 hover:text-white hover:bg-white/12 hover:border-white/25 transition-colors whitespace-nowrap"
+                >
+                  {anchor.label}
+                </a>
+              ))}
+            </nav>
+          )}
         </div>
 
-        {/* MOBILE (< MD): SELETOR DE CATEGORIAS COMPACTO (SEM ASA DECORATIVA) */}
-        <div className="flex md:hidden w-full bg-transparent px-2 pb-2.5 pt-0.5 items-center justify-center relative z-10">
+        {/* MOBILE (< MD): SELETOR DE CATEGORIAS + ATALHOS EDITORIAIS INTEGRADOS */}
+        <div className="flex md:hidden w-full flex-col gap-1.5 bg-transparent px-3 pb-2.5 pt-0.5 items-center relative z-10">
           <TabsPrimitive.Root value={series} onValueChange={setSeries} className="w-[220px] pointer-events-auto">
             <TabsPrimitive.List className="h-7.5 grid w-full grid-cols-3 p-0.5 rounded-lg bg-[#101015]/85 border border-white/15 shadow-xl backdrop-blur-md">
               <TabsPrimitive.Trigger
@@ -479,6 +536,38 @@ export function Layout() {
               </TabsPrimitive.Trigger>
             </TabsPrimitive.List>
           </TabsPrimitive.Root>
+
+          {isHomePage && (
+            <div className="w-full border-t border-white/10 pt-1.5 flex flex-col items-center gap-1.5 min-w-0">
+              <div
+                className="inline-flex items-center gap-1.5 text-[10px] font-medium text-white/80"
+                aria-live="polite"
+              >
+                <span
+                  className="size-1.5 rounded-full shrink-0"
+                  style={{ backgroundColor: "var(--theme-primary, #E10600)" }}
+                  aria-hidden="true"
+                />
+                <span>
+                  Edição Editorial &bull; {editorialSeriesName} ({editorialSeries.toUpperCase()}) &bull; Temporada {effectiveSeason}
+                </span>
+              </div>
+              <nav
+                aria-label="Atalhos editoriais do painel"
+                className="w-full flex items-center justify-start sm:justify-center gap-1.5 overflow-x-auto pb-0.5 no-scrollbar"
+              >
+                {editorialAnchors.map((anchor) => (
+                  <a
+                    key={anchor.href}
+                    href={anchor.href}
+                    className="shrink-0 rounded-full border border-white/12 bg-white/5 px-2.5 py-1 text-[10px] font-medium text-white/80 hover:text-white hover:bg-white/12 transition-colors whitespace-nowrap"
+                  >
+                    {anchor.label}
+                  </a>
+                ))}
+              </nav>
+            </div>
+          )}
         </div>
       </header>
       <main className="mx-auto max-w-6xl w-full px-3 sm:px-4 py-4 sm:py-8 relative z-10 flex-1 pb-24 md:pb-8">
