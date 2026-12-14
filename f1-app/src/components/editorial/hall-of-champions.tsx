@@ -40,17 +40,14 @@ function ChampionTable({
           <table className="w-full border-collapse text-left text-xs sm:text-sm">
             <thead className="sticky top-0 z-10 bg-[var(--bg-elevated)] backdrop-blur-sm">
               <tr className="border-b border-[var(--border-subtle)]">
-                <th scope="col" className="w-9 px-2 py-2.5 text-center font-mono text-[10px] font-bold uppercase tracking-[0.12em] text-[var(--text-muted)]">
+                <th scope="col" className="w-10 px-2.5 py-2.5 text-center font-mono text-[10px] font-bold uppercase tracking-[0.12em] text-[var(--text-muted)]">
                   #
                 </th>
-                <th scope="col" className="px-2.5 py-2.5 font-mono text-[10px] font-bold uppercase tracking-[0.12em] text-[var(--text-muted)]">
+                <th scope="col" className="px-3 py-2.5 font-mono text-[10px] font-bold uppercase tracking-[0.12em] text-[var(--text-muted)]">
                   {category === "Piloto" ? "Piloto campeão" : "Equipe campeã"}
                 </th>
-                <th scope="col" className="px-2.5 py-2.5 text-right font-mono text-[10px] font-bold uppercase tracking-[0.12em] text-[var(--text-muted)]">
+                <th scope="col" className="w-20 px-3 py-2.5 text-right font-mono text-[10px] font-bold uppercase tracking-[0.12em] text-[var(--text-muted)]">
                   Títulos
-                </th>
-                <th scope="col" className="px-2.5 py-2.5 font-mono text-[10px] font-bold uppercase tracking-[0.12em] text-[var(--text-muted)]">
-                  Temporadas
                 </th>
               </tr>
             </thead>
@@ -66,7 +63,7 @@ function ChampionTable({
                       isLeader && "bg-amber-400/[0.07]",
                     )}
                   >
-                    <td className="px-2 py-2.5 text-center align-top">
+                    <td className="px-2.5 py-2.5 text-center align-middle">
                       <span
                         className={cn(
                           "inline-flex h-6 min-w-6 items-center justify-center rounded-full font-mono text-[10px] font-bold tabular-nums",
@@ -78,7 +75,7 @@ function ChampionTable({
                         {index + 1}
                       </span>
                     </td>
-                    <td className="px-2.5 py-2.5 align-top font-semibold text-[var(--text-primary)]">
+                    <td className="px-3 py-2.5 align-middle font-semibold text-[var(--text-primary)]">
                       <div className="flex min-w-0 flex-wrap items-center gap-1.5">
                         <span className="leading-snug">{row.champion}</span>
                         {isLeader && (
@@ -88,22 +85,10 @@ function ChampionTable({
                         )}
                       </div>
                     </td>
-                    <td className="px-2.5 py-2.5 text-right align-top">
+                    <td className="px-3 py-2.5 text-right align-middle">
                       <span className="inline-flex min-w-8 items-center justify-center rounded-lg border border-[var(--border-subtle)] bg-[var(--bg-elevated)] px-2 py-0.5 font-mono text-xs font-bold tabular-nums text-[var(--text-primary)]">
                         {row.titlesCount}
                       </span>
-                    </td>
-                    <td className="px-2.5 py-2.5 align-top">
-                      <div className="flex flex-wrap gap-1">
-                        {row.titleYears.map((year) => (
-                          <span
-                            key={year}
-                            className="rounded bg-[var(--bg-elevated)] px-1.5 py-0.5 font-mono text-[10px] tabular-nums text-[var(--text-muted)]"
-                          >
-                            {year}
-                          </span>
-                        ))}
-                      </div>
                     </td>
                   </tr>
                 )
