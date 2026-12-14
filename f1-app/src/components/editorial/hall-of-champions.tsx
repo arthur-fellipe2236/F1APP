@@ -1,4 +1,4 @@
-import { useId, useMemo } from "react"
+import { useId, useMemo, useState } from "react"
 
 import { buildHallOfChampionsTable, type ChampionCategory, type HallOfChampionsRow } from "@/lib/champions"
 import { cn } from "@/lib/utils"
@@ -32,41 +32,23 @@ function ChampionTable({
           <table className="w-full border-collapse text-left text-sm">
             <thead>
               <tr className="border-b border-[var(--border-subtle)] bg-[var(--bg-elevated)]/70">
-                <th
-                  scope="col"
-                  className="px-3 py-2.5 sm:px-4 font-mono text-[10px] font-bold uppercase tracking-[0.12em] text-[var(--text-muted)] whitespace-nowrap"
-                >
+                <th scope="col" className="px-3 py-2.5 sm:px-4 font-mono text-[10px] font-bold uppercase tracking-[0.12em] text-[var(--text-muted)] whitespace-nowrap">
                   {category === "Piloto" ? "Piloto campeão" : "Equipe campeã"}
                 </th>
-                <th
-                  scope="col"
-                  className="px-3 py-2.5 sm:px-4 text-right font-mono text-[10px] font-bold uppercase tracking-[0.12em] text-[var(--text-muted)] whitespace-nowrap"
-                >
+                <th scope="col" className="px-3 py-2.5 sm:px-4 text-right font-mono text-[10px] font-bold uppercase tracking-[0.12em] text-[var(--text-muted)] whitespace-nowrap">
                   Total de títulos
                 </th>
-                <th
-                  scope="col"
-                  className="px-3 py-2.5 sm:px-4 font-mono text-[10px] font-bold uppercase tracking-[0.12em] text-[var(--text-muted)] whitespace-nowrap"
-                >
+                <th scope="col" className="px-3 py-2.5 sm:px-4 font-mono text-[10px] font-bold uppercase tracking-[0.12em] text-[var(--text-muted)] whitespace-nowrap">
                   Anos dos títulos
                 </th>
               </tr>
             </thead>
             <tbody className="divide-y divide-[var(--border-subtle)]">
               {rows.map((row) => (
-                <tr
-                  key={`${row.category}:${row.champion}`}
-                  className="transition-colors hover:bg-[var(--bg-elevated)]/45"
-                >
-                  <td className="px-3 py-2.5 sm:px-4 align-middle font-semibold text-[var(--text-primary)] whitespace-nowrap">
-                    {row.champion}
-                  </td>
-                  <td className="px-3 py-2.5 sm:px-4 align-middle text-right font-mono text-sm font-bold tabular-nums text-[var(--text-primary)]">
-                    {row.titlesCount}
-                  </td>
-                  <td className="px-3 py-2.5 sm:px-4 align-middle font-mono text-xs tabular-nums text-[var(--text-muted)] whitespace-nowrap">
-                    {row.titleYears.join(", ")}
-                  </td>
+                <tr key={`${row.category}:${row.champion}`} className="transition-colors hover:bg-[var(--bg-elevated)]/45">
+                  <td className="px-3 py-2.5 sm:px-4 align-middle font-semibold text-[var(--text-primary)] whitespace-nowrap">{row.champion}</td>
+                  <td className="px-3 py-2.5 sm:px-4 align-middle text-right font-mono text-sm font-bold tabular-nums text-[var(--text-primary)]">{row.titlesCount}</td>
+                  <td className="px-3 py-2.5 sm:px-4 align-middle font-mono text-xs tabular-nums text-[var(--text-muted)] whitespace-nowrap">{row.titleYears.join(", ")}</td>
                 </tr>
               ))}
             </tbody>
@@ -79,9 +61,11 @@ function ChampionTable({
 
 export function HallOfChampions({ className }: HallOfChampionsProps) {
   const headingId = useId()
+  const panelId = useId()
   const summary = useMemo(() => buildHallOfChampionsTable(), [])
-  const driverRows = summary.rows.filter((row) => row.category === "Piloto")
-  const constructorRows = summary.rows.filter((row) => row.category === "Equipe")
+  const [activeCategory, setActiveCategory] = useState<ChampionCategory>("Piloto")
+  const isDrivers = activeCategory === "Piloto"
+  const rows = summary.rows.filter((row) => row.category === activeCategory)
 
   return (
     <section
@@ -97,24 +81,55 @@ export function HallOfChampions({ className }: HallOfChampionsProps) {
           Hall dos Campeões
         </h2>
         <p className="text-xs sm:text-sm text-[var(--text-muted)]">
-          Rankings independentes dos Campeonatos Mundiais de Pilotos ({summary.firstDriverSeason}–
-          {summary.lastSeason}) e Construtores ({summary.firstConstructorSeason}–{summary.lastSeason}).
+          Consulte separadamente os rankings dos Campeonatos Mundiais de Pilotos e Construtores.
         </p>
       </div>
 
-      <ChampionTable
-        title="Campeões Mundiais de Pilotos"
-        category="Piloto"
-        rows={driverRows}
-        seasonRange={`${summary.firstDriverSeason}–${summary.lastSeason}`}
-      />
+      <div role="tablist" aria-label="Categoria do Hall dos Campeões" className="grid grid-cols-2 gap-2 rounded-xl border border-[var(--border-subtle)] bg-[var(--bg-elevated)]/50 p-1">
+        <button
+          type="button"
+          role="tab"
+          id={`${panelId}-pilotos-tab`}
+          aria-selected={isDrivers}
+          aria-controls={panelId}
+          onClick={() => setActiveCategory("Piloto")}
+          className={cn(
+            "min-h-11 rounded-lg px-3 py-2 text-sm font-semibold transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--accent)]",
+            isDrivers
+              ? "bg-[var(--bg-surface)] text-[var(--text-primary)] shadow-sm"
+              : "text-[var(--text-muted)] hover:text-[var(--text-primary)]",
+          )}
+        >
+          Pilotos
+        </button>
+        <button
+          type="button"
+          role="tab"
+          id={`${panelId}-equipes-tab`}
+          aria-selected={!isDrivers}
+          aria-controls={panelId}
+          onClick={() => setActiveCategory("Equipe")}
+          className={cn(
+            "min-h-11 rounded-lg px-3 py-2 text-sm font-semibold transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--accent)]",
+            !isDrivers
+              ? "bg-[var(--bg-surface)] text-[var(--text-primary)] shadow-sm"
+              : "text-[var(--text-muted)] hover:text-[var(--text-primary)]",
+          )}
+        >
+          Equipes
+        </button>
+      </div>
 
-      <ChampionTable
-        title="Campeões Mundiais de Construtores"
-        category="Equipe"
-        rows={constructorRows}
-        seasonRange={`${summary.firstConstructorSeason}–${summary.lastSeason}`}
-      />
+      <div id={panelId} role="tabpanel" aria-labelledby={`${panelId}-${isDrivers ? "pilotos" : "equipes"}-tab`} className="min-w-0">
+        <ChampionTable
+          title={isDrivers ? "Campeões Mundiais de Pilotos" : "Campeões Mundiais de Construtores"}
+          category={activeCategory}
+          rows={rows}
+          seasonRange={isDrivers
+            ? `${summary.firstDriverSeason}–${summary.lastSeason}`
+            : `${summary.firstConstructorSeason}–${summary.lastSeason}`}
+        />
+      </div>
     </section>
   )
 }
