@@ -78,19 +78,6 @@ function hasIncompleteRaceProgress(
   return false
 }
 
-function hasExplicitCompletedProgress(
-  standings: Standings<unknown> | null | undefined,
-): boolean {
-  if (!standings) return false
-  return (
-    standings.pending_results !== true &&
-    typeof standings.total_races === "number" &&
-    standings.total_races > 0 &&
-    typeof standings.completed_races === "number" &&
-    standings.completed_races >= standings.total_races
-  )
-}
-
 function isSeasonInProgress(
   season: number,
   driverStandings: Standings<DriverStanding> | null | undefined,
@@ -100,16 +87,32 @@ function isSeasonInProgress(
   if (options.isSeasonCompleted === false || options.resultsPending === true) {
     return true
   }
-  if (hasIncompleteRaceProgress(driverStandings) || hasIncompleteRaceProgress(teamStandings)) {
+
+  const pertinentTeamOfficial =
+    season >= FIRST_CONSTRUCTORS_CHAMPIONSHIP_SEASON
+      ? teamStandings?.official
+      : undefined
+
+  if (driverStandings?.official === false || pertinentTeamOfficial === false) {
     return true
   }
-  const currentSeason = options.currentSeason ?? new Date().getUTCFullYear()
-  if (season >= currentSeason && options.isSeasonCompleted !== true) {
-    const explicitlyDone =
-      hasExplicitCompletedProgress(driverStandings) ||
-      hasExplicitCompletedProgress(teamStandings)
-    if (!explicitlyDone) return true
+
+  if (
+    hasIncompleteRaceProgress(driverStandings) ||
+    hasIncompleteRaceProgress(teamStandings)
+  ) {
+    return true
   }
+
+  const currentSeason = options.currentSeason ?? new Date().getUTCFullYear()
+  if (season >= currentSeason) {
+    const explicitlyConfirmed =
+      options.isSeasonCompleted === true ||
+      driverStandings?.official === true ||
+      pertinentTeamOfficial === true
+    return !explicitlyConfirmed
+  }
+
   return false
 }
 

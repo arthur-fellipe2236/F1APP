@@ -345,3 +345,136 @@ test("OP-30.23 [Vazio/Inválido] Respostas vazias ou temporada inválida retorna
   assert.equal(invalid.driver.status, "unavailable")
   assert.equal(invalid.constructor.status, "unavailable")
 })
+
+function makeSeasonStandings(season: number, overrides?: {
+  driverOfficial?: boolean
+  teamOfficial?: boolean
+  completedRaces?: number
+  totalRaces?: number
+  pendingResults?: boolean
+}): {
+  drivers: Standings<DriverStanding>
+  teams: Standings<TeamStanding>
+} {
+  const drivers: Standings<DriverStanding> = {
+    season,
+    completed_races: overrides?.completedRaces ?? 23,
+    total_races: overrides?.totalRaces ?? 23,
+    pending_results: overrides?.pendingResults ?? false,
+    ...(overrides?.driverOfficial !== undefined ? { official: overrides.driverOfficial } : {}),
+    data: [
+      {
+        position: 1,
+        driver_id: 238,
+        driver_name: "Andrea Kimi Antonelli",
+        driver_code: "ANT",
+        nationality: "Italiano",
+        team_name: "Mercedes",
+        points: 442,
+        wins: 10,
+        podiums: 18,
+        races: overrides?.completedRaces ?? 23,
+      },
+    ],
+  }
+  const teams: Standings<TeamStanding> = {
+    season,
+    completed_races: overrides?.completedRaces ?? 23,
+    total_races: overrides?.totalRaces ?? 23,
+    pending_results: overrides?.pendingResults ?? false,
+    ...(overrides?.teamOfficial !== undefined ? { official: overrides.teamOfficial } : {}),
+    data: [
+      {
+        position: 1,
+        team_id: 1,
+        team_name: "Mercedes",
+        points: 734,
+        wins: 13,
+        podiums: 27,
+        races: overrides?.completedRaces ?? 23,
+      },
+    ],
+  }
+  return { drivers, teams }
+}
+
+test("OP-30.40 [2026 23/23] Sem official=true explícito permanece in_progress em ambos os painéis", () => {
+  const { drivers, teams } = makeSeasonStandings(2026, {
+    completedRaces: 23,
+    totalRaces: 23,
+    pendingResults: false,
+  })
+  const result = buildHallSeasonData(2026, drivers, teams, { currentSeason: 2026 })
+  assert.equal(result.driver.status, "in_progress")
+  assert.equal(result.driver.driverName, null)
+  assert.equal(result.constructor.status, "in_progress")
+  assert.equal(result.constructor.teamName, null)
+})
+
+test("OP-30.40 [2026 official=false] Nunca declara título oficial mesmo com official=true no outro painel ou isSeasonCompleted=true", () => {
+  const withDriverFalse = makeSeasonStandings(2026, {
+    driverOfficial: false,
+    teamOfficial: true,
+  })
+  const res1 = buildHallSeasonData(2026, withDriverFalse.drivers, withDriverFalse.teams, {
+    currentSeason: 2026,
+    isSeasonCompleted: true,
+  })
+  assert.equal(res1.driver.status, "in_progress")
+  assert.equal(res1.constructor.status, "in_progress")
+
+  const withTeamFalse = makeSeasonStandings(2026, {
+    driverOfficial: true,
+    teamOfficial: false,
+  })
+  const res2 = buildHallSeasonData(2026, withTeamFalse.drivers, withTeamFalse.teams, {
+    currentSeason: 2026,
+    isSeasonCompleted: true,
+  })
+  assert.equal(res2.driver.status, "in_progress")
+  assert.equal(res2.constructor.status, "in_progress")
+})
+
+test("OP-30.40 [2026 official=true / isSeasonCompleted=true] Permite encerramento apenas com confirmação explícita", () => {
+  const withOfficialTrue = makeSeasonStandings(2026, { driverOfficial: true })
+  const res1 = buildHallSeasonData(2026, withOfficialTrue.drivers, withOfficialTrue.teams, {
+    currentSeason: 2026,
+  })
+  assert.equal(res1.driver.status, "confirmed")
+  assert.equal(res1.driver.driverName, "Andrea Kimi Antonelli")
+  assert.equal(res1.constructor.status, "confirmed")
+  assert.equal(res1.constructor.teamName, "Mercedes")
+
+  const withOption = makeSeasonStandings(2026)
+  const res2 = buildHallSeasonData(2026, withOption.drivers, withOption.teams, {
+    currentSeason: 2026,
+    isSeasonCompleted: true,
+  })
+  assert.equal(res2.driver.status, "confirmed")
+  assert.equal(res2.constructor.status, "confirmed")
+})
+
+test("OP-30.40 [2027 & Virada de ano] 2027 permanece in_progress; 2026 só vira histórica se completa", () => {
+  const s2027 = makeSeasonStandings(2027, { completedRaces: 24, totalRaces: 24, pendingResults: false })
+  const res2027Future = buildHallSeasonData(2027, s2027.drivers, s2027.teams, { currentSeason: 2026 })
+  assert.equal(res2027Future.driver.status, "in_progress")
+  assert.equal(res2027Future.constructor.status, "in_progress")
+
+  const res2027 = buildHallSeasonData(2027, s2027.drivers, s2027.teams, { currentSeason: 2027 })
+  assert.equal(res2027.driver.status, "in_progress")
+  assert.equal(res2027.constructor.status, "in_progress")
+
+  const s2026Complete = makeSeasonStandings(2026, { completedRaces: 24, totalRaces: 24, pendingResults: false })
+  const res2026Done = buildHallSeasonData(2026, s2026Complete.drivers, s2026Complete.teams, {
+    currentSeason: 2027,
+  })
+  assert.equal(res2026Done.driver.status, "confirmed")
+  assert.equal(res2026Done.constructor.status, "confirmed")
+
+  const s2026Incomplete = makeSeasonStandings(2026, { completedRaces: 20, totalRaces: 24, pendingResults: false })
+  const res2026Incomplete = buildHallSeasonData(2026, s2026Incomplete.drivers, s2026Incomplete.teams, {
+    currentSeason: 2027,
+  })
+  assert.equal(res2026Incomplete.driver.status, "in_progress")
+  assert.equal(res2026Incomplete.constructor.status, "in_progress")
+})
