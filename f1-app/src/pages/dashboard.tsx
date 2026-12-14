@@ -783,18 +783,18 @@ export function DashboardPage() {
         {/* COLUNA ESQUERDA — 2/3 (8 colunas) */}
         <div className="lg:col-span-8 space-y-8 min-w-0">
           {/* 1. Últimas Notícias e Análises do Paddock */}
-          <section id="noticias" className="scroll-mt-[152px] md:scroll-mt-[176px] space-y-4">
+          <section id="noticias" className="scroll-mt-[116px] md:scroll-mt-[124px] space-y-4">
             <RaceNewsCards series={series} />
           </section>
 
           {/* 2. Destaques em Vídeo e Melhores Momentos (imediatamente abaixo das notícias, mesma largura e grid) */}
-          <section id="highlights-heading" className="scroll-mt-[152px] md:scroll-mt-[176px] space-y-4">
+          <section id="highlights-heading" className="scroll-mt-[116px] md:scroll-mt-[124px] space-y-4">
             <RaceHighlightsCards />
           </section>
         </div>
 
         {/* COLUNA DIREITA — 1/3 (4 colunas, sidebar editorial sticky no desktop) */}
-        <div className="lg:col-span-4 space-y-6 lg:sticky lg:top-24 min-w-0">
+        <div className="lg:col-span-4 space-y-6 lg:sticky lg:top-28 min-w-0">
           <EditorialSidebar
             series={editorialSeries}
             effectiveSeason={effectiveSeason}
@@ -813,7 +813,7 @@ export function DashboardPage() {
       {/* 6. Classificação da Temporada */}
       <section aria-labelledby="standings-heading" className="space-y-5">
         <div className="editorial-standings-header flex items-end justify-between flex-wrap gap-3">
-          <div id="standings-heading" className="scroll-mt-[152px] md:scroll-mt-[176px] space-y-1">
+          <div id="standings-heading" className="scroll-mt-[116px] md:scroll-mt-[124px] space-y-1">
             <span className="editorial-kicker">Classificação Oficial FIA</span>
             <h2 className="editorial-title-serif text-2xl sm:text-3xl">
               Classificação do Campeonato
@@ -1146,7 +1146,7 @@ export function DashboardPage() {
       </section>
 
       {/* 7. Acervo Histórico Editorial */}
-      <div id="acervo-historico" className="scroll-mt-[152px] md:scroll-mt-[176px]">
+      <div id="acervo-historico" className="scroll-mt-[116px] md:scroll-mt-[124px]">
         <EditorialHistoricalGallery series={editorialSeries} />
       </div>
     </div>

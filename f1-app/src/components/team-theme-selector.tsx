@@ -37,7 +37,7 @@ export function TeamThemeSelector() {
           <span className="sr-only">Tema da Equipe</span>
         </Button>
       </DropdownMenuTrigger>
-      <DropdownMenuContent align="end" className="max-h-[80vh] overflow-y-auto w-48">
+      <DropdownMenuContent align="end" className="z-[70] max-h-[80vh] overflow-y-auto w-48">
         {THEMES.map((theme) => {
           const logoObj = theme.logo ? teamLogo(theme.logo) : null;
           
