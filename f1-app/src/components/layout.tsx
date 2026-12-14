@@ -33,7 +33,7 @@ const editorialAnchors = [
   { href: "#noticias", label: "Notícias" },
   { href: "#highlights-heading", label: "Melhores Momentos" },
   { href: "#standings-heading", label: "Classificação" },
-  // Espaço reservado para futura integração do Hall dos Campeões (#hall-dos-campeoes)
+  { href: "#hall-dos-campeoes", label: "Hall dos Campeões" },
   { href: "#acervo-historico", label: "Acervo Histórico" },
 ]
 
