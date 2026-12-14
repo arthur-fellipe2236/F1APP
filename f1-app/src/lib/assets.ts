@@ -1183,10 +1183,12 @@ export const TEAM_SEASON_LOGOS: Record<string, Record<number, TeamLogoAsset>> = 
     ...Object.fromEntries(Array.from({ length: 5 }, (_, i) => [1968 + i, { url: "/classic/matra.svg", color: "#0038A8", className: "object-contain p-0.5 filter-none" }])),
   },
   "Cooper": {
-    ...Object.fromEntries(Array.from({ length: 20 }, (_, i) => [1950 + i, { url: "/classic/cooper.svg", color: "#002D15", className: "object-contain p-0.5 filter-none" }])),
+    ...Object.fromEntries(Array.from({ length: 9 }, (_, i) => [1950 + i, { url: "/teams/historical/1950_cooper.png", color: "#004225", className: "object-contain p-0.5 filter-none" }])),
+    ...Object.fromEntries(Array.from({ length: 11 }, (_, i) => [1959 + i, { url: "/classic/cooper.svg", color: "#002D15", className: "object-contain p-0.5 filter-none" }])),
   },
   "Cooper Car Company": {
-    ...Object.fromEntries(Array.from({ length: 20 }, (_, i) => [1950 + i, { url: "/classic/cooper.svg", color: "#002D15", className: "object-contain p-0.5 filter-none" }])),
+    ...Object.fromEntries(Array.from({ length: 9 }, (_, i) => [1950 + i, { url: "/teams/historical/1950_cooper.png", color: "#004225", className: "object-contain p-0.5 filter-none" }])),
+    ...Object.fromEntries(Array.from({ length: 11 }, (_, i) => [1959 + i, { url: "/classic/cooper.svg", color: "#002D15", className: "object-contain p-0.5 filter-none" }])),
   },
   "Maserati": {
     ...Object.fromEntries(Array.from({ length: 11 }, (_, i) => [1950 + i, { url: "/classic/maserati.svg", color: "#0A1832", className: "object-contain p-0.5 filter-none" }])),
