@@ -2,7 +2,8 @@ import { useEffect, useState } from "react"
 import { AlertCircle, Radio } from "lucide-react"
 
 import { EditorialTrackPanel } from "@/components/editorial/editorial-track-panel"
-import { api, type LiveTower, type NextRace } from "@/lib/api"
+import { api, type LiveTower, type NewsItem, type NextRace } from "@/lib/api"
+import { mediaUrl } from "@/lib/media"
 import { SERIES_NAMES, type SeriesCategory } from "@/lib/series"
 import { cn } from "@/lib/utils"
 
@@ -13,8 +14,12 @@ export interface EditorialHeroProps {
   nextRaceLoading?: boolean
   nextRaceError?: string
   onRetryNextRace?: () => void
+  headlineNews?: NewsItem | null
+  headlineNewsLoading?: boolean
   className?: string
 }
+
+const DEFAULT_HERO_PHOTO = "/backgrounds/bg-mclaren.webp"
 
 /**
  * Manchete Editorial Premium de duas colunas (#manchete):
@@ -29,10 +34,18 @@ export function EditorialHero({
   nextRaceLoading = false,
   nextRaceError,
   onRetryNextRace,
+  headlineNews = null,
   className,
 }: EditorialHeroProps) {
   const [liveTower, setLiveTower] = useState<LiveTower | null>(null)
-  const [photoSrc, setPhotoSrc] = useState("/backgrounds/bg-mclaren.webp")
+  const resolvedNewsPhoto = headlineNews?.image
+    ? (mediaUrl(headlineNews.image, 1280) ?? headlineNews.image)
+    : DEFAULT_HERO_PHOTO
+  const [photoSrc, setPhotoSrc] = useState(resolvedNewsPhoto)
+
+  useEffect(() => {
+    setPhotoSrc(resolvedNewsPhoto)
+  }, [resolvedNewsPhoto])
 
   useEffect(() => {
     let active = true
@@ -69,15 +82,19 @@ export function EditorialHero({
 
   const kickerLabel = isLive
     ? `Ao Vivo • ${seriesName}`
-    : nextRaceLoading && !nextRace
-      ? `Sincronizando Programação • ${seriesName}`
-      : isOffseason
-        ? `Pré-Temporada • ${seriesName}`
-        : nextRace?.round
-          ? `Manchete Principal • Etapa ${nextRace.round} • ${seriesName}`
-          : `Manchete Principal • ${seriesName}`
+    : headlineNews
+      ? `Manchete Principal • ${headlineNews.article_type || seriesName}`
+      : nextRaceLoading && !nextRace
+        ? `Sincronizando Programação • ${seriesName}`
+        : isOffseason
+          ? `Pré-Temporada • ${seriesName}`
+          : nextRace?.round
+            ? `Manchete Principal • Etapa ${nextRace.round} • ${seriesName}`
+            : `Manchete Principal • ${seriesName}`
 
-  const headlineNode = isLive ? (
+  const headlineNode = headlineNews?.title ? (
+    <>{headlineNews.title}</>
+  ) : isLive ? (
     <>
       Batalha ao vivo em <em>{circuitName}</em>: {raceName}
     </>
@@ -135,7 +152,9 @@ export function EditorialHero({
             <h1 className="editorial-hero-headline">{headlineNode}</h1>
 
             <div className="editorial-hero-excerpt-stack">
-              {nextRaceError && !nextRace ? (
+              {headlineNews?.meta_description ? (
+                <p className="editorial-hero-excerpt">{headlineNews.meta_description}</p>
+              ) : nextRaceError && !nextRace ? (
                 <p className="editorial-hero-excerpt flex items-start gap-2" role="alert">
                   <AlertCircle className="size-4 shrink-0 mt-0.5 text-[var(--theme-primary)]" />
                   <span>

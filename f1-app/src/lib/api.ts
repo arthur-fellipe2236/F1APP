@@ -502,8 +502,8 @@ export const api = {
   nextF2Race: () => request<NextRace>("/f2/next-race"),
   nextF3Race: () => request<NextRace>("/f3/next-race"),
 
-  latestNews: (series?: string) =>
-    request<{ data: NewsItem[] }>(`/news?upcoming=1&limit=3&lang=pt-BR${series ? `&series=${series}` : ''}`),
+  latestNews: (series?: string, limit = 3) =>
+    request<{ data: NewsItem[] }>(`/news?upcoming=1&limit=${limit}&lang=pt-BR${series ? `&series=${series}` : ''}`),
 
   brazilianNews: (series: "f1" | "f2" | "f3" = "f1", limit = 3) =>
     request<{ data: NewsItem[] }>(

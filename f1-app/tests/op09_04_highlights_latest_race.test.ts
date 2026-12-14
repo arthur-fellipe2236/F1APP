@@ -39,9 +39,11 @@ test("OP-09.04 [1] Seleciona o GP de Las Vegas (Round 21) como corrida concluíd
   assert.equal(selected[2].round, 19)
   assert.equal(selected[2].youtubeId, "tIiRK7hKScU")
 
-  assert.equal(DEFAULT_2026_HIGHLIGHTS[0].round, 21)
-  assert.equal(DEFAULT_2026_HIGHLIGHTS[0].youtubeId, "Vyk_6bNm7lo")
+  assert.equal(DEFAULT_2026_HIGHLIGHTS[0].round, 23)
+  assert.equal(DEFAULT_2026_HIGHLIGHTS[0].youtubeId, "gYVEQWkpIMA")
   assert.equal(OFFICIAL_2026_F1_HIGHLIGHTS_REGISTRY[21].youtubeId, "Vyk_6bNm7lo")
+  assert.equal(OFFICIAL_2026_F1_HIGHLIGHTS_REGISTRY[22].youtubeId, "G_FfByX4QBI")
+  assert.equal(OFFICIAL_2026_F1_HIGHLIGHTS_REGISTRY[23].youtubeId, "gYVEQWkpIMA")
 })
 
 test("OP-09.04 [2] Corridas futuras (Catar R22 e Abu Dhabi R23), adiadas, canceladas, Sprint ou Qualifying não são selecionadas", () => {
@@ -93,4 +95,32 @@ test("OP-09.04 [3] Resolução dinâmica via payload highlight_video do backend 
   assert.equal(selected[0].country, "Catar")
   assert.equal(selected[0].youtubeId, "AbCdEf12345")
   assert.equal(selected[0].duration, "8:05")
+})
+
+test("OP-30.87 [4] Seleciona Abu Dhabi (R23), Catar (R22) e Las Vegas (R21) em ordem decrescente após conclusão de 2026", () => {
+  const completed2026 = RACES_2026.map((r) => ({ ...r, has_results: true, is_completed: true }))
+  const selected = selectRaceHighlights(completed2026, {
+    referenceDate: new Date("2026-12-14T12:00:00Z"),
+    completedRaces: 23,
+  })
+
+  assert.equal(selected.length, 3)
+  assert.deepEqual(
+    selected.map((h) => h.round),
+    [23, 22, 21],
+  )
+  assert.equal(selected[0].gpName, "Grande Prêmio de Abu Dhabi")
+  assert.equal(selected[0].youtubeId, "gYVEQWkpIMA")
+  assert.equal(selected[0].youtubeUrl, "https://www.youtube.com/watch?v=gYVEQWkpIMA")
+  assert.equal(selected[1].gpName, "Grande Prêmio do Catar")
+  assert.equal(selected[1].youtubeId, "G_FfByX4QBI")
+  assert.equal(selected[1].youtubeUrl, "https://www.youtube.com/watch?v=G_FfByX4QBI")
+  assert.equal(selected[2].gpName, "Grande Prêmio de Las Vegas")
+  assert.equal(selected[2].youtubeId, "Vyk_6bNm7lo")
+  assert.equal(selected[2].duration, "8:13")
+
+  assert.deepEqual(
+    DEFAULT_2026_HIGHLIGHTS.map((h) => h.round),
+    [23, 22, 21],
+  )
 })
