@@ -386,6 +386,8 @@ jobs:
           import sys
           import os
           import re
+          import errno
+          from sqlalchemy import event
           sys.path.insert(0, os.environ["RUNNER_TEMP_DIR"])
           from db_migration_guard import build_validated_sqlalchemy_engine, run_catalog_audit
 
@@ -394,7 +396,19 @@ jobs:
           try:
               engine, meta = build_validated_sqlalchemy_engine(raw_uri)
               print(f"Preflight: Topologia validada como {meta['mode']}.")
-              phase = "CATALOG_AUDIT"
+              phase = "CATALOG_CONNECT"
+
+              def classify_catalog_statement(conn, cursor, statement, parameters, context, executemany):
+                  global phase
+                  normalized = " ".join(statement.lower().split())
+                  if "current_database()" in normalized and "pg_roles" in normalized:
+                      phase = "AUTH_QUERY"
+                  elif "from pg_class c" in normalized and "cron_execution_logs" in normalized:
+                      phase = "TABLE_QUERY"
+                  elif "select version_num from public.alembic_version" in normalized:
+                      phase = "ALEMBIC_QUERY"
+
+              event.listen(engine, "before_cursor_execute", classify_catalog_statement)
               run_catalog_audit(engine, expected_revision="d4f8a91c2e03", stage_name="Preflight", expected_rls=True)
               print("Preflight: Pré-condições de banco validadas com sucesso.")
           except Exception as exc:
@@ -417,11 +431,25 @@ jobs:
               if isinstance(candidate_sqlstate, str) and re.fullmatch(r"[0-9A-Z]{5}", candidate_sqlstate):
                   sqlstate = candidate_sqlstate
 
+              os_error = None
+              candidates = [original, getattr(original, "__cause__", None), getattr(exc, "__cause__", None)]
+              for candidate in candidates:
+                  code = getattr(candidate, "errno", None)
+                  if isinstance(code, int) and code in errno.errorcode:
+                      os_error = errno.errorcode[code]
+                      break
+                  args = getattr(candidate, "args", ())
+                  if args and isinstance(args[0], int) and args[0] in errno.errorcode:
+                      os_error = errno.errorcode[args[0]]
+                      break
+
               diagnostic = f"phase={phase}, category={category}"
               if safe_code:
                   diagnostic += f", code={safe_code}"
               if sqlstate:
                   diagnostic += f", sqlstate={sqlstate}"
+              if os_error:
+                  diagnostic += f", os_error={os_error}"
               print(f"::error::Preflight failed: {diagnostic}", file=sys.stderr)
               sys.exit(1)
           EOF
