@@ -81,7 +81,7 @@ export function HallOfChampions({ className }: HallOfChampionsProps) {
                 </th>
                 <th
                   scope="col"
-                  className="px-3 py-2.5 sm:px-4 font-mono text-[10px] font-bold uppercase tracking-[0.12em] text-[var(--text-muted)]"
+                  className="px-3 py-2.5 sm:px-4 font-mono text-[10px] font-bold uppercase tracking-[0.12em] text-[var(--text-muted)] whitespace-nowrap"
                 >
                   Anos dos títulos
                 </th>
@@ -102,7 +102,7 @@ export function HallOfChampions({ className }: HallOfChampionsProps) {
                   <td className="px-3 py-2.5 sm:px-4 align-middle text-right font-mono text-sm font-bold tabular-nums text-[var(--text-primary)]">
                     {row.titlesCount}
                   </td>
-                  <td className="px-3 py-2.5 sm:px-4 align-middle font-mono text-xs tabular-nums text-[var(--text-muted)]">
+                  <td className="px-3 py-2.5 sm:px-4 align-middle font-mono text-xs tabular-nums text-[var(--text-muted)] whitespace-nowrap">
                     {row.titleYears.join(", ")}
                   </td>
                 </tr>
