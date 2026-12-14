@@ -35,11 +35,11 @@ function ChampionTable({
         </div>
       </div>
 
-      <div className="overflow-hidden rounded-xl border border-[var(--border-subtle)] bg-[var(--bg-surface)] shadow-sm">
-        <div className="max-h-[26rem] overflow-auto lg:max-h-[28rem]">
+      <div className="overflow-hidden rounded-xl border border-[var(--border-fine)] bg-[var(--bg-surface)]">
+        <div className="max-h-[23.5rem] overflow-auto lg:max-h-[24.25rem]">
           <table className="w-full border-collapse text-left text-xs sm:text-sm">
             <thead className="sticky top-0 z-10 bg-[var(--bg-elevated)] backdrop-blur-sm">
-              <tr className="border-b border-[var(--border-subtle)]">
+              <tr className="border-b border-[var(--border-fine)]">
                 <th scope="col" className="w-10 px-2.5 py-2.5 text-center font-mono text-[10px] font-bold uppercase tracking-[0.12em] text-[var(--text-muted)]">
                   #
                 </th>
@@ -51,7 +51,7 @@ function ChampionTable({
                 </th>
               </tr>
             </thead>
-            <tbody className="divide-y divide-[var(--border-subtle)]">
+            <tbody className="divide-y divide-[var(--border-fine)]">
               {rows.map((row, index) => {
                 const isLeader = index === 0
 
@@ -86,7 +86,7 @@ function ChampionTable({
                       </div>
                     </td>
                     <td className="px-3 py-2.5 text-right align-middle">
-                      <span className="inline-flex min-w-8 items-center justify-center rounded-lg border border-[var(--border-subtle)] bg-[var(--bg-elevated)] px-2 py-0.5 font-mono text-xs font-bold tabular-nums text-[var(--text-primary)]">
+                      <span className="inline-flex min-w-8 items-center justify-center rounded-lg border border-[var(--border-fine)] bg-[var(--bg-elevated)] px-2 py-0.5 font-mono text-xs font-bold tabular-nums text-[var(--text-primary)]">
                         {row.titlesCount}
                       </span>
                     </td>
@@ -114,7 +114,7 @@ export function HallOfChampions({ className }: HallOfChampionsProps) {
       id="hall-dos-campeoes"
       aria-labelledby={headingId}
       className={cn(
-        "space-y-4 rounded-2xl border border-[var(--border-subtle)] bg-[var(--bg-surface)] p-4 shadow-sm sm:p-5",
+        "editorial-surface space-y-4 p-4 sm:p-5",
         className,
       )}
     >
@@ -123,7 +123,7 @@ export function HallOfChampions({ className }: HallOfChampionsProps) {
           <span className="editorial-kicker">
             Acervo Oficial FIA
           </span>
-          <span className="rounded-full border border-[var(--border-subtle)] bg-[var(--bg-elevated)] px-2.5 py-0.5 font-mono text-[10px] tabular-nums text-[var(--text-muted)]">
+          <span className="rounded-full border border-[var(--border-fine)] bg-[var(--bg-elevated)] px-2.5 py-0.5 font-mono text-[10px] tabular-nums text-[var(--text-muted)]">
             {summary.firstDriverSeason}–{summary.lastSeason}
           </span>
         </div>
@@ -138,7 +138,7 @@ export function HallOfChampions({ className }: HallOfChampionsProps) {
       </div>
 
       <div className="grid grid-cols-3 gap-2">
-        <div className="rounded-xl border border-[var(--border-subtle)] bg-[var(--bg-elevated)]/55 p-2.5">
+        <div className="rounded-xl border border-[var(--border-fine)] bg-[var(--bg-elevated)]/55 p-2.5">
           <p className="font-mono text-[9px] font-bold uppercase tracking-[0.12em] text-[var(--text-muted)]">
             Pilotos
           </p>
@@ -146,7 +146,7 @@ export function HallOfChampions({ className }: HallOfChampionsProps) {
             {summary.uniqueDrivers}
           </p>
         </div>
-        <div className="rounded-xl border border-[var(--border-subtle)] bg-[var(--bg-elevated)]/55 p-2.5">
+        <div className="rounded-xl border border-[var(--border-fine)] bg-[var(--bg-elevated)]/55 p-2.5">
           <p className="font-mono text-[9px] font-bold uppercase tracking-[0.12em] text-[var(--text-muted)]">
             Equipes
           </p>
@@ -154,7 +154,7 @@ export function HallOfChampions({ className }: HallOfChampionsProps) {
             {summary.uniqueConstructors}
           </p>
         </div>
-        <div className="rounded-xl border border-[var(--border-subtle)] bg-[var(--bg-elevated)]/55 p-2.5">
+        <div className="rounded-xl border border-[var(--border-fine)] bg-[var(--bg-elevated)]/55 p-2.5">
           <p className="font-mono text-[9px] font-bold uppercase tracking-[0.12em] text-[var(--text-muted)]">
             Temporadas
           </p>
@@ -167,7 +167,7 @@ export function HallOfChampions({ className }: HallOfChampionsProps) {
       <div
         role="tablist"
         aria-label="Categoria do Hall dos Campeões"
-        className="grid grid-cols-2 gap-1.5 rounded-xl border border-[var(--border-subtle)] bg-[var(--bg-elevated)]/65 p-1"
+        className="grid grid-cols-2 gap-1.5 rounded-xl border border-[var(--border-fine)] bg-[var(--bg-elevated)]/65 p-1"
       >
         <button
           type="button"
@@ -179,7 +179,7 @@ export function HallOfChampions({ className }: HallOfChampionsProps) {
           className={cn(
             "flex min-h-10 items-center justify-center gap-2 rounded-lg border px-3 py-1.5 text-xs font-semibold transition-all sm:text-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--accent)]",
             isDrivers
-              ? "border-[var(--border-subtle)] bg-[var(--bg-surface)] text-[var(--text-primary)] shadow-sm"
+              ? "border-[var(--border-fine)] bg-[var(--bg-surface)] text-[var(--text-primary)] shadow-sm"
               : "border-transparent text-[var(--text-muted)] hover:bg-[var(--bg-surface)]/60 hover:text-[var(--text-primary)]",
           )}
         >
@@ -198,7 +198,7 @@ export function HallOfChampions({ className }: HallOfChampionsProps) {
           className={cn(
             "flex min-h-10 items-center justify-center gap-2 rounded-lg border px-3 py-1.5 text-xs font-semibold transition-all sm:text-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--accent)]",
             !isDrivers
-              ? "border-[var(--border-subtle)] bg-[var(--bg-surface)] text-[var(--text-primary)] shadow-sm"
+              ? "border-[var(--border-fine)] bg-[var(--bg-surface)] text-[var(--text-primary)] shadow-sm"
               : "border-transparent text-[var(--text-muted)] hover:bg-[var(--bg-surface)]/60 hover:text-[var(--text-primary)]",
           )}
         >
