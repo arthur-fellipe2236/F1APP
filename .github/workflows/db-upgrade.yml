@@ -128,7 +128,7 @@ jobs:
       - name: Deploy Ephemeral Migration Guard Module to Runner Temp
         env:
           TARGET_DIR: ${{ runner.temp }}
-          EXPECTED_GUARD_SHA: "19552e544416e4a8cc987fb459eb4f007c04cd403ec667ba0b120823c2d105aa"
+          EXPECTED_GUARD_SHA: "fff9912d3d273d1fe5fa02c8efbba5895e356669c5f5e861485f7640cf7a3801"
         run: |
           umask 077
           cat << 'EOF' > "$TARGET_DIR/db_migration_guard.py"
@@ -136,6 +136,9 @@ jobs:
           import os
           import re
           import errno
+          import socket
+          import ssl
+          import struct
           from urllib.parse import urlsplit, unquote_to_bytes
           from sqlalchemy.engine import URL, Engine
           from sqlalchemy import create_engine, text
@@ -372,6 +375,108 @@ jobs:
                   finally:
                       engine.dispose()
 
+          LIBPQ_REASON_RULES = (
+              ("SUPAVISOR_TENANT_OR_USER_NOT_FOUND", ("tenant or user not found",)),
+              ("AUTH_FAILED", ("password authentication failed", "authentication failed", "sasl")),
+              ("UNSUPPORTED_STARTUP_OPTION", ("unsupported startup parameter", "unrecognized configuration parameter")),
+              ("POOL_CAPACITY_EXCEEDED", ("max client connections reached", "too many clients", "remaining connection slots")),
+              ("DNS_RESOLUTION_ERROR", ("could not translate host name", "name or service not known", "temporary failure in name resolution")),
+              ("TCP_TIMEOUT", ("timeout expired", "timed out")),
+              ("TCP_CONNECTION_REFUSED", ("connection refused",)),
+              ("NETWORK_UNREACHABLE", ("network is unreachable", "no route to host")),
+              ("TLS_CERT_VERIFY_ERROR", ("certificate verify failed", "self-signed certificate", "certificate has expired", "hostname mismatch")),
+              ("TLS_HANDSHAKE_ERROR", ("ssl error", "ssl syscall error", "unexpected eof", "server does not support ssl")),
+              ("SERVER_CLOSED_CONNECTION", ("server closed the connection unexpectedly", "connection reset by peer")),
+          )
+
+          def classify_libpq_operational_error(exc: Exception) -> str:
+              original = getattr(exc, "orig", None)
+              candidates = (original, getattr(exc, "__cause__", None), getattr(exc, "__context__", None), exc)
+              parts = []
+              for item in candidates:
+                  if item is None:
+                      continue
+                  try:
+                      args = getattr(item, "args", ()) or ()
+                      for arg in args:
+                          if isinstance(arg, str) and arg:
+                              parts.append(arg.lower())
+                      text_val = str(item)
+                      if text_val:
+                          parts.append(text_val.lower())
+                  except Exception:
+                      continue
+              haystack = " ".join(parts)
+              for code, needles in LIBPQ_REASON_RULES:
+                  if any(needle in haystack for needle in needles):
+                      return code
+              return "UNKNOWN_LIBPQ_OPERATIONAL_ERROR"
+
+          def probe_postgres_connectivity(hostname: str, port: int, timeout: float = 10.0, sslmode: str = "verify-full") -> dict:
+              result = {"dns": "SKIPPED", "tcp": "SKIPPED", "tls": "SKIPPED", "errno": None}
+              try:
+                  socket.getaddrinfo(hostname, port, type=socket.SOCK_STREAM)
+                  result["dns"] = "OK"
+              except OSError as exc:
+                  result["dns"] = "ERR_DNS"
+                  if isinstance(getattr(exc, "errno", None), int):
+                      result["errno"] = exc.errno
+                  return result
+
+              sock = None
+              tls_sock = None
+              try:
+                  sock = socket.create_connection((hostname, port), timeout=timeout)
+                  result["tcp"] = "OK"
+              except (TimeoutError, socket.timeout):
+                  result["tcp"] = "ERR_TCP_TIMEOUT"
+                  return result
+              except OSError as exc:
+                  result["tcp"] = "ERR_TCP_CONNECT"
+                  if isinstance(getattr(exc, "errno", None), int):
+                      result["errno"] = exc.errno
+                  return result
+
+              try:
+                  sock.settimeout(timeout)
+                  sock.sendall(struct.pack("!II", 8, 80877103))
+                  ssl_reply = sock.recv(1)
+                  if ssl_reply == b"S":
+                      ctx = ssl.create_default_context()
+                      if sslmode == "require":
+                          ctx.check_hostname = False
+                          ctx.verify_mode = ssl.CERT_NONE
+                      elif sslmode == "verify-ca":
+                          ctx.check_hostname = False
+                          ctx.verify_mode = ssl.CERT_REQUIRED
+                      else:
+                          ctx.check_hostname = True
+                          ctx.verify_mode = ssl.CERT_REQUIRED
+                      tls_sock = ctx.wrap_socket(sock, server_hostname=hostname)
+                      result["tls"] = "OK"
+                  elif ssl_reply == b"N":
+                      result["tls"] = "ERR_TLS_REJECTED_BY_SERVER"
+                  else:
+                      result["tls"] = "ERR_TLS_PROTOCOL"
+              except ssl.SSLCertVerificationError:
+                  result["tls"] = "ERR_TLS_CERT_VERIFY"
+              except ssl.SSLError:
+                  result["tls"] = "ERR_TLS_HANDSHAKE"
+              except (TimeoutError, socket.timeout):
+                  result["tls"] = "ERR_TLS_TIMEOUT"
+              except OSError as exc:
+                  result["tls"] = "ERR_TLS_IO"
+                  if isinstance(getattr(exc, "errno", None), int):
+                      result["errno"] = exc.errno
+              finally:
+                  for handle in (tls_sock, sock):
+                      if handle is not None:
+                          try:
+                              handle.close()
+                          except Exception:
+                              pass
+              return result
+
           EOF
 
           ACTUAL_SHA="$(sha256sum "$TARGET_DIR/db_migration_guard.py" | awk '{print $1}')"
@@ -393,10 +498,16 @@ jobs:
           import re
           import errno
           sys.path.insert(0, os.environ["RUNNER_TEMP_DIR"])
-          from db_migration_guard import build_validated_sqlalchemy_engine, run_catalog_audit
+          from db_migration_guard import (
+              build_validated_sqlalchemy_engine,
+              classify_libpq_operational_error,
+              probe_postgres_connectivity,
+              run_catalog_audit,
+          )
 
           raw_uri = os.environ.get("F1_DATABASE_URI", "")
           phase = "URI_VALIDATION"
+          meta = None
           try:
               engine, meta = build_validated_sqlalchemy_engine(raw_uri)
               print(f"Preflight: Topologia validada como {meta['mode']}.")
@@ -429,8 +540,21 @@ jobs:
                   diagnostic += f", code={safe_code}"
               if sqlstate:
                   diagnostic += f", sqlstate={sqlstate}"
+
+              probe_errno = None
+              if phase == "CATALOG_CONNECT" and meta is not None:
+                  probe = probe_postgres_connectivity(
+                      meta["hostname"],
+                      meta["port"],
+                      timeout=10.0,
+                      sslmode=meta["sslmode"],
+                  )
+                  reason = classify_libpq_operational_error(exc)
+                  diagnostic += f", dns={probe['dns']}, tcp={probe['tcp']}, tls={probe['tls']}, reason={reason}"
+                  probe_errno = probe.get("errno")
+
               original_args = getattr(original, "args", ())
-              safe_errno = original_args[0] if original_args and isinstance(original_args[0], int) else None
+              safe_errno = original_args[0] if original_args and isinstance(original_args[0], int) else probe_errno
               if safe_errno is not None and safe_errno in errno.errorcode:
                   diagnostic += f", errno={safe_errno}:{errno.errorcode[safe_errno]}"
               print(f"::error::Preflight failed: {diagnostic}", file=sys.stderr)
