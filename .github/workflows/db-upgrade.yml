@@ -391,6 +391,7 @@ jobs:
           import sys
           import os
           import re
+          import errno
           sys.path.insert(0, os.environ["RUNNER_TEMP_DIR"])
           from db_migration_guard import build_validated_sqlalchemy_engine, run_catalog_audit
 
