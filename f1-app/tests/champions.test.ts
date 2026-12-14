@@ -3,6 +3,10 @@ import assert from "node:assert/strict"
 
 import {
   FIRST_CONSTRUCTORS_CHAMPIONSHIP_SEASON,
+  FIRST_DRIVERS_CHAMPIONSHIP_SEASON,
+  LAST_OFFICIAL_CHAMPIONSHIP_SEASON,
+  OFFICIAL_SEASON_CHAMPIONS,
+  buildHallOfChampionsTable,
   buildHallSeasonData,
 } from "../src/lib/champions"
 import type { DriverStanding, Standings, TeamStanding } from "../src/lib/api"
@@ -477,4 +481,116 @@ test("OP-30.40 [2027 & Virada de ano] 2027 permanece in_progress; 2026 só vira 
   })
   assert.equal(res2026Incomplete.driver.status, "in_progress")
   assert.equal(res2026Incomplete.constructor.status, "in_progress")
+})
+
+test("OP-30.47 Cobertura completa 1950–2026, totais agregados e ausência de duplicações", () => {
+  assert.equal(FIRST_DRIVERS_CHAMPIONSHIP_SEASON, 1950)
+  assert.equal(FIRST_CONSTRUCTORS_CHAMPIONSHIP_SEASON, 1958)
+  assert.equal(LAST_OFFICIAL_CHAMPIONSHIP_SEASON, 2026)
+  assert.equal(OFFICIAL_SEASON_CHAMPIONS.length, 77)
+
+  const seasons = OFFICIAL_SEASON_CHAMPIONS.map((r) => r.season)
+  assert.equal(new Set(seasons).size, 77)
+  assert.equal(seasons[0], 1950)
+  assert.equal(seasons[seasons.length - 1], 2026)
+
+  for (const record of OFFICIAL_SEASON_CHAMPIONS) {
+    if (record.season < 1958) {
+      assert.equal(record.constructorChampion, null, `Temporada ${record.season} não deve ter construtor`)
+    } else {
+      assert.ok(record.constructorChampion, `Temporada ${record.season} deve ter construtor oficial`)
+    }
+  }
+
+  const summary = buildHallOfChampionsTable()
+  assert.equal(summary.totalDriverSeasons, 77)
+  assert.equal(summary.totalConstructorSeasons, 69)
+  assert.equal(summary.uniqueDrivers, 36)
+  assert.equal(summary.uniqueConstructors, 15)
+  assert.equal(summary.rows.length, 51)
+  assert.equal(summary.firstDriverSeason, 1950)
+  assert.equal(summary.firstConstructorSeason, 1958)
+  assert.equal(summary.lastSeason, 2026)
+
+  const rowKeys = summary.rows.map((r) => `${r.category}:${r.champion}`)
+  assert.equal(new Set(rowKeys).size, summary.rows.length)
+
+  const driverSum = summary.rows
+    .filter((r) => r.category === "Piloto")
+    .reduce((acc, r) => acc + r.titlesCount, 0)
+  const constructorSum = summary.rows
+    .filter((r) => r.category === "Equipe")
+    .reduce((acc, r) => acc + r.titlesCount, 0)
+
+  assert.equal(driverSum, 77)
+  assert.equal(constructorSum, 69)
+
+  for (const row of summary.rows) {
+    assert.equal(row.titlesCount, row.titleYears.length)
+    assert.equal(new Set(row.titleYears).size, row.titleYears.length)
+    for (let i = 1; i < row.titleYears.length; i++) {
+      assert.ok(row.titleYears[i] > row.titleYears[i - 1], `Anos fora de ordem cronológica para ${row.champion}`)
+    }
+  }
+})
+
+test("OP-30.47 Contagens oficiais, inclusão de 2026 e exclusão da McLaren em 2007", () => {
+  const summary = buildHallOfChampionsTable()
+  const findRow = (category: "Piloto" | "Equipe", champion: string) =>
+    summary.rows.find((r) => r.category === category && r.champion === champion)
+
+  assert.deepEqual(findRow("Equipe", "Ferrari")?.titlesCount, 16)
+  assert.equal(findRow("Equipe", "Ferrari")?.titleYears.includes(2007), true)
+
+  assert.deepEqual(findRow("Equipe", "McLaren")?.titlesCount, 10)
+  assert.equal(findRow("Equipe", "McLaren")?.titleYears.includes(2007), false)
+
+  assert.deepEqual(findRow("Equipe", "Williams")?.titlesCount, 9)
+  assert.deepEqual(findRow("Equipe", "Mercedes")?.titlesCount, 9)
+  assert.equal(findRow("Equipe", "Mercedes")?.titleYears.includes(2026), true)
+
+  assert.deepEqual(findRow("Piloto", "Michael Schumacher")?.titlesCount, 7)
+  assert.deepEqual(findRow("Piloto", "Lewis Hamilton")?.titlesCount, 7)
+  assert.deepEqual(findRow("Piloto", "Juan Manuel Fangio")?.titlesCount, 5)
+  assert.deepEqual(findRow("Piloto", "Alain Prost")?.titlesCount, 4)
+  assert.deepEqual(findRow("Piloto", "Sebastian Vettel")?.titlesCount, 4)
+  assert.deepEqual(findRow("Piloto", "Max Verstappen")?.titlesCount, 4)
+  assert.deepEqual(findRow("Piloto", "Giuseppe (Nino) Farina")?.titleYears, [1950])
+  assert.deepEqual(findRow("Piloto", "Andrea Kimi Antonelli")?.titlesCount, 1)
+  assert.deepEqual(findRow("Piloto", "Andrea Kimi Antonelli")?.titleYears, [2026])
+})
+
+test("OP-30.47 Ordenação decrescente, desempate alfabético e bloqueio de construtores pré-1958", () => {
+  const summary = buildHallOfChampionsTable()
+
+  for (let i = 1; i < summary.rows.length; i++) {
+    const prev = summary.rows[i - 1]
+    const curr = summary.rows[i]
+    assert.ok(prev.titlesCount >= curr.titlesCount, "Ordenação deve ser decrescente por total de títulos")
+    if (prev.titlesCount === curr.titlesCount) {
+      assert.ok(
+        prev.champion.localeCompare(curr.champion, "pt-BR", { sensitivity: "base" }) <= 0,
+        `Desempate alfabético falhou entre ${prev.champion} e ${curr.champion}`,
+      )
+    }
+  }
+
+  // Verifica desempates concretos: Mercedes (9) antes de Williams (9); Lewis Hamilton (7) antes de Michael Schumacher (7)
+  const idxMercedes = summary.rows.findIndex((r) => r.champion === "Mercedes")
+  const idxWilliams = summary.rows.findIndex((r) => r.champion === "Williams")
+  assert.ok(idxMercedes >= 0 && idxWilliams > idxMercedes)
+
+  const idxHamilton = summary.rows.findIndex((r) => r.champion === "Lewis Hamilton")
+  const idxSchumacher = summary.rows.findIndex((r) => r.champion === "Michael Schumacher")
+  assert.ok(idxHamilton >= 0 && idxSchumacher > idxHamilton)
+
+  // Proteção explícita contra entrada sintética de construtor pré-1958 ou temporada duplicada
+  const guarded = buildHallOfChampionsTable([
+    { season: 1950, driverChampion: "Giuseppe (Nino) Farina", constructorChampion: "Alfa Romeo" },
+    { season: 1950, driverChampion: "Giuseppe (Nino) Farina", constructorChampion: "Alfa Romeo" },
+    { season: 1958, driverChampion: "Mike Hawthorn", constructorChampion: "Vanwall" },
+  ])
+  assert.equal(guarded.totalDriverSeasons, 2)
+  assert.equal(guarded.totalConstructorSeasons, 1)
+  assert.equal(guarded.rows.some((r) => r.champion === "Alfa Romeo"), false)
 })

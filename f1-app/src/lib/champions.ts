@@ -319,3 +319,211 @@ export function buildHallSeasonData(
     constructor: selectOfficialConstructorChampion(season, teamStandings, inProgress),
   }
 }
+
+export const FIRST_DRIVERS_CHAMPIONSHIP_SEASON = 1950
+export const LAST_OFFICIAL_CHAMPIONSHIP_SEASON = 2026
+
+export type ChampionCategory = "Piloto" | "Equipe"
+
+export interface OfficialSeasonChampionRecord {
+  season: number
+  driverChampion: string
+  constructorChampion: string | null
+}
+
+export interface HallOfChampionsRow {
+  category: ChampionCategory
+  champion: string
+  titlesCount: number
+  titleYears: number[]
+}
+
+export interface HallOfChampionsSummary {
+  rows: HallOfChampionsRow[]
+  totalDriverSeasons: number
+  totalConstructorSeasons: number
+  uniqueDrivers: number
+  uniqueConstructors: number
+  firstDriverSeason: number
+  firstConstructorSeason: number
+  lastSeason: number
+}
+
+/**
+ * Registro oficial consolidado dos campeões mundiais de Pilotos (1950–2026)
+ * e Construtores (1958–2026), com nomes normalizados sem mesclar equipes distintas.
+ */
+export const OFFICIAL_SEASON_CHAMPIONS: readonly OfficialSeasonChampionRecord[] = [
+  { season: 1950, driverChampion: "Giuseppe (Nino) Farina", constructorChampion: null },
+  { season: 1951, driverChampion: "Juan Manuel Fangio", constructorChampion: null },
+  { season: 1952, driverChampion: "Alberto Ascari", constructorChampion: null },
+  { season: 1953, driverChampion: "Alberto Ascari", constructorChampion: null },
+  { season: 1954, driverChampion: "Juan Manuel Fangio", constructorChampion: null },
+  { season: 1955, driverChampion: "Juan Manuel Fangio", constructorChampion: null },
+  { season: 1956, driverChampion: "Juan Manuel Fangio", constructorChampion: null },
+  { season: 1957, driverChampion: "Juan Manuel Fangio", constructorChampion: null },
+  { season: 1958, driverChampion: "Mike Hawthorn", constructorChampion: "Vanwall" },
+  { season: 1959, driverChampion: "Jack Brabham", constructorChampion: "Cooper" },
+  { season: 1960, driverChampion: "Jack Brabham", constructorChampion: "Cooper" },
+  { season: 1961, driverChampion: "Phil Hill", constructorChampion: "Ferrari" },
+  { season: 1962, driverChampion: "Graham Hill", constructorChampion: "BRM" },
+  { season: 1963, driverChampion: "Jim Clark", constructorChampion: "Lotus" },
+  { season: 1964, driverChampion: "John Surtees", constructorChampion: "Ferrari" },
+  { season: 1965, driverChampion: "Jim Clark", constructorChampion: "Lotus" },
+  { season: 1966, driverChampion: "Jack Brabham", constructorChampion: "Brabham" },
+  { season: 1967, driverChampion: "Denny Hulme", constructorChampion: "Brabham" },
+  { season: 1968, driverChampion: "Graham Hill", constructorChampion: "Lotus" },
+  { season: 1969, driverChampion: "Jackie Stewart", constructorChampion: "Matra" },
+  { season: 1970, driverChampion: "Jochen Rindt", constructorChampion: "Lotus" },
+  { season: 1971, driverChampion: "Jackie Stewart", constructorChampion: "Tyrrell" },
+  { season: 1972, driverChampion: "Emerson Fittipaldi", constructorChampion: "Lotus" },
+  { season: 1973, driverChampion: "Jackie Stewart", constructorChampion: "Lotus" },
+  { season: 1974, driverChampion: "Emerson Fittipaldi", constructorChampion: "McLaren" },
+  { season: 1975, driverChampion: "Niki Lauda", constructorChampion: "Ferrari" },
+  { season: 1976, driverChampion: "James Hunt", constructorChampion: "Ferrari" },
+  { season: 1977, driverChampion: "Niki Lauda", constructorChampion: "Ferrari" },
+  { season: 1978, driverChampion: "Mario Andretti", constructorChampion: "Lotus" },
+  { season: 1979, driverChampion: "Jody Scheckter", constructorChampion: "Ferrari" },
+  { season: 1980, driverChampion: "Alan Jones", constructorChampion: "Williams" },
+  { season: 1981, driverChampion: "Nelson Piquet", constructorChampion: "Williams" },
+  { season: 1982, driverChampion: "Keke Rosberg", constructorChampion: "Ferrari" },
+  { season: 1983, driverChampion: "Nelson Piquet", constructorChampion: "Ferrari" },
+  { season: 1984, driverChampion: "Niki Lauda", constructorChampion: "McLaren" },
+  { season: 1985, driverChampion: "Alain Prost", constructorChampion: "McLaren" },
+  { season: 1986, driverChampion: "Alain Prost", constructorChampion: "Williams" },
+  { season: 1987, driverChampion: "Nelson Piquet", constructorChampion: "Williams" },
+  { season: 1988, driverChampion: "Ayrton Senna", constructorChampion: "McLaren" },
+  { season: 1989, driverChampion: "Alain Prost", constructorChampion: "McLaren" },
+  { season: 1990, driverChampion: "Ayrton Senna", constructorChampion: "McLaren" },
+  { season: 1991, driverChampion: "Ayrton Senna", constructorChampion: "McLaren" },
+  { season: 1992, driverChampion: "Nigel Mansell", constructorChampion: "Williams" },
+  { season: 1993, driverChampion: "Alain Prost", constructorChampion: "Williams" },
+  { season: 1994, driverChampion: "Michael Schumacher", constructorChampion: "Williams" },
+  { season: 1995, driverChampion: "Michael Schumacher", constructorChampion: "Benetton" },
+  { season: 1996, driverChampion: "Damon Hill", constructorChampion: "Williams" },
+  { season: 1997, driverChampion: "Jacques Villeneuve", constructorChampion: "Williams" },
+  { season: 1998, driverChampion: "Mika Häkkinen", constructorChampion: "McLaren" },
+  { season: 1999, driverChampion: "Mika Häkkinen", constructorChampion: "Ferrari" },
+  { season: 2000, driverChampion: "Michael Schumacher", constructorChampion: "Ferrari" },
+  { season: 2001, driverChampion: "Michael Schumacher", constructorChampion: "Ferrari" },
+  { season: 2002, driverChampion: "Michael Schumacher", constructorChampion: "Ferrari" },
+  { season: 2003, driverChampion: "Michael Schumacher", constructorChampion: "Ferrari" },
+  { season: 2004, driverChampion: "Michael Schumacher", constructorChampion: "Ferrari" },
+  { season: 2005, driverChampion: "Fernando Alonso", constructorChampion: "Renault" },
+  { season: 2006, driverChampion: "Fernando Alonso", constructorChampion: "Renault" },
+  { season: 2007, driverChampion: "Kimi Räikkönen", constructorChampion: "Ferrari" },
+  { season: 2008, driverChampion: "Lewis Hamilton", constructorChampion: "Ferrari" },
+  { season: 2009, driverChampion: "Jenson Button", constructorChampion: "Brawn" },
+  { season: 2010, driverChampion: "Sebastian Vettel", constructorChampion: "Red Bull Racing" },
+  { season: 2011, driverChampion: "Sebastian Vettel", constructorChampion: "Red Bull Racing" },
+  { season: 2012, driverChampion: "Sebastian Vettel", constructorChampion: "Red Bull Racing" },
+  { season: 2013, driverChampion: "Sebastian Vettel", constructorChampion: "Red Bull Racing" },
+  { season: 2014, driverChampion: "Lewis Hamilton", constructorChampion: "Mercedes" },
+  { season: 2015, driverChampion: "Lewis Hamilton", constructorChampion: "Mercedes" },
+  { season: 2016, driverChampion: "Nico Rosberg", constructorChampion: "Mercedes" },
+  { season: 2017, driverChampion: "Lewis Hamilton", constructorChampion: "Mercedes" },
+  { season: 2018, driverChampion: "Lewis Hamilton", constructorChampion: "Mercedes" },
+  { season: 2019, driverChampion: "Lewis Hamilton", constructorChampion: "Mercedes" },
+  { season: 2020, driverChampion: "Lewis Hamilton", constructorChampion: "Mercedes" },
+  { season: 2021, driverChampion: "Max Verstappen", constructorChampion: "Mercedes" },
+  { season: 2022, driverChampion: "Max Verstappen", constructorChampion: "Red Bull Racing" },
+  { season: 2023, driverChampion: "Max Verstappen", constructorChampion: "Red Bull Racing" },
+  { season: 2024, driverChampion: "Max Verstappen", constructorChampion: "McLaren" },
+  { season: 2025, driverChampion: "Lando Norris", constructorChampion: "McLaren" },
+  { season: 2026, driverChampion: "Andrea Kimi Antonelli", constructorChampion: "Mercedes" },
+]
+
+/**
+ * Agrega os campeões mundiais oficiais de Pilotos e Construtores em uma única
+ * lista ordenada de forma decrescente por total de títulos (desempate alfabético)
+ * e com os anos em ordem cronológica, derivando todas as contagens dos registros.
+ */
+export function buildHallOfChampionsTable(
+  records: readonly OfficialSeasonChampionRecord[] = OFFICIAL_SEASON_CHAMPIONS,
+): HallOfChampionsSummary {
+  const seenDriverSeasons = new Set<number>()
+  const seenConstructorSeasons = new Set<number>()
+  const driverYearsByName = new Map<string, Set<number>>()
+  const constructorYearsByName = new Map<string, Set<number>>()
+
+  let minDriverSeason = Number.POSITIVE_INFINITY
+  let minConstructorSeason = Number.POSITIVE_INFINITY
+  let maxSeason = Number.NEGATIVE_INFINITY
+
+  for (const record of records) {
+    if (!Number.isInteger(record.season) || record.season < FIRST_DRIVERS_CHAMPIONSHIP_SEASON) {
+      continue
+    }
+
+    const driverName = record.driverChampion.trim()
+    if (driverName && !seenDriverSeasons.has(record.season)) {
+      seenDriverSeasons.add(record.season)
+      let years = driverYearsByName.get(driverName)
+      if (!years) {
+        years = new Set<number>()
+        driverYearsByName.set(driverName, years)
+      }
+      years.add(record.season)
+      if (record.season < minDriverSeason) minDriverSeason = record.season
+      if (record.season > maxSeason) maxSeason = record.season
+    }
+
+    const constructorName = record.constructorChampion?.trim() ?? ""
+    if (
+      constructorName &&
+      record.season >= FIRST_CONSTRUCTORS_CHAMPIONSHIP_SEASON &&
+      !seenConstructorSeasons.has(record.season)
+    ) {
+      seenConstructorSeasons.add(record.season)
+      let years = constructorYearsByName.get(constructorName)
+      if (!years) {
+        years = new Set<number>()
+        constructorYearsByName.set(constructorName, years)
+      }
+      years.add(record.season)
+      if (record.season < minConstructorSeason) minConstructorSeason = record.season
+      if (record.season > maxSeason) maxSeason = record.season
+    }
+  }
+
+  const toRows = (
+    category: ChampionCategory,
+    map: Map<string, Set<number>>,
+  ): HallOfChampionsRow[] =>
+    Array.from(map.entries()).map(([champion, yearsSet]) => {
+      const titleYears = Array.from(yearsSet).sort((a, b) => a - b)
+      return {
+        category,
+        champion,
+        titlesCount: titleYears.length,
+        titleYears,
+      }
+    })
+
+  const driverRows = toRows("Piloto", driverYearsByName)
+  const constructorRows = toRows("Equipe", constructorYearsByName)
+
+  const rows = [...driverRows, ...constructorRows].sort((a, b) => {
+    if (b.titlesCount !== a.titlesCount) {
+      return b.titlesCount - a.titlesCount
+    }
+    const byName = a.champion.localeCompare(b.champion, "pt-BR", { sensitivity: "base" })
+    if (byName !== 0) return byName
+    return a.category.localeCompare(b.category, "pt-BR")
+  })
+
+  return {
+    rows,
+    totalDriverSeasons: seenDriverSeasons.size,
+    totalConstructorSeasons: seenConstructorSeasons.size,
+    uniqueDrivers: driverRows.length,
+    uniqueConstructors: constructorRows.length,
+    firstDriverSeason: Number.isFinite(minDriverSeason)
+      ? minDriverSeason
+      : FIRST_DRIVERS_CHAMPIONSHIP_SEASON,
+    firstConstructorSeason: Number.isFinite(minConstructorSeason)
+      ? minConstructorSeason
+      : FIRST_CONSTRUCTORS_CHAMPIONSHIP_SEASON,
+    lastSeason: Number.isFinite(maxSeason) ? maxSeason : LAST_OFFICIAL_CHAMPIONSHIP_SEASON,
+  }
+}
