@@ -1529,13 +1529,13 @@ export const HISTORICAL_REGISTRY: readonly TeamLogoRecord[] = [
     official_entrant_name: "Equipe Gordini",
     lineage_id: "PIONEER-SIMCA-GORDINI",
     season_start: 1950,
-    season_end: 1950,
+    season_end: 1951,
     logo_id: "SG-1950-HIST",
     asset_path: "/teams/historical/1950_simca_gordini.png",
     asset_format: "PNG",
     source_url: "https://www.renaultclassic.com",
     source_description: "Renault Classic Heritage",
-    historical_evidence: "Simca-Gordini Type 15 de Robert Manzon em 1950.",
+    historical_evidence: "Simca-Gordini Type 15 de Robert Manzon (1950-1951).",
     rights_class: "Classe A",
     rights_basis: "Domínio público histórico.",
     verification_status: "VERIFICADO",
@@ -2520,7 +2520,7 @@ export function mapNameToTeamId(name: string, season?: number): string | null {
   }
 
   // 4. Mapeamentos Diretos e Invariantes da Temporada 1950
-  if (lower.includes('simca-gordini') || lower.includes('simca gordini') || (lower.includes('simca') && season === 1950)) return 'SIMCA_GORDINI';
+  if (lower.includes('simca-gordini') || lower.includes('simca gordini') || (lower.includes('simca') && (season === 1950 || season === 1951))) return 'SIMCA_GORDINI';
   if (lower === 'era' || lower.includes('english racing automobiles') || lower.includes('e.r.a.')) return 'ERA';
   if (lower === 'alta' || lower.includes('alta car')) return 'ALTA';
   if (lower.includes('milano')) return 'MILANO';
