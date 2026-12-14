@@ -11,7 +11,6 @@ import { ErrorState } from "@/components/error-state"
 import { LiveContextBanner } from "@/components/live-context-banner"
 import { EditorialHero } from "@/components/editorial/editorial-hero"
 import { EditorialHistoricalGallery } from "@/components/editorial/editorial-historical-gallery"
-import { EditorialSidebar } from "@/components/editorial/editorial-sidebar"
 import { HallOfChampions } from "@/components/editorial/hall-of-champions"
 import { RaceHighlightsCards } from "@/components/race-highlights-cards"
 import { PositionBadge } from "@/components/position-badge"
@@ -794,20 +793,9 @@ export function DashboardPage() {
           </section>
         </div>
 
-        {/* COLUNA DIREITA — 1/3 (4 colunas, sidebar editorial sticky no desktop) */}
+        {/* COLUNA DIREITA — 1/3 (4 colunas, Hall dos Campeões no espaço da sidebar editorial) */}
         <div className="lg:col-span-4 space-y-6 lg:sticky lg:top-28 min-w-0">
-          <EditorialSidebar
-            series={editorialSeries}
-            effectiveSeason={effectiveSeason}
-            driverStandings={driverStandingsData}
-            teamStandings={teamStandingsData}
-            standingsLoading={driverStandings.loading || teamStandings.loading}
-            standingsError={driverStandings.error ?? teamStandings.error}
-            nextRaceData={nextRaceState.data ?? null}
-            nextRaceLoading={nextRaceState.loading}
-            nextRaceError={nextRaceState.error}
-            onRetryNextRace={nextRaceState.reload}
-          />
+          <HallOfChampions className="scroll-mt-[116px] md:scroll-mt-[124px]" />
         </div>
       </div>
 
@@ -1146,10 +1134,7 @@ export function DashboardPage() {
       </div>
       </section>
 
-      {/* 7. Hall dos Campeões */}
-      <HallOfChampions className="scroll-mt-[116px] md:scroll-mt-[124px]" />
-
-      {/* 8. Acervo Histórico Editorial */}
+      {/* 7. Acervo Histórico Editorial */}
       <div id="acervo-historico" className="scroll-mt-[116px] md:scroll-mt-[124px]">
         <EditorialHistoricalGallery series={editorialSeries} />
       </div>
