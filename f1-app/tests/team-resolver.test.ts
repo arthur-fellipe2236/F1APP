@@ -7,7 +7,7 @@ test('1. Temporadas Canônicas Representativas (1950, 1970, 1990, 2010, 2026)', 
   const maserati1950 = resolveTeamLogo('MASERATI', 1950);
   assert.equal(maserati1950.status, 'FOUND');
   assert.equal(maserati1950.selectedEntry?.logo_id, 'MAS-1950');
-  assert.equal(maserati1950.assetPath, '/classic/maserati.svg');
+  assert.equal(maserati1950.assetPath, '/teams/historical/1950_maserati.png');
 
   // 1970: March
   const march1970 = resolveTeamLogo('MARCH', 1970);

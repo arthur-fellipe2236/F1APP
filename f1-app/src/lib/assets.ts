@@ -1191,10 +1191,10 @@ export const TEAM_SEASON_LOGOS: Record<string, Record<number, TeamLogoAsset>> = 
     ...Object.fromEntries(Array.from({ length: 11 }, (_, i) => [1959 + i, { url: "/classic/cooper.svg", color: "#002D15", className: "object-contain p-0.5 filter-none" }])),
   },
   "Maserati": {
-    ...Object.fromEntries(Array.from({ length: 11 }, (_, i) => [1950 + i, { url: "/classic/maserati.svg", color: "#0A1832", className: "object-contain p-0.5 filter-none" }])),
+    ...Object.fromEntries(Array.from({ length: 8 }, (_, i) => [1950 + i, { url: "/teams/historical/1950_maserati.png", color: "#0A1832", className: "object-contain p-0.5 filter-none" }])),
   },
   "Officine Alfieri Maserati": {
-    ...Object.fromEntries(Array.from({ length: 11 }, (_, i) => [1950 + i, { url: "/classic/maserati.svg", color: "#0A1832", className: "object-contain p-0.5 filter-none" }])),
+    ...Object.fromEntries(Array.from({ length: 8 }, (_, i) => [1950 + i, { url: "/teams/historical/1950_maserati.png", color: "#0A1832", className: "object-contain p-0.5 filter-none" }])),
   },
   "Vanwall": {
     ...Object.fromEntries(Array.from({ length: 7 }, (_, i) => [1954 + i, { url: "/classic/vanwall.svg", color: "#003515", className: "object-contain p-0.5 filter-none" }])),
