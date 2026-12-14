@@ -29,6 +29,7 @@ def register_api(app):
         news,
         live,
         media,
+        db_identity,
     )
 
     # Register each sub‑blueprint on the fresh ``api_bp``
@@ -47,6 +48,7 @@ def register_api(app):
         news,
         live,
         media,
+        db_identity,
     ):
         api_bp.register_blueprint(module.bp)
 
