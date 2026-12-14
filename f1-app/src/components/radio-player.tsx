@@ -74,7 +74,7 @@ export const RADIO_VOICES: RadioVoice[] = [
     avatar: "/radio/logo.png",
     badgeColor: "#E10600",
     flag: "🎙️",
-    quote: "A voz humana e oficial do paddock: calor, dinamismo e velocidade.",
+    quote: "Locutora oficial · Boletim do paddock",
   },
 ]
 
@@ -135,12 +135,7 @@ export function RadioPlayer() {
   const [isMusicExpanded, setIsMusicExpanded] = useState(false)
   const selectedVoice = "thalita"
 
-  const [isMinimized, setIsMinimized] = useState(() => {
-    if (typeof window !== "undefined") {
-      return window.innerWidth < 768
-    }
-    return false
-  })
+  const [isMinimized, setIsMinimized] = useState(true)
 
   // Integração com Cockpit Live Ticker (Broadcast Master)
   useEffect(() => {
@@ -529,9 +524,11 @@ export function RadioPlayer() {
     return (
       <div className="fixed bottom-4 right-4 z-50">
         <button
+          type="button"
           onClick={() => setIsMinimized(false)}
           className="flex items-center gap-2 px-3 py-2 bg-black/90 backdrop-blur-md border border-white/20 rounded-full shadow-2xl hover:scale-105 transition-all text-white hover:border-[hsl(var(--primary))]"
           title="Abrir Rádio F1"
+          aria-label="Abrir Rádio F1"
         >
           {mode === "music" ? (
             <SpotifyIcon className="h-4 w-4 text-[#1DB954]" />
@@ -553,7 +550,7 @@ export function RadioPlayer() {
             </div>
           )}
           <span className="font-f1 text-xs font-bold tracking-wide">
-            {mode === "music" ? "Spotify F1" : `${radioName} (${currentVoice.shortName})`}
+            {mode === "music" ? "Spotify F1" : radioName}
           </span>
           {isPlaying && (
             <span className="w-2 h-2 rounded-full bg-red-500 animate-ping" />
@@ -565,245 +562,239 @@ export function RadioPlayer() {
 
   return (
     <>
-      <div className="fixed bottom-4 left-4 right-4 sm:left-auto z-50 flex flex-col items-end gap-2 sm:w-full sm:max-w-[460px]">
-        {/* Top Mode & Switcher Bar */}
-        <div className="flex items-center justify-between w-full bg-black/90 backdrop-blur-md border border-white/10 px-2.5 py-1 rounded-xl shadow-lg gap-2">
-          <div className="flex items-center gap-1">
-            <button
-              onClick={() => setMode("news")}
-              className={cn(
-                "px-2.5 py-1 rounded-lg text-xs font-medium transition-all flex items-center gap-1.5",
-                mode === "news"
-                  ? "bg-white/15 text-white shadow-sm border border-white/15"
-                  : "text-white/60 hover:text-white hover:bg-white/5"
-              )}
-            >
-              <Radio className="h-3 w-3" />
-              Boletim
-            </button>
-
-            <button
-              onClick={() => setMode("music")}
-              className={cn(
-                "px-2.5 py-1 rounded-lg text-xs font-medium transition-all flex items-center gap-1.5",
-                mode === "music"
-                  ? "bg-[#1DB954]/20 text-[#1DB954] border border-[#1DB954]/40 shadow-sm font-semibold"
-                  : "text-white/60 hover:text-[#1DB954] hover:bg-white/5"
-              )}
-            >
-              <SpotifyIcon className="h-3.5 w-3.5" />
-              Spotify {spotifyUser ? "Conectado" : "F1 Tracks"}
-            </button>
-          </div>
-
-          <div className="flex items-center gap-1.5">
-            {mode === "news" && (
-              <div
-                className="px-2 py-0.5 rounded-lg text-[11px] font-medium flex items-center gap-1.5 border border-white/10 bg-white/5 text-white/90 shrink-0"
-                title="Mariana · Locutora Oficial da Rádio F1"
-              >
-                <div className="w-4 h-4 rounded-full overflow-hidden shrink-0 border border-white/40 shadow-sm flex items-center justify-center">
-                  <img
-                    src={currentVoice.avatar}
-                    alt={currentVoice.shortName}
-                    onError={(e) => {
-                      e.currentTarget.src = "/radio/logo.svg"
-                    }}
-                    className="w-full h-full object-cover scale-[1.32]"
-                  />
-                </div>
-                <span className="font-semibold">{currentVoice.shortName}</span>
-                <span className="text-[10px] text-red-400 font-mono">Oficial</span>
-              </div>
-            )}
-
-            {mode === "music" && spotifyUser && (
-              <div
-                className="px-2 py-0.5 rounded-lg text-[11px] font-medium flex items-center gap-1.5 border border-[#1DB954]/30 bg-[#1DB954]/10 text-white shrink-0"
-                title={spotifyPrivate ? "Spotify conectado (modo privado)" : `Spotify Conectado: ${spotifyUser.display_name}`}
-              >
-                {!spotifyPrivate && spotifyUser.images?.[0]?.url ? (
-                  <img
-                    src={spotifyUser.images[0].url}
-                    alt=""
-                    referrerPolicy="no-referrer"
-                    className="w-4 h-4 rounded-full object-cover"
-                  />
-                ) : (
-                  <SpotifyIcon className="w-3.5 h-3.5 text-[#1DB954]" />
-                )}
-                <span className="font-semibold text-xs max-w-[80px] truncate">
-                  {spotifyPrivate ? "Privado" : spotifyUser.display_name.split(" ")[0]}
-                </span>
-                <button
-                  type="button"
-                  onClick={toggleSpotifyPrivacy}
-                  className="text-white/50 hover:text-white"
-                  title={spotifyPrivate ? "Mostrar meus dados (só você vê)" : "Ocultar meus dados"}
-                  aria-label={spotifyPrivate ? "Mostrar dados do Spotify" : "Ocultar dados do Spotify"}
-                >
-                  {spotifyPrivate ? <EyeOff className="w-3 h-3" /> : <Eye className="w-3 h-3" />}
-                </button>
-              </div>
-            )}
-
-            <button
-              onClick={() => setIsMinimized(true)}
-              className="text-white/40 hover:text-white p-1 rounded-md text-xs hover:bg-white/5 transition-colors"
-              title="Minimizar Rádio"
-            >
-              ✕
-            </button>
-          </div>
-        </div>
-
-        {/* MODE 1: NOTÍCIAS / BOLETIM DA RÁDIO */}
-        {mode === "news" && (
-          <div
-            className={cn(
-              "bg-black/90 backdrop-blur-md border rounded-xl shadow-2xl flex items-center p-3 gap-3 sm:gap-4 transition-all duration-500 w-full",
-              isPlaying
-                ? "border-[hsl(var(--primary))] shadow-[0_0_20px_var(--team-glow,rgba(225,6,0,0.4))]"
-                : "border-white/10 hover:border-white/20"
-            )}
-          >
-            <div
-              className="relative flex items-center justify-center h-12 w-12 rounded-full overflow-hidden shrink-0 ring-2 ring-red-500/50 shadow-[0_0_12px_rgba(225,6,0,0.3)] bg-black/80 transition-all hover:scale-105 duration-300"
-              title={`Rádio F1 · Locutora Oficial: ${currentVoice.name}`}
-            >
-              <img
-                src={currentVoice.avatar}
-                alt={currentVoice.name}
-                onError={(e) => {
-                  e.currentTarget.src = "/radio/logo.svg"
-                }}
-                className="h-full w-full object-cover scale-[1.32]"
-              />
-              {isPlaying && !isMuted && (
-                <div className="absolute inset-0 bg-black/60 flex items-center justify-center gap-[2px]">
-                  <div className="w-1 bg-[hsl(var(--primary))] animate-[bounce_0.8s_infinite] h-4 rounded-full" />
-                  <div className="w-1 bg-[hsl(var(--primary))] animate-[bounce_1.2s_infinite] h-3 rounded-full" />
-                  <div className="w-1 bg-[hsl(var(--primary))] animate-[bounce_0.9s_infinite] h-5 rounded-full" />
-                </div>
-              )}
-              <span className="absolute bottom-0 right-0 text-[10px] bg-black/80 rounded-full px-0.5 border border-white/20">
-                {currentVoice.flag}
-              </span>
-            </div>
-
-            <div className="flex flex-col min-w-0 flex-1">
-              <span className="font-f1 text-sm font-bold text-white tracking-wide flex items-center gap-1.5">
-                <span>{radioName}</span>
-                <span className="text-white/40 font-normal">·</span>
-                <span className="text-xs font-semibold text-amber-300 truncate font-sans">
-                  {currentVoice.shortName}
-                </span>
-                {isPlaying && (
-                  <span className="flex items-center gap-1 text-[9px] uppercase font-mono tracking-wider text-red-400 bg-red-950/60 border border-red-500/40 px-1.5 py-0.2 rounded-full shrink-0 ml-auto">
-                    <span className="inline-block w-1.5 h-1.5 rounded-full bg-red-500 animate-ping" />
-                    No ar
-                  </span>
-                )}
-              </span>
-              <span
+      <div className="fixed bottom-4 left-4 right-4 sm:left-auto z-50 sm:w-full sm:max-w-[440px]">
+        <div
+          className={cn(
+            "w-full bg-black/95 backdrop-blur-md border rounded-2xl shadow-2xl overflow-visible transition-all duration-300",
+            mode === "music"
+              ? "border-[#1DB954]/30"
+              : isPlaying
+              ? "border-[hsl(var(--primary))] shadow-[0_0_20px_var(--team-glow,rgba(225,6,0,0.4))]"
+              : "border-white/15 hover:border-white/25"
+          )}
+        >
+          {/* Integrated Header: Mode Tabs & Minimize */}
+          <div className="flex items-center justify-between px-3 py-2 border-b border-white/10 gap-2">
+            <div className="flex items-center gap-1">
+              <button
+                type="button"
+                onClick={() => setMode("news")}
                 className={cn(
-                  "text-xs truncate transition-colors",
-                  errorMessage
-                    ? "text-red-400 font-medium"
-                    : isPlaying
-                    ? "text-white/90 italic"
-                    : "text-white/50"
+                  "px-2.5 py-1 rounded-lg text-xs font-medium transition-all flex items-center gap-1.5",
+                  mode === "news"
+                    ? "bg-white/15 text-white shadow-sm border border-white/15"
+                    : "text-white/60 hover:text-white hover:bg-white/5"
                 )}
-                title={scriptSummary || currentVoice.quote || radioSubtitle}
               >
-                {errorMessage
-                  ? errorMessage
-                  : isLoading
-                  ? "Sintonizando transmissão..."
-                  : isPlaying && scriptSummary
-                  ? scriptSummary
-                  : currentVoice.quote || radioSubtitle}
-              </span>
+                <Radio className="h-3 w-3" />
+                Boletim
+              </button>
+
+              <button
+                type="button"
+                onClick={() => setMode("music")}
+                className={cn(
+                  "px-2.5 py-1 rounded-lg text-xs font-medium transition-all flex items-center gap-1.5",
+                  mode === "music"
+                    ? "bg-[#1DB954]/20 text-[#1DB954] border border-[#1DB954]/40 shadow-sm font-semibold"
+                    : "text-white/60 hover:text-[#1DB954] hover:bg-white/5"
+                )}
+              >
+                <SpotifyIcon className="h-3.5 w-3.5" />
+                Spotify {spotifyUser ? "Conectado" : "F1 Tracks"}
+              </button>
             </div>
 
-            <div className="flex items-center gap-1.5 sm:gap-2 border-l border-white/10 pl-3 shrink-0">
-              <div className="relative flex items-center group/theme">
-                <button
-                  onClick={toggleBgMusic}
-                  className={cn(
-                    "p-1.5 sm:p-2 transition-colors rounded-lg hover:bg-white/5",
-                    bgMusicEnabled
-                      ? "text-red-500 hover:text-red-400"
-                      : "text-white/30 hover:text-white/60"
-                  )}
-                  title={
-                    bgMusicEnabled
-                      ? `Tema oficial da F1 ativado (${Math.round(bgMusicVolume * 100)}% de volume). Clique para desativar.`
-                      : "Tema oficial da F1 desativado. Clique para ativar."
-                  }
+            <div className="flex items-center gap-1.5 shrink-0">
+              {mode === "music" && spotifyUser && (
+                <div
+                  className="px-2 py-0.5 rounded-lg text-[11px] font-medium flex items-center gap-1.5 border border-[#1DB954]/30 bg-[#1DB954]/10 text-white shrink-0"
+                  title={spotifyPrivate ? "Spotify conectado (modo privado)" : `Spotify Conectado: ${spotifyUser.display_name}`}
                 >
-                  <Disc3
-                    className={cn(
-                      "h-4 w-4",
-                      bgMusicEnabled && isPlaying ? "animate-spin" : ""
-                    )}
-                  />
-                </button>
-
-                {bgMusicEnabled && (
-                  <div className="hidden group-hover/theme:flex pointer-events-auto absolute bottom-full mb-2 left-1/2 -translate-x-1/2 bg-black/95 backdrop-blur-md border border-white/20 p-2 rounded-xl shadow-2xl flex-col items-center gap-1.5 z-50 min-w-[110px]">
-                    <div className="flex items-center justify-between w-full text-[10px] text-white/70 font-mono">
-                      <span>Trilha F1</span>
-                      <span className="text-red-400 font-semibold">{Math.round(bgMusicVolume * 100)}%</span>
-                    </div>
-                    <input
-                      type="range"
-                      min="0.01"
-                      max="0.10"
-                      step="0.005"
-                      value={bgMusicVolume}
-                      onChange={(e) => handleBgVolumeChange(parseFloat(e.target.value))}
-                      className="w-20 h-1.5 accent-red-500 cursor-pointer bg-white/20 rounded-lg appearance-none"
-                      title={`Volume da trilha: ${Math.round(bgMusicVolume * 100)}%`}
+                  {!spotifyPrivate && spotifyUser.images?.[0]?.url ? (
+                    <img
+                      src={spotifyUser.images[0].url}
+                      alt=""
+                      referrerPolicy="no-referrer"
+                      className="w-4 h-4 rounded-full object-cover"
                     />
-                    <span className="text-[9px] text-white/40">Fundo suave</span>
+                  ) : (
+                    <SpotifyIcon className="w-3.5 h-3.5 text-[#1DB954]" />
+                  )}
+                  <span className="font-semibold text-xs max-w-[80px] truncate">
+                    {spotifyPrivate ? "Privado" : spotifyUser.display_name.split(" ")[0]}
+                  </span>
+                  <button
+                    type="button"
+                    onClick={toggleSpotifyPrivacy}
+                    className="text-white/50 hover:text-white"
+                    title={spotifyPrivate ? "Mostrar meus dados (só você vê)" : "Ocultar meus dados"}
+                    aria-label={spotifyPrivate ? "Mostrar dados do Spotify" : "Ocultar dados do Spotify"}
+                  >
+                    {spotifyPrivate ? <EyeOff className="w-3 h-3" /> : <Eye className="w-3 h-3" />}
+                  </button>
+                </div>
+              )}
+
+              <button
+                type="button"
+                onClick={() => setIsMinimized(true)}
+                className="text-white/50 hover:text-white p-1 rounded-md text-xs hover:bg-white/10 transition-colors"
+                title="Minimizar Rádio"
+                aria-label="Minimizar Rádio"
+              >
+                ✕
+              </button>
+            </div>
+          </div>
+
+          {/* MODE 1: NOTÍCIAS / BOLETIM DA RÁDIO */}
+          {mode === "news" && (
+            <div className="flex items-center p-3 gap-3">
+              <div
+                className="relative flex items-center justify-center h-11 w-11 rounded-full overflow-hidden shrink-0 ring-2 ring-red-500/50 shadow-[0_0_12px_rgba(225,6,0,0.3)] bg-black/80"
+                title={`Rádio F1 · Locutora Oficial: ${currentVoice.name}`}
+              >
+                <img
+                  src={currentVoice.avatar}
+                  alt={currentVoice.name}
+                  onError={(e) => {
+                    e.currentTarget.src = "/radio/logo.svg"
+                  }}
+                  className="h-full w-full object-cover scale-[1.32]"
+                />
+                {isPlaying && !isMuted && (
+                  <div className="absolute inset-0 bg-black/60 flex items-center justify-center gap-[2px]">
+                    <div className="w-1 bg-[hsl(var(--primary))] animate-[bounce_0.8s_infinite] h-4 rounded-full" />
+                    <div className="w-1 bg-[hsl(var(--primary))] animate-[bounce_1.2s_infinite] h-3 rounded-full" />
+                    <div className="w-1 bg-[hsl(var(--primary))] animate-[bounce_0.9s_infinite] h-5 rounded-full" />
                   </div>
                 )}
               </div>
 
-              <button
-                onClick={toggleMute}
-                className="p-1.5 sm:p-2 text-white/60 hover:text-[hsl(var(--primary))] transition-colors rounded-lg hover:bg-white/5"
-                title={isMuted ? "Ativar som" : "Mutar áudio"}
-              >
-                {isMuted ? (
-                  <VolumeX className="h-4 w-4 text-red-400" />
-                ) : (
-                  <Volume2 className="h-4 w-4" />
-                )}
-              </button>
+              <div className="flex flex-col min-w-0 flex-1 gap-0.5">
+                <div className="font-f1 text-sm font-bold text-white tracking-wide flex items-center gap-1.5 flex-wrap">
+                  <span>{radioName}</span>
+                  <span className="text-white/40 font-normal">·</span>
+                  <span className="text-xs font-semibold text-amber-300 font-sans">
+                    {currentVoice.shortName}
+                  </span>
+                  {isPlaying ? (
+                    <span className="inline-flex items-center gap-1 text-[9px] uppercase font-mono tracking-wider text-red-400 bg-red-950/60 border border-red-500/40 px-1.5 py-0.5 rounded-full shrink-0">
+                      <span className="inline-block w-1.5 h-1.5 rounded-full bg-red-500 animate-ping" />
+                      No ar
+                    </span>
+                  ) : (
+                    <span className="inline-flex items-center text-[9px] uppercase font-mono tracking-wider text-red-300/90 bg-red-950/40 border border-red-500/30 px-1.5 py-0.5 rounded-full shrink-0">
+                      Oficial
+                    </span>
+                  )}
+                </div>
+                <p
+                  className={cn(
+                    "text-xs leading-snug transition-colors",
+                    errorMessage
+                      ? "text-red-400 font-medium"
+                      : isPlaying
+                      ? "text-white/90 italic line-clamp-2"
+                      : "text-white/60"
+                  )}
+                  title={scriptSummary || currentVoice.quote || radioSubtitle}
+                >
+                  {errorMessage
+                    ? errorMessage
+                    : isLoading
+                    ? "Sintonizando transmissão..."
+                    : isPlaying && scriptSummary
+                    ? scriptSummary
+                    : currentVoice.quote || radioSubtitle}
+                </p>
+              </div>
 
-              <button
-                onClick={() => playAudio()}
-                disabled={isLoading}
-                className="h-10 w-10 flex items-center justify-center rounded-full bg-white text-black hover:scale-105 active:scale-95 transition-all shadow-md hover:bg-white/90 disabled:opacity-50"
-                title={isPlaying ? "Pausar rádio" : `Ouvir com ${currentVoice.name}`}
-              >
-                {isLoading ? (
-                  <Loader2 className="h-5 w-5 animate-spin" />
-                ) : isPlaying ? (
-                  <Pause className="h-5 w-5 fill-current" />
-                ) : (
-                  <Play className="h-5 w-5 fill-current ml-0.5" />
-                )}
-              </button>
+              <div className="flex items-center gap-1 border-l border-white/10 pl-2.5 shrink-0">
+                <div className="relative flex items-center group/theme">
+                  <button
+                    type="button"
+                    onClick={toggleBgMusic}
+                    className={cn(
+                      "p-1.5 transition-colors rounded-lg hover:bg-white/10",
+                      bgMusicEnabled
+                        ? "text-red-500 hover:text-red-400"
+                        : "text-white/30 hover:text-white/60"
+                    )}
+                    title={
+                      bgMusicEnabled
+                        ? `Tema oficial da F1 ativado (${Math.round(bgMusicVolume * 100)}% de volume). Clique para desativar.`
+                        : "Tema oficial da F1 desativado. Clique para ativar."
+                    }
+                    aria-label="Alternar Trilha F1"
+                  >
+                    <Disc3
+                      className={cn(
+                        "h-4 w-4",
+                        bgMusicEnabled && isPlaying ? "animate-spin" : ""
+                      )}
+                    />
+                  </button>
+
+                  {bgMusicEnabled && (
+                    <div className="hidden group-hover/theme:flex pointer-events-auto absolute bottom-full mb-2 left-1/2 -translate-x-1/2 bg-black/95 backdrop-blur-md border border-white/20 p-2 rounded-xl shadow-2xl flex-col items-center gap-1.5 z-50 min-w-[110px]">
+                      <div className="flex items-center justify-between w-full text-[10px] text-white/70 font-mono">
+                        <span>Trilha F1</span>
+                        <span className="text-red-400 font-semibold">{Math.round(bgMusicVolume * 100)}%</span>
+                      </div>
+                      <input
+                        type="range"
+                        min="0.01"
+                        max="0.10"
+                        step="0.005"
+                        value={bgMusicVolume}
+                        onChange={(e) => handleBgVolumeChange(parseFloat(e.target.value))}
+                        className="w-20 h-1.5 accent-red-500 cursor-pointer bg-white/20 rounded-lg appearance-none"
+                        title={`Volume da trilha: ${Math.round(bgMusicVolume * 100)}%`}
+                      />
+                      <span className="text-[9px] text-white/40">Fundo suave</span>
+                    </div>
+                  )}
+                </div>
+
+                <button
+                  type="button"
+                  onClick={toggleMute}
+                  className="p-1.5 text-white/60 hover:text-[hsl(var(--primary))] transition-colors rounded-lg hover:bg-white/10"
+                  title={isMuted ? "Ativar som" : "Mutar áudio"}
+                  aria-label={isMuted ? "Ativar som" : "Mutar áudio"}
+                >
+                  {isMuted ? (
+                    <VolumeX className="h-4 w-4 text-red-400" />
+                  ) : (
+                    <Volume2 className="h-4 w-4" />
+                  )}
+                </button>
+
+                <button
+                  type="button"
+                  onClick={() => playAudio()}
+                  disabled={isLoading}
+                  className="h-9 w-9 sm:h-10 sm:w-10 flex items-center justify-center rounded-full bg-white text-black hover:scale-105 active:scale-95 transition-all shadow-md hover:bg-white/90 disabled:opacity-50"
+                  title={isPlaying ? "Pausar rádio" : `Ouvir com ${currentVoice.name}`}
+                  aria-label={isPlaying ? "Pausar rádio" : "Ouvir rádio"}
+                >
+                  {isLoading ? (
+                    <Loader2 className="h-4 w-4 sm:h-5 sm:w-5 animate-spin" />
+                  ) : isPlaying ? (
+                    <Pause className="h-4 w-4 sm:h-5 sm:w-5 fill-current" />
+                  ) : (
+                    <Play className="h-4 w-4 sm:h-5 sm:w-5 fill-current ml-0.5" />
+                  )}
+                </button>
+              </div>
             </div>
-          </div>
-        )}
+          )}
 
-        {/* MODE 2: SPOTIFY NA RÁDIO F1 */}
-        {mode === "music" && (
-          <div className="w-full bg-black/95 backdrop-blur-md border border-[#1DB954]/30 rounded-2xl shadow-2xl p-3 flex flex-col gap-3 transition-all duration-300">
+          {/* MODE 2: SPOTIFY NA RÁDIO F1 */}
+          {mode === "music" && (
+            <div className="w-full p-3 flex flex-col gap-3">
             {/* Header */}
             <div className="flex items-center justify-between border-b border-white/5 pb-2">
               <div className="flex items-center gap-2.5 min-w-0">
@@ -1097,6 +1088,7 @@ export function RadioPlayer() {
             </div>
           </div>
         )}
+        </div>
       </div>
 
       {/* Spotify Client ID Configuration Modal */}
