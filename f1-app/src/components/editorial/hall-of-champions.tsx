@@ -21,35 +21,35 @@ function ChampionTable({
   const totalTitles = rows.reduce((sum, row) => sum + row.titlesCount, 0)
 
   return (
-    <div className="space-y-4">
-      <div className="flex flex-col gap-2 sm:flex-row sm:items-end sm:justify-between">
-        <div className="space-y-1">
-          <span className="font-mono text-[10px] font-bold uppercase tracking-[0.16em] text-[var(--accent)]">
-            Ranking histórico
-          </span>
-          <h3 className="editorial-title-serif text-xl sm:text-2xl">{title}</h3>
+    <div className="space-y-3">
+      <div className="flex flex-col gap-1">
+        <span className="font-mono text-[10px] font-bold uppercase tracking-[0.16em] text-[var(--accent)]">
+          Ranking histórico
+        </span>
+        <div className="flex flex-wrap items-baseline justify-between gap-2">
+          <h3 className="editorial-title-serif text-lg sm:text-xl">{title}</h3>
+          <p className="font-mono text-[10px] tabular-nums text-[var(--text-muted)]">
+            {rows.length} {category === "Piloto" ? "pilotos" : "equipes"} <span aria-hidden="true">·</span>{" "}
+            {totalTitles} títulos <span aria-hidden="true">·</span> {seasonRange}
+          </p>
         </div>
-        <p className="font-mono text-[10px] tabular-nums text-[var(--text-muted)] sm:text-right">
-          {rows.length} {category === "Piloto" ? "pilotos" : "equipes"} <span aria-hidden="true">·</span>{" "}
-          {totalTitles} títulos <span aria-hidden="true">·</span> {seasonRange}
-        </p>
       </div>
 
       <div className="overflow-hidden rounded-xl border border-[var(--border-subtle)] bg-[var(--bg-surface)] shadow-sm">
-        <div className="overflow-x-auto">
-          <table className="w-full min-w-[34rem] border-collapse text-left text-sm">
-            <thead>
-              <tr className="border-b border-[var(--border-subtle)] bg-[var(--bg-elevated)]/70">
-                <th scope="col" className="w-12 px-3 py-3 text-center font-mono text-[10px] font-bold uppercase tracking-[0.12em] text-[var(--text-muted)] sm:px-4">
+        <div className="max-h-[26rem] overflow-auto lg:max-h-[28rem]">
+          <table className="w-full border-collapse text-left text-xs sm:text-sm">
+            <thead className="sticky top-0 z-10 bg-[var(--bg-elevated)] backdrop-blur-sm">
+              <tr className="border-b border-[var(--border-subtle)]">
+                <th scope="col" className="w-9 px-2 py-2.5 text-center font-mono text-[10px] font-bold uppercase tracking-[0.12em] text-[var(--text-muted)]">
                   #
                 </th>
-                <th scope="col" className="px-3 py-3 font-mono text-[10px] font-bold uppercase tracking-[0.12em] text-[var(--text-muted)] sm:px-4">
+                <th scope="col" className="px-2.5 py-2.5 font-mono text-[10px] font-bold uppercase tracking-[0.12em] text-[var(--text-muted)]">
                   {category === "Piloto" ? "Piloto campeão" : "Equipe campeã"}
                 </th>
-                <th scope="col" className="px-3 py-3 text-right font-mono text-[10px] font-bold uppercase tracking-[0.12em] text-[var(--text-muted)] sm:px-4">
+                <th scope="col" className="px-2.5 py-2.5 text-right font-mono text-[10px] font-bold uppercase tracking-[0.12em] text-[var(--text-muted)]">
                   Títulos
                 </th>
-                <th scope="col" className="px-3 py-3 font-mono text-[10px] font-bold uppercase tracking-[0.12em] text-[var(--text-muted)] sm:px-4">
+                <th scope="col" className="px-2.5 py-2.5 font-mono text-[10px] font-bold uppercase tracking-[0.12em] text-[var(--text-muted)]">
                   Temporadas
                 </th>
               </tr>
@@ -66,10 +66,10 @@ function ChampionTable({
                       isLeader && "bg-amber-400/[0.07]",
                     )}
                   >
-                    <td className="px-3 py-3 text-center sm:px-4">
+                    <td className="px-2 py-2.5 text-center align-top">
                       <span
                         className={cn(
-                          "inline-flex h-7 min-w-7 items-center justify-center rounded-full font-mono text-[11px] font-bold tabular-nums",
+                          "inline-flex h-6 min-w-6 items-center justify-center rounded-full font-mono text-[10px] font-bold tabular-nums",
                           isLeader
                             ? "border border-amber-400/40 bg-amber-400/15 text-amber-600 dark:text-amber-300"
                             : "bg-[var(--bg-elevated)] text-[var(--text-muted)]",
@@ -78,27 +78,27 @@ function ChampionTable({
                         {index + 1}
                       </span>
                     </td>
-                    <td className="px-3 py-3 font-semibold text-[var(--text-primary)] sm:px-4">
-                      <div className="flex min-w-0 flex-wrap items-center gap-2">
-                        <span className="whitespace-nowrap">{row.champion}</span>
+                    <td className="px-2.5 py-2.5 align-top font-semibold text-[var(--text-primary)]">
+                      <div className="flex min-w-0 flex-wrap items-center gap-1.5">
+                        <span className="leading-snug">{row.champion}</span>
                         {isLeader && (
-                          <span className="rounded-full border border-amber-400/35 bg-amber-400/10 px-2 py-0.5 font-mono text-[9px] font-bold uppercase tracking-[0.1em] text-amber-700 dark:text-amber-300">
-                            Líder histórico
+                          <span className="rounded-full border border-amber-400/35 bg-amber-400/10 px-1.5 py-0.5 font-mono text-[9px] font-bold uppercase tracking-[0.08em] text-amber-700 dark:text-amber-300">
+                            Líder
                           </span>
                         )}
                       </div>
                     </td>
-                    <td className="px-3 py-3 text-right sm:px-4">
-                      <span className="inline-flex min-w-9 items-center justify-center rounded-lg border border-[var(--border-subtle)] bg-[var(--bg-elevated)] px-2.5 py-1 font-mono text-sm font-bold tabular-nums text-[var(--text-primary)]">
+                    <td className="px-2.5 py-2.5 text-right align-top">
+                      <span className="inline-flex min-w-8 items-center justify-center rounded-lg border border-[var(--border-subtle)] bg-[var(--bg-elevated)] px-2 py-0.5 font-mono text-xs font-bold tabular-nums text-[var(--text-primary)]">
                         {row.titlesCount}
                       </span>
                     </td>
-                    <td className="px-3 py-3 sm:px-4">
-                      <div className="flex flex-wrap gap-1.5">
+                    <td className="px-2.5 py-2.5 align-top">
+                      <div className="flex flex-wrap gap-1">
                         {row.titleYears.map((year) => (
                           <span
                             key={year}
-                            className="rounded-md bg-[var(--bg-elevated)] px-1.5 py-1 font-mono text-[10px] tabular-nums text-[var(--text-muted)]"
+                            className="rounded bg-[var(--bg-elevated)] px-1.5 py-0.5 font-mono text-[10px] tabular-nums text-[var(--text-muted)]"
                           >
                             {year}
                           </span>
@@ -129,51 +129,51 @@ export function HallOfChampions({ className }: HallOfChampionsProps) {
       id="hall-dos-campeoes"
       aria-labelledby={headingId}
       className={cn(
-        "space-y-6 rounded-2xl border border-[var(--border-subtle)] bg-[var(--bg-surface)] p-4 shadow-sm sm:space-y-7 sm:p-6",
+        "space-y-4 rounded-2xl border border-[var(--border-subtle)] bg-[var(--bg-surface)] p-4 shadow-sm sm:p-5",
         className,
       )}
     >
-      <div className="space-y-3">
+      <div className="space-y-2">
         <div className="flex flex-wrap items-center gap-2">
           <span className="editorial-kicker">
             Acervo Oficial FIA
           </span>
-          <span className="rounded-full border border-[var(--border-subtle)] bg-[var(--bg-elevated)] px-2.5 py-1 font-mono text-[10px] tabular-nums text-[var(--text-muted)]">
+          <span className="rounded-full border border-[var(--border-subtle)] bg-[var(--bg-elevated)] px-2.5 py-0.5 font-mono text-[10px] tabular-nums text-[var(--text-muted)]">
             {summary.firstDriverSeason}–{summary.lastSeason}
           </span>
         </div>
-        <div className="space-y-2">
-          <h2 id={headingId} className="editorial-title-serif text-2xl sm:text-3xl">
+        <div className="space-y-1">
+          <h2 id={headingId} className="editorial-title-serif text-xl sm:text-2xl">
             Hall dos Campeões
           </h2>
-          <p className="max-w-2xl text-xs leading-relaxed text-[var(--text-muted)] sm:text-sm">
-            Uma retrospectiva dos maiores vencedores da Fórmula 1. Explore separadamente os títulos mundiais de Pilotos e Construtores.
+          <p className="text-xs leading-relaxed text-[var(--text-muted)]">
+            Títulos mundiais oficiais de Pilotos e Construtores em categorias separadas.
           </p>
         </div>
       </div>
 
-      <div className="grid grid-cols-3 gap-2 sm:gap-3">
-        <div className="rounded-xl border border-[var(--border-subtle)] bg-[var(--bg-elevated)]/55 p-3">
-          <p className="font-mono text-[9px] font-bold uppercase tracking-[0.12em] text-[var(--text-muted)] sm:text-[10px]">
+      <div className="grid grid-cols-3 gap-2">
+        <div className="rounded-xl border border-[var(--border-subtle)] bg-[var(--bg-elevated)]/55 p-2.5">
+          <p className="font-mono text-[9px] font-bold uppercase tracking-[0.12em] text-[var(--text-muted)]">
             Pilotos
           </p>
-          <p className="mt-1 text-xl font-semibold tabular-nums text-[var(--text-primary)] sm:text-2xl">
+          <p className="mt-0.5 text-lg font-semibold tabular-nums text-[var(--text-primary)]">
             {summary.uniqueDrivers}
           </p>
         </div>
-        <div className="rounded-xl border border-[var(--border-subtle)] bg-[var(--bg-elevated)]/55 p-3">
-          <p className="font-mono text-[9px] font-bold uppercase tracking-[0.12em] text-[var(--text-muted)] sm:text-[10px]">
+        <div className="rounded-xl border border-[var(--border-subtle)] bg-[var(--bg-elevated)]/55 p-2.5">
+          <p className="font-mono text-[9px] font-bold uppercase tracking-[0.12em] text-[var(--text-muted)]">
             Equipes
           </p>
-          <p className="mt-1 text-xl font-semibold tabular-nums text-[var(--text-primary)] sm:text-2xl">
+          <p className="mt-0.5 text-lg font-semibold tabular-nums text-[var(--text-primary)]">
             {summary.uniqueConstructors}
           </p>
         </div>
-        <div className="rounded-xl border border-[var(--border-subtle)] bg-[var(--bg-elevated)]/55 p-3">
-          <p className="font-mono text-[9px] font-bold uppercase tracking-[0.12em] text-[var(--text-muted)] sm:text-[10px]">
+        <div className="rounded-xl border border-[var(--border-subtle)] bg-[var(--bg-elevated)]/55 p-2.5">
+          <p className="font-mono text-[9px] font-bold uppercase tracking-[0.12em] text-[var(--text-muted)]">
             Temporadas
           </p>
-          <p className="mt-1 text-xl font-semibold tabular-nums text-[var(--text-primary)] sm:text-2xl">
+          <p className="mt-0.5 text-lg font-semibold tabular-nums text-[var(--text-primary)]">
             {summary.totalDriverSeasons}
           </p>
         </div>
@@ -182,7 +182,7 @@ export function HallOfChampions({ className }: HallOfChampionsProps) {
       <div
         role="tablist"
         aria-label="Categoria do Hall dos Campeões"
-        className="grid grid-cols-2 gap-2 rounded-xl border border-[var(--border-subtle)] bg-[var(--bg-elevated)]/65 p-1.5"
+        className="grid grid-cols-2 gap-1.5 rounded-xl border border-[var(--border-subtle)] bg-[var(--bg-elevated)]/65 p-1"
       >
         <button
           type="button"
@@ -192,7 +192,7 @@ export function HallOfChampions({ className }: HallOfChampionsProps) {
           aria-controls={panelId}
           onClick={() => setActiveCategory("Piloto")}
           className={cn(
-            "flex min-h-12 items-center justify-center gap-2 rounded-lg border px-3 py-2 text-sm font-semibold transition-all focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--accent)]",
+            "flex min-h-10 items-center justify-center gap-2 rounded-lg border px-3 py-1.5 text-xs font-semibold transition-all sm:text-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--accent)]",
             isDrivers
               ? "border-[var(--border-subtle)] bg-[var(--bg-surface)] text-[var(--text-primary)] shadow-sm"
               : "border-transparent text-[var(--text-muted)] hover:bg-[var(--bg-surface)]/60 hover:text-[var(--text-primary)]",
@@ -211,7 +211,7 @@ export function HallOfChampions({ className }: HallOfChampionsProps) {
           aria-controls={panelId}
           onClick={() => setActiveCategory("Equipe")}
           className={cn(
-            "flex min-h-12 items-center justify-center gap-2 rounded-lg border px-3 py-2 text-sm font-semibold transition-all focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--accent)]",
+            "flex min-h-10 items-center justify-center gap-2 rounded-lg border px-3 py-1.5 text-xs font-semibold transition-all sm:text-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--accent)]",
             !isDrivers
               ? "border-[var(--border-subtle)] bg-[var(--bg-surface)] text-[var(--text-primary)] shadow-sm"
               : "border-transparent text-[var(--text-muted)] hover:bg-[var(--bg-surface)]/60 hover:text-[var(--text-primary)]",
