@@ -128,13 +128,14 @@ jobs:
       - name: Deploy Ephemeral Migration Guard Module to Runner Temp
         env:
           TARGET_DIR: ${{ runner.temp }}
-          EXPECTED_GUARD_SHA: "5068ea92f8a050343e8f82f308240065ad9531594021f57b572956e73a1332ee"
+          EXPECTED_GUARD_SHA: "19552e544416e4a8cc987fb459eb4f007c04cd403ec667ba0b120823c2d105aa"
         run: |
           umask 077
           cat << 'EOF' > "$TARGET_DIR/db_migration_guard.py"
           import sys
           import os
           import re
+          import errno
           from urllib.parse import urlsplit, unquote_to_bytes
           from sqlalchemy.engine import URL, Engine
           from sqlalchemy import create_engine, text
@@ -299,16 +300,14 @@ jobs:
               return engine, meta
 
           def run_catalog_audit(engine: Engine, expected_revision: str, stage_name: str, expected_rls: bool = True) -> None:
-              conn = engine.connect()
+              conn = None
+              phase = "CATALOG_CONNECT"
               try:
+                  conn = engine.connect()
+                  phase = "AUTH_QUERY"
                   auth_sql = text("""
-                      SELECT
-                          current_database(),
-                          session_user,
-                          current_user,
-                          r.rolbypassrls
-                      FROM pg_roles r
-                      WHERE r.rolname = current_user;
+                      SELECT current_database(), session_user, current_user, r.rolbypassrls
+                      FROM pg_roles r WHERE r.rolname = current_user;
                   """)
                   auth_row = conn.execute(auth_sql).fetchone()
                   if not auth_row:
@@ -327,14 +326,11 @@ jobs:
                   allowed_session_users = {"postgres", f"postgres.{EXPECTED_PROJECT_REF}"}
                   if sess_user not in allowed_session_users:
                       raise RuntimeError(f"[{stage_name}] ERR_AUTH_SESSION_USER: session_user='{sess_user}', esperado um de {allowed_session_users}.")
+                  phase = "TABLE_QUERY"
                   table_sql = text("""
-                      SELECT
-                          c.relname,
-                          c.relkind,
-                          c.relrowsecurity,
-                          c.relforcerowsecurity,
-                          u.usename AS owner_name,
-                          (SELECT count(*) FROM pg_policy p WHERE p.polrelid = c.oid) AS policy_count
+                      SELECT c.relname, c.relkind, c.relrowsecurity, c.relforcerowsecurity,
+                             u.usename AS owner_name,
+                             (SELECT count(*) FROM pg_policy p WHERE p.polrelid = c.oid) AS policy_count
                       FROM pg_class c
                       JOIN pg_namespace n ON n.oid = c.relnamespace
                       JOIN pg_user u ON u.usesysid = c.relowner
@@ -355,6 +351,7 @@ jobs:
                       raise RuntimeError(f"[{stage_name}] ERR_TABLE_FORCE: relforcerowsecurity=True, esperado False.")
                   if policy_count != 0:
                       raise RuntimeError(f"[{stage_name}] ERR_TABLE_POLICIES: Quantidade de policies={policy_count}, esperado 0.")
+                  phase = "ALEMBIC_QUERY"
                   alembic_rows = conn.execute(text("SELECT version_num FROM public.alembic_version;")).fetchall()
                   if len(alembic_rows) != 1:
                       raise RuntimeError(f"[{stage_name}] ERR_ALEMBIC_COUNT: public.alembic_version contém {len(alembic_rows)} linhas, esperado 1.")
@@ -362,11 +359,19 @@ jobs:
                   print(f"[{stage_name}] Alembic Version: '{actual_revision}'")
                   if actual_revision != expected_revision:
                       raise RuntimeError(f"[{stage_name}] ERR_ALEMBIC_REVISION: Versão '{actual_revision}', esperado '{expected_revision}'.")
+              except Exception as exc:
+                  try:
+                      setattr(exc, "safe_phase", phase)
+                  except Exception:
+                      pass
+                  raise
               finally:
                   try:
-                      conn.close()
+                      if conn is not None:
+                          conn.close()
                   finally:
                       engine.dispose()
+
           EOF
 
           ACTUAL_SHA="$(sha256sum "$TARGET_DIR/db_migration_guard.py" | awk '{print $1}')"
@@ -386,6 +391,7 @@ jobs:
           import sys
           import os
           import re
+          import errno
           sys.path.insert(0, os.environ["RUNNER_TEMP_DIR"])
           from db_migration_guard import build_validated_sqlalchemy_engine, run_catalog_audit
 
@@ -417,11 +423,16 @@ jobs:
               if isinstance(candidate_sqlstate, str) and re.fullmatch(r"[0-9A-Z]{5}", candidate_sqlstate):
                   sqlstate = candidate_sqlstate
 
+              phase = getattr(exc, "safe_phase", phase)
               diagnostic = f"phase={phase}, category={category}"
               if safe_code:
                   diagnostic += f", code={safe_code}"
               if sqlstate:
                   diagnostic += f", sqlstate={sqlstate}"
+              original_args = getattr(original, "args", ())
+              safe_errno = original_args[0] if original_args and isinstance(original_args[0], int) else None
+              if safe_errno is not None and safe_errno in errno.errorcode:
+                  diagnostic += f", errno={safe_errno}:{errno.errorcode[safe_errno]}"
               print(f"::error::Preflight failed: {diagnostic}", file=sys.stderr)
               sys.exit(1)
           EOF
