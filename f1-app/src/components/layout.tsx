@@ -33,6 +33,7 @@ const editorialAnchors = [
   { href: "#noticias", label: "Notícias" },
   { href: "#highlights-heading", label: "Melhores Momentos" },
   { href: "#standings-heading", label: "Classificação" },
+  // Espaço reservado para futura integração do Hall dos Campeões (#hall-dos-campeoes)
   { href: "#acervo-historico", label: "Acervo Histórico" },
 ]
 
@@ -61,11 +62,18 @@ function HealthBadge() {
   }, [])
 
   if (status === "checking") {
-    return <Badge variant="outline" className="text-white/50 border-white/20">API: verificando…</Badge>
+    return (
+      <Badge
+        variant="outline"
+        className="text-[var(--eh-text-muted)] border-[var(--eh-border-medium)] bg-transparent"
+      >
+        API: verificando…
+      </Badge>
+    )
   }
   if (status === "online") {
     return (
-      <Badge className="gap-1.5 bg-white/10 hover:bg-white/20 text-white border-white/10">
+      <Badge className="gap-1.5 bg-[var(--eh-surface-elevated)] hover:bg-[var(--eh-surface-hover)] text-[var(--eh-text)] border-[var(--eh-border-fine)]">
         <span className="size-1.5 rounded-full bg-emerald-500" />
         API online
       </Badge>
@@ -93,7 +101,7 @@ function HealthDot() {
 
   return (
     <div
-      className="flex items-center gap-1.5 px-2 py-1 rounded-full bg-white/10 border border-white/10 text-xs"
+      className="flex items-center gap-1.5 px-2 py-1 rounded-full bg-[var(--eh-surface-elevated)] border border-[var(--eh-border-fine)] text-xs"
       title={`Status da API: ${status}`}
     >
       <span
@@ -104,7 +112,7 @@ function HealthDot() {
           status === "offline" && "bg-rose-500",
         )}
       />
-      <span className="text-[10px] uppercase font-bold text-white/70">API</span>
+      <span className="text-[10px] uppercase font-bold text-[var(--eh-text-muted)]">API</span>
     </div>
   )
 }
@@ -201,7 +209,7 @@ export function Layout() {
     : `radial-gradient(ellipse 90% 55% at 50% -8%, rgba(225, 6, 0, 0.22) 0%, rgba(30, 41, 59, 0.32) 35%, transparent 75%)`;
 
   return (
-    <div className="min-h-screen relative transition-colors duration-700 overflow-x-hidden flex flex-col bg-[#07080c]">
+    <div className="min-h-screen relative transition-colors duration-700 overflow-x-clip flex flex-col bg-[#07080c]">
       {/* Iluminação Atmosférica Suave no Topo (Fundo Deep Carbon puro sem tramas ou listras) */}
       <div 
         className="fixed inset-0 pointer-events-none transition-all duration-1000 z-0 team-bg-layer" 
@@ -217,296 +225,207 @@ export function Layout() {
         }} 
       />
 
-      <header 
-        className="sticky top-0 z-50 bg-[#07080c]/95 backdrop-blur-xl border-b border-white/10 text-white shadow-2xl transition-colors duration-700 team-header-layer"
-        style={{ 
-          boxShadow: isThemed ? "0 4px 30px var(--team-glow)" : "none"
+      <header
+        className="editorial-header-shell sticky top-0 z-50 backdrop-blur-xl transition-colors duration-500 team-header-layer"
+        style={{
+          boxShadow: isThemed ? "0 4px 28px var(--eh-glow)" : undefined,
         }}
       >
-        {/* DESKTOP HEADER (MD+) — EDITORIAL SLIM */}
-        <div className="mx-auto hidden md:flex items-center justify-between h-16 max-w-7xl px-4 lg:px-6 relative z-10 w-full gap-4">
-          {/* LOGO OFICIAL APEX MASTER E NOME OFICIAL */}
-          <Link to="/" className="flex items-center gap-3 hover:opacity-95 transition-opacity shrink-0 group select-none" title="Além da Pista - Início">
-            <AlemDaPistaLogo className="h-10 w-10 shrink-0 transition-transform group-hover:scale-105" />
+        {/* DESKTOP HEADER (MD+) — CAMADA 1: MASTHEAD PRINCIPAL */}
+        <div className="mx-auto hidden md:flex items-center justify-between h-14 max-w-6xl px-3 sm:px-4 relative z-10 w-full gap-3 lg:gap-4">
+          <Link
+            to="/"
+            className="flex items-center gap-2.5 hover:opacity-95 transition-opacity shrink-0 group select-none"
+            title="Além da Pista - Início"
+          >
+            <AlemDaPistaLogo className="h-8.5 w-8.5 shrink-0 transition-transform group-hover:scale-105" />
             <div className="flex flex-col text-left">
-              <span className="font-f1 text-base lg:text-lg font-black tracking-wider text-white leading-none">
-                ALÉM DA PISTA
+              <span className="editorial-header-brand text-[22px] lg:text-2xl font-normal whitespace-nowrap leading-none">
+                Além da <span>Pista</span>
               </span>
-              <span className="text-[9px] uppercase tracking-[0.18em] text-white/70 font-sans font-medium mt-0.5">
+              <span className="hidden xl:block text-[8px] uppercase tracking-[0.11em] text-[var(--eh-text-muted)] font-medium whitespace-nowrap mt-0.5">
                 O esporte não termina na linha de chegada
               </span>
             </div>
           </Link>
 
-          {/* CÁPSULA PILL DE NAVEGAÇÃO FLUTUANTE COMPACTA E UNIFORME */}
-          <div className="w-fit max-w-full">
-            <nav className="w-fit max-w-full h-11 rounded-full bg-[#101015]/85 border border-white/15 backdrop-blur-xl px-3.5 lg:px-4 flex items-center justify-center gap-2 lg:gap-3 shadow-[0_6px_24px_rgba(0,0,0,0.5)]">
-              <div className="flex items-center gap-1.5 lg:gap-2.5 min-w-0">
-                {navItems.map((item) => (
-                  <NavLink
-                    key={item.to}
-                    to={item.to}
-                    className={({ isActive }) =>
-                      cn(
-                        "flex items-center gap-1.5 font-f1 uppercase text-[11px] lg:text-xs xl:text-[13px] tracking-wider transition-all shrink-0 whitespace-nowrap px-2 py-1 rounded-md",
-                        item.isHighlight
-                          ? isActive
-                            ? "px-3 py-1 rounded-full bg-gradient-to-r from-amber-500 to-[#E10600] text-white font-black border border-amber-200 shadow-[0_0_18px_rgba(245,158,11,0.65)]"
-                            : "px-3 py-1 rounded-full bg-amber-500/15 hover:bg-amber-500/25 text-amber-300 hover:text-amber-200 font-extrabold border border-amber-400/50 shadow-[0_0_12px_rgba(245,158,11,0.28)]"
-                          : isActive
-                          ? "text-white font-bold bg-white/10"
-                          : "text-white/70 font-semibold hover:text-white hover:bg-white/5"
+          <nav
+            aria-label="Navegação principal"
+            className="flex items-center gap-2 lg:gap-3.5 min-w-0"
+          >
+            {navItems.map((item) => (
+              <NavLink
+                key={item.to}
+                to={item.to}
+                className={({ isActive }) =>
+                  item.isHighlight
+                    ? cn(
+                        "inline-flex items-center gap-1.5 rounded-full px-2.5 py-1 text-[11px] font-bold uppercase tracking-wider transition-all shrink-0 whitespace-nowrap border",
+                        isActive
+                          ? "bg-gradient-to-r from-amber-500 to-[#E10600] text-white border-amber-300 shadow-[0_0_14px_rgba(245,158,11,0.45)]"
+                          : "bg-amber-500/12 hover:bg-amber-500/22 text-amber-600 dark:text-amber-300 border-amber-500/35"
                       )
-                    }
-                  >
-                    {item.isHighlight && <BookOpen className="w-3.5 h-3.5 text-amber-300 shrink-0" />}
-                    {item.label}
-                  </NavLink>
-                ))}
-                {user?.is_admin && (
-                  <NavLink
-                    to="/admin"
-                    className={({ isActive }) =>
-                      cn(
-                        "flex items-center font-f1 uppercase text-[11px] lg:text-xs tracking-wider font-semibold transition-all hover:text-amber-500 shrink-0 whitespace-nowrap px-2 py-1 rounded-md",
-                        isActive ? "text-amber-500 font-bold bg-amber-500/10" : "text-amber-500/70"
-                      )
-                    }
-                  >
-                    Admin
-                  </NavLink>
-                )}
-              </div>
+                    : cn("editorial-header-link", isActive && "is-active")
+                }
+              >
+                {item.isHighlight && <BookOpen className="w-3.5 h-3.5 shrink-0" />}
+                {item.label}
+              </NavLink>
+            ))}
+            {user?.is_admin && (
+              <NavLink
+                to="/admin"
+                className={({ isActive }) =>
+                  cn(
+                    "editorial-header-link text-amber-600 dark:text-amber-400",
+                    isActive && "is-active"
+                  )
+                }
+              >
+                Admin
+              </NavLink>
+            )}
+          </nav>
 
-              <div className="h-4 w-px bg-white/15 shrink-0" aria-hidden="true" />
-
-              <div className="flex items-center gap-2 shrink-0">
-                <HealthBadge />
-                <UserProfile />
-                <TeamThemeSelector />
-                <ModeToggle />
-              </div>
-            </nav>
+          <div className="flex items-center gap-1.5 shrink-0">
+            <span className="hidden xl:inline-flex">
+              <HealthBadge />
+            </span>
+            <span className="inline-flex xl:hidden">
+              <HealthDot />
+            </span>
+            <UserProfile />
+            <TeamThemeSelector />
+            <ModeToggle />
           </div>
         </div>
 
-        {/* MOBILE HEADER BAR (< MD) */}
-        <div className="mx-auto flex md:hidden h-14 w-full items-center justify-between px-3 relative z-10">
-          <Link 
-            to="/" 
+        {/* DESKTOP (MD+) — CAMADA 2: ÂNCORAS EDITORIAIS + SELETOR F1/F2/F3 */}
+        <div className="hidden md:block w-full border-t border-[var(--eh-border-fine)]">
+          <div
+            className={cn(
+              "mx-auto max-w-6xl px-3 sm:px-4 min-h-[42px] py-1.5 flex items-center gap-3 select-none",
+              isHomePage ? "justify-between" : "justify-center"
+            )}
+          >
+            {isHomePage && (
+              <nav
+                aria-label="Atalhos editoriais do painel"
+                className="flex items-center gap-4 xl:gap-5 min-w-0"
+              >
+                {editorialAnchors.map((anchor) => (
+                  <a
+                    key={anchor.href}
+                    href={anchor.href}
+                    className="editorial-anchor-link"
+                  >
+                    {anchor.label}
+                  </a>
+                ))}
+              </nav>
+            )}
+
+            <TabsPrimitive.Root
+              value={series}
+              onValueChange={setSeries}
+              className="pointer-events-auto shrink-0 w-[196px] lg:w-[216px]"
+            >
+              <TabsPrimitive.List className="h-8 grid w-full grid-cols-3 p-0.5 rounded-lg bg-[var(--eh-surface-elevated)] border border-[var(--eh-border-fine)]">
+                <TabsPrimitive.Trigger
+                  value="f1"
+                  className={cn(
+                    "h-full flex items-center justify-center rounded-md transition-all duration-200 font-bold outline-none cursor-pointer",
+                    "text-[var(--eh-text-muted)] hover:text-[var(--eh-text)] hover:bg-[var(--eh-surface-hover)]",
+                    "data-[state=active]:bg-[#E10600] data-[state=active]:text-white data-[state=active]:shadow-[0_0_12px_rgba(225,6,0,0.6)]"
+                  )}
+                  title="Formula 1"
+                >
+                  <F1Logo className="h-3 lg:h-3.5 w-auto" />
+                </TabsPrimitive.Trigger>
+                <TabsPrimitive.Trigger
+                  value="f2"
+                  className={cn(
+                    "h-full flex items-center justify-center rounded-md transition-all duration-200 font-bold outline-none cursor-pointer",
+                    "text-[var(--eh-text-muted)] hover:text-[var(--eh-text)] hover:bg-[var(--eh-surface-hover)]",
+                    "data-[state=active]:bg-[#0090D0] data-[state=active]:text-white data-[state=active]:shadow-[0_0_12px_rgba(0,144,208,0.6)]"
+                  )}
+                  title="FIA Formula 2"
+                >
+                  <F2Logo className="h-3 lg:h-3.5 w-auto" />
+                </TabsPrimitive.Trigger>
+                <TabsPrimitive.Trigger
+                  value="f3"
+                  className={cn(
+                    "h-full flex items-center justify-center rounded-md transition-all duration-200 font-bold outline-none cursor-pointer",
+                    "text-[var(--eh-text-muted)] hover:text-[var(--eh-text)] hover:bg-[var(--eh-surface-hover)]",
+                    "data-[state=active]:bg-[#F9A01B] data-[state=active]:text-white data-[state=active]:shadow-[0_0_12px_rgba(249,160,27,0.6)]"
+                  )}
+                  title="FIA Formula 3"
+                >
+                  <F3Logo className="h-3 lg:h-3.5 w-auto" />
+                </TabsPrimitive.Trigger>
+              </TabsPrimitive.List>
+            </TabsPrimitive.Root>
+          </div>
+        </div>
+
+        {/* MOBILE HEADER BAR (< MD) — FAIXA 1: MARCA E CONTROLES */}
+        <div className="mx-auto flex md:hidden h-13 w-full items-center justify-between px-3 relative z-10 gap-2">
+          <Link
+            to="/"
             className="flex items-center gap-2 shrink-0 min-w-0"
             onClick={() => setIsMobileMenuOpen(false)}
           >
-            <AlemDaPistaLogo className="h-8.5 w-8.5 shrink-0" />
+            <AlemDaPistaLogo className="h-8 w-8 shrink-0" />
             <div className="flex flex-col text-left min-w-0">
-              <span className="font-f1 text-sm font-black tracking-wider text-white leading-none">
-                ALÉM DA PISTA
+              <span className="editorial-header-brand text-xl font-normal whitespace-nowrap">
+                Além da <span>Pista</span>
               </span>
-              <span className="text-[6.5px] xs:text-[7.5px] uppercase tracking-[0.08em] text-white/75 font-sans font-medium mt-0.5 truncate max-w-[185px] xs:max-w-none">
+              <span className="hidden min-[430px]:block text-[7.5px] uppercase tracking-[0.07em] text-[var(--eh-text-muted)] font-medium truncate max-w-[180px]">
                 O esporte não termina na linha de chegada
               </span>
             </div>
           </Link>
 
-          <div className="flex items-center gap-1.5 shrink-0">
+          <div className="flex items-center gap-1 shrink-0">
             <HealthDot />
+            <TeamThemeSelector />
             <ModeToggle />
             <button
               type="button"
               onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
               className={cn(
-                "flex items-center justify-center w-10 h-10 rounded-xl transition-all duration-200 border cursor-pointer shrink-0",
+                "flex items-center justify-center w-9 h-9 rounded-lg transition-all duration-200 border cursor-pointer shrink-0",
                 isMobileMenuOpen
-                  ? "bg-white/20 border-white/40 text-white shadow-inner"
-                  : "bg-black/40 border-white/10 text-white/80 hover:text-white hover:bg-white/10 active:scale-95"
+                  ? "bg-[var(--eh-surface-hover)] border-[var(--eh-border-medium)] text-[var(--eh-text)]"
+                  : "bg-[var(--eh-surface-elevated)] border-[var(--eh-border-fine)] text-[var(--eh-text-muted)] hover:text-[var(--eh-text)] hover:bg-[var(--eh-surface-hover)] active:scale-95"
               )}
               aria-label={isMobileMenuOpen ? "Fechar menu" : "Abrir menu"}
+              aria-expanded={isMobileMenuOpen}
             >
               {isMobileMenuOpen ? (
-                <X className="h-5 w-5" />
+                <X className="h-4.5 w-4.5" />
               ) : (
-                <Menu className="h-5 w-5" />
+                <Menu className="h-4.5 w-4.5" />
               )}
             </button>
           </div>
         </div>
 
-        {/* MOBILE DRAWER / SHEET OVERLAY */}
-        {isMobileMenuOpen && (
-          <div className="md:hidden fixed inset-x-0 top-14 bottom-0 z-50 bg-black/95 backdrop-blur-xl border-t border-white/10 flex flex-col overflow-y-auto animate-in slide-in-from-top-2 duration-200">
-            <div className="p-4 flex flex-col gap-2 flex-1 pb-16">
-              <span className="text-[11px] font-f1 font-bold uppercase tracking-widest text-white/40 px-2 pb-1">
-                Navegação
-              </span>
-              <div className="grid grid-cols-1 gap-1.5">
-                {navItems.map((item) => {
-                  const Icon = item.icon
-                  return (
-                    <NavLink
-                      key={item.to}
-                      to={item.to}
-                      onClick={() => setIsMobileMenuOpen(false)}
-                      className={({ isActive }) =>
-                        cn(
-                          "flex items-center justify-between px-4 py-3.5 rounded-xl text-base font-semibold transition-all duration-200",
-                          item.isHighlight
-                            ? isActive
-                              ? "bg-gradient-to-r from-amber-500/30 to-[#E10600]/30 text-amber-200 font-bold border-l-4 border-amber-400 shadow-sm"
-                              : "bg-amber-500/10 text-amber-300 border border-amber-400/30 hover:bg-amber-500/20"
-                            : isActive
-                            ? "bg-white/15 text-white font-bold border-l-4 border-[hsl(var(--primary))] shadow-sm"
-                            : "text-white/70 hover:text-white hover:bg-white/5 active:bg-white/10"
-                        )
-                      }
-                    >
-                      <div className="flex items-center gap-3">
-                        {Icon && <Icon className="h-5 w-5 opacity-80" />}
-                        <span className="font-f1 uppercase tracking-wider text-sm">{item.label}</span>
-                      </div>
-                    </NavLink>
-                  )
-                })}
-
-                {user?.is_admin && (
-                  <NavLink
-                    to="/admin"
-                    onClick={() => setIsMobileMenuOpen(false)}
-                    className={({ isActive }) =>
-                      cn(
-                        "flex items-center gap-3 px-4 py-3.5 rounded-xl text-sm font-f1 uppercase tracking-wider font-semibold transition-all duration-200 text-amber-400",
-                        isActive
-                          ? "bg-amber-500/20 text-amber-300 font-bold border-l-4 border-amber-400"
-                          : "hover:bg-amber-500/10 active:bg-amber-500/15"
-                      )
-                    }
-                  >
-                    <ShieldAlert className="h-5 w-5 opacity-90" />
-                    <span>Painel Admin</span>
-                  </NavLink>
-                )}
-              </div>
-
-              {/* SEPARATOR */}
-              <div className="my-3 border-t border-white/10" />
-
-              {/* MOBILE SETTINGS & CUSTOMIZATION */}
-              <span className="text-[11px] font-f1 font-bold uppercase tracking-widest text-white/40 px-2 pb-1">
-                Personalização & Conta
-              </span>
-
-              <div className="flex flex-col gap-3 p-3.5 bg-white/5 rounded-2xl border border-white/10">
-                <div className="flex items-center justify-between">
-                  <span className="text-xs text-white/70 font-medium">Tema da Equipe:</span>
-                  <TeamThemeSelector />
-                </div>
-                <div className="flex items-center justify-between border-t border-white/10 pt-2.5">
-                  <span className="text-xs text-white/70 font-medium">Sua Conta:</span>
-                  <UserProfile />
-                </div>
-                <div className="flex items-center justify-between border-t border-white/10 pt-2.5">
-                  <span className="text-xs text-white/70 font-medium">Status do Servidor:</span>
-                  <HealthBadge />
-                </div>
-              </div>
-            </div>
-          </div>
-        )}
-
-        {/* DESKTOP (MD+): FAIXA INTEGRADA — SELETOR DE CATEGORIAS + IDENTIDADE & ATALHOS EDITORIAIS NA HOME */}
-        <div
-          className={cn(
-            "hidden md:flex w-full mx-auto relative items-center py-2 select-none",
-            isHomePage
-              ? "max-w-7xl px-4 lg:px-6 border-t border-white/10 justify-between gap-3 flex-wrap"
-              : "max-w-5xl px-2 justify-center"
-          )}
-        >
-          {isHomePage && (
-            <div
-              className="inline-flex items-center gap-2 rounded-full border border-white/12 bg-white/5 px-3 py-1 text-[11px] font-medium text-white/85 whitespace-nowrap"
-              aria-live="polite"
-            >
-              <span
-                className="size-2 rounded-full shrink-0"
-                style={{ backgroundColor: "var(--theme-primary, #E10600)" }}
-                aria-hidden="true"
-              />
-              <span>
-                Edição Editorial &bull; {editorialSeriesName} ({editorialSeries.toUpperCase()}) &bull; Temporada {effectiveSeason}
-              </span>
-            </div>
-          )}
-
-          <TabsPrimitive.Root 
-            value={series} 
-            onValueChange={setSeries} 
-            className={cn(
-              "pointer-events-auto shrink-0",
-              isHomePage ? "w-[300px] lg:w-[340px]" : "w-[380px] lg:w-[420px]"
-            )}
+        {/* MOBILE (< MD) — FAIXA 2: SELETOR F1/F2/F3 + ATALHOS EDITORIAIS ROLÁVEIS */}
+        <div className="flex md:hidden w-full border-t border-[var(--eh-border-fine)] px-3 h-10 items-center justify-between gap-2.5 relative z-10">
+          <TabsPrimitive.Root
+            value={series}
+            onValueChange={setSeries}
+            className="w-[132px] shrink-0 pointer-events-auto"
           >
-            <TabsPrimitive.List className="h-9.5 lg:h-10 grid w-full grid-cols-3 p-1 rounded-xl bg-black/60 border border-white/15 shadow-xl backdrop-blur-md">
+            <TabsPrimitive.List className="h-7 grid w-full grid-cols-3 p-0.5 rounded-lg bg-[var(--eh-surface-elevated)] border border-[var(--eh-border-fine)]">
               <TabsPrimitive.Trigger
                 value="f1"
                 className={cn(
-                  "h-full flex items-center justify-center rounded-lg transition-all duration-300 font-bold outline-none cursor-pointer",
-                  "text-white/50 hover:text-white hover:bg-white/5",
-                  "data-[state=active]:bg-[#E10600] data-[state=active]:text-white data-[state=active]:shadow-[0_0_16px_rgba(225,6,0,0.8)]"
-                )}
-                title="Formula 1"
-              >
-                <F1Logo className="h-3.5 lg:h-4 w-auto" />
-              </TabsPrimitive.Trigger>
-              <TabsPrimitive.Trigger
-                value="f2"
-                className={cn(
-                  "h-full flex items-center justify-center rounded-lg transition-all duration-300 font-bold outline-none cursor-pointer",
-                  "text-white/50 hover:text-white hover:bg-white/5",
-                  "data-[state=active]:bg-[#0090D0] data-[state=active]:text-white data-[state=active]:shadow-[0_0_16px_rgba(0,144,208,0.8)]"
-                )}
-                title="FIA Formula 2"
-              >
-                <F2Logo className="h-3.5 lg:h-4 w-auto" />
-              </TabsPrimitive.Trigger>
-              <TabsPrimitive.Trigger
-                value="f3"
-                className={cn(
-                  "h-full flex items-center justify-center rounded-lg transition-all duration-300 font-bold outline-none cursor-pointer",
-                  "text-white/50 hover:text-white hover:bg-white/5",
-                  "data-[state=active]:bg-[#F9A01B] data-[state=active]:text-white data-[state=active]:shadow-[0_0_16px_rgba(249,160,27,0.8)]"
-                )}
-                title="FIA Formula 3"
-              >
-                <F3Logo className="h-3.5 lg:h-4 w-auto" />
-              </TabsPrimitive.Trigger>
-            </TabsPrimitive.List>
-          </TabsPrimitive.Root>
-
-          {isHomePage && (
-            <nav aria-label="Atalhos editoriais do painel" className="flex items-center gap-1.5 flex-wrap">
-              {editorialAnchors.map((anchor) => (
-                <a
-                  key={anchor.href}
-                  href={anchor.href}
-                  className="rounded-full border border-white/12 bg-white/5 px-2.5 lg:px-3 py-1 text-[11px] font-medium text-white/80 hover:text-white hover:bg-white/12 hover:border-white/25 transition-colors whitespace-nowrap"
-                >
-                  {anchor.label}
-                </a>
-              ))}
-            </nav>
-          )}
-        </div>
-
-        {/* MOBILE (< MD): SELETOR DE CATEGORIAS + ATALHOS EDITORIAIS INTEGRADOS */}
-        <div className="flex md:hidden w-full flex-col gap-1.5 bg-transparent px-3 pb-2.5 pt-0.5 items-center relative z-10">
-          <TabsPrimitive.Root value={series} onValueChange={setSeries} className="w-[220px] pointer-events-auto">
-            <TabsPrimitive.List className="h-7.5 grid w-full grid-cols-3 p-0.5 rounded-lg bg-[#101015]/85 border border-white/15 shadow-xl backdrop-blur-md">
-              <TabsPrimitive.Trigger
-                value="f1"
-                className={cn(
-                  "h-full flex items-center justify-center rounded-md transition-all duration-300 font-bold outline-none cursor-pointer",
-                  "text-white/50 hover:text-white hover:bg-white/5",
-                  "data-[state=active]:bg-[#E10600] data-[state=active]:text-white data-[state=active]:shadow-[0_0_12px_rgba(225,6,0,0.7)]"
+                  "h-full flex items-center justify-center rounded-md transition-all duration-200 font-bold outline-none cursor-pointer",
+                  "text-[var(--eh-text-muted)] hover:text-[var(--eh-text)]",
+                  "data-[state=active]:bg-[#E10600] data-[state=active]:text-white data-[state=active]:shadow-[0_0_10px_rgba(225,6,0,0.6)]"
                 )}
                 title="Formula 1"
               >
@@ -515,9 +434,9 @@ export function Layout() {
               <TabsPrimitive.Trigger
                 value="f2"
                 className={cn(
-                  "h-full flex items-center justify-center rounded-md transition-all duration-300 font-bold outline-none cursor-pointer",
-                  "text-white/50 hover:text-white hover:bg-white/5",
-                  "data-[state=active]:bg-[#0090D0] data-[state=active]:text-white data-[state=active]:shadow-[0_0_12px_rgba(0,144,208,0.7)]"
+                  "h-full flex items-center justify-center rounded-md transition-all duration-200 font-bold outline-none cursor-pointer",
+                  "text-[var(--eh-text-muted)] hover:text-[var(--eh-text)]",
+                  "data-[state=active]:bg-[#0090D0] data-[state=active]:text-white data-[state=active]:shadow-[0_0_10px_rgba(0,144,208,0.6)]"
                 )}
                 title="FIA Formula 2"
               >
@@ -526,9 +445,9 @@ export function Layout() {
               <TabsPrimitive.Trigger
                 value="f3"
                 className={cn(
-                  "h-full flex items-center justify-center rounded-md transition-all duration-300 font-bold outline-none cursor-pointer",
-                  "text-white/50 hover:text-white hover:bg-white/5",
-                  "data-[state=active]:bg-[#F9A01B] data-[state=active]:text-white data-[state=active]:shadow-[0_0_12px_rgba(249,160,27,0.7)]"
+                  "h-full flex items-center justify-center rounded-md transition-all duration-200 font-bold outline-none cursor-pointer",
+                  "text-[var(--eh-text-muted)] hover:text-[var(--eh-text)]",
+                  "data-[state=active]:bg-[#F9A01B] data-[state=active]:text-white data-[state=active]:shadow-[0_0_10px_rgba(249,160,27,0.6)]"
                 )}
                 title="FIA Formula 3"
               >
@@ -537,39 +456,121 @@ export function Layout() {
             </TabsPrimitive.List>
           </TabsPrimitive.Root>
 
-          {isHomePage && (
-            <div className="w-full border-t border-white/10 pt-1.5 flex flex-col items-center gap-1.5 min-w-0">
-              <div
-                className="inline-flex items-center gap-1.5 text-[10px] font-medium text-white/80"
-                aria-live="polite"
-              >
-                <span
-                  className="size-1.5 rounded-full shrink-0"
-                  style={{ backgroundColor: "var(--theme-primary, #E10600)" }}
-                  aria-hidden="true"
-                />
-                <span>
-                  Edição Editorial &bull; {editorialSeriesName} ({editorialSeries.toUpperCase()}) &bull; Temporada {effectiveSeason}
-                </span>
-              </div>
-              <nav
-                aria-label="Atalhos editoriais do painel"
-                className="w-full flex items-center justify-start sm:justify-center gap-1.5 overflow-x-auto pb-0.5 no-scrollbar"
-              >
-                {editorialAnchors.map((anchor) => (
-                  <a
-                    key={anchor.href}
-                    href={anchor.href}
-                    className="shrink-0 rounded-full border border-white/12 bg-white/5 px-2.5 py-1 text-[10px] font-medium text-white/80 hover:text-white hover:bg-white/12 transition-colors whitespace-nowrap"
-                  >
-                    {anchor.label}
-                  </a>
-                ))}
-              </nav>
+          {isHomePage ? (
+            <nav
+              aria-label="Atalhos editoriais do painel"
+              className="editorial-anchor-strip flex-1 min-w-0 flex items-center gap-3.5 overflow-x-auto no-scrollbar pr-3"
+            >
+              {editorialAnchors.map((anchor) => (
+                <a
+                  key={anchor.href}
+                  href={anchor.href}
+                  className="editorial-anchor-link text-[11px]"
+                >
+                  {anchor.label}
+                </a>
+              ))}
+            </nav>
+          ) : (
+            <div
+              className="inline-flex items-center gap-1.5 font-mono text-[10px] uppercase tracking-[0.04em] text-[var(--eh-text-muted)] truncate min-w-0"
+              aria-live="polite"
+            >
+              <span
+                className="size-1.5 rounded-full shrink-0"
+                style={{ backgroundColor: "var(--eh-accent)" }}
+                aria-hidden="true"
+              />
+              <span className="truncate">
+                {editorialSeriesName} &bull; {effectiveSeason}
+              </span>
             </div>
           )}
         </div>
+
       </header>
+
+      {/* MOBILE DRAWER / SHEET OVERLAY (fora de <header> para evitar containing block do backdrop-blur) */}
+      {isMobileMenuOpen && (
+        <div
+          className="editorial-drawer-shell md:hidden fixed inset-x-0 top-[54px] bottom-0 z-[60] backdrop-blur-xl border-t border-[var(--eh-border-fine)] flex flex-col overflow-y-auto animate-in slide-in-from-top-2 duration-200"
+          style={{ backgroundColor: "var(--eh-drawer-bg)", color: "var(--eh-text)" }}
+        >
+          <div className="p-4 flex flex-col gap-2.5 flex-1 pb-24">
+            <span className="text-[11px] font-bold uppercase tracking-widest text-[var(--eh-text-muted)] px-1 pt-1">
+              Navegação
+            </span>
+            <div className="grid grid-cols-1 gap-1.5">
+              {navItems.map((item) => {
+                const Icon = item.icon
+                return (
+                  <NavLink
+                    key={item.to}
+                    to={item.to}
+                    onClick={() => setIsMobileMenuOpen(false)}
+                    className={({ isActive }) =>
+                      cn(
+                        "flex items-center justify-between px-3.5 py-3 rounded-xl text-sm font-semibold transition-all duration-200",
+                        item.isHighlight
+                          ? isActive
+                            ? "bg-gradient-to-r from-amber-500/25 to-[#E10600]/25 text-amber-600 dark:text-amber-200 font-bold border-l-4 border-amber-400"
+                            : "bg-amber-500/10 text-amber-700 dark:text-amber-300 border border-amber-500/30 hover:bg-amber-500/20"
+                          : isActive
+                          ? "bg-[var(--eh-surface-hover)] text-[var(--eh-text)] font-bold border-l-4 border-[var(--eh-accent)]"
+                          : "text-[var(--eh-text-muted)] hover:text-[var(--eh-text)] hover:bg-[var(--eh-surface-elevated)]"
+                      )
+                    }
+                  >
+                    <div className="flex items-center gap-3">
+                      {Icon && <Icon className="h-4.5 w-4.5 opacity-80" />}
+                      <span className="uppercase tracking-wider text-xs">{item.label}</span>
+                    </div>
+                  </NavLink>
+                )
+              })}
+
+              {user?.is_admin && (
+                <NavLink
+                  to="/admin"
+                  onClick={() => setIsMobileMenuOpen(false)}
+                  className={({ isActive }) =>
+                    cn(
+                      "flex items-center gap-3 px-3.5 py-3 rounded-xl text-xs uppercase tracking-wider font-semibold transition-all duration-200 text-amber-600 dark:text-amber-400",
+                      isActive
+                        ? "bg-amber-500/20 font-bold border-l-4 border-amber-400"
+                        : "hover:bg-amber-500/10"
+                    )
+                  }
+                >
+                  <ShieldAlert className="h-4.5 w-4.5 opacity-90" />
+                  <span>Painel Admin</span>
+                </NavLink>
+              )}
+            </div>
+
+            <div className="my-2 border-t border-[var(--eh-border-fine)]" />
+
+            <span className="text-[11px] font-bold uppercase tracking-widest text-[var(--eh-text-muted)] px-1">
+              Personalização & Conta
+            </span>
+
+            <div className="flex flex-col gap-3 p-3.5 bg-[var(--eh-surface-elevated)] rounded-2xl border border-[var(--eh-border-fine)]">
+              <div className="flex items-center justify-between">
+                <span className="text-xs text-[var(--eh-text-muted)] font-medium">Tema da Equipe:</span>
+                <TeamThemeSelector />
+              </div>
+              <div className="flex items-center justify-between border-t border-[var(--eh-border-fine)] pt-2.5">
+                <span className="text-xs text-[var(--eh-text-muted)] font-medium">Sua Conta:</span>
+                <UserProfile />
+              </div>
+              <div className="flex items-center justify-between border-t border-[var(--eh-border-fine)] pt-2.5">
+                <span className="text-xs text-[var(--eh-text-muted)] font-medium">Status do Servidor:</span>
+                <HealthBadge />
+              </div>
+            </div>
+          </div>
+        </div>
+      )}
       <main className="mx-auto max-w-6xl w-full px-3 sm:px-4 py-4 sm:py-8 relative z-10 flex-1 pb-24 md:pb-8">
         <Outlet />
       </main>
