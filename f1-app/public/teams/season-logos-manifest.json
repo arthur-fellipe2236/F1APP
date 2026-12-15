@@ -30,7 +30,7 @@
     "1951": {
       "Alfa Romeo": "/teams/historical/1950_alfa_romeo.png",
       "Alta": "/teams/historical/1950_alta.png",
-      "BRM": "/classic/brm.svg",
+      "BRM": "/teams/historical/1951_brm.png",
       "Bromme": "/teams/bromme.svg",
       "Cooper": "/teams/historical/1950_cooper.png",
       "Deidt": "/teams/deidt.svg",
@@ -60,6 +60,7 @@
       "Alta": "/teams/historical/1950_alta.png",
       "Aston Butterworth": "/teams/aston_butterworth.svg",
       "BMW": null,
+      "BRM": "/teams/historical/1951_brm.png",
       "Bromme": "/teams/bromme.svg",
       "Connaught": "/teams/connaught.svg",
       "Cooper": "/teams/historical/1950_cooper.png",
@@ -84,6 +85,7 @@
     "1953": {
       "AFM": "/teams/afm.svg",
       "BMW": null,
+      "BRM": "/teams/historical/1951_brm.png",
       "Connaught": "/teams/connaught.svg",
       "Cooper": "/teams/historical/1950_cooper.png",
       "EMW": "/teams/emw.svg",

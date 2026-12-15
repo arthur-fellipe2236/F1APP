@@ -1,6 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { resolveTeamLogo, getTeamHistoricalBounds, getAllCatalogedTeamIds, HISTORICAL_REGISTRY, mapNameToTeamId } from '../src/lib/team-resolver';
+import { teamLogo } from '../src/lib/assets';
 
 test('1. Temporadas Canônicas Representativas (1950, 1970, 1990, 2010, 2026)', (t) => {
   // 1950: Maserati
@@ -479,4 +480,22 @@ test('19. OP-08.06D2: Homologação dos Dez Ativos Históricos Promovidos (T2, T
   const osca1959 = resolveTeamLogo('OSCA', 1959);
   assert.equal(osca1959.status, 'AFTER_DECEASE');
   assert.equal(osca1959.assetPath, null);
+
+  // BRM: 1951-1953 com PNG histórico; 1954-1977 e BRM-Ford 1969 preservados no SVG; fallback de assets.ts consistente
+  for (const season of [1951, 1952, 1953]) {
+    const brm = resolveTeamLogo('BRM', season);
+    assert.equal(brm.status, 'FOUND');
+    assert.equal(brm.assetPath, '/teams/historical/1951_brm.png');
+    assert.equal(brm.selectedEntry?.logo_id, 'BRM-1951');
+    assert.equal(teamLogo('BRM', season)?.url, '/teams/historical/1951_brm.png');
+    assert.equal(teamLogo('British Racing Motors', season)?.url, '/teams/historical/1951_brm.png');
+  }
+  for (const season of [1954, 1956, 1962, 1977]) {
+    const brmLater = resolveTeamLogo('BRM', season);
+    assert.equal(brmLater.status, 'FOUND');
+    assert.equal(brmLater.assetPath, '/classic/brm.svg');
+    assert.equal(brmLater.selectedEntry?.logo_id, 'BRM-1954');
+    assert.equal(teamLogo('BRM', season)?.url, '/classic/brm.svg');
+  }
+  assert.equal(teamLogo('BRM-Ford', 1969)?.url, '/classic/brm.svg');
 });
