@@ -1712,6 +1712,27 @@ export const HISTORICAL_REGISTRY: readonly TeamLogoRecord[] = [
     priority: 100
   },
   {
+    team_id: "VERITAS",
+    team_name: "Veritas",
+    constructor_name: "Veritas",
+    official_entrant_name: "Veritas",
+    lineage_id: "PIONEER-VERITAS",
+    season_start: 1951,
+    season_end: 1953,
+    logo_id: "VER-1951",
+    asset_path: "/teams/historical/1951_veritas.png",
+    asset_format: "PNG",
+    source_url: "",
+    source_description: "Asset fornecido pelo usuário do projeto F1APP (OP-VERITAS-1951-1953)",
+    historical_evidence: "Emblema da Veritas utilizado como identidade histórica do construtor nas temporadas de 1951 a 1953.",
+    rights_class: "Classe B",
+    rights_basis: "Identificação histórica/enciclopédica da marca Veritas no F1APP; pendente de documentação formal de origem.",
+    verification_status: "EM_REVISAO",
+    fallback_allowed: false,
+    variant: "primary_official",
+    priority: 100
+  },
+  {
     team_id: "ECURIE_BELGE",
     team_name: "Écurie Belge",
     constructor_name: "Écurie Belge",
@@ -2624,6 +2645,7 @@ export function mapNameToTeamId(name: string, season?: number): string | null {
   if (lower.includes('vanwall')) return 'VANWALL';
   if (lower.includes('lancia')) return 'LANCIA';
   if (lower.includes('talbot')) return 'TALBOT_LAGO';
+  if (lower.includes('veritas')) return 'VERITAS';
   if (lower.includes('gordini')) return 'GORDINI';
   if (lower.includes('connaught')) return 'CONNAUGHT';
   if (lower.includes('hwm')) return 'HWM';
