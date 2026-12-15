@@ -49,17 +49,23 @@ test('Validação Completa dos 14 Emblemas Históricos Homologados da Temporada 
 
   // 3. Preservação Estrita das Temporadas Posteriores (1951 a 2026 estritamente intocadas)
   await t.test('3. Temporadas posteriores (1951 a 2026) preservam estritamente seus comportamentos originais', () => {
-    // 1951: Não deve carregar /teams/historical/1951_...
+    // 1951: Ferrari padronizada para 1950-1964
     const f1951 = teamLogo('Ferrari', 1951);
-    assert.equal(f1951?.url, '/teams/ferrari_1950.svg');
+    assert.equal(f1951?.url, '/teams/historical/1950_ferrari.png');
 
     // 1952: Gordini permanece em quarentena
     const g1952 = teamLogo('Gordini', 1952);
     assert.equal(g1952, null);
 
-    // 1953
+    // 1953 e 1964 (Ferrari padronizada) vs 1965 (preservada)
     const f1953 = teamLogo('Ferrari', 1953);
-    assert.equal(f1953?.url, '/teams/ferrari_1950.svg');
+    assert.equal(f1953?.url, '/teams/historical/1950_ferrari.png');
+
+    const f1964 = teamLogo('Ferrari', 1964);
+    assert.equal(f1964?.url, '/teams/historical/1950_ferrari.png');
+
+    const f1965 = teamLogo('Ferrari', 1965);
+    assert.equal(f1965?.url, '/teams/ferrari_1950.svg');
 
     // 2004
     const f2004 = teamLogo('Ferrari', 2004);
