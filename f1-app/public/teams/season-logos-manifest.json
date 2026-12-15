@@ -56,7 +56,7 @@
       "Watson": "/teams/watson.svg"
     },
     "1952": {
-      "AFM": "/teams/afm.svg",
+      "AFM": "/teams/historical/1952_afm.png",
       "Alta": "/teams/historical/1950_alta.png",
       "Aston Butterworth": "/teams/aston_butterworth.svg",
       "BMW": "/teams/historical/1952_bmw.png",
@@ -83,7 +83,7 @@
       "Watson": "/teams/watson.svg"
     },
     "1953": {
-      "AFM": "/teams/afm.svg",
+      "AFM": "/teams/historical/1952_afm.png",
       "BMW": null,
       "BRM": "/teams/historical/1951_brm.png",
       "Connaught": "/teams/connaught.svg",

@@ -1649,6 +1649,27 @@ export const HISTORICAL_REGISTRY: readonly TeamLogoRecord[] = [
     priority: 100
   },
   {
+    team_id: "AFM",
+    team_name: "AFM",
+    constructor_name: "AFM",
+    official_entrant_name: "Alex von Falkenhausen Motorenbau",
+    lineage_id: "PIONEER-AFM",
+    season_start: 1952,
+    season_end: 1953,
+    logo_id: "AFM-1952",
+    asset_path: "/teams/historical/1952_afm.png",
+    asset_format: "PNG",
+    source_url: "",
+    source_description: "Asset fornecido pelo responsável do projeto F1APP (uploaded_media_1797362251409.jpg convertido para PNG sem recorte, OP-AFM-1952-1953)",
+    historical_evidence: "Emblema AFM Munich 1952 aplicado às temporadas 1952-1953.",
+    rights_class: "Classe B",
+    rights_basis: "Identificação histórica/enciclopédica da equipe AFM no F1APP; pendente de formalização documental de direitos.",
+    verification_status: "EM_REVISAO",
+    fallback_allowed: false,
+    variant: "primary_official",
+    priority: 100
+  },
+  {
     team_id: "MILANO",
     team_name: "Milano",
     constructor_name: "Milano",
@@ -2742,6 +2763,7 @@ export function mapNameToTeamId(name: string, season?: number): string | null {
   // 4. Mapeamentos Diretos e Invariantes da Temporada 1950
   if (lower.includes('simca-gordini') || lower.includes('simca gordini') || (lower.includes('simca') && (season === 1950 || season === 1951))) return 'SIMCA_GORDINI';
   if (lower.includes('simca')) return 'SIMCA';
+  if (lower === 'afm' || lower.includes('alex von falkenhausen')) return 'AFM';
   if (lower === 'era' || lower.includes('english racing automobiles') || lower.includes('e.r.a.')) return 'ERA';
   if (lower === 'alta' || lower.includes('alta car')) return 'ALTA';
   if (lower.includes('milano')) return 'MILANO';
