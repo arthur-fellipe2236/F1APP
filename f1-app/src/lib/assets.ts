@@ -766,9 +766,14 @@ export const TEAM_SEASON_LOGOS: Record<string, Record<number, TeamLogoAsset>> = 
     1953: { url: "/teams/emw.svg", color: "#200407", className: "object-contain p-0.5 filter-none" },
   },
   "OSCA": {
-    1951: { url: "/teams/osca.svg", color: "#220508", className: "object-contain p-0.5 filter-none" },
-    1952: { url: "/teams/osca.svg", color: "#220508", className: "object-contain p-0.5 filter-none" },
-    1953: { url: "/teams/osca.svg", color: "#220508", className: "object-contain p-0.5 filter-none" },
+    1951: { url: "/teams/historical/1951_osca.png", color: "#220508", className: "object-contain p-0.5 filter-none" },
+    1952: { url: "/teams/historical/1951_osca.png", color: "#220508", className: "object-contain p-0.5 filter-none" },
+    1953: { url: "/teams/historical/1951_osca.png", color: "#220508", className: "object-contain p-0.5 filter-none" },
+    1954: { url: "/teams/historical/1951_osca.png", color: "#220508", className: "object-contain p-0.5 filter-none" },
+    1955: { url: "/teams/historical/1951_osca.png", color: "#220508", className: "object-contain p-0.5 filter-none" },
+    1956: { url: "/teams/historical/1951_osca.png", color: "#220508", className: "object-contain p-0.5 filter-none" },
+    1957: { url: "/teams/historical/1951_osca.png", color: "#220508", className: "object-contain p-0.5 filter-none" },
+    1958: { url: "/teams/historical/1951_osca.png", color: "#220508", className: "object-contain p-0.5 filter-none" },
   },
   "Cooper-OSCA": {
     1959: { url: "/teams/osca.svg", color: "#220508", className: "object-contain p-0.5 filter-none" },
