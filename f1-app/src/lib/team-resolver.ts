@@ -1733,6 +1733,27 @@ export const HISTORICAL_REGISTRY: readonly TeamLogoRecord[] = [
     priority: 100
   },
   {
+    team_id: "HWM",
+    team_name: "HWM",
+    constructor_name: "HWM",
+    official_entrant_name: "Hersham and Walton Motors",
+    lineage_id: "PIONEER-HWM",
+    season_start: 1951,
+    season_end: 1954,
+    logo_id: "HWM-1951",
+    asset_path: "/teams/historical/1951_hwm.png",
+    asset_format: "PNG",
+    source_url: "",
+    source_description: "Asset fornecido pelo usuário do projeto F1APP (OP-HWM-1951-1954)",
+    historical_evidence: "Emblema institucional clássico da Hersham and Walton Motors utilizado entre 1951 e 1954.",
+    rights_class: "Classe B",
+    rights_basis: "Identificação histórica/enciclopédica da marca HWM no F1APP; pendente de documentação formal de origem.",
+    verification_status: "EM_REVISAO",
+    fallback_allowed: false,
+    variant: "primary_official",
+    priority: 100
+  },
+  {
     team_id: "VERITAS",
     team_name: "Veritas",
     constructor_name: "Veritas",

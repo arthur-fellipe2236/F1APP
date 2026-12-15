@@ -498,4 +498,23 @@ test('19. OP-08.06D2: Homologação dos Dez Ativos Históricos Promovidos (T2, T
     assert.equal(teamLogo('BRM', season)?.url, '/classic/brm.svg');
   }
   assert.equal(teamLogo('BRM-Ford', 1969)?.url, '/classic/brm.svg');
+
+  // HWM: 1951-1954 com PNG histórico; 1950 BEFORE_ORIGIN e 1955 AFTER_DECEASE
+  assert.equal(mapNameToTeamId('HWM'), 'HWM');
+  for (const season of [1951, 1952, 1953, 1954]) {
+    const hwm = resolveTeamLogo('HWM', season);
+    assert.equal(hwm.status, 'FOUND');
+    assert.equal(hwm.matched, true);
+    assert.equal(hwm.assetPath, '/teams/historical/1951_hwm.png');
+    assert.equal(hwm.selectedEntry?.logo_id, 'HWM-1951');
+    assert.equal(hwm.rightsStatus.rightsClass, 'Classe B');
+    assert.equal(hwm.rightsStatus.verificationStatus, 'EM_REVISAO');
+    assert.equal(teamLogo('HWM', season)?.url, '/teams/historical/1951_hwm.png');
+  }
+  const hwm1950 = resolveTeamLogo('HWM', 1950);
+  assert.equal(hwm1950.status, 'BEFORE_ORIGIN');
+  assert.equal(hwm1950.assetPath, null);
+  const hwm1955 = resolveTeamLogo('HWM', 1955);
+  assert.equal(hwm1955.status, 'AFTER_DECEASE');
+  assert.equal(hwm1955.assetPath, null);
 });
