@@ -517,4 +517,41 @@ test('19. OP-08.06D2: Homologação dos Dez Ativos Históricos Promovidos (T2, T
   const hwm1955 = resolveTeamLogo('HWM', 1955);
   assert.equal(hwm1955.status, 'AFTER_DECEASE');
   assert.equal(hwm1955.assetPath, null);
+
+  // SIMCA: 1950-1951 preserva SIMCA_GORDINI; 1952-1953 usa 1952_simca.png (Classe B / EM_REVISAO); 1954-1958 sem associação
+  assert.equal(mapNameToTeamId('Simca', 1950), 'SIMCA_GORDINI');
+  assert.equal(mapNameToTeamId('Simca', 1951), 'SIMCA_GORDINI');
+  assert.equal(mapNameToTeamId('Simca', 1952), 'SIMCA');
+  assert.equal(mapNameToTeamId('Simca', 1953), 'SIMCA');
+  assert.equal(mapNameToTeamId('Simca'), 'SIMCA');
+
+  for (const season of [1950, 1951]) {
+    const sg = resolveTeamLogo('SIMCA_GORDINI', season);
+    assert.equal(sg.status, 'FOUND');
+    assert.equal(sg.assetPath, '/teams/historical/1950_simca_gordini.png');
+    assert.equal(sg.selectedEntry?.logo_id, 'SG-1950-HIST');
+    assert.equal(teamLogo('Simca', season)?.url, '/teams/historical/1950_simca_gordini.png');
+  }
+
+  const simca1951 = resolveTeamLogo('SIMCA', 1951);
+  assert.equal(simca1951.status, 'BEFORE_ORIGIN');
+  assert.equal(simca1951.assetPath, null);
+
+  for (const season of [1952, 1953]) {
+    const simca = resolveTeamLogo('SIMCA', season);
+    assert.equal(simca.status, 'FOUND');
+    assert.equal(simca.matched, true);
+    assert.equal(simca.assetPath, '/teams/historical/1952_simca.png');
+    assert.equal(simca.selectedEntry?.logo_id, 'SIMCA-1952');
+    assert.equal(simca.rightsStatus.rightsClass, 'Classe B');
+    assert.equal(simca.rightsStatus.verificationStatus, 'EM_REVISAO');
+    assert.equal(simca.selectedEntry?.fallback_allowed, false);
+    assert.equal(teamLogo('Simca', season)?.url, '/teams/historical/1952_simca.png');
+  }
+
+  for (const season of [1954, 1955, 1956, 1957, 1958]) {
+    const simcaAfter = resolveTeamLogo('SIMCA', season);
+    assert.equal(simcaAfter.status, 'AFTER_DECEASE');
+    assert.equal(simcaAfter.assetPath, null);
+  }
 });

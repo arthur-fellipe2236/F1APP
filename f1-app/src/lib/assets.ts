@@ -781,14 +781,14 @@ export const TEAM_SEASON_LOGOS: Record<string, Record<number, TeamLogoAsset>> = 
   "Simca": {
     1950: { url: "/teams/historical/1950_simca_gordini.png", color: "#002B7F", className: "object-contain p-0.5 filter-none" },
     1951: { url: "/teams/historical/1950_simca_gordini.png", color: "#002B7F", className: "object-contain p-0.5 filter-none" },
-    1952: { url: "/teams/simca.svg", color: "#0C275E", className: "object-contain p-0.5 filter-none" },
-    1953: { url: "/teams/simca.svg", color: "#0C275E", className: "object-contain p-0.5 filter-none" },
+    1952: { url: "/teams/historical/1952_simca.png", color: "#0C275E", className: "object-contain p-0.5 filter-none" },
+    1953: { url: "/teams/historical/1952_simca.png", color: "#0C275E", className: "object-contain p-0.5 filter-none" },
   },
   "Simca-Gordini": {
     1950: { url: "/teams/historical/1950_simca_gordini.png", color: "#002B7F", className: "object-contain p-0.5 filter-none" },
     1951: { url: "/teams/historical/1950_simca_gordini.png", color: "#002B7F", className: "object-contain p-0.5 filter-none" },
-    1952: { url: "/teams/simca.svg", color: "#0C275E", className: "object-contain p-0.5 filter-none" },
-    1953: { url: "/teams/simca.svg", color: "#0C275E", className: "object-contain p-0.5 filter-none" },
+    1952: { url: "/teams/historical/1952_simca.png", color: "#0C275E", className: "object-contain p-0.5 filter-none" },
+    1953: { url: "/teams/historical/1952_simca.png", color: "#0C275E", className: "object-contain p-0.5 filter-none" },
   },
   "Veritas": {
     1951: { url: "/teams/historical/1951_veritas.png", color: "#181B22", className: "object-contain p-0.5 filter-none" },
