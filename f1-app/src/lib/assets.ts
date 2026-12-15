@@ -351,7 +351,8 @@ export interface TeamLogoAsset {
 
 export const TEAM_SEASON_LOGOS: Record<string, Record<number, TeamLogoAsset>> = {
   "Ferrari": {
-    ...Object.fromEntries(Array.from({ length: 35 }, (_, i) => [1950 + i, { url: "/teams/ferrari_classic.svg", color: "#CE2B37", className: "object-contain p-0.5 filter-none" }])),
+    ...Object.fromEntries(Array.from({ length: 15 }, (_, i) => [1950 + i, { url: "/teams/historical/1950_ferrari.png", color: "#CE2B37", className: "object-contain p-0.5 filter-none" }])),
+    ...Object.fromEntries(Array.from({ length: 20 }, (_, i) => [1965 + i, { url: "/teams/ferrari_classic.svg", color: "#CE2B37", className: "object-contain p-0.5 filter-none" }])),
     ...Object.fromEntries(Array.from({ length: 9 }, (_, i) => [1985 + i, { url: "/ferrari/1983-1994.jpg", className: "bg-white rounded-sm" }])),
     ...Object.fromEntries(Array.from({ length: 2 }, (_, i) => [1994 + i, { url: "/ferrari/1994-1996.jpg", className: "bg-white rounded-sm" }])),
     ...Object.fromEntries(Array.from({ length: 11 }, (_, i) => [1996 + i, { url: "/ferrari/1996-2006.jpg", className: "bg-white rounded-sm" }])),

@@ -338,11 +338,21 @@ test('18. Arrows / Footwork: 1978-1990 e 1997-2002 válidos; Lacuna Footwork 199
 });
 
 test('19. OP-08.06D2: Homologação dos Dez Ativos Históricos Promovidos (T2, T3 e T4)', (t) => {
-  // Ferrari: 1950 (novo), 2004 (preservado clássico), 2024 (novo moderno)
+  // Ferrari: 1950-1964 (PNG histórico), 1965 (ferrari_1950.svg), 2004 (clássico), 2024 (moderno)
   const f1950 = resolveTeamLogo('FERRARI', 1950);
   assert.equal(f1950.status, 'FOUND');
-  assert.equal(f1950.assetPath, '/teams/ferrari_1950.svg');
+  assert.equal(f1950.assetPath, '/teams/historical/1950_ferrari.png');
   assert.equal(f1950.selectedEntry?.logo_id, 'FER-1950');
+
+  const f1964 = resolveTeamLogo('FERRARI', 1964);
+  assert.equal(f1964.status, 'FOUND');
+  assert.equal(f1964.assetPath, '/teams/historical/1950_ferrari.png');
+  assert.equal(f1964.selectedEntry?.logo_id, 'FER-1950');
+
+  const f1965 = resolveTeamLogo('FERRARI', 1965);
+  assert.equal(f1965.status, 'FOUND');
+  assert.equal(f1965.assetPath, '/teams/ferrari_1950.svg');
+  assert.equal(f1965.selectedEntry?.logo_id, 'FER-1965');
 
   const f2004 = resolveTeamLogo('FERRARI', 2004);
   assert.equal(f2004.status, 'FOUND');
