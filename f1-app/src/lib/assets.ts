@@ -759,7 +759,7 @@ export const TEAM_SEASON_LOGOS: Record<string, Record<number, TeamLogoAsset>> = 
     1954: { url: "/teams/nichels.svg", color: "#091F44", className: "object-contain p-0.5 filter-none" },
   },
   "BMW": {
-    1952: { url: "/teams/bmw_classic.svg", color: "#0F1A2C", className: "object-contain p-0.5 filter-none" },
+    1952: { url: "/teams/historical/1952_bmw.png", color: "#0F1A2C", className: "object-contain p-0.5 filter-none" },
     1953: { url: "/teams/bmw_classic.svg", color: "#0F1A2C", className: "object-contain p-0.5 filter-none" },
   },
   "EMW": {

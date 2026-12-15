@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { resolveTeamLogo, getTeamHistoricalBounds, getAllCatalogedTeamIds, HISTORICAL_REGISTRY, mapNameToTeamId } from '../src/lib/team-resolver';
-import { teamLogo } from '../src/lib/assets';
+import { teamLogo, TEAM_SEASON_LOGOS } from '../src/lib/assets';
 
 test('1. Temporadas Canônicas Representativas (1950, 1970, 1990, 2010, 2026)', (t) => {
   // 1950: Maserati
@@ -554,4 +554,35 @@ test('19. OP-08.06D2: Homologação dos Dez Ativos Históricos Promovidos (T2, T
     assert.equal(simcaAfter.status, 'AFTER_DECEASE');
     assert.equal(simcaAfter.assetPath, null);
   }
+
+  // BMW_HISTORIC: exclusivamente 1952 (Classe B / EM_REVISAO); preservação de 1953, TEAM_LOGOS.BMW e BMW_SAUBER
+  assert.equal(mapNameToTeamId('BMW', 1952), 'BMW_HISTORIC');
+  assert.equal(mapNameToTeamId('BMW Sauber', 2006), 'BMW_SAUBER');
+  assert.equal(mapNameToTeamId('BMW'), 'BMW_SAUBER');
+
+  const bmw1951 = resolveTeamLogo('BMW_HISTORIC', 1951);
+  assert.equal(bmw1951.status, 'BEFORE_ORIGIN');
+  assert.equal(bmw1951.assetPath, null);
+
+  const bmw1952 = resolveTeamLogo('BMW_HISTORIC', 1952);
+  assert.equal(bmw1952.status, 'FOUND');
+  assert.equal(bmw1952.matched, true);
+  assert.equal(bmw1952.assetPath, '/teams/historical/1952_bmw.png');
+  assert.equal(bmw1952.selectedEntry?.logo_id, 'BMW-1952');
+  assert.equal(bmw1952.rightsStatus.rightsClass, 'Classe B');
+  assert.equal(bmw1952.rightsStatus.verificationStatus, 'EM_REVISAO');
+  assert.equal(bmw1952.selectedEntry?.fallback_allowed, false);
+  assert.equal(teamLogo('BMW', 1952)?.url, '/teams/historical/1952_bmw.png');
+
+  const bmw1953 = resolveTeamLogo('BMW_HISTORIC', 1953);
+  assert.equal(bmw1953.status, 'AFTER_DECEASE');
+  assert.equal(bmw1953.assetPath, null);
+
+  assert.equal(teamLogo('BMW', 1953), null);
+  assert.equal(TEAM_SEASON_LOGOS['BMW'][1953]?.url, '/teams/bmw_classic.svg');
+  assert.equal(teamLogo('BMW')?.url, '/teams/bmw_classic.svg');
+
+  const bmwSauber2006 = resolveTeamLogo('BMW_SAUBER', 2006);
+  assert.equal(bmwSauber2006.status, 'FOUND');
+  assert.equal(bmwSauber2006.assetPath, '/teams/bmw_sauber.svg');
 });
