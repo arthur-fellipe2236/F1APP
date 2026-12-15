@@ -1691,27 +1691,6 @@ export const HISTORICAL_REGISTRY: readonly TeamLogoRecord[] = [
     priority: 100
   },
   {
-    team_id: "ASTON_BUTTERWORTH",
-    team_name: "Aston Butterworth",
-    constructor_name: "Aston Butterworth",
-    official_entrant_name: "Aston Butterworth",
-    lineage_id: "PIONEER-ASTON-BUTTERWORTH",
-    season_start: 1952,
-    season_end: 1952,
-    logo_id: "ASTON-BUTTERWORTH-1952",
-    asset_path: "/teams/historical/1952_aston_butterworth.png",
-    asset_format: "PNG",
-    source_url: "",
-    source_description: "Asset fornecido pelo usuário do projeto F1APP (OP-ASTON-BUTTERWORTH-1952)",
-    historical_evidence: "Escudo clássico Aston Butterworth 1952 (Bill Aston e Archie Butterworth, NB41/NB42).",
-    rights_class: "Classe B",
-    rights_basis: "Identificação histórica/enciclopédica da equipe Aston Butterworth no F1APP; pendente de documentação formal de origem.",
-    verification_status: "EM_REVISAO",
-    fallback_allowed: false,
-    variant: "primary_official",
-    priority: 100
-  },
-  {
     team_id: "MILANO",
     team_name: "Milano",
     constructor_name: "Milano",
