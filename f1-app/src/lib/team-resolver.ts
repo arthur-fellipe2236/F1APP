@@ -2282,6 +2282,9 @@ export function resolveTeamLogo(
   // 6. Filtro de quarentena de integridade e direitos
   const allowQuarantine = options?.allowQuarantined ?? false;
   const approvedCandidates = matchingCandidates.filter((cand) => {
+    // Bloqueio de direitos não pode ser contornado pelo modo de inspeção.
+    if (cand.rights_class === 'DESCONHECIDA') return false;
+    if (cand.verification_status === 'PENDENTE_LICENCA') return false;
     if (allowQuarantine) return true;
     if (cand.rights_class === 'Classe D') return false;
     if (cand.verification_status === 'QUARENTENA') return false;
@@ -2298,7 +2301,7 @@ export function resolveTeamLogo(
       reasonCode: 'SEC_RIGHTS_OR_CORRUPT_ASSET',
       diagnosticMessage: `Identidade visual da equipe ${bounds.teamName} para a temporada ${season} retida em quarentena técnica ou de governança de direitos.`,
       selectedEntry: quarantined,
-      assetPath: quarantined.asset_path,
+      assetPath: null,
       selectedVariant: quarantined.variant,
       historicalEvidence: quarantined.historical_evidence,
       integrityStatus: quarantined.verification_status === 'QUARENTENA' ? 'CORRUPT_XML' : 'VALID_SVG',
