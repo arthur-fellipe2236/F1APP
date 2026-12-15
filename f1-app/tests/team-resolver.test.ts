@@ -585,4 +585,30 @@ test('19. OP-08.06D2: Homologação dos Dez Ativos Históricos Promovidos (T2, T
   const bmwSauber2006 = resolveTeamLogo('BMW_SAUBER', 2006);
   assert.equal(bmwSauber2006.status, 'FOUND');
   assert.equal(bmwSauber2006.assetPath, '/teams/bmw_sauber.svg');
+
+  // AFM: exclusivamente 1952-1953 (Classe B / EM_REVISAO) e fallback legado preservado
+  assert.equal(mapNameToTeamId('AFM', 1952), 'AFM');
+  assert.equal(mapNameToTeamId('Alex von Falkenhausen Motorenbau', 1953), 'AFM');
+
+  const afm1951 = resolveTeamLogo('AFM', 1951);
+  assert.equal(afm1951.status, 'BEFORE_ORIGIN');
+  assert.equal(afm1951.assetPath, null);
+
+  for (const season of [1952, 1953]) {
+    const afm = resolveTeamLogo('AFM', season);
+    assert.equal(afm.status, 'FOUND');
+    assert.equal(afm.matched, true);
+    assert.equal(afm.assetPath, '/teams/historical/1952_afm.png');
+    assert.equal(afm.selectedEntry?.logo_id, 'AFM-1952');
+    assert.equal(afm.rightsStatus.rightsClass, 'Classe B');
+    assert.equal(afm.rightsStatus.verificationStatus, 'EM_REVISAO');
+    assert.equal(afm.selectedEntry?.fallback_allowed, false);
+    assert.equal(teamLogo('AFM', season)?.url, '/teams/historical/1952_afm.png');
+  }
+
+  const afm1954 = resolveTeamLogo('AFM', 1954);
+  assert.equal(afm1954.status, 'AFTER_DECEASE');
+  assert.equal(afm1954.assetPath, null);
+
+  assert.equal(teamLogo('AFM')?.url, '/teams/afm.svg');
 });

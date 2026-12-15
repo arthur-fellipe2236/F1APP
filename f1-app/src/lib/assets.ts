@@ -657,8 +657,8 @@ export const TEAM_SEASON_LOGOS: Record<string, Record<number, TeamLogoAsset>> = 
     1950: { url: "/teams/adams.svg", color: "#0A1F3F", className: "object-contain p-0.5 filter-none" },
   },
   "AFM": {
-    1952: { url: "/teams/afm.svg", color: "#0D223F", className: "object-contain p-0.5 filter-none" },
-    1953: { url: "/teams/afm.svg", color: "#0D223F", className: "object-contain p-0.5 filter-none" },
+    1952: { url: "/teams/historical/1952_afm.png", color: "#0D223F", className: "object-contain p-0.5 filter-none" },
+    1953: { url: "/teams/historical/1952_afm.png", color: "#0D223F", className: "object-contain p-0.5 filter-none" },
   },
   "Schroeder": {
     1951: { url: "/teams/schroeder.svg", color: "#26050A", className: "object-contain p-0.5 filter-none" },
