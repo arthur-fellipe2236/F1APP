@@ -96,4 +96,11 @@ test('Validação Completa dos 14 Emblemas Históricos Homologados da Temporada 
     assert.equal(teamLogo('Écurie Belge', 1950)?.url, '/teams/historical/1950_ecurie_belge.png');
     assert.equal(teamLogo('Écurie Lutetia', 1950)?.url, '/teams/historical/1950_ecurie_lutetia.png');
   });
+
+  // 6. Alfa Romeo (1950-1951) e ausência em 1952
+  await t.test('6. Alfa Romeo resolve 1950_alfa_romeo.png em 1950-1951 e null em 1952', () => {
+    assert.equal(teamLogo('Alfa Romeo', 1950)?.url, '/teams/historical/1950_alfa_romeo.png');
+    assert.equal(teamLogo('Alfa Romeo', 1951)?.url, '/teams/historical/1950_alfa_romeo.png');
+    assert.equal(teamLogo('Alfa Romeo', 1952), null);
+  });
 });

@@ -396,12 +396,17 @@ test('19. OP-08.06D2: Homologação dos Dez Ativos Históricos Promovidos (T2, T
   assert.equal(merc2014.assetPath, '/teams/mercedes_amg_petronas.svg');
   assert.notEqual(merc1954.assetPath, merc2014.assetPath);
 
-  // Alfa Romeo: 1950 como símbolo secundário esportivo
+  // Alfa Romeo: 1950-1951 com PNG histórico
   const alfa1950 = resolveTeamLogo('ALFA_ROMEO_WORKS1', 1950);
   assert.equal(alfa1950.status, 'FOUND');
-  assert.equal(alfa1950.assetPath, '/teams/alfa_romeo_1950.svg');
+  assert.equal(alfa1950.assetPath, '/teams/historical/1950_alfa_romeo.png');
   assert.equal(alfa1950.selectedVariant, 'secondary_sports');
   assert.equal(alfa1950.selectedEntry?.logo_id, 'ALF-1950');
+
+  const alfa1951 = resolveTeamLogo('ALFA_ROMEO_WORKS1', 1951);
+  assert.equal(alfa1951.status, 'FOUND');
+  assert.equal(alfa1951.assetPath, '/teams/historical/1950_alfa_romeo.png');
+  assert.equal(alfa1951.selectedEntry?.logo_id, 'ALF-1950');
 
   // Alpine: 2021 a 2026 unificado
   const alp2021 = resolveTeamLogo('ALPINE', 2021);
