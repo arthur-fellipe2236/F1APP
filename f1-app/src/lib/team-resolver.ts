@@ -1628,6 +1628,27 @@ export const HISTORICAL_REGISTRY: readonly TeamLogoRecord[] = [
     priority: 100
   },
   {
+    team_id: "BMW_HISTORIC",
+    team_name: "BMW",
+    constructor_name: "BMW",
+    official_entrant_name: "BMW",
+    lineage_id: "PIONEER-BMW",
+    season_start: 1952,
+    season_end: 1952,
+    logo_id: "BMW-1952",
+    asset_path: "/teams/historical/1952_bmw.png",
+    asset_format: "PNG",
+    source_url: "",
+    source_description: "Asset preparado bmw_prepared_transparent.png (OP-BMW-1952.01/02)",
+    historical_evidence: "Emblema circular clássico BMW utilizado na temporada de 1952.",
+    rights_class: "Classe B",
+    rights_basis: "Identificação histórica/enciclopédica da marca BMW no F1APP; pendente de documentação formal de origem.",
+    verification_status: "EM_REVISAO",
+    fallback_allowed: false,
+    variant: "primary_official",
+    priority: 100
+  },
+  {
     team_id: "MILANO",
     team_name: "Milano",
     constructor_name: "Milano",
@@ -2694,7 +2715,11 @@ export function mapNameToTeamId(name: string, season?: number): string | null {
     return season && season >= 2010 ? 'LOTUS_ENSTONE' : 'LOTUS_CLASSIC';
   }
 
-  if (lower.includes('bmw sauber') || lower === 'bmw') return 'BMW_SAUBER';
+  if (lower.includes('bmw sauber')) return 'BMW_SAUBER';
+  if (lower === 'bmw') {
+    if (season === 1952) return 'BMW_HISTORIC';
+    return 'BMW_SAUBER';
+  }
   if (lower.includes('kick sauber') || lower.includes('stake')) return 'KICK_SAUBER';
   if (lower.includes('alfa romeo') || lower.includes('alfaromeo')) {
     if (season && season <= 1951) return 'ALFA_ROMEO_WORKS1';
