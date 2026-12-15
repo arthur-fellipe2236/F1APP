@@ -1607,6 +1607,27 @@ export const HISTORICAL_REGISTRY: readonly TeamLogoRecord[] = [
     priority: 100
   },
   {
+    team_id: "SIMCA",
+    team_name: "Simca",
+    constructor_name: "Simca",
+    official_entrant_name: "Simca",
+    lineage_id: "PIONEER-SIMCA",
+    season_start: 1952,
+    season_end: 1953,
+    logo_id: "SIMCA-1952",
+    asset_path: "/teams/historical/1952_simca.png",
+    asset_format: "PNG",
+    source_url: "",
+    source_description: "Asset fornecido pelo usuário do projeto F1APP (OP-SIMCA-1952-1958)",
+    historical_evidence: "Emblema clássico Simca (losango azul/vermelho com andorinha) aplicado às entradas Simca nas temporadas 1952-1953.",
+    rights_class: "Classe B",
+    rights_basis: "Identificação histórica/enciclopédica da marca Simca no F1APP; pendente de documentação formal de origem.",
+    verification_status: "EM_REVISAO",
+    fallback_allowed: false,
+    variant: "primary_official",
+    priority: 100
+  },
+  {
     team_id: "MILANO",
     team_name: "Milano",
     constructor_name: "Milano",
@@ -1623,6 +1644,27 @@ export const HISTORICAL_REGISTRY: readonly TeamLogoRecord[] = [
     rights_class: "Classe A",
     rights_basis: "Domínio público histórico.",
     verification_status: "VERIFICADO",
+    fallback_allowed: false,
+    variant: "primary_official",
+    priority: 100
+  },
+  {
+    team_id: "SIMCA",
+    team_name: "Simca",
+    constructor_name: "Simca",
+    official_entrant_name: "Simca",
+    lineage_id: "PIONEER-SIMCA",
+    season_start: 1952,
+    season_end: 1953,
+    logo_id: "SIMCA-1952",
+    asset_path: "/teams/historical/1952_simca.png",
+    asset_format: "PNG",
+    source_url: "",
+    source_description: "Asset fornecido pelo usuário do projeto F1APP (OP-SIMCA-1952-1958)",
+    historical_evidence: "Emblema clássico Simca (losango azul/vermelho com andorinha) aplicado às entradas Simca nas temporadas 1952-1953.",
+    rights_class: "Classe B",
+    rights_basis: "Identificação histórica/enciclopédica da marca Simca no F1APP; pendente de documentação formal de origem.",
+    verification_status: "EM_REVISAO",
     fallback_allowed: false,
     variant: "primary_official",
     priority: 100
@@ -2592,6 +2634,9 @@ export function mapNameToTeamId(name: string, season?: number): string | null {
 
   // 1. Verificação direta se já é um team_id canônico
   if (TEAM_BOUNDS_MAP[upper]) {
+    if (upper === 'SIMCA' && (season === 1950 || season === 1951)) {
+      return 'SIMCA_GORDINI';
+    }
     return upper;
   }
 
@@ -2671,6 +2716,7 @@ export function mapNameToTeamId(name: string, season?: number): string | null {
 
   // 4. Mapeamentos Diretos e Invariantes da Temporada 1950
   if (lower.includes('simca-gordini') || lower.includes('simca gordini') || (lower.includes('simca') && (season === 1950 || season === 1951))) return 'SIMCA_GORDINI';
+  if (lower.includes('simca')) return 'SIMCA';
   if (lower === 'era' || lower.includes('english racing automobiles') || lower.includes('e.r.a.')) return 'ERA';
   if (lower === 'alta' || lower.includes('alta car')) return 'ALTA';
   if (lower.includes('milano')) return 'MILANO';
