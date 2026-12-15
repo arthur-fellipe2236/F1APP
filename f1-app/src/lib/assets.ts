@@ -1177,10 +1177,12 @@ export const TEAM_SEASON_LOGOS: Record<string, Record<number, TeamLogoAsset>> = 
     ...Object.fromEntries(Array.from({ length: 9 }, (_, i) => [1970 + i, { url: "/classic/surtees.svg", color: "#002B7F", className: "object-contain p-0.5 filter-none" }])),
   },
   "BRM": {
-    ...Object.fromEntries(Array.from({ length: 27 }, (_, i) => [1951 + i, { url: "/classic/brm.svg", color: "#004225", className: "object-contain p-0.5 filter-none" }])),
+    ...Object.fromEntries(Array.from({ length: 3 }, (_, i) => [1951 + i, { url: "/teams/historical/1951_brm.png", color: "#004225", className: "object-contain p-0.5 filter-none" }])),
+    ...Object.fromEntries(Array.from({ length: 24 }, (_, i) => [1954 + i, { url: "/classic/brm.svg", color: "#004225", className: "object-contain p-0.5 filter-none" }])),
   },
   "British Racing Motors": {
-    ...Object.fromEntries(Array.from({ length: 27 }, (_, i) => [1951 + i, { url: "/classic/brm.svg", color: "#004225", className: "object-contain p-0.5 filter-none" }])),
+    ...Object.fromEntries(Array.from({ length: 3 }, (_, i) => [1951 + i, { url: "/teams/historical/1951_brm.png", color: "#004225", className: "object-contain p-0.5 filter-none" }])),
+    ...Object.fromEntries(Array.from({ length: 24 }, (_, i) => [1954 + i, { url: "/classic/brm.svg", color: "#004225", className: "object-contain p-0.5 filter-none" }])),
   },
   "Matra": {
     ...Object.fromEntries(Array.from({ length: 5 }, (_, i) => [1968 + i, { url: "/classic/matra.svg", color: "#0038A8", className: "object-contain p-0.5 filter-none" }])),
@@ -2559,6 +2561,9 @@ export function teamLogo(name: string, season?: number): TeamLogoAsset | null {
     return { url: "/classic/surtees.svg", color: "#002B7F", className: "object-contain p-0.5 filter-none" }
   }
   if (canonical === "BRM" || canonical === "British Racing Motors" || name.toLowerCase().includes("brm") || name.toLowerCase().includes("british racing motors")) {
+    if (season && season >= 1951 && season <= 1953 && canonical !== "BRM-Ford" && !name.toLowerCase().includes("brm-ford")) {
+      return { url: "/teams/historical/1951_brm.png", color: "#004225", className: "object-contain p-0.5 filter-none" }
+    }
     return { url: "/classic/brm.svg", color: "#004225", className: "object-contain p-0.5 filter-none" }
   }
   if (canonical === "Matra" || canonical === "Equipe Matra Sports" || name.toLowerCase().includes("matra")) {
