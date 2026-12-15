@@ -459,4 +459,24 @@ test('19. OP-08.06D2: Homologação dos Dez Ativos Históricos Promovidos (T2, T
   const ver1954 = resolveTeamLogo('VERITAS', 1954);
   assert.equal(ver1954.status, 'AFTER_DECEASE');
   assert.equal(ver1954.assetPath, null);
+
+  // OSCA: 1951-1958 com PNG aprovado; 1950 BEFORE_ORIGIN; 1959 AFTER_DECEASE; preservação de Cooper-OSCA e De Tomaso-Osca
+  assert.equal(mapNameToTeamId('OSCA'), 'OSCA');
+  assert.equal(mapNameToTeamId('Cooper-OSCA', 1959), 'COOPER');
+  assert.equal(mapNameToTeamId('De Tomaso-Osca', 1961), null);
+  for (const season of [1951, 1952, 1953, 1954, 1955, 1956, 1957, 1958]) {
+    const osca = resolveTeamLogo('OSCA', season);
+    assert.equal(osca.status, 'FOUND');
+    assert.equal(osca.matched, true);
+    assert.equal(osca.assetPath, '/teams/historical/1951_osca.png');
+    assert.equal(osca.selectedEntry?.logo_id, 'OSC-1951');
+    assert.equal(osca.rightsStatus.rightsClass, 'Classe B');
+    assert.equal(osca.rightsStatus.verificationStatus, 'EM_REVISAO');
+  }
+  const osca1950 = resolveTeamLogo('OSCA', 1950);
+  assert.equal(osca1950.status, 'BEFORE_ORIGIN');
+  assert.equal(osca1950.assetPath, null);
+  const osca1959 = resolveTeamLogo('OSCA', 1959);
+  assert.equal(osca1959.status, 'AFTER_DECEASE');
+  assert.equal(osca1959.assetPath, null);
 });

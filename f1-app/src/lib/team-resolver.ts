@@ -1733,6 +1733,27 @@ export const HISTORICAL_REGISTRY: readonly TeamLogoRecord[] = [
     priority: 100
   },
   {
+    team_id: "OSCA",
+    team_name: "OSCA",
+    constructor_name: "OSCA",
+    official_entrant_name: "Officine Specializzate Costruzione Automobili",
+    lineage_id: "PIONEER-OSCA",
+    season_start: 1951,
+    season_end: 1958,
+    logo_id: "OSC-1951",
+    asset_path: "/teams/historical/1951_osca.png",
+    asset_format: "PNG",
+    source_url: "",
+    source_description: "Asset fornecido pelo usuário do projeto F1APP (OP-OSCA-1951-1958)",
+    historical_evidence: "Emblema da O.S.C.A. Fratelli Maserati Bologna utilizado como identidade histórica do construtor entre 1951 e 1958.",
+    rights_class: "Classe B",
+    rights_basis: "Identificação histórica/enciclopédica da marca OSCA no F1APP; pendente de documentação formal de origem.",
+    verification_status: "EM_REVISAO",
+    fallback_allowed: false,
+    variant: "primary_official",
+    priority: 100
+  },
+  {
     team_id: "ECURIE_BELGE",
     team_name: "Écurie Belge",
     constructor_name: "Écurie Belge",
@@ -2646,6 +2667,7 @@ export function mapNameToTeamId(name: string, season?: number): string | null {
   if (lower.includes('lancia')) return 'LANCIA';
   if (lower.includes('talbot')) return 'TALBOT_LAGO';
   if (lower.includes('veritas')) return 'VERITAS';
+  if (lower.includes('osca') && !lower.includes('tomaso') && !lower.includes('cooper')) return 'OSCA';
   if (lower.includes('gordini')) return 'GORDINI';
   if (lower.includes('connaught')) return 'CONNAUGHT';
   if (lower.includes('hwm')) return 'HWM';
