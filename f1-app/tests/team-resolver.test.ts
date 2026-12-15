@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { resolveTeamLogo, getTeamHistoricalBounds, getAllCatalogedTeamIds, HISTORICAL_REGISTRY } from '../src/lib/team-resolver';
+import { resolveTeamLogo, getTeamHistoricalBounds, getAllCatalogedTeamIds, HISTORICAL_REGISTRY, mapNameToTeamId } from '../src/lib/team-resolver';
 
 test('1. Temporadas Canônicas Representativas (1950, 1970, 1990, 2010, 2026)', (t) => {
   // 1950: Maserati
@@ -441,4 +441,22 @@ test('19. OP-08.06D2: Homologação dos Dez Ativos Históricos Promovidos (T2, T
   const tal1952 = resolveTeamLogo('TALBOT_LAGO', 1952);
   assert.equal(tal1952.status, 'AFTER_DECEASE');
   assert.equal(tal1952.assetPath, null);
+
+  // Veritas: 1951-1953 com PNG aprovado e ausência em 1950 e 1954
+  assert.equal(mapNameToTeamId('Veritas'), 'VERITAS');
+  for (const season of [1951, 1952, 1953]) {
+    const ver = resolveTeamLogo('VERITAS', season);
+    assert.equal(ver.status, 'FOUND');
+    assert.equal(ver.matched, true);
+    assert.equal(ver.assetPath, '/teams/historical/1951_veritas.png');
+    assert.equal(ver.selectedEntry?.logo_id, 'VER-1951');
+    assert.notEqual(ver.rightsStatus.rightsClass, 'Classe A');
+    assert.notEqual(ver.rightsStatus.verificationStatus, 'VERIFICADO');
+  }
+  const ver1950 = resolveTeamLogo('VERITAS', 1950);
+  assert.equal(ver1950.status, 'BEFORE_ORIGIN');
+  assert.equal(ver1950.assetPath, null);
+  const ver1954 = resolveTeamLogo('VERITAS', 1954);
+  assert.equal(ver1954.status, 'AFTER_DECEASE');
+  assert.equal(ver1954.assetPath, null);
 });
