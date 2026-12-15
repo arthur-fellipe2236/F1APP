@@ -412,4 +412,18 @@ test('19. OP-08.06D2: Homologação dos Dez Ativos Históricos Promovidos (T2, T
   assert.equal(gorAllowed.status, 'FOUND');
   assert.equal(gorAllowed.assetPath, '/teams/gordini.svg');
   assert.equal(gorAllowed.selectedEntry?.logo_id, 'GOR-1950');
+
+  // Talbot-Lago: 1950-1951 regularizado com criação própria autorizada (Classe A / VERIFICADO).
+  for (const season of [1950, 1951]) {
+    const talbot = resolveTeamLogo('TALBOT_LAGO', season);
+    assert.equal(talbot.status, 'FOUND');
+    assert.equal(talbot.matched, true);
+    assert.equal(talbot.assetPath, '/teams/historical/1950_talbot_lago.png');
+    assert.equal(talbot.selectedEntry?.logo_id, 'TAL-1950-HIST');
+    assert.equal(talbot.rightsStatus.rightsClass, 'Classe A');
+    assert.equal(talbot.rightsStatus.verificationStatus, 'VERIFICADO');
+  }
+  const tal1952 = resolveTeamLogo('TALBOT_LAGO', 1952);
+  assert.equal(tal1952.status, 'AFTER_DECEASE');
+  assert.equal(tal1952.assetPath, null);
 });

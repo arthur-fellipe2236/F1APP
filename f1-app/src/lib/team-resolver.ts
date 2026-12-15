@@ -1670,6 +1670,27 @@ export const HISTORICAL_REGISTRY: readonly TeamLogoRecord[] = [
     priority: 100
   },
   {
+    team_id: "TALBOT_LAGO",
+    team_name: "Talbot-Lago",
+    constructor_name: "Talbot-Lago",
+    official_entrant_name: "Não consolidado — verificar por temporada",
+    lineage_id: "PIONEER-TALBOT-LAGO",
+    season_start: 1950,
+    season_end: 1951,
+    logo_id: "TAL-1950-HIST",
+    asset_path: "/teams/historical/1950_talbot_lago.png",
+    asset_format: "PNG",
+    source_url: "",
+    source_description: "Criação própria fornecida pelo usuário do projeto F1APP (OP-LOGOS-22.7)",
+    historical_evidence: "A imagem representa a identidade do construtor Talbot-Lago em 1950–1951; este registro não afirma que o inscrito oficial foi o mesmo nas duas temporadas.",
+    rights_class: "Classe A",
+    rights_basis: "Criação própria declarada pelo usuário, com autorização explícita para uso no F1APP.",
+    verification_status: "VERIFICADO",
+    fallback_allowed: false,
+    variant: "primary_official",
+    priority: 100
+  },
+  {
     team_id: "ECURIE_BELGE",
     team_name: "Écurie Belge",
     constructor_name: "Écurie Belge",
@@ -2261,6 +2282,9 @@ export function resolveTeamLogo(
   // 6. Filtro de quarentena de integridade e direitos
   const allowQuarantine = options?.allowQuarantined ?? false;
   const approvedCandidates = matchingCandidates.filter((cand) => {
+    // Bloqueio de direitos não pode ser contornado pelo modo de inspeção.
+    if (cand.rights_class === 'DESCONHECIDA') return false;
+    if (cand.verification_status === 'PENDENTE_LICENCA') return false;
     if (allowQuarantine) return true;
     if (cand.rights_class === 'Classe D') return false;
     if (cand.verification_status === 'QUARENTENA') return false;
@@ -2277,7 +2301,7 @@ export function resolveTeamLogo(
       reasonCode: 'SEC_RIGHTS_OR_CORRUPT_ASSET',
       diagnosticMessage: `Identidade visual da equipe ${bounds.teamName} para a temporada ${season} retida em quarentena técnica ou de governança de direitos.`,
       selectedEntry: quarantined,
-      assetPath: quarantined.asset_path,
+      assetPath: null,
       selectedVariant: quarantined.variant,
       historicalEvidence: quarantined.historical_evidence,
       integrityStatus: quarantined.verification_status === 'QUARENTENA' ? 'CORRUPT_XML' : 'VALID_SVG',

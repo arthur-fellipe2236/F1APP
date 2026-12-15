@@ -79,4 +79,15 @@ test('Validação Completa dos 14 Emblemas Históricos Homologados da Temporada 
     // Kurtis Kraft mantém seu comportamento padrão de resolver via registry ou fallback limpo
     assert.ok(kk === null || kk?.url.includes('kurtis_kraft'));
   });
+
+  // 5. Talbot-Lago (1950-1951) e independência das equipes privadas
+  await t.test('5. Talbot-Lago resolve 1950_talbot_lago.png em 1950-1951, null em 1952 e preserva privados', () => {
+    assert.equal(teamLogo('Talbot-Lago', 1950)?.url, '/teams/historical/1950_talbot_lago.png');
+    assert.equal(teamLogo('Talbot-Lago', 1951)?.url, '/teams/historical/1950_talbot_lago.png');
+    assert.equal(teamLogo('Talbot-Lago', 1952), null);
+
+    assert.equal(teamLogo('Écurie Rosier', 1950)?.url, '/teams/historical/1950_ecurie_rosier.png');
+    assert.equal(teamLogo('Écurie Belge', 1950)?.url, '/teams/historical/1950_ecurie_belge.png');
+    assert.equal(teamLogo('Écurie Lutetia', 1950)?.url, '/teams/historical/1950_ecurie_lutetia.png');
+  });
 });

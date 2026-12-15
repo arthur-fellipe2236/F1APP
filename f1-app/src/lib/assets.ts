@@ -815,8 +815,8 @@ export const TEAM_SEASON_LOGOS: Record<string, Record<number, TeamLogoAsset>> = 
     1952: { url: "/teams/sherman.svg", color: "#200407", className: "object-contain p-0.5 filter-none" },
   },
   "Talbot-Lago": {
-    1950: { url: "/teams/talbot_lago.svg", color: "#0D2C68", className: "object-contain p-0.5 filter-none" },
-    1951: { url: "/teams/talbot_lago.svg", color: "#0D2C68", className: "object-contain p-0.5 filter-none" },
+    1950: { url: "/teams/historical/1950_talbot_lago.png", color: "#0D2C68", className: "object-contain p-0.5 filter-none" },
+    1951: { url: "/teams/historical/1950_talbot_lago.png", color: "#0D2C68", className: "object-contain p-0.5 filter-none" },
   },
   "Hall": {
     1951: { url: "/teams/hall.svg", color: "#0A1D3D", className: "object-contain p-0.5 filter-none" },
