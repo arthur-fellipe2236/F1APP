@@ -804,7 +804,7 @@ export const TEAM_SEASON_LOGOS: Record<string, Record<number, TeamLogoAsset>> = 
     1952: { url: "/teams/alta.svg", color: "#052618", className: "object-contain p-0.5 filter-none" },
   },
   "Aston Butterworth": {
-    1952: { url: "/teams/aston_butterworth.svg", color: "#04281A", className: "object-contain p-0.5 filter-none" },
+    1952: { url: "/teams/historical/1952_aston_butterworth.png", color: "#04281A", className: "object-contain p-0.5 filter-none" },
   },
   "Deidt": {
     1950: { url: "/teams/deidt.svg", color: "#081E42", className: "object-contain p-0.5 filter-none" },
