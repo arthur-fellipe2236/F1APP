@@ -796,7 +796,7 @@ export const TEAM_SEASON_LOGOS: Record<string, Record<number, TeamLogoAsset>> = 
     1953: { url: "/teams/historical/1951_veritas.png", color: "#181B22", className: "object-contain p-0.5 filter-none" },
   },
   "Frazer Nash": {
-    1952: { url: "/teams/frazer_nash.svg", color: "#042616", className: "object-contain p-0.5 filter-none" },
+    1952: { url: "/teams/historical/1952_frazer_nash.png", color: "#042616", className: "object-contain p-0.5 filter-none" },
   },
   "Alta": {
     1950: { url: "/teams/alta.svg", color: "#052618", className: "object-contain p-0.5 filter-none" },

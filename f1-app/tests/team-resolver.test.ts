@@ -611,4 +611,28 @@ test('19. OP-08.06D2: Homologação dos Dez Ativos Históricos Promovidos (T2, T
   assert.equal(afm1954.assetPath, null);
 
   assert.equal(teamLogo('AFM')?.url, '/teams/afm.svg');
+
+  // Frazer Nash: exclusivamente 1952 (Classe B / EM_REVISAO) e fallback legado preservado
+  assert.equal(mapNameToTeamId('Frazer Nash', 1952), 'FRAZER_NASH');
+  assert.equal(mapNameToTeamId('frazer-nash', 1952), 'FRAZER_NASH');
+
+  const fn1951 = resolveTeamLogo('FRAZER_NASH', 1951);
+  assert.equal(fn1951.status, 'BEFORE_ORIGIN');
+  assert.equal(fn1951.assetPath, null);
+
+  const fn1952 = resolveTeamLogo('FRAZER_NASH', 1952);
+  assert.equal(fn1952.status, 'FOUND');
+  assert.equal(fn1952.matched, true);
+  assert.equal(fn1952.assetPath, '/teams/historical/1952_frazer_nash.png');
+  assert.equal(fn1952.selectedEntry?.logo_id, 'FRAZER-NASH-1952');
+  assert.equal(fn1952.rightsStatus.rightsClass, 'Classe B');
+  assert.equal(fn1952.rightsStatus.verificationStatus, 'EM_REVISAO');
+  assert.equal(fn1952.selectedEntry?.fallback_allowed, false);
+  assert.equal(teamLogo('Frazer Nash', 1952)?.url, '/teams/historical/1952_frazer_nash.png');
+
+  const fn1953 = resolveTeamLogo('FRAZER_NASH', 1953);
+  assert.equal(fn1953.status, 'AFTER_DECEASE');
+  assert.equal(fn1953.assetPath, null);
+
+  assert.equal(teamLogo('Frazer Nash')?.url, '/teams/frazer_nash.svg');
 });

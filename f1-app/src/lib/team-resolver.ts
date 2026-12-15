@@ -1670,6 +1670,27 @@ export const HISTORICAL_REGISTRY: readonly TeamLogoRecord[] = [
     priority: 100
   },
   {
+    team_id: "FRAZER_NASH",
+    team_name: "Frazer Nash",
+    constructor_name: "Frazer Nash",
+    official_entrant_name: "Frazer Nash",
+    lineage_id: "PIONEER-FRAZER-NASH",
+    season_start: 1952,
+    season_end: 1952,
+    logo_id: "FRAZER-NASH-1952",
+    asset_path: "/teams/historical/1952_frazer_nash.png",
+    asset_format: "PNG",
+    source_url: "",
+    source_description: "Asset preparado frazer_nash_prepared_transparent.png (OP-FN-1952)",
+    historical_evidence: "Emblema histórico Frazer Nash aplicado exclusivamente à temporada 1952.",
+    rights_class: "Classe B",
+    rights_basis: "Identificação histórica/enciclopédica da equipe Frazer Nash no F1APP; pendente de formalização documental de direitos.",
+    verification_status: "EM_REVISAO",
+    fallback_allowed: false,
+    variant: "primary_official",
+    priority: 100
+  },
+  {
     team_id: "MILANO",
     team_name: "Milano",
     constructor_name: "Milano",
@@ -2764,6 +2785,7 @@ export function mapNameToTeamId(name: string, season?: number): string | null {
   if (lower.includes('simca-gordini') || lower.includes('simca gordini') || (lower.includes('simca') && (season === 1950 || season === 1951))) return 'SIMCA_GORDINI';
   if (lower.includes('simca')) return 'SIMCA';
   if (lower === 'afm' || lower.includes('alex von falkenhausen')) return 'AFM';
+  if (lower.includes('frazer nash') || lower.includes('frazer-nash')) return 'FRAZER_NASH';
   if (lower === 'era' || lower.includes('english racing automobiles') || lower.includes('e.r.a.')) return 'ERA';
   if (lower === 'alta' || lower.includes('alta car')) return 'ALTA';
   if (lower.includes('milano')) return 'MILANO';
