@@ -749,7 +749,7 @@ export const TEAM_SEASON_LOGOS: Record<string, Record<number, TeamLogoAsset>> = 
     1954: { url: "/teams/bromme.svg", color: "#240407", className: "object-contain p-0.5 filter-none" },
   },
   "HWM": {
-    ...Object.fromEntries(Array.from({ length: 4 }, (_, i) => [1951 + i, { url: "/teams/hwm.svg", color: "#042818", className: "object-contain p-0.5 filter-none" }])),
+    ...Object.fromEntries(Array.from({ length: 4 }, (_, i) => [1951 + i, { url: "/teams/historical/1951_hwm.png", color: "#042818", className: "object-contain p-0.5 filter-none" }])),
   },
   "Klenk": {
     1954: { url: "/teams/klenk.svg", color: "#1C2028", className: "object-contain p-0.5 filter-none" },
