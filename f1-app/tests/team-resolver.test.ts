@@ -635,4 +635,41 @@ test('19. OP-08.06D2: Homologação dos Dez Ativos Históricos Promovidos (T2, T
   assert.equal(fn1953.assetPath, null);
 
   assert.equal(teamLogo('Frazer Nash')?.url, '/teams/frazer_nash.svg');
+
+  // Connaught: segmentação 1952-1954 (PNG histórico Classe B/EM_REVISAO) vs 1955-1959 (SVG Classe A/VERIFICADO)
+  assert.equal(mapNameToTeamId('Connaught', 1952), 'CONNAUGHT');
+  assert.equal(mapNameToTeamId('Connaught Engineering', 1955), 'CONNAUGHT');
+
+  const con1951 = resolveTeamLogo('CONNAUGHT', 1951);
+  assert.equal(con1951.status, 'BEFORE_ORIGIN');
+  assert.equal(con1951.assetPath, null);
+
+  for (const season of [1952, 1953, 1954]) {
+    const con = resolveTeamLogo('CONNAUGHT', season);
+    assert.equal(con.status, 'FOUND');
+    assert.equal(con.matched, true);
+    assert.equal(con.assetPath, '/teams/historical/1952_connaught.png');
+    assert.equal(con.selectedEntry?.logo_id, 'CON-1952');
+    assert.equal(con.rightsStatus.rightsClass, 'Classe B');
+    assert.equal(con.rightsStatus.verificationStatus, 'EM_REVISAO');
+    assert.equal(con.selectedEntry?.fallback_allowed, false);
+    assert.equal(teamLogo('Connaught', season)?.url, '/teams/historical/1952_connaught.png');
+  }
+
+  for (const season of [1955, 1956, 1957, 1958, 1959]) {
+    const con = resolveTeamLogo('CONNAUGHT', season);
+    assert.equal(con.status, 'FOUND');
+    assert.equal(con.matched, true);
+    assert.equal(con.assetPath, '/teams/connaught.svg');
+    assert.equal(con.selectedEntry?.logo_id, 'CON-1955');
+    assert.equal(con.rightsStatus.rightsClass, 'Classe A');
+    assert.equal(con.rightsStatus.verificationStatus, 'VERIFICADO');
+    assert.equal(teamLogo('Connaught', season)?.url, '/teams/connaught.svg');
+  }
+
+  const con1960 = resolveTeamLogo('CONNAUGHT', 1960);
+  assert.equal(con1960.status, 'AFTER_DECEASE');
+  assert.equal(con1960.assetPath, null);
+
+  assert.equal(teamLogo('Connaught')?.url, '/teams/connaught.svg');
 });

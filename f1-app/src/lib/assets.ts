@@ -692,7 +692,8 @@ export const TEAM_SEASON_LOGOS: Record<string, Record<number, TeamLogoAsset>> = 
     1950: { url: "/teams/wetteroth.svg", color: "#1C1400", className: "object-contain p-0.5 filter-none" },
   },
   "Connaught": {
-    ...Object.fromEntries(Array.from({ length: 8 }, (_, i) => [1952 + i, { url: "/teams/connaught.svg", color: "#042817", className: "object-contain p-0.5 filter-none" }])),
+    ...Object.fromEntries(Array.from({ length: 3 }, (_, i) => [1952 + i, { url: "/teams/historical/1952_connaught.png", color: "#042817", className: "object-contain p-0.5 filter-none" }])),
+    ...Object.fromEntries(Array.from({ length: 5 }, (_, i) => [1955 + i, { url: "/teams/connaught.svg", color: "#042817", className: "object-contain p-0.5 filter-none" }])),
   },
   "Dunn": {
     1957: { url: "/teams/dunn.svg", color: "#0A2044", className: "object-contain p-0.5 filter-none" },
