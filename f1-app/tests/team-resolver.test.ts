@@ -554,4 +554,30 @@ test('19. OP-08.06D2: Homologação dos Dez Ativos Históricos Promovidos (T2, T
     assert.equal(simcaAfter.status, 'AFTER_DECEASE');
     assert.equal(simcaAfter.assetPath, null);
   }
+
+  // Aston Butterworth: exclusivamente 1952 (Classe B / EM_REVISAO); isolamento de Aston Martin e fallback legado preservado
+  assert.equal(mapNameToTeamId('Aston Butterworth'), 'ASTON_BUTTERWORTH');
+  assert.equal(mapNameToTeamId('Aston-Butterworth'), 'ASTON_BUTTERWORTH');
+  assert.equal(mapNameToTeamId('Aston Martin'), 'ASTON_MARTIN_MODERN');
+  assert.equal(mapNameToTeamId('Aston Martin Aramco Mercedes'), 'ASTON_MARTIN_MODERN');
+
+  const ab1951 = resolveTeamLogo('ASTON_BUTTERWORTH', 1951);
+  assert.equal(ab1951.status, 'BEFORE_ORIGIN');
+  assert.equal(ab1951.assetPath, null);
+
+  const ab1952 = resolveTeamLogo('ASTON_BUTTERWORTH', 1952);
+  assert.equal(ab1952.status, 'FOUND');
+  assert.equal(ab1952.matched, true);
+  assert.equal(ab1952.assetPath, '/teams/historical/1952_aston_butterworth.png');
+  assert.equal(ab1952.selectedEntry?.logo_id, 'ASTON-BUTTERWORTH-1952');
+  assert.equal(ab1952.rightsStatus.rightsClass, 'Classe B');
+  assert.equal(ab1952.rightsStatus.verificationStatus, 'EM_REVISAO');
+  assert.equal(ab1952.selectedEntry?.fallback_allowed, false);
+  assert.equal(teamLogo('Aston Butterworth', 1952)?.url, '/teams/historical/1952_aston_butterworth.png');
+
+  const ab1953 = resolveTeamLogo('ASTON_BUTTERWORTH', 1953);
+  assert.equal(ab1953.status, 'AFTER_DECEASE');
+  assert.equal(ab1953.assetPath, null);
+
+  assert.equal(teamLogo('Aston Butterworth')?.url, '/teams/aston_butterworth.svg');
 });

@@ -1628,6 +1628,27 @@ export const HISTORICAL_REGISTRY: readonly TeamLogoRecord[] = [
     priority: 100
   },
   {
+    team_id: "ASTON_BUTTERWORTH",
+    team_name: "Aston Butterworth",
+    constructor_name: "Aston Butterworth",
+    official_entrant_name: "Aston Butterworth",
+    lineage_id: "PIONEER-ASTON-BUTTERWORTH",
+    season_start: 1952,
+    season_end: 1952,
+    logo_id: "ASTON-BUTTERWORTH-1952",
+    asset_path: "/teams/historical/1952_aston_butterworth.png",
+    asset_format: "PNG",
+    source_url: "",
+    source_description: "Criação própria declarada pelo usuário do projeto F1APP em 15/12/2026 (OP-ASTON-BUTTERWORTH-1952.11)",
+    historical_evidence: "Escudo clássico Aston Butterworth 1952 (Bill Aston e Archie Butterworth, NB41/NB42).",
+    rights_class: "Classe B",
+    rights_basis: "Criação própria declarada pelo usuário em 15/12/2026; classificação de direitos e homologação ainda sujeitas aos critérios do projeto.",
+    verification_status: "EM_REVISAO",
+    fallback_allowed: false,
+    variant: "primary_official",
+    priority: 100
+  },
+  {
     team_id: "MILANO",
     team_name: "Milano",
     constructor_name: "Milano",
@@ -2717,6 +2738,7 @@ export function mapNameToTeamId(name: string, season?: number): string | null {
   // 4. Mapeamentos Diretos e Invariantes da Temporada 1950
   if (lower.includes('simca-gordini') || lower.includes('simca gordini') || (lower.includes('simca') && (season === 1950 || season === 1951))) return 'SIMCA_GORDINI';
   if (lower.includes('simca')) return 'SIMCA';
+  if (lower.includes('aston butterworth') || lower.includes('aston-butterworth')) return 'ASTON_BUTTERWORTH';
   if (lower === 'era' || lower.includes('english racing automobiles') || lower.includes('e.r.a.')) return 'ERA';
   if (lower === 'alta' || lower.includes('alta car')) return 'ALTA';
   if (lower.includes('milano')) return 'MILANO';
