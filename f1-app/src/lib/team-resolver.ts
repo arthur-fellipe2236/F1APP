@@ -1641,9 +1641,9 @@ export const HISTORICAL_REGISTRY: readonly TeamLogoRecord[] = [
     source_url: "",
     source_description: "Criação própria declarada pelo usuário do projeto F1APP em 15/12/2026 (OP-ASTON-BUTTERWORTH-1952.11)",
     historical_evidence: "Escudo clássico Aston Butterworth 1952 (Bill Aston e Archie Butterworth, NB41/NB42).",
-    rights_class: "Classe B",
-    rights_basis: "Criação própria declarada pelo usuário em 15/12/2026; classificação de direitos e homologação ainda sujeitas aos critérios do projeto.",
-    verification_status: "EM_REVISAO",
+    rights_class: "Classe A",
+    rights_basis: "Criação própria declarada pelo usuário, com autorização explícita para uso no F1APP confirmada em 15/12/2026.",
+    verification_status: "VERIFICADO",
     fallback_allowed: false,
     variant: "primary_official",
     priority: 100

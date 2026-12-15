@@ -570,8 +570,8 @@ test('19. OP-08.06D2: Homologação dos Dez Ativos Históricos Promovidos (T2, T
   assert.equal(ab1952.matched, true);
   assert.equal(ab1952.assetPath, '/teams/historical/1952_aston_butterworth.png');
   assert.equal(ab1952.selectedEntry?.logo_id, 'ASTON-BUTTERWORTH-1952');
-  assert.equal(ab1952.rightsStatus.rightsClass, 'Classe B');
-  assert.equal(ab1952.rightsStatus.verificationStatus, 'EM_REVISAO');
+  assert.equal(ab1952.rightsStatus.rightsClass, 'Classe A');
+  assert.equal(ab1952.rightsStatus.verificationStatus, 'VERIFICADO');
   assert.equal(ab1952.selectedEntry?.fallback_allowed, false);
   assert.equal(teamLogo('Aston Butterworth', 1952)?.url, '/teams/historical/1952_aston_butterworth.png');
 
