@@ -3228,7 +3228,7 @@ export const HISTORICAL_TEAM_METADATA: HistoricalTeamMetadataEntry[] = [
   },
   {
     canonicalName: "Mercedes",
-    displayName: "Daimler-Benz AG",
+    displayName: "Mercedes-Benz",
     entityType: "Works Constructor",
     baseCity: "Stuttgart",
     baseCountry: "Alemanha",
@@ -3244,7 +3244,7 @@ export const HISTORICAL_TEAM_METADATA: HistoricalTeamMetadataEntry[] = [
   },
   {
     canonicalName: "Mercedes",
-    displayName: "Mercedes-AMG Petronas F1 Team",
+    displayName: "Mercedes GP Petronas F1 Team",
     entityType: "Works Constructor",
     baseCity: "Brackley",
     baseCountry: "Alemanha",
@@ -3253,6 +3253,70 @@ export const HISTORICAL_TEAM_METADATA: HistoricalTeamMetadataEntry[] = [
     foundedYear: 2010,
     foundationEntity: "Mercedes-Benz Grand Prix Ltd. (aquisição da Brawn GP em 2009/2010)",
     validFrom: 2010,
+    validUntil: 2011,
+    competitionScope: "WORLD_CHAMPIONSHIP",
+    sourceStatus: "VERIFIED",
+    sourceReference: "Mercedes-AMG F1 Team Official Records"
+  },
+  {
+    canonicalName: "Mercedes",
+    displayName: "Mercedes-AMG Petronas F1 Team",
+    entityType: "Works Constructor",
+    baseCity: "Brackley",
+    baseCountry: "Alemanha",
+    engineManufacturer: "Mercedes",
+    engineModel: "Mercedes-AMG F1 M15 E Performance 1.6L V6 Turbo Híbrido",
+    foundedYear: 2010,
+    foundationEntity: "Mercedes-Benz Grand Prix Ltd. (aquisição da Brawn GP em 2009/2010)",
+    validFrom: 2012,
+    validUntil: 2017,
+    competitionScope: "WORLD_CHAMPIONSHIP",
+    sourceStatus: "VERIFIED",
+    sourceReference: "Mercedes-AMG F1 Team Official Records"
+  },
+  {
+    canonicalName: "Mercedes",
+    displayName: "Mercedes-AMG Petronas Motorsport",
+    entityType: "Works Constructor",
+    baseCity: "Brackley",
+    baseCountry: "Alemanha",
+    engineManufacturer: "Mercedes",
+    engineModel: "Mercedes-AMG F1 M15 E Performance 1.6L V6 Turbo Híbrido",
+    foundedYear: 2010,
+    foundationEntity: "Mercedes-Benz Grand Prix Ltd. (aquisição da Brawn GP em 2009/2010)",
+    validFrom: 2018,
+    validUntil: 2019,
+    competitionScope: "WORLD_CHAMPIONSHIP",
+    sourceStatus: "VERIFIED",
+    sourceReference: "Mercedes-AMG F1 Team Official Records"
+  },
+  {
+    canonicalName: "Mercedes",
+    displayName: "Mercedes-AMG Petronas F1 Team",
+    entityType: "Works Constructor",
+    baseCity: "Brackley",
+    baseCountry: "Alemanha",
+    engineManufacturer: "Mercedes",
+    engineModel: "Mercedes-AMG F1 M15 E Performance 1.6L V6 Turbo Híbrido",
+    foundedYear: 2010,
+    foundationEntity: "Mercedes-Benz Grand Prix Ltd. (aquisição da Brawn GP em 2009/2010)",
+    validFrom: 2020,
+    validUntil: 2025,
+    competitionScope: "WORLD_CHAMPIONSHIP",
+    sourceStatus: "VERIFIED",
+    sourceReference: "Mercedes-AMG F1 Team Official Records"
+  },
+  {
+    canonicalName: "Mercedes",
+    displayName: "Mercedes-AMG PETRONAS Formula One Team",
+    entityType: "Works Constructor",
+    baseCity: "Brackley",
+    baseCountry: "Alemanha",
+    engineManufacturer: "Mercedes",
+    engineModel: "Mercedes-AMG F1 M15 E Performance 1.6L V6 Turbo Híbrido",
+    foundedYear: 2010,
+    foundationEntity: "Mercedes-Benz Grand Prix Ltd. (aquisição da Brawn GP em 2009/2010)",
+    validFrom: 2026,
     validUntil: 2026,
     competitionScope: "WORLD_CHAMPIONSHIP",
     sourceStatus: "VERIFIED",
@@ -3839,6 +3903,18 @@ export function formatTeamHeadquarters(city?: string | null, country?: string | 
 }
 
 
+const MERCEDES_DISPLAY_ALIASES = new Set([
+  "mercedes",
+  "mercedes-benz",
+  "mercedes gp",
+  "mercedes gp petronas f1 team",
+  "mercedes-amg",
+  "mercedes-amg petronas",
+  "mercedes-amg petronas f1 team",
+  "mercedes-amg petronas motorsport",
+  "mercedes-amg petronas formula one team",
+])
+
 export function displayTeamName(name: string | null, season?: number): string {
   if (!name) return ""
   
@@ -3851,9 +3927,14 @@ export function displayTeamName(name: string | null, season?: number): string {
   if (name === "AlphaTauri" || (name === "RB" && season && season >= 2020 && season <= 2023)) {
     return "Scuderia AlphaTauri"
   }
-  if (name === "Mercedes" || name === "Mercedes-AMG" || name === "Mercedes-AMG Petronas" || name === "Mercedes-AMG Petronas F1 Team") {
+  if (MERCEDES_DISPLAY_ALIASES.has(name.trim().toLowerCase())) {
+    if (season && season >= 1954 && season <= 1955) return "Mercedes-Benz"
     if (season && season >= 2010 && season <= 2011) return "Mercedes GP Petronas F1 Team"
-    return "Mercedes-AMG Petronas F1 Team"
+    if (season && season >= 2012 && season <= 2017) return "Mercedes-AMG Petronas F1 Team"
+    if (season && season >= 2018 && season <= 2019) return "Mercedes-AMG Petronas Motorsport"
+    if (season && season >= 2020 && season <= 2025) return "Mercedes-AMG Petronas F1 Team"
+    if (season === 2026) return "Mercedes-AMG PETRONAS Formula One Team"
+    return name
   }
   if (name === "Toro Rosso") {
     return "Scuderia Toro Rosso"
@@ -4073,10 +4154,6 @@ export function displayTeamName(name: string | null, season?: number): string {
     if (season && season >= 2020 && season <= 2023) return "Scuderia Ferrari"
     if (!season) return "Scuderia Ferrari HP"
     return "Scuderia Ferrari"
-  }
-
-  if (name === "Mercedes" || name === "Mercedes-AMG Petronas" || name === "Mercedes-AMG Petronas F1 Team") {
-    return "Mercedes-AMG Petronas F1 Team"
   }
 
   if (name === "McLaren" || name === "Mclaren" || name === "McLaren F1 Team" || name === "Mclaren F1 Team") {
