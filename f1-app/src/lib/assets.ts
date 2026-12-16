@@ -729,8 +729,8 @@ export const TEAM_SEASON_LOGOS: Record<string, Record<number, TeamLogoAsset>> = 
     1956: { url: "/teams/stevens.svg", color: "#1C0608", className: "object-contain p-0.5 filter-none" },
   },
   "Lancia": {
-    1954: { url: "/teams/lancia.svg", color: "#0A2454", className: "object-contain p-0.5 filter-none" },
-    1955: { url: "/teams/lancia.svg", color: "#0A2454", className: "object-contain p-0.5 filter-none" },
+    1954: { url: "/teams/historical/1954_lancia.png", color: "#0A2454", className: "object-contain p-0.5 filter-none" },
+    1955: { url: "/teams/historical/1954_lancia.png", color: "#0A2454", className: "object-contain p-0.5 filter-none" },
   },
   "Arzani-Volpini": {
     1955: { url: "/teams/arzani_volpini.svg", color: "#1F0407", className: "object-contain p-0.5 filter-none" },
@@ -1509,7 +1509,6 @@ const TEAM_LOGO_BY_NAME: Record<string, TeamLogoAsset> = {
   Gordini: { url: "/teams/gordini.svg", color: "#143A8A", className: "object-contain p-0.5 filter-none" },
   Bugatti: { url: "/teams/bugatti.svg", color: "#0D2554", className: "object-contain p-0.5 filter-none" },
   Stevens: { url: "/teams/stevens.svg", color: "#1C0608", className: "object-contain p-0.5 filter-none" },
-  Lancia: { url: "/teams/lancia.svg", color: "#0A2454", className: "object-contain p-0.5 filter-none" },
   "Arzani-Volpini": { url: "/teams/arzani_volpini.svg", color: "#1F0407", className: "object-contain p-0.5 filter-none" },
   Pankratz: { url: "/teams/pankratz.svg", color: "#18140E", className: "object-contain p-0.5 filter-none" },
   Pawl: { url: "/teams/pawl.svg", color: "#0A1D3D", className: "object-contain p-0.5 filter-none" },
