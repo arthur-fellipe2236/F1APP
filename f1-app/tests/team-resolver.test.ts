@@ -408,10 +408,33 @@ test('19. OP-08.06D2: Homologação dos Dez Ativos Históricos Promovidos (T2, T
   assert.equal(merc1956.status, 'AFTER_DECEASE');
   assert.equal(merc1956.assetPath, null);
 
+  const merc2010 = resolveTeamLogo('MERCEDES_MODERN', 2010);
+  assert.equal(merc2010.status, 'FOUND');
+  assert.equal(merc2010.assetPath, '/teams/historical/2010_mercedes.png');
+  assert.equal(merc2010.selectedEntry?.logo_id, 'MER-2010');
+  assert.equal(merc2010.selectedEntry?.rights_class, 'Classe B');
+  assert.equal(merc2010.selectedEntry?.verification_status, 'EM_REVISAO');
+  assert.equal(merc2010.selectedEntry?.fallback_allowed, false);
+
+  const merc2011 = resolveTeamLogo('MERCEDES_MODERN', 2011);
+  assert.equal(merc2011.status, 'FOUND');
+  assert.equal(merc2011.assetPath, '/teams/historical/2010_mercedes.png');
+  assert.equal(merc2011.selectedEntry?.logo_id, 'MER-2010');
+
+  const merc2012 = resolveTeamLogo('MERCEDES_MODERN', 2012);
+  assert.equal(merc2012.status, 'FOUND');
+  assert.equal(merc2012.assetPath, '/teams/mercedes_amg_petronas.svg');
+  assert.equal(merc2012.selectedEntry?.verification_status, 'VERIFICADO');
+
   const merc2014 = resolveTeamLogo('MERCEDES_MODERN', 2014);
   assert.equal(merc2014.status, 'FOUND');
   assert.equal(merc2014.assetPath, '/teams/mercedes_amg_petronas.svg');
   assert.notEqual(merc1954.assetPath, merc2014.assetPath);
+  assert.notEqual(merc2010.assetPath, merc2012.assetPath);
+
+  const brawn2009 = resolveTeamLogo('BRAWN', 2009);
+  assert.equal(brawn2009.status, 'FOUND');
+  assert.equal(brawn2009.assetPath, '/teams/brawn.svg');
 
   // Alfa Romeo: 1950-1951 com PNG histórico
   const alfa1950 = resolveTeamLogo('ALFA_ROMEO_WORKS1', 1950);
