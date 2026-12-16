@@ -747,3 +747,36 @@ test('21. EMW 1953 historical logo resolution, no emw.svg fallback, and BMW/Gord
   assert.equal(mapNameToTeamId('Simca-Gordini', 1950), 'SIMCA_GORDINI');
   assert.equal(resolveTeamLogo('SIMCA_GORDINI', 1950).assetPath, '/teams/historical/1950_simca_gordini.png');
 });
+
+test('22. Lancia 1954-1955 historical logo resolution, no lancia.svg fallback, and team preservation', () => {
+  assert.equal(mapNameToTeamId('Lancia', 1954), 'LANCIA');
+  assert.equal(mapNameToTeamId('Scuderia Lancia', 1955), 'LANCIA');
+
+  const lan1953 = resolveTeamLogo('LANCIA', 1953);
+  assert.equal(lan1953.status, 'BEFORE_ORIGIN');
+  assert.equal(lan1953.assetPath, null);
+  assert.equal(teamLogo('Lancia', 1953), null);
+
+  for (const season of [1954, 1955]) {
+    const res = resolveTeamLogo('LANCIA', season);
+    assert.equal(res.status, 'FOUND');
+    assert.equal(res.assetPath, '/teams/historical/1954_lancia.png');
+    assert.equal(res.selectedEntry?.logo_id, 'LAN-1954');
+    assert.equal(res.rightsStatus.rightsClass, 'Classe B');
+    assert.equal(res.rightsStatus.verificationStatus, 'EM_REVISAO');
+    assert.equal(res.selectedEntry?.fallback_allowed, false);
+    assert.equal(teamLogo('Lancia', season)?.url, '/teams/historical/1954_lancia.png');
+    assert.equal(TEAM_SEASON_LOGOS['Lancia'][season]?.url, '/teams/historical/1954_lancia.png');
+  }
+
+  const lan1956 = resolveTeamLogo('LANCIA', 1956);
+  assert.equal(lan1956.status, 'AFTER_DECEASE');
+  assert.equal(lan1956.assetPath, null);
+  assert.equal(teamLogo('Lancia', 1956), null);
+  assert.equal(teamLogo('Lancia'), null);
+
+  // Preservação de outras equipes
+  assert.equal(teamLogo('BMW', 1953)?.url, '/teams/historical/1953_bmw.png');
+  assert.equal(teamLogo('EMW', 1953)?.url, '/teams/historical/1953_emw.png');
+  assert.equal(teamLogo('Gordini', 1954)?.url, '/teams/historical/1952_gordini.png');
+});
