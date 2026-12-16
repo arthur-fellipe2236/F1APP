@@ -368,7 +368,8 @@ export const TEAM_SEASON_LOGOS: Record<string, Record<number, TeamLogoAsset>> = 
     1955: { url: "/teams/historical/1954_mercedes.png", color: "#0A141A", className: "object-contain p-0.5 filter-none" },
     2010: { url: "/teams/historical/2010_mercedes.png", color: "#0A141A", className: "object-contain p-0.5 filter-none" },
     2011: { url: "/teams/historical/2010_mercedes.png", color: "#0A141A", className: "object-contain p-0.5 filter-none" },
-    ...Object.fromEntries(Array.from({ length: 16 }, (_, i) => [2012 + i, { url: "/teams/mercedes_amg_petronas.svg", color: "#0A141A", className: "object-contain p-0.5 filter-none" }])),
+    ...Object.fromEntries(Array.from({ length: 8 }, (_, i) => [2012 + i, { url: "/teams/historical/2012_mercedes.png", color: "#0A141A", className: "object-contain p-0.5 filter-none" }])),
+    ...Object.fromEntries(Array.from({ length: 8 }, (_, i) => [2020 + i, { url: "/teams/mercedes_amg_petronas.svg", color: "#0A141A", className: "object-contain p-0.5 filter-none" }])),
   },
   "Mercedes-AMG Petronas": {
     ...Object.fromEntries(Array.from({ length: 18 }, (_, i) => [2010 + i, { url: "/teams/mercedes_amg_petronas.svg", color: "#0A141A", className: "object-contain p-0.5 filter-none" }])),
