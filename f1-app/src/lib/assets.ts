@@ -764,7 +764,7 @@ export const TEAM_SEASON_LOGOS: Record<string, Record<number, TeamLogoAsset>> = 
     1953: { url: "/teams/bmw_classic.svg", color: "#0F1A2C", className: "object-contain p-0.5 filter-none" },
   },
   "EMW": {
-    1953: { url: "/teams/emw.svg", color: "#200407", className: "object-contain p-0.5 filter-none" },
+    1953: { url: "/teams/historical/1953_emw.png", color: "#200407", className: "object-contain p-0.5 filter-none" },
   },
   "OSCA": {
     1951: { url: "/teams/historical/1951_osca.png", color: "#220508", className: "object-contain p-0.5 filter-none" },
@@ -1518,7 +1518,6 @@ const TEAM_LOGO_BY_NAME: Record<string, TeamLogoAsset> = {
   Klenk: { url: "/teams/klenk.svg", color: "#1C2028", className: "object-contain p-0.5 filter-none" },
   Nichels: { url: "/teams/nichels.svg", color: "#091F44", className: "object-contain p-0.5 filter-none" },
   BMW: { url: "/teams/bmw_classic.svg", color: "#0F1A2C", className: "object-contain p-0.5 filter-none" },
-  EMW: { url: "/teams/emw.svg", color: "#200407", className: "object-contain p-0.5 filter-none" },
   OSCA: { url: "/teams/osca.svg", color: "#220508", className: "object-contain p-0.5 filter-none" },
   "Cooper-OSCA": { url: "/teams/osca.svg", color: "#220508", className: "object-contain p-0.5 filter-none" },
   Simca: { url: "/teams/simca.svg", color: "#0C275E", className: "object-contain p-0.5 filter-none" },

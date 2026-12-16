@@ -699,3 +699,38 @@ test('20. Gordini 1952-1956 historical logo resolution and Simca-Gordini preserv
   assert.equal(gor1957.status, 'AFTER_DECEASE');
   assert.equal(gor1957.assetPath, null);
 });
+
+test('21. EMW 1953 historical logo resolution, no emw.svg fallback, and BMW/Gordini preservation', () => {
+  assert.equal(mapNameToTeamId('EMW', 1953), 'EMW');
+  assert.equal(mapNameToTeamId('Eisenacher Motorenwerk', 1953), 'EMW');
+
+  const emw1953 = resolveTeamLogo('EMW', 1953);
+  assert.equal(emw1953.status, 'FOUND');
+  assert.equal(emw1953.assetPath, '/teams/historical/1953_emw.png');
+  assert.equal(emw1953.selectedEntry?.logo_id, 'EMW-1953');
+  assert.equal(emw1953.rightsStatus.rightsClass, 'Classe B');
+  assert.equal(emw1953.rightsStatus.verificationStatus, 'EM_REVISAO');
+  assert.equal(emw1953.selectedEntry?.fallback_allowed, false);
+  assert.equal(teamLogo('EMW', 1953)?.url, '/teams/historical/1953_emw.png');
+  assert.equal(teamLogo('Eisenacher Motorenwerk', 1953)?.url, '/teams/historical/1953_emw.png');
+
+  // Sem fallback para emw.svg fora da temporada ou sem temporada
+  assert.equal(resolveTeamLogo('EMW', 1952).status, 'BEFORE_ORIGIN');
+  assert.equal(resolveTeamLogo('EMW', 1952).assetPath, null);
+  assert.equal(teamLogo('EMW', 1952), null);
+  assert.equal(resolveTeamLogo('EMW', 1954).status, 'AFTER_DECEASE');
+  assert.equal(resolveTeamLogo('EMW', 1954).assetPath, null);
+  assert.equal(teamLogo('EMW', 1954), null);
+  assert.equal(teamLogo('EMW'), null);
+
+  // BMW 1953 sem associação indevida com EMW; BMW-Sauber sem conflito
+  assert.notEqual(mapNameToTeamId('BMW', 1953), 'EMW');
+  assert.equal(mapNameToTeamId('BMW Sauber', 2006), 'BMW_SAUBER');
+  assert.equal(resolveTeamLogo('BMW_SAUBER', 2006).assetPath, '/teams/bmw_sauber.svg');
+
+  // GOR-1950 continua em quarentena; GOR-1952 e Simca-Gordini preservadas
+  assert.equal(resolveTeamLogo('GORDINI', 1950).status, 'QUARANTINED_OR_INVALID');
+  assert.equal(resolveTeamLogo('GORDINI', 1952).assetPath, '/teams/historical/1952_gordini.png');
+  assert.equal(mapNameToTeamId('Simca-Gordini', 1950), 'SIMCA_GORDINI');
+  assert.equal(resolveTeamLogo('SIMCA_GORDINI', 1950).assetPath, '/teams/historical/1950_simca_gordini.png');
+});

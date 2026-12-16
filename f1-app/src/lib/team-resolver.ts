@@ -1691,6 +1691,27 @@ export const HISTORICAL_REGISTRY: readonly TeamLogoRecord[] = [
     priority: 100
   },
   {
+    team_id: "EMW",
+    team_name: "EMW",
+    constructor_name: "EMW",
+    official_entrant_name: "Eisenacher Motorenwerk",
+    lineage_id: "PIONEER-EMW",
+    season_start: 1953,
+    season_end: 1953,
+    logo_id: "EMW-1953",
+    asset_path: "/teams/historical/1953_emw.png",
+    asset_format: "PNG",
+    source_url: "",
+    source_description: "Asset preparado emw_1953_prepared_transparent.png (704x704 RGBA, OP-EMW-1953.01/02) — identificador histórico 161, país Alemanha",
+    historical_evidence: "Emblema circular vermelho e branco Eisenacher Motorenwerk aplicado à temporada de 1953.",
+    rights_class: "Classe B",
+    rights_basis: "Identificação histórica/enciclopédica da equipe EMW no F1APP; pendente de formalização documental de direitos.",
+    verification_status: "EM_REVISAO",
+    fallback_allowed: false,
+    variant: "primary_official",
+    priority: 100
+  },
+  {
     team_id: "AFM",
     team_name: "AFM",
     constructor_name: "AFM",
@@ -2703,6 +2724,7 @@ export const TEAM_BRAND_COLORS: Record<string, string> = {
   MANOR_MARUSSIA: '#FFFFFF',
   HRT_TEAM: '#E10600',
   BMW_HISTORIC: '#000000',
+  EMW: '#200407',
   ASTON_BUTTERWORTH: '#0B3B24',
   FRAZER_NASH: '#1A1A1A',
   AFM: '#0F2D59',
@@ -2866,6 +2888,7 @@ export function mapNameToTeamId(name: string, season?: number): string | null {
   if (lower.includes('lancia')) return 'LANCIA';
   if (lower.includes('talbot')) return 'TALBOT_LAGO';
   if (lower.includes('veritas')) return 'VERITAS';
+  if (/\bemw\b/i.test(lower) || lower.includes('eisenacher motorenwerk')) return 'EMW';
   if (lower.includes('osca') && !lower.includes('tomaso') && !lower.includes('cooper')) return 'OSCA';
   if (lower.includes('gordini')) return 'GORDINI';
   if (lower.includes('connaught')) return 'CONNAUGHT';
