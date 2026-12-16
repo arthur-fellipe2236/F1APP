@@ -555,8 +555,9 @@ test('19. OP-08.06D2: Homologação dos Dez Ativos Históricos Promovidos (T2, T
     assert.equal(simcaAfter.assetPath, null);
   }
 
-  // BMW_HISTORIC: exclusivamente 1952 (Classe B / EM_REVISAO); preservação de 1953, TEAM_LOGOS.BMW e BMW_SAUBER
+  // BMW_HISTORIC: 1952 (1952_bmw.png) e 1953 (1953_bmw.png), ambos Classe B / EM_REVISAO; sem fallback sintético sem temporada; preservação de BMW_SAUBER e EMW 1953
   assert.equal(mapNameToTeamId('BMW', 1952), 'BMW_HISTORIC');
+  assert.equal(mapNameToTeamId('BMW', 1953), 'BMW_HISTORIC');
   assert.equal(mapNameToTeamId('BMW Sauber', 2006), 'BMW_SAUBER');
   assert.equal(mapNameToTeamId('BMW'), 'BMW_SAUBER');
 
@@ -575,16 +576,28 @@ test('19. OP-08.06D2: Homologação dos Dez Ativos Históricos Promovidos (T2, T
   assert.equal(teamLogo('BMW', 1952)?.url, '/teams/historical/1952_bmw.png');
 
   const bmw1953 = resolveTeamLogo('BMW_HISTORIC', 1953);
-  assert.equal(bmw1953.status, 'AFTER_DECEASE');
-  assert.equal(bmw1953.assetPath, null);
+  assert.equal(bmw1953.status, 'FOUND');
+  assert.equal(bmw1953.matched, true);
+  assert.equal(bmw1953.assetPath, '/teams/historical/1953_bmw.png');
+  assert.equal(bmw1953.selectedEntry?.logo_id, 'BMW-1953');
+  assert.equal(bmw1953.rightsStatus.rightsClass, 'Classe B');
+  assert.equal(bmw1953.rightsStatus.verificationStatus, 'EM_REVISAO');
+  assert.equal(bmw1953.selectedEntry?.fallback_allowed, false);
+  assert.equal(teamLogo('BMW', 1953)?.url, '/teams/historical/1953_bmw.png');
+  assert.equal(TEAM_SEASON_LOGOS['BMW'][1953]?.url, '/teams/historical/1953_bmw.png');
 
-  assert.equal(teamLogo('BMW', 1953), null);
-  assert.equal(TEAM_SEASON_LOGOS['BMW'][1953]?.url, '/teams/bmw_classic.svg');
-  assert.equal(teamLogo('BMW')?.url, '/teams/bmw_classic.svg');
+  const bmw1954 = resolveTeamLogo('BMW_HISTORIC', 1954);
+  assert.equal(bmw1954.status, 'AFTER_DECEASE');
+  assert.equal(bmw1954.assetPath, null);
+  assert.equal(teamLogo('BMW', 1954), null);
+  assert.equal(teamLogo('BMW'), null);
 
-  const bmwSauber2006 = resolveTeamLogo('BMW_SAUBER', 2006);
-  assert.equal(bmwSauber2006.status, 'FOUND');
-  assert.equal(bmwSauber2006.assetPath, '/teams/bmw_sauber.svg');
+  for (const s of [2006, 2007, 2008, 2009]) {
+    const bmwSauber = resolveTeamLogo('BMW_SAUBER', s);
+    assert.equal(bmwSauber.status, 'FOUND');
+    assert.equal(bmwSauber.assetPath, '/teams/bmw_sauber.svg');
+  }
+  assert.equal(teamLogo('EMW', 1953)?.url, '/teams/historical/1953_emw.png');
 
   // AFM: exclusivamente 1952-1953 (Classe B / EM_REVISAO) e fallback legado preservado
   assert.equal(mapNameToTeamId('AFM', 1952), 'AFM');
