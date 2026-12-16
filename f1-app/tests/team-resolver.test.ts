@@ -815,3 +815,38 @@ test('23. Klenk 1954 historical logo resolution, no klenk.svg fallback, and team
   assert.equal(teamLogo('Lancia', 1954)?.url, '/teams/historical/1954_lancia.png');
   assert.equal(teamLogo('Lancia', 1955)?.url, '/teams/historical/1954_lancia.png');
 });
+
+test('24. Vanwall 1954-1960 historical logo resolution, no vanwall.svg fallback, and team preservation', () => {
+  assert.equal(mapNameToTeamId('Vanwall', 1954), 'VANWALL');
+  assert.equal(mapNameToTeamId('Vanwall', 1958), 'VANWALL');
+
+  const van1953 = resolveTeamLogo('VANWALL', 1953);
+  assert.equal(van1953.status, 'BEFORE_ORIGIN');
+  assert.equal(van1953.assetPath, null);
+  assert.equal(teamLogo('Vanwall', 1953), null);
+
+  for (const season of [1954, 1955, 1956, 1957, 1958, 1959, 1960]) {
+    const res = resolveTeamLogo('VANWALL', season);
+    assert.equal(res.status, 'FOUND');
+    assert.equal(res.assetPath, '/teams/historical/1954_vanwall.png');
+    assert.equal(res.selectedEntry?.logo_id, 'VAN-1954');
+    assert.equal(res.rightsStatus.rightsClass, 'Classe B');
+    assert.equal(res.rightsStatus.verificationStatus, 'EM_REVISAO');
+    assert.equal(res.selectedEntry?.fallback_allowed, false);
+    assert.equal(teamLogo('Vanwall', season)?.url, '/teams/historical/1954_vanwall.png');
+    assert.equal(TEAM_SEASON_LOGOS['Vanwall'][season]?.url, '/teams/historical/1954_vanwall.png');
+  }
+
+  const van1961 = resolveTeamLogo('VANWALL', 1961);
+  assert.equal(van1961.status, 'AFTER_DECEASE');
+  assert.equal(van1961.assetPath, null);
+  assert.equal(teamLogo('Vanwall', 1961), null);
+  assert.equal(teamLogo('Vanwall'), null);
+
+  // Preservação de outras equipes
+  assert.equal(teamLogo('BMW', 1953)?.url, '/teams/historical/1953_bmw.png');
+  assert.equal(teamLogo('EMW', 1953)?.url, '/teams/historical/1953_emw.png');
+  assert.equal(teamLogo('Gordini', 1954)?.url, '/teams/historical/1952_gordini.png');
+  assert.equal(teamLogo('Lancia', 1954)?.url, '/teams/historical/1954_lancia.png');
+  assert.equal(teamLogo('Klenk', 1954)?.url, '/teams/historical/1954_klenk.png');
+});
