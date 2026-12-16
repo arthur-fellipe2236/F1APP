@@ -1206,7 +1206,7 @@ export const TEAM_SEASON_LOGOS: Record<string, Record<number, TeamLogoAsset>> = 
     ...Object.fromEntries(Array.from({ length: 8 }, (_, i) => [1950 + i, { url: "/teams/historical/1950_maserati.png", color: "#0A1832", className: "object-contain p-0.5 filter-none" }])),
   },
   "Vanwall": {
-    ...Object.fromEntries(Array.from({ length: 7 }, (_, i) => [1954 + i, { url: "/classic/vanwall.svg", color: "#003515", className: "object-contain p-0.5 filter-none" }])),
+    ...Object.fromEntries(Array.from({ length: 7 }, (_, i) => [1954 + i, { url: "/teams/historical/1954_vanwall.png", color: "#003515", className: "object-contain p-0.5 filter-none" }])),
   },
   "Eagle": {
     ...Object.fromEntries(Array.from({ length: 4 }, (_, i) => [1966 + i, { url: "/classic/eagle.svg", color: "#0A152E", className: "object-contain p-0.5 filter-none" }])),
@@ -1711,7 +1711,6 @@ const TEAM_LOGO_BY_NAME: Record<string, TeamLogoAsset> = {
   Porsche: { url: "/classic/porsche.svg", color: "#141416", className: "object-contain p-0.5 filter-none" },
   Maserati: { url: "/classic/maserati.svg", color: "#0A1832", className: "object-contain p-0.5 filter-none" },
   "Officine Alfieri Maserati": { url: "/classic/maserati.svg", color: "#0A1832", className: "object-contain p-0.5 filter-none" },
-  Vanwall: { url: "/classic/vanwall.svg", color: "#003515", className: "object-contain p-0.5 filter-none" },
 }
 
 const TEAM_ALIASES: Record<string, string> = {
@@ -2505,9 +2504,6 @@ export function teamLogo(name: string, season?: number): TeamLogoAsset | null {
   }
   if (canonical === "Maserati" || canonical === "Officine Alfieri Maserati" || name.toLowerCase().includes("maserati")) {
     return { url: "/classic/maserati.svg", color: "#0A1832", className: "object-contain p-0.5 filter-none" }
-  }
-  if (canonical === "Vanwall" || name.toLowerCase().includes("vanwall")) {
-    return { url: "/classic/vanwall.svg", color: "#003515", className: "object-contain p-0.5 filter-none" }
   }
   if (season && season <= 1985 && (canonical === "Alfa Romeo" || name.toLowerCase().includes("alfa romeo"))) {
     return { url: "/teams/alfaromeo.svg", color: "#900000", className: "object-contain p-0.5 filter-none" }
