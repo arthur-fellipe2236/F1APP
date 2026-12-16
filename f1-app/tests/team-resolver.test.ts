@@ -386,11 +386,27 @@ test('19. OP-08.06D2: Homologação dos Dez Ativos Históricos Promovidos (T2, T
   assert.equal(m2024.assetPath, '/teams/mclaren_papaya.svg');
   assert.equal(m2024.selectedEntry?.logo_id, 'MCL-2017');
 
-  // Mercedes: 1954 (W196 clássico) vs 2014 (AMG moderna)
+  // Mercedes: 1954-1955 (Mercedes-Benz clássico) vs 2014 (AMG moderna) e ausência em 1953/1956
   const merc1954 = resolveTeamLogo('MERCEDES_CLASSIC', 1954);
   assert.equal(merc1954.status, 'FOUND');
-  assert.equal(merc1954.assetPath, '/teams/mercedes_1954.svg');
+  assert.equal(merc1954.assetPath, '/teams/historical/1954_mercedes.png');
   assert.equal(merc1954.selectedEntry?.logo_id, 'MER-1954');
+  assert.equal(merc1954.selectedEntry?.rights_class, 'Classe B');
+  assert.equal(merc1954.selectedEntry?.verification_status, 'EM_REVISAO');
+  assert.equal(merc1954.selectedEntry?.fallback_allowed, false);
+
+  const merc1955 = resolveTeamLogo('MERCEDES_CLASSIC', 1955);
+  assert.equal(merc1955.status, 'FOUND');
+  assert.equal(merc1955.assetPath, '/teams/historical/1954_mercedes.png');
+  assert.equal(merc1955.selectedEntry?.logo_id, 'MER-1954');
+
+  const merc1953 = resolveTeamLogo('MERCEDES_CLASSIC', 1953);
+  assert.equal(merc1953.status, 'BEFORE_ORIGIN');
+  assert.equal(merc1953.assetPath, null);
+
+  const merc1956 = resolveTeamLogo('MERCEDES_CLASSIC', 1956);
+  assert.equal(merc1956.status, 'AFTER_DECEASE');
+  assert.equal(merc1956.assetPath, null);
 
   const merc2014 = resolveTeamLogo('MERCEDES_MODERN', 2014);
   assert.equal(merc2014.status, 'FOUND');

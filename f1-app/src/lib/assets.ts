@@ -364,8 +364,8 @@ export const TEAM_SEASON_LOGOS: Record<string, Record<number, TeamLogoAsset>> = 
     ...Object.fromEntries(Array.from({ length: 10 }, (_, i) => [2024 + i, { url: "/ferrari/2024-Present.jpg", className: "bg-white rounded-sm" }])),
   },
   "Mercedes": {
-    1954: { url: "/teams/mercedes_amg_petronas.svg", color: "#0A141A", className: "object-contain p-0.5 filter-none" },
-    1955: { url: "/teams/mercedes_amg_petronas.svg", color: "#0A141A", className: "object-contain p-0.5 filter-none" },
+    1954: { url: "/teams/historical/1954_mercedes.png", color: "#0A141A", className: "object-contain p-0.5 filter-none" },
+    1955: { url: "/teams/historical/1954_mercedes.png", color: "#0A141A", className: "object-contain p-0.5 filter-none" },
     ...Object.fromEntries(Array.from({ length: 18 }, (_, i) => [2010 + i, { url: "/teams/mercedes_amg_petronas.svg", color: "#0A141A", className: "object-contain p-0.5 filter-none" }])),
   },
   "Mercedes-AMG Petronas": {
@@ -2262,12 +2262,15 @@ export function teamLogo(name: string, season?: number): TeamLogoAsset | null {
   }
   const canonical = TEAM_ALIASES[name.trim().toLowerCase()] || name
 
-  // Mercedes-AMG Petronas F1 Team High-Res Vector Branding (2010-2026 and 1954-1955)
+  // Mercedes-AMG Petronas F1 Team High-Res Vector Branding (2010-2026)
   if (
-    canonical === "Mercedes" ||
-    canonical === "Mercedes-AMG Petronas" ||
-    canonical === "Mercedes-AMG Petronas F1 Team" ||
-    name.toLowerCase().includes("mercedes")
+    !(season && (season === 1954 || season === 1955)) &&
+    (
+      canonical === "Mercedes" ||
+      canonical === "Mercedes-AMG Petronas" ||
+      canonical === "Mercedes-AMG Petronas F1 Team" ||
+      name.toLowerCase().includes("mercedes")
+    )
   ) {
     return {
       url: "/teams/mercedes_amg_petronas.svg",
@@ -2500,7 +2503,7 @@ export function teamLogo(name: string, season?: number): TeamLogoAsset | null {
     return { url: "/teams/ferrari_classic.svg", color: "#CE2B37", className: "object-contain p-0.5 filter-none" }
   }
   if (season && (season === 1954 || season === 1955) && (canonical === "Mercedes" || name.toLowerCase().includes("mercedes"))) {
-    return { url: "/teams/mercedes_amg_petronas.svg", color: "#0A141A", className: "object-contain p-0.5 filter-none" }
+    return { url: "/teams/historical/1954_mercedes.png", color: "#0A141A", className: "object-contain p-0.5 filter-none" }
   }
   if (canonical === "Maserati" || canonical === "Officine Alfieri Maserati" || name.toLowerCase().includes("maserati")) {
     return { url: "/classic/maserati.svg", color: "#0A1832", className: "object-contain p-0.5 filter-none" }
