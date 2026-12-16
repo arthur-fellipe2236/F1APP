@@ -53,9 +53,19 @@ test('Validação Completa dos 14 Emblemas Históricos Homologados da Temporada 
     const f1951 = teamLogo('Ferrari', 1951);
     assert.equal(f1951?.url, '/teams/historical/1950_ferrari.png');
 
-    // 1952: Gordini permanece em quarentena
+    // 1952: Gordini resolve para GOR-1952 (EM_REVISAO, fallback_allowed: false); GOR-1950 permanece em quarentena em 1950
     const g1952 = teamLogo('Gordini', 1952);
-    assert.equal(g1952, null);
+    assert.equal(g1952?.url, '/teams/historical/1952_gordini.png');
+    const gor1952Resolved = resolveTeamLogo('GORDINI', 1952);
+    assert.equal(gor1952Resolved.status, 'FOUND');
+    assert.equal(gor1952Resolved.assetPath, '/teams/historical/1952_gordini.png');
+    assert.equal(gor1952Resolved.selectedEntry?.logo_id, 'GOR-1952');
+    assert.equal(gor1952Resolved.rightsStatus.verificationStatus, 'EM_REVISAO');
+    assert.equal(gor1952Resolved.selectedEntry?.fallback_allowed, false);
+    const gor1950Quarantined = resolveTeamLogo('GORDINI', 1950);
+    assert.equal(gor1950Quarantined.status, 'QUARANTINED_OR_INVALID');
+    const gor1950Allowed = resolveTeamLogo('GORDINI', 1950, { allowQuarantined: true });
+    assert.equal(gor1950Allowed.selectedEntry?.logo_id, 'GOR-1950');
 
     // 1953 e 1964 (Ferrari padronizada) vs 1965 (preservada)
     const f1953 = teamLogo('Ferrari', 1953);

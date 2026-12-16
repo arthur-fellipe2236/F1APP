@@ -143,14 +143,14 @@ test('8. Equipe Inexistente', (t) => {
 });
 
 test('9. Quarentena e Rejeição de Ativos Inconsistentes', (t) => {
-  // Gordini tem sintaxe XML inconsistente no arquivo original (& não escapado)
-  const gordini = resolveTeamLogo('GORDINI', 1952);
+  // Gordini tem sintaxe XML inconsistente no arquivo original (& não escapado) — preservado em GOR-1950 (1950-1951)
+  const gordini = resolveTeamLogo('GORDINI', 1950);
   assert.equal(gordini.status, 'QUARANTINED_OR_INVALID');
   assert.equal(gordini.matched, false);
   assert.equal(gordini.reasonCode, 'SEC_RIGHTS_OR_CORRUPT_ASSET');
 
   // Com allowQuarantined: true, deve retornar o registro para inspeção
-  const gordiniAllowed = resolveTeamLogo('GORDINI', 1952, { allowQuarantined: true });
+  const gordiniAllowed = resolveTeamLogo('GORDINI', 1950, { allowQuarantined: true });
   assert.equal(gordiniAllowed.status, 'FOUND');
   assert.equal(gordiniAllowed.selectedEntry?.logo_id, 'GOR-1950');
 });
@@ -421,10 +421,10 @@ test('19. OP-08.06D2: Homologação dos Dez Ativos Históricos Promovidos (T2, T
   assert.equal(audi2026.assetPath, '/teams/audi_2026.svg');
   assert.equal(audi2026.selectedEntry?.logo_id, 'AUDI-2026');
 
-  // Gordini: preserva quarentena e aponta para o arquivo corrigido
-  const gor = resolveTeamLogo('GORDINI', 1952);
+  // Gordini: preserva quarentena em GOR-1950 (1950-1951) e aponta para o arquivo corrigido; 1952-1956 usa GOR-1952
+  const gor = resolveTeamLogo('GORDINI', 1950);
   assert.equal(gor.status, 'QUARANTINED_OR_INVALID');
-  const gorAllowed = resolveTeamLogo('GORDINI', 1952, { allowQuarantined: true });
+  const gorAllowed = resolveTeamLogo('GORDINI', 1950, { allowQuarantined: true });
   assert.equal(gorAllowed.status, 'FOUND');
   assert.equal(gorAllowed.assetPath, '/teams/gordini.svg');
   assert.equal(gorAllowed.selectedEntry?.logo_id, 'GOR-1950');
@@ -672,4 +672,30 @@ test('19. OP-08.06D2: Homologação dos Dez Ativos Históricos Promovidos (T2, T
   assert.equal(con1960.assetPath, null);
 
   assert.equal(teamLogo('Connaught')?.url, '/teams/connaught.svg');
+});
+
+test('20. Gordini 1952-1956 historical logo resolution and Simca-Gordini preservation', () => {
+  assert.equal(mapNameToTeamId('Gordini', 1952), 'GORDINI');
+  assert.equal(mapNameToTeamId('Equipe Gordini', 1956), 'GORDINI');
+  assert.equal(mapNameToTeamId('Simca-Gordini', 1950), 'SIMCA_GORDINI');
+  assert.equal(mapNameToTeamId('Simca-Gordini', 1951), 'SIMCA_GORDINI');
+
+  for (const season of [1952, 1953, 1954, 1955, 1956]) {
+    const res = resolveTeamLogo('GORDINI', season);
+    assert.equal(res.status, 'FOUND');
+    assert.equal(res.assetPath, '/teams/historical/1952_gordini.png');
+    assert.equal(res.selectedEntry?.logo_id, 'GOR-1952');
+    assert.equal(res.rightsStatus.rightsClass, 'Classe B');
+    assert.equal(res.rightsStatus.verificationStatus, 'EM_REVISAO');
+    assert.equal(res.selectedEntry?.fallback_allowed, false);
+    assert.equal(teamLogo('Gordini', season)?.url, '/teams/historical/1952_gordini.png');
+  }
+
+  const gor1951 = resolveTeamLogo('GORDINI', 1951);
+  assert.equal(gor1951.status, 'QUARANTINED_OR_INVALID');
+  assert.equal(gor1951.assetPath, null);
+
+  const gor1957 = resolveTeamLogo('GORDINI', 1957);
+  assert.equal(gor1957.status, 'AFTER_DECEASE');
+  assert.equal(gor1957.assetPath, null);
 });
