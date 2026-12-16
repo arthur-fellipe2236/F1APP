@@ -83,7 +83,7 @@ test('2. Discriminação de Homônimos Críticos', (t) => {
   assert.ok(tyrrell1971);
   assert.ok(merc2014);
   assert.equal(tyrrell1971?.url, '/teams/tyrrell.svg');
-  assert.equal(merc2014?.url, '/teams/mercedes_amg_petronas.svg');
+  assert.equal(merc2014?.url, '/teams/historical/2012_mercedes.png');
   assert.notEqual(tyrrell1971?.url, merc2014?.url);
 });
 
@@ -188,13 +188,31 @@ test('6. OP-08.06D2: Homologação Integrada dos Novos Ativos Promovidos (T2, T3
 
   const merc2012 = teamLogo('Mercedes', 2012);
   assert.ok(merc2012);
-  assert.equal(merc2012?.url, '/teams/mercedes_amg_petronas.svg');
+  assert.equal(merc2012?.url, '/teams/historical/2012_mercedes.png');
 
   const merc2014 = teamLogo('Mercedes', 2014);
   assert.ok(merc2014);
-  assert.equal(merc2014?.url, '/teams/mercedes_amg_petronas.svg');
+  assert.equal(merc2014?.url, '/teams/historical/2012_mercedes.png');
+
+  const merc2019 = teamLogo('Mercedes', 2019);
+  assert.ok(merc2019);
+  assert.equal(merc2019?.url, '/teams/historical/2012_mercedes.png');
+
+  const merc2020 = teamLogo('Mercedes', 2020);
+  assert.ok(merc2020);
+  assert.equal(merc2020?.url, '/teams/mercedes_amg_petronas.svg');
+
+  const merc2024 = teamLogo('Mercedes', 2024);
+  assert.ok(merc2024);
+  assert.equal(merc2024?.url, '/teams/mercedes_amg_petronas.svg');
+
+  const merc2026 = teamLogo('Mercedes', 2026);
+  assert.ok(merc2026);
+  assert.equal(merc2026?.url, '/teams/mercedes_amg_petronas.svg');
+
   assert.notEqual(merc1954?.url, merc2014?.url);
   assert.notEqual(merc2010?.url, merc2012?.url);
+  assert.notEqual(merc2019?.url, merc2020?.url);
 
   // Alpine 2021-2026
   const alp2021 = teamLogo('Alpine', 2021);

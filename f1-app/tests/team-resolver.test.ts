@@ -423,14 +423,38 @@ test('19. OP-08.06D2: Homologação dos Dez Ativos Históricos Promovidos (T2, T
 
   const merc2012 = resolveTeamLogo('MERCEDES_MODERN', 2012);
   assert.equal(merc2012.status, 'FOUND');
-  assert.equal(merc2012.assetPath, '/teams/mercedes_amg_petronas.svg');
-  assert.equal(merc2012.selectedEntry?.verification_status, 'VERIFICADO');
+  assert.equal(merc2012.assetPath, '/teams/historical/2012_mercedes.png');
+  assert.equal(merc2012.selectedEntry?.logo_id, 'MER-2012');
+  assert.equal(merc2012.selectedEntry?.rights_class, 'Classe B');
+  assert.equal(merc2012.selectedEntry?.verification_status, 'EM_REVISAO');
+  assert.equal(merc2012.selectedEntry?.fallback_allowed, false);
 
   const merc2014 = resolveTeamLogo('MERCEDES_MODERN', 2014);
   assert.equal(merc2014.status, 'FOUND');
-  assert.equal(merc2014.assetPath, '/teams/mercedes_amg_petronas.svg');
+  assert.equal(merc2014.assetPath, '/teams/historical/2012_mercedes.png');
+  assert.equal(merc2014.selectedEntry?.logo_id, 'MER-2012');
+
+  const merc2019 = resolveTeamLogo('MERCEDES_MODERN', 2019);
+  assert.equal(merc2019.status, 'FOUND');
+  assert.equal(merc2019.assetPath, '/teams/historical/2012_mercedes.png');
+
+  const merc2020 = resolveTeamLogo('MERCEDES_MODERN', 2020);
+  assert.equal(merc2020.status, 'FOUND');
+  assert.equal(merc2020.assetPath, '/teams/mercedes_amg_petronas.svg');
+  assert.equal(merc2020.selectedEntry?.logo_id, 'MER-2020');
+  assert.equal(merc2020.selectedEntry?.verification_status, 'VERIFICADO');
+
+  const merc2024 = resolveTeamLogo('MERCEDES_MODERN', 2024);
+  assert.equal(merc2024.status, 'FOUND');
+  assert.equal(merc2024.assetPath, '/teams/mercedes_amg_petronas.svg');
+
+  const merc2026 = resolveTeamLogo('MERCEDES_MODERN', 2026);
+  assert.equal(merc2026.status, 'FOUND');
+  assert.equal(merc2026.assetPath, '/teams/mercedes_amg_petronas.svg');
+
   assert.notEqual(merc1954.assetPath, merc2014.assetPath);
   assert.notEqual(merc2010.assetPath, merc2012.assetPath);
+  assert.notEqual(merc2019.assetPath, merc2020.assetPath);
 
   const brawn2009 = resolveTeamLogo('BRAWN', 2009);
   assert.equal(brawn2009.status, 'FOUND');
