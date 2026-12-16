@@ -4,6 +4,7 @@ import {
   getTeamMetadata,
   getTeamEngine,
   formatTeamHeadquarters,
+  displayTeamName,
   HISTORICAL_TEAM_METADATA,
 } from "../src/lib/assets"
 
@@ -258,5 +259,49 @@ test("OP-08.08H — Suíte de Testes de Metadados Históricos de Equipes (Tempor
 
     const hqNull = formatTeamHeadquarters(null, null, null)
     assert.equal(hqNull, "—")
+  })
+
+  await t.test("3.6 Mercedes: Denominações históricas por período (1954–2026), limites e preservação", () => {
+    const expectedBySeason: Array<[number, string, string, number]> = [
+      [1954, "Mercedes-Benz", "Stuttgart", 1954],
+      [1955, "Mercedes-Benz", "Stuttgart", 1954],
+      [2010, "Mercedes GP Petronas F1 Team", "Brackley", 2010],
+      [2011, "Mercedes GP Petronas F1 Team", "Brackley", 2010],
+      [2012, "Mercedes-AMG Petronas F1 Team", "Brackley", 2010],
+      [2017, "Mercedes-AMG Petronas F1 Team", "Brackley", 2010],
+      [2018, "Mercedes-AMG Petronas Motorsport", "Brackley", 2010],
+      [2019, "Mercedes-AMG Petronas Motorsport", "Brackley", 2010],
+      [2020, "Mercedes-AMG Petronas F1 Team", "Brackley", 2010],
+      [2025, "Mercedes-AMG Petronas F1 Team", "Brackley", 2010],
+      [2026, "Mercedes-AMG PETRONAS Formula One Team", "Brackley", 2010],
+    ]
+
+    for (const [season, expectedName, expectedCity, expectedFounded] of expectedBySeason) {
+      assert.equal(displayTeamName("Mercedes", season), expectedName)
+      const meta = getTeamMetadata("Mercedes", season)
+      assert.ok(meta, `Mercedes ${season} deve resolver`)
+      assert.equal(meta.canonicalName, "Mercedes")
+      assert.equal(meta.displayName, expectedName)
+      assert.equal(meta.city, expectedCity)
+      assert.equal(meta.founded, expectedFounded)
+    }
+
+    // Variantes de entrada suportadas
+    assert.equal(displayTeamName("Mercedes-Benz", 1954), "Mercedes-Benz")
+    assert.equal(displayTeamName("Mercedes-AMG", 2018), "Mercedes-AMG Petronas Motorsport")
+    assert.equal(displayTeamName("Mercedes-AMG Petronas", 2026), "Mercedes-AMG PETRONAS Formula One Team")
+    assert.equal(displayTeamName("Mercedes-AMG Petronas F1 Team", 2011), "Mercedes GP Petronas F1 Team")
+
+    // Temporadas fora dos intervalos definidos preservam o nome de entrada
+    for (const outSeason of [1953, 1956, 2009, 2027]) {
+      assert.equal(displayTeamName("Mercedes", outSeason), "Mercedes")
+    }
+    assert.equal(displayTeamName("Mercedes"), "Mercedes")
+
+    // Preservação da linhagem Tyrrell / BAR / Honda / Brawn
+    assert.equal(displayTeamName("Tyrrell", 1998), "Tyrrell Mild Seven")
+    assert.equal(displayTeamName("BAR", 2005), "Lucky Strike BAR Honda")
+    assert.equal(displayTeamName("Honda", 2008), "Honda Racing F1 Team")
+    assert.equal(displayTeamName("Brawn", 2009), "Brawn GP Formula One Team")
   })
 })
