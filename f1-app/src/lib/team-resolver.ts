@@ -1565,6 +1565,27 @@ export const HISTORICAL_REGISTRY: readonly TeamLogoRecord[] = [
     priority: 100
   },
   {
+    team_id: "GORDINI",
+    team_name: "Gordini",
+    constructor_name: "Gordini",
+    official_entrant_name: "Equipe Gordini",
+    lineage_id: "PIONEER-GORDINI",
+    season_start: 1952,
+    season_end: 1956,
+    logo_id: "GOR-1952",
+    asset_path: "/teams/historical/1952_gordini.png",
+    asset_format: "PNG",
+    source_url: "",
+    source_description: "Asset limpo e recortado gordini_prepared_clean.png (930x554 RGBA, OP-GORDINI-1952)",
+    historical_evidence: "Emblema independente Equipe Gordini aplicado às temporadas 1952-1956.",
+    rights_class: "Classe B",
+    rights_basis: "Identificação histórica/enciclopédica da Equipe Gordini no F1APP; pendente de formalização documental de direitos.",
+    verification_status: "EM_REVISAO",
+    fallback_allowed: false,
+    variant: "primary_official",
+    priority: 100
+  },
+  {
     team_id: "CONNAUGHT",
     team_name: "Connaught",
     constructor_name: "Connaught",

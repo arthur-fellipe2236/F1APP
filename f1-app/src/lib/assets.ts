@@ -715,7 +715,7 @@ export const TEAM_SEASON_LOGOS: Record<string, Record<number, TeamLogoAsset>> = 
     1959: { url: "/teams/tecmec.svg", color: "#200407", className: "object-contain p-0.5 filter-none" },
   },
   "Gordini": {
-    ...Object.fromEntries(Array.from({ length: 5 }, (_, i) => [1952 + i, { url: "/teams/gordini.svg", color: "#143A8A", className: "object-contain p-0.5 filter-none" }])),
+    ...Object.fromEntries(Array.from({ length: 5 }, (_, i) => [1952 + i, { url: "/teams/historical/1952_gordini.png", color: "#143A8A", className: "object-contain p-0.5 filter-none" }])),
   },
   "Bugatti": {
     1956: { url: "/teams/bugatti.svg", color: "#0D2554", className: "object-contain p-0.5 filter-none" },
