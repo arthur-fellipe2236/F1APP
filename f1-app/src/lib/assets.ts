@@ -753,7 +753,7 @@ export const TEAM_SEASON_LOGOS: Record<string, Record<number, TeamLogoAsset>> = 
     ...Object.fromEntries(Array.from({ length: 4 }, (_, i) => [1951 + i, { url: "/teams/historical/1951_hwm.png", color: "#042818", className: "object-contain p-0.5 filter-none" }])),
   },
   "Klenk": {
-    1954: { url: "/teams/klenk.svg", color: "#1C2028", className: "object-contain p-0.5 filter-none" },
+    1954: { url: "/teams/historical/1954_klenk.png", color: "#1C2028", className: "object-contain p-0.5 filter-none" },
   },
   "Nichels": {
     1950: { url: "/teams/nichels.svg", color: "#091F44", className: "object-contain p-0.5 filter-none" },
@@ -1514,7 +1514,6 @@ const TEAM_LOGO_BY_NAME: Record<string, TeamLogoAsset> = {
   Pawl: { url: "/teams/pawl.svg", color: "#0A1D3D", className: "object-contain p-0.5 filter-none" },
   Bromme: { url: "/teams/bromme.svg", color: "#240407", className: "object-contain p-0.5 filter-none" },
   HWM: { url: "/teams/hwm.svg", color: "#042818", className: "object-contain p-0.5 filter-none" },
-  Klenk: { url: "/teams/klenk.svg", color: "#1C2028", className: "object-contain p-0.5 filter-none" },
   Nichels: { url: "/teams/nichels.svg", color: "#091F44", className: "object-contain p-0.5 filter-none" },
   OSCA: { url: "/teams/osca.svg", color: "#220508", className: "object-contain p-0.5 filter-none" },
   "Cooper-OSCA": { url: "/teams/osca.svg", color: "#220508", className: "object-contain p-0.5 filter-none" },

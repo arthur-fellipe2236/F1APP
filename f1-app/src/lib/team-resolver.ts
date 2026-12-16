@@ -1544,6 +1544,27 @@ export const HISTORICAL_REGISTRY: readonly TeamLogoRecord[] = [
     priority: 100
   },
   {
+    team_id: "KLENK",
+    team_name: "Klenk",
+    constructor_name: "Klenk",
+    official_entrant_name: "Hans Klenk",
+    lineage_id: "PIONEER-KLENK",
+    season_start: 1954,
+    season_end: 1954,
+    logo_id: "KLENK-1954",
+    asset_path: "/teams/historical/1954_klenk.png",
+    asset_format: "PNG",
+    source_url: "",
+    source_description: "Concepção visual moderna gerada via Google Gemini por descrição textual, conforme declaração do responsável, sem imagens de terceiros como referência, preparada em klenk_1954_prepared_transparent_v2.png (904x688 RGBA, OP-KLENK.03/04).",
+    historical_evidence: "Representação visual moderna associada à equipe Klenk-Meteor exclusivamente na temporada 1954; não constitui emblema histórico original comprovado.",
+    rights_class: "Classe B",
+    rights_basis: "Uso autorizado pelo responsável no F1APP (publicação e distribuição no projeto), sem declaração de autenticidade histórica original ou exclusividade autoral.",
+    verification_status: "EM_REVISAO",
+    fallback_allowed: false,
+    variant: "primary_official",
+    priority: 100
+  },
+  {
     team_id: "GORDINI",
     team_name: "Gordini",
     constructor_name: "Gordini",
@@ -2721,6 +2742,7 @@ export const TEAM_BRAND_COLORS: Record<string, string> = {
   MASERATI: '#002B7F',
   VANWALL: '#004225',
   LANCIA: '#002B7F',
+  KLENK: '#1C2028',
   TALBOT_LAGO: '#002B7F',
   GORDINI: '#002B7F',
   CONNAUGHT: '#004225',
@@ -2907,6 +2929,7 @@ export function mapNameToTeamId(name: string, season?: number): string | null {
   if (lower.includes('maserati')) return 'MASERATI';
   if (lower.includes('vanwall')) return 'VANWALL';
   if (lower.includes('lancia')) return 'LANCIA';
+  if (lower.includes('klenk')) return 'KLENK';
   if (lower.includes('talbot')) return 'TALBOT_LAGO';
   if (lower.includes('veritas')) return 'VERITAS';
   if (/\bemw\b/i.test(lower) || lower.includes('eisenacher motorenwerk')) return 'EMW';
