@@ -1691,6 +1691,27 @@ export const HISTORICAL_REGISTRY: readonly TeamLogoRecord[] = [
     priority: 100
   },
   {
+    team_id: "BMW_HISTORIC",
+    team_name: "BMW",
+    constructor_name: "BMW",
+    official_entrant_name: "BMW",
+    lineage_id: "PIONEER-BMW",
+    season_start: 1953,
+    season_end: 1953,
+    logo_id: "BMW-1953",
+    asset_path: "/teams/historical/1953_bmw.png",
+    asset_format: "PNG",
+    source_url: "",
+    source_description: "Asset preparado bmw_1953_prepared_transparent.png (760x760 RGBA, OP-BMW-1953.01/02)",
+    historical_evidence: "Emblema circular clássico BMW utilizado na temporada de 1953.",
+    rights_class: "Classe B",
+    rights_basis: "Identificação histórica/enciclopédica da marca BMW no F1APP; pendente de documentação formal de origem.",
+    verification_status: "EM_REVISAO",
+    fallback_allowed: false,
+    variant: "primary_official",
+    priority: 100
+  },
+  {
     team_id: "EMW",
     team_name: "EMW",
     constructor_name: "EMW",
@@ -2823,7 +2844,7 @@ export function mapNameToTeamId(name: string, season?: number): string | null {
 
   if (lower.includes('bmw sauber')) return 'BMW_SAUBER';
   if (lower === 'bmw') {
-    if (season === 1952) return 'BMW_HISTORIC';
+    if (season === 1952 || season === 1953) return 'BMW_HISTORIC';
     return 'BMW_SAUBER';
   }
   if (lower.includes('kick sauber') || lower.includes('stake')) return 'KICK_SAUBER';
