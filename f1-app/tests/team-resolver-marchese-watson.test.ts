@@ -136,7 +136,7 @@ test("OP-08.08H-R3.3 — Testes de Resolução de Logos Históricas (Marchese, W
   await t.test("D.5 Mercedes 1954: Deve resolver para Mercedes clássica", () => {
     const logo = teamLogo("Mercedes", 1954)
     assert.ok(logo)
-    assert.equal(logo.url, "/teams/mercedes_1954.svg")
+    assert.equal(logo.url, "/teams/historical/1954_mercedes.png")
   })
 
   await t.test("D.6 Ferrari moderna (2024): Deve resolver para Scuderia Ferrari HP moderna", () => {

@@ -169,10 +169,14 @@ test('5. OP-08.06B-T1: Integração de UI para os Reapontamentos do Tier 1', (t)
 });
 
 test('6. OP-08.06D2: Homologação Integrada dos Novos Ativos Promovidos (T2, T3 e T4)', (t) => {
-  // Mercedes 1954 vs Mercedes Moderna 2014
+  // Mercedes 1954-1955 vs Mercedes Moderna 2014
   const merc1954 = teamLogo('Mercedes-Benz', 1954);
   assert.ok(merc1954);
-  assert.equal(merc1954?.url, '/teams/mercedes_1954.svg');
+  assert.equal(merc1954?.url, '/teams/historical/1954_mercedes.png');
+
+  const merc1955 = teamLogo('Mercedes', 1955);
+  assert.ok(merc1955);
+  assert.equal(merc1955?.url, '/teams/historical/1954_mercedes.png');
 
   const merc2014 = teamLogo('Mercedes', 2014);
   assert.ok(merc2014);
