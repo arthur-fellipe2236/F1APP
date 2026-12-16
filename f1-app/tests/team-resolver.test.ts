@@ -780,3 +780,38 @@ test('22. Lancia 1954-1955 historical logo resolution, no lancia.svg fallback, a
   assert.equal(teamLogo('EMW', 1953)?.url, '/teams/historical/1953_emw.png');
   assert.equal(teamLogo('Gordini', 1954)?.url, '/teams/historical/1952_gordini.png');
 });
+
+test('23. Klenk 1954 historical logo resolution, no klenk.svg fallback, and team preservation', () => {
+  assert.equal(mapNameToTeamId('Klenk', 1954), 'KLENK');
+  assert.equal(mapNameToTeamId('Hans Klenk', 1954), 'KLENK');
+
+  for (const season of [1952, 1953]) {
+    const res = resolveTeamLogo('KLENK', season);
+    assert.equal(res.status, 'BEFORE_ORIGIN');
+    assert.equal(res.assetPath, null);
+    assert.equal(teamLogo('Klenk', season), null);
+  }
+
+  const klenk1954 = resolveTeamLogo('KLENK', 1954);
+  assert.equal(klenk1954.status, 'FOUND');
+  assert.equal(klenk1954.assetPath, '/teams/historical/1954_klenk.png');
+  assert.equal(klenk1954.selectedEntry?.logo_id, 'KLENK-1954');
+  assert.equal(klenk1954.rightsStatus.rightsClass, 'Classe B');
+  assert.equal(klenk1954.rightsStatus.verificationStatus, 'EM_REVISAO');
+  assert.equal(klenk1954.selectedEntry?.fallback_allowed, false);
+  assert.equal(teamLogo('Klenk', 1954)?.url, '/teams/historical/1954_klenk.png');
+  assert.equal(TEAM_SEASON_LOGOS['Klenk'][1954]?.url, '/teams/historical/1954_klenk.png');
+
+  const klenk1955 = resolveTeamLogo('KLENK', 1955);
+  assert.equal(klenk1955.status, 'AFTER_DECEASE');
+  assert.equal(klenk1955.assetPath, null);
+  assert.equal(teamLogo('Klenk', 1955), null);
+  assert.equal(teamLogo('Klenk'), null);
+
+  // Preservação de outras equipes
+  assert.equal(teamLogo('BMW', 1953)?.url, '/teams/historical/1953_bmw.png');
+  assert.equal(teamLogo('EMW', 1953)?.url, '/teams/historical/1953_emw.png');
+  assert.equal(teamLogo('Gordini', 1954)?.url, '/teams/historical/1952_gordini.png');
+  assert.equal(teamLogo('Lancia', 1954)?.url, '/teams/historical/1954_lancia.png');
+  assert.equal(teamLogo('Lancia', 1955)?.url, '/teams/historical/1954_lancia.png');
+});
