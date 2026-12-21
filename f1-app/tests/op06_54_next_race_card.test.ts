@@ -4,7 +4,7 @@ import assert from "node:assert/strict"
 import {
   selectTop5Drivers,
   resolveNextRaceCardState,
-} from "../src/components/next-race-card"
+} from "../src/lib/next-race-resolver"
 import type { NextRace, DriverStanding } from "../src/lib/api"
 
 // Mock de pilotos de teste
@@ -156,4 +156,129 @@ test("OP-06.54 [Cenário 6] Empates e ordenação oficial preservados", () => {
   assert.equal(top5[4].position, 5, "Quinto lugar oficial deve ser Théophile Naël pelo critério de desempate oficial")
   assert.equal(top5[4].driver_name, "Théophile Naël")
   assert.ok(!top5.some((d) => d.driver_name === "Pedro Clerot"), "P6 empatado em pontos não entra no Top 5 oficial")
+})
+
+test("OP-MAPA-PROXIMA-CORRIDA [Cenário 7] Virada 2026->2027, -8 dias e marco exato de -7 dias na F1", () => {
+  const f1Payload2027: NextRace = {
+    source: "formula1.com+openf1",
+    round: 1,
+    name: "Bahrain Grand Prix",
+    country: "Bahrain",
+    location: "Sakhir",
+    circuit: "Bahrain International Circuit",
+    weekend_start: "2027-03-12",
+    weekend_end: "2027-03-14",
+    race_start: "2027-03-14T15:00:00+00:00",
+    season: 2027,
+    standings_season: 2026,
+    preseason: {
+      season: 2027,
+      series: "f1",
+      status: "confirmed",
+      name: "Formula 1 Pre-Season Testing 2027",
+      start_date: "2027-02-24",
+      end_date: "2027-02-27",
+      start_utc: "2027-02-24T00:00:00+00:00",
+      end_utc: "2027-02-27T23:59:59+00:00",
+      switch_at_utc: "2027-02-17T00:00:00+00:00",
+      is_time_confirmed: false,
+      time_status: "date_only",
+      circuit: "Bahrain International Circuit",
+      location: "Sakhir",
+      country: "Bahrain",
+    },
+  }
+
+  // Virada de ano (31/12/2026 e 01/01/2027) -> mantém Top 5 de 2026
+  for (const iso of ["2026-12-31T23:00:00Z", "2027-01-01T12:00:00Z"]) {
+    const res = resolveNextRaceCardState({
+      nextRaceData: f1Payload2027,
+      driverStandings: MOCK_STANDINGS_2026,
+      referenceDate: new Date(iso),
+    })
+    assert.equal(res.type, "top5")
+    assert.equal(res.season, 2026)
+  }
+
+  // -8 dias (1s antes do marco exato de -7 dias) -> ainda mantém Top 5 de 2026
+  const atMinus8 = resolveNextRaceCardState({
+    nextRaceData: f1Payload2027,
+    driverStandings: MOCK_STANDINGS_2026,
+    referenceDate: new Date("2027-02-16T23:59:59Z"),
+  })
+  assert.equal(atMinus8.type, "top5")
+  assert.equal(atMinus8.season, 2026)
+
+  // Marco exato de -7 dias -> troca para mapa/local da pré-temporada em Sakhir, sem inventar horário
+  const atMinus7 = resolveNextRaceCardState({
+    nextRaceData: f1Payload2027,
+    driverStandings: MOCK_STANDINGS_2026,
+    referenceDate: new Date("2027-02-17T00:00:00Z"),
+  })
+  assert.equal(atMinus7.type, "test")
+  assert.equal(atMinus7.isTest, true)
+  assert.equal(atMinus7.race?.location, "Sakhir")
+  assert.equal(atMinus7.race?.circuit, "Bahrain International Circuit")
+  assert.equal(atMinus7.race?.is_time_confirmed, false)
+  assert.equal(atMinus7.race?.race_start, null)
+})
+
+test("OP-MAPA-PROXIMA-CORRIDA [Cenário 8] F2 e F3 com status tbd não antecipam abertura nem herdam F1", () => {
+  const f2Opening2027: NextRace = {
+    source: "fia-formula2-2027",
+    round: 1,
+    name: "Sakhir Formula 2 Round 2027",
+    country: "Bahrain",
+    location: "Sakhir",
+    circuit: "Bahrain International Circuit",
+    weekend_start: "2027-03-12",
+    weekend_end: "2027-03-14",
+    race_start: "2027-03-14T08:00:00+00:00",
+    season: 2027,
+    standings_season: 2026,
+    preseason: {
+      season: 2027,
+      series: "f2",
+      status: "tbd",
+      name: null,
+      start_date: null,
+      end_date: null,
+      start_utc: null,
+      end_utc: null,
+      switch_at_utc: null,
+      is_time_confirmed: false,
+      time_status: "tbd",
+      circuit: null,
+      location: null,
+      country: null,
+    },
+  }
+
+  // Em 17/02/2027 (quando F1 já trocou para pré-temporada), F2 permanece no Top 5 de 2026
+  const f2InFeb = resolveNextRaceCardState({
+    nextRaceData: f2Opening2027,
+    driverStandings: MOCK_STANDINGS_2026,
+    referenceDate: new Date("2027-02-17T12:00:00Z"),
+  })
+  assert.equal(f2InFeb.type, "top5")
+  assert.equal(f2InFeb.season, 2026)
+
+  // Em 06/03/2027 (-8 dias da corrida, mas dentro de -7 dias do weekend_start? 14/03 - 7d = 07/03)
+  // Ainda fora da janela da 1ª etapa oficial -> mantém Top 5, nunca trata abertura como teste
+  const f2BeforeWindow = resolveNextRaceCardState({
+    nextRaceData: f2Opening2027,
+    driverStandings: MOCK_STANDINGS_2026,
+    referenceDate: new Date("2027-03-06T12:00:00Z"),
+  })
+  assert.equal(f2BeforeWindow.type, "top5")
+
+  // Dentro da janela da 1ª etapa oficial (14/03 - 7 dias = 07/03) -> mostra a corrida oficial
+  const f2InRaceWindow = resolveNextRaceCardState({
+    nextRaceData: f2Opening2027,
+    driverStandings: MOCK_STANDINGS_2026,
+    referenceDate: new Date("2027-03-08T00:00:00Z"),
+  })
+  assert.equal(f2InRaceWindow.type, "race")
+  assert.equal(f2InRaceWindow.isTest, false)
+  assert.equal(f2InRaceWindow.race?.name, "Sakhir Formula 2 Round 2027")
 })

@@ -182,6 +182,24 @@ export interface ScheduleInfo {
   time_zone_display: string
 }
 
+export interface PreseasonMetadata {
+  season: number
+  series: "f1" | "f2" | "f3" | string
+  status: "confirmed" | "tbd"
+  name: string | null
+  start_date: string | null
+  end_date: string | null
+  start_utc: string | null
+  end_utc: string | null
+  switch_at_utc: string | null
+  is_time_confirmed: boolean
+  time_status: "confirmed" | "date_only" | "tbd" | string
+  circuit: string | null
+  location: string | null
+  country: string | null
+  source?: string | null
+}
+
 export interface NextRace {
   source: string
   round: number | null
@@ -196,9 +214,13 @@ export interface NextRace {
   schedule?: ScheduleInfo | null
   offseason?: boolean
   season?: number
+  standings_season?: number | null
+  preseason?: PreseasonMetadata | null
   message?: string
   is_testing?: boolean
   event_type?: "race" | "test"
+  time_status?: string
+  is_time_confirmed?: boolean
 }
 
 export interface NewsItem {
