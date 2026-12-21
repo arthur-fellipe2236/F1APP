@@ -451,16 +451,13 @@ function SummaryCard({
     <Card className="relative flex h-full flex-col group overflow-hidden border-white/10 bg-card/90 backdrop-blur-xl transition-all duration-500 hover:-translate-y-1 hover:shadow-2xl hover:shadow-primary/20 hover:border-primary/40">
       <div className="absolute top-0 inset-x-0 h-[2px] bg-gradient-to-r from-transparent via-primary/60 to-transparent z-20 opacity-70 group-hover:opacity-100 transition-opacity" />
       {background ? (
-        <div className="pointer-events-none absolute inset-0 z-0 overflow-hidden rounded-xl">
+        <div className="pointer-events-none absolute inset-y-0 right-0 z-0 flex w-[42%] sm:w-[46%] items-center justify-end overflow-hidden rounded-xl p-3 sm:p-4 [mask-image:linear-gradient(to_left,black_35%,transparent_100%)]">
           <img
             src={background.url}
             alt=""
             aria-hidden
             loading="lazy"
-            className={cn(
-              "size-full object-contain p-3 opacity-20 dark:opacity-25 transition-transform duration-700 group-hover:scale-105 group-hover:opacity-35",
-              background.className,
-            )}
+            className="h-[78%] sm:h-[84%] w-auto max-w-full object-contain object-right select-none opacity-[0.06] dark:opacity-[0.08] transition-all duration-700 group-hover:scale-105 group-hover:opacity-[0.10] dark:group-hover:opacity-[0.12]"
           />
         </div>
       ) : null}
