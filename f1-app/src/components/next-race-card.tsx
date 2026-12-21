@@ -10,7 +10,6 @@ import { mediaUrl } from "@/lib/media"
 import { cn } from "@/lib/utils"
 import { formatSessionDateTime, formatSessionTime, instantMs } from "@/lib/datetime"
 import { NEXT_RACE_POLL_MS } from "@/lib/request-gate"
-import { NEXT_RACE_POLL_MS } from "@/lib/request-gate"
 import {
   resolveNextRaceCardState,
   selectTop5Drivers,
