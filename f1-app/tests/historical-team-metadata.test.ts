@@ -316,19 +316,21 @@ test("OP-08.08H — Suíte de Testes de Metadados Históricos de Equipes (Tempor
     assert.equal(displayTeamName("mclaren", 2024), "McLaren F1 Team")
     assert.equal(displayTeamName("McLaren", 2026), "McLaren Mastercard F1 Team")
 
-    // Red Bull & Racing Bulls
+    // Red Bull, AlphaTauri & Racing Bulls (separação estrita)
     assert.equal(displayTeamName("Red Bull Racing", 2014), "Infiniti Red Bull Racing")
     assert.equal(displayTeamName("Red Bull Racing", 2019), "Aston Martin Red Bull Racing")
-    assert.equal(displayTeamName("RB", 2022), "Scuderia AlphaTauri")
+    assert.equal(displayTeamName("AlphaTauri", 2022), "Scuderia AlphaTauri")
+    assert.equal(displayTeamName("RB", 2022), "Racing Bulls F1 Team")
     assert.equal(displayTeamName("RB", 2024), "Visa Cash App RB Formula One Team")
     assert.equal(displayTeamName("Racing Bulls", 2026), "Visa Cash App Racing Bulls F1 Team")
 
     // Renault & Ferrari
-    assert.equal(displayTeamName("Renault", 1979), "Equipe Renault")
+    assert.equal(displayTeamName("Renault", 1979), "Equipe Renault Elf")
     assert.equal(displayTeamName("Renault", 2017), "Renault Sport Formula One Team")
     assert.equal(displayTeamName("Renault", 2019), "Renault F1 Team")
     assert.equal(displayTeamName("Renault", 2020), "Renault DP World F1 Team")
-    assert.equal(displayTeamName("Ferrari", 2011), "Scuderia Ferrari Marlboro")
+    assert.equal(displayTeamName("Ferrari", 2010), "Scuderia Ferrari Marlboro")
+    assert.equal(displayTeamName("Ferrari", 2011), "Scuderia Ferrari")
     assert.equal(displayTeamName("Ferrari", 2019), "Scuderia Ferrari Mission Winnow")
 
     // Williams, Sauber, Alfa Romeo, Aston Martin, Audi, Cadillac

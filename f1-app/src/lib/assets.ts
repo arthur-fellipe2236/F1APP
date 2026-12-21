@@ -3926,12 +3926,11 @@ export function displayTeamName(name: string | null, season?: number): string {
   const normalized = name.trim().toLowerCase()
 
   if (normalized === "rb" || normalized === "racing bulls" || normalized === "racing bulls f1 team" || normalized === "vcarb") {
-    if (season && season >= 2020 && season <= 2023) return "Scuderia AlphaTauri"
     if (season === 2024) return "Visa Cash App RB Formula One Team"
     if (season && season >= 2025) return "Visa Cash App Racing Bulls F1 Team"
     return "Racing Bulls F1 Team"
   }
-  if (normalized === "alphatauri") {
+  if (normalized === "alphatauri" || normalized === "scuderia alphatauri") {
     return "Scuderia AlphaTauri"
   }
   if (MERCEDES_DISPLAY_ALIASES.has(normalized)) {
@@ -3956,7 +3955,7 @@ export function displayTeamName(name: string | null, season?: number): string {
     return "Lotus F1 Team"
   }
   if (normalized === "renault") {
-    if (season && season >= 1977 && season <= 1985) return "Equipe Renault"
+    if (season && season >= 1977 && season <= 1985) return "Equipe Renault Elf"
     if (season && season >= 2002 && season <= 2006) return "Mild Seven Renault F1 Team"
     if (season && season >= 2007 && season <= 2009) return "ING Renault F1 Team"
     if (season === 2010) return "Renault F1 Team"
@@ -4173,8 +4172,8 @@ export function displayTeamName(name: string | null, season?: number): string {
   }
 
   if (normalized === "ferrari" || normalized === "scuderia ferrari" || normalized === "scuderia ferrari hp") {
-    // Em 2011 o sufixo Marlboro foi removido no meio da temporada (GP da Grã-Bretanha); resolução anual preserva o nome de abertura.
-    if (season && season >= 1997 && season <= 2011) return "Scuderia Ferrari Marlboro"
+    // Em 2011 o sufixo Marlboro foi removido após o GP da Grã-Bretanha (Silverstone); resolução anual adota Scuderia Ferrari a partir de 2011.
+    if (season && season >= 1997 && season <= 2010) return "Scuderia Ferrari Marlboro"
     if (season && season >= 2019 && season <= 2021) return "Scuderia Ferrari Mission Winnow"
     if (season && season >= 2024) return "Scuderia Ferrari HP"
     if (!season) return "Scuderia Ferrari HP"
