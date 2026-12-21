@@ -300,8 +300,50 @@ test("OP-08.08H — Suíte de Testes de Metadados Históricos de Equipes (Tempor
 
     // Preservação da linhagem Tyrrell / BAR / Honda / Brawn
     assert.equal(displayTeamName("Tyrrell", 1998), "Tyrrell Mild Seven")
+    assert.equal(displayTeamName("BAR", 1999), "British American Racing")
     assert.equal(displayTeamName("BAR", 2005), "Lucky Strike BAR Honda")
     assert.equal(displayTeamName("Honda", 2008), "Honda Racing F1 Team")
+    assert.equal(displayTeamName("Honda", 1988), "Honda")
     assert.equal(displayTeamName("Brawn", 2009), "Brawn GP Formula One Team")
+  })
+
+  await t.test("3.7 F1 (excluindo Mercedes): Correções factuais de denominações históricas e patrocínios", () => {
+    // McLaren
+    assert.equal(displayTeamName("McLaren", 1974), "Bruce McLaren Motor Racing")
+    assert.equal(displayTeamName("McLaren", 1988), "Marlboro McLaren International")
+    assert.equal(displayTeamName("McLaren", 2014), "McLaren Mercedes")
+    assert.equal(displayTeamName("McLaren", 2016), "McLaren Honda")
+    assert.equal(displayTeamName("mclaren", 2024), "McLaren F1 Team")
+    assert.equal(displayTeamName("McLaren", 2026), "McLaren Mastercard F1 Team")
+
+    // Red Bull, AlphaTauri & Racing Bulls (separação estrita)
+    assert.equal(displayTeamName("Red Bull Racing", 2014), "Infiniti Red Bull Racing")
+    assert.equal(displayTeamName("Red Bull Racing", 2019), "Aston Martin Red Bull Racing")
+    assert.equal(displayTeamName("AlphaTauri", 2022), "Scuderia AlphaTauri")
+    assert.equal(displayTeamName("RB", 2022), "Racing Bulls F1 Team")
+    assert.equal(displayTeamName("RB", 2024), "Visa Cash App RB Formula One Team")
+    assert.equal(displayTeamName("Racing Bulls", 2026), "Visa Cash App Racing Bulls F1 Team")
+
+    // Renault & Ferrari
+    assert.equal(displayTeamName("Renault", 1979), "Equipe Renault Elf")
+    assert.equal(displayTeamName("Renault", 2017), "Renault Sport Formula One Team")
+    assert.equal(displayTeamName("Renault", 2019), "Renault F1 Team")
+    assert.equal(displayTeamName("Renault", 2020), "Renault DP World F1 Team")
+    assert.equal(displayTeamName("Ferrari", 2010), "Scuderia Ferrari Marlboro")
+    assert.equal(displayTeamName("Ferrari", 2011), "Scuderia Ferrari")
+    assert.equal(displayTeamName("Ferrari", 2019), "Scuderia Ferrari Mission Winnow")
+
+    // Williams, Sauber, Alfa Romeo, Aston Martin, Audi, Cadillac
+    assert.equal(displayTeamName("Williams", 1976), "Frank Williams Racing Cars")
+    assert.equal(displayTeamName("Williams", 1998), "Winfield Williams")
+    assert.equal(displayTeamName("Williams", 2026), "Atlassian Williams F1 Team")
+    assert.equal(displayTeamName("Sauber", 1998), "Sauber")
+    assert.equal(displayTeamName("Sauber", 2010), "BMW Sauber F1 Team")
+    assert.equal(displayTeamName("Sauber", 2018), "Alfa Romeo Sauber F1 Team")
+    assert.equal(displayTeamName("Alfa Romeo", 1950), "Alfa Romeo")
+    assert.equal(displayTeamName("Alfa Romeo", 1982), "Alfa Romeo")
+    assert.equal(displayTeamName("Aston Martin", 1959), "Aston Martin")
+    assert.equal(displayTeamName("Audi", 2026), "Audi Revolut F1 Team")
+    assert.equal(displayTeamName("Cadillac", 2026), "Cadillac Formula 1 Team")
   })
 })
