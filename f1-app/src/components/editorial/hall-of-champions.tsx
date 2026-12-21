@@ -1,4 +1,4 @@
-import { useId, useMemo, useState } from "react"
+import { useId, useMemo, useRef, useState, type KeyboardEvent } from "react"
 import { Trophy } from "lucide-react"
 
 import { Card } from "@/components/ui/card"
@@ -110,6 +110,28 @@ export function HallOfChampions({ className }: HallOfChampionsProps) {
   const [activeCategory, setActiveCategory] = useState<ChampionCategory>("Piloto")
   const isDrivers = activeCategory === "Piloto"
   const rows = summary.rows.filter((row) => row.category === activeCategory)
+  const driversTabRef = useRef<HTMLButtonElement>(null)
+  const teamsTabRef = useRef<HTMLButtonElement>(null)
+
+  const handleTabKeyDown = (e: KeyboardEvent<HTMLButtonElement>) => {
+    if (e.key === "ArrowRight" || e.key === "ArrowLeft" || e.key === "Home" || e.key === "End") {
+      e.preventDefault()
+      const next: ChampionCategory =
+        e.key === "Home"
+          ? "Piloto"
+          : e.key === "End"
+            ? "Equipe"
+            : isDrivers
+              ? "Equipe"
+              : "Piloto"
+      setActiveCategory(next)
+      if (next === "Piloto") {
+        driversTabRef.current?.focus()
+      } else {
+        teamsTabRef.current?.focus()
+      }
+    }
+  }
 
   return (
     <section
@@ -129,11 +151,11 @@ export function HallOfChampions({ className }: HallOfChampionsProps) {
           </h2>
         </div>
         <span className="rounded-full border border-[var(--border-fine)] bg-[var(--bg-elevated)] px-2.5 py-0.5 font-mono text-[10px] tabular-nums text-[var(--text-muted)]">
-          {summary.firstDriverSeason}–{summary.lastSeason}
+          F1 · {summary.firstDriverSeason}–{summary.lastSeason}
         </span>
       </div>
 
-      <Card className="gap-4 rounded-xl border border-border/50 bg-card/85 p-4 backdrop-blur-md sm:p-5">
+      <Card className="gap-4 rounded-xl border border-border/50 bg-card/90 p-4 backdrop-blur-md sm:p-5">
         <div className="grid grid-cols-3 gap-2">
         <div className="rounded-xl border border-[var(--border-fine)] bg-[var(--bg-elevated)]/55 p-2.5">
           <p className="font-mono text-[9px] font-bold uppercase tracking-[0.12em] text-[var(--text-muted)]">
@@ -167,12 +189,15 @@ export function HallOfChampions({ className }: HallOfChampionsProps) {
         className="grid grid-cols-2 gap-1.5 rounded-xl border border-[var(--border-fine)] bg-[var(--bg-elevated)]/65 p-1"
       >
         <button
+          ref={driversTabRef}
           type="button"
           role="tab"
           id={`${panelId}-pilotos-tab`}
           aria-selected={isDrivers}
           aria-controls={panelId}
+          tabIndex={isDrivers ? 0 : -1}
           onClick={() => setActiveCategory("Piloto")}
+          onKeyDown={handleTabKeyDown}
           className={cn(
             "flex min-h-10 items-center justify-center gap-2 rounded-lg border px-3 py-1.5 text-xs font-semibold transition-all sm:text-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--accent)]",
             isDrivers
@@ -186,12 +211,15 @@ export function HallOfChampions({ className }: HallOfChampionsProps) {
           </span>
         </button>
         <button
+          ref={teamsTabRef}
           type="button"
           role="tab"
           id={`${panelId}-equipes-tab`}
           aria-selected={!isDrivers}
           aria-controls={panelId}
+          tabIndex={!isDrivers ? 0 : -1}
           onClick={() => setActiveCategory("Equipe")}
+          onKeyDown={handleTabKeyDown}
           className={cn(
             "flex min-h-10 items-center justify-center gap-2 rounded-lg border px-3 py-1.5 text-xs font-semibold transition-all sm:text-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--accent)]",
             !isDrivers
