@@ -38,4 +38,5 @@ jobs:
           pip install -r f1-api/requirements.txt
 
       - name: Run preseason pytest suite
-        run: pytest f1-api/tests/test_next_race_preseason.py
+        working-directory: f1-api
+        run: pytest tests/test_next_race_preseason.py
