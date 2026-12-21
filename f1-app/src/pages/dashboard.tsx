@@ -415,7 +415,7 @@ function SeasonProgressBadge({ completed, total, percentage }: { completed: numb
         />
         <div className="relative z-10 flex flex-col items-center justify-center">
           <Flag className={cn("size-6 sm:size-7 transition-colors drop-shadow", isCompleted ? "text-emerald-400" : "text-primary")} />
-          <span className="text-[10px] sm:text-xs font-mono font-bold tracking-wider mt-1 text-foreground/90 uppercase">
+          <span className="text-[10px] sm:text-xs font-mono font-bold tracking-wider mt-1 text-white/90 uppercase">
             ETAPAS
           </span>
         </div>
@@ -448,8 +448,8 @@ function SummaryCard({
   background?: { url: string; className?: string } | null
 }) {
   return (
-    <Card className="relative flex h-full flex-col group overflow-hidden border-white/10 bg-card/90 backdrop-blur-xl transition-all duration-500 hover:-translate-y-1 hover:shadow-2xl hover:shadow-primary/20 hover:border-primary/40">
-      <div className="absolute top-0 inset-x-0 h-[2px] bg-gradient-to-r from-transparent via-primary/60 to-transparent z-20 opacity-70 group-hover:opacity-100 transition-opacity" />
+    <Card className="relative flex h-full flex-col group overflow-hidden border-white/10 bg-card/90 backdrop-blur-xl transition-colors duration-300">
+      <div className="absolute top-0 inset-x-0 h-[2px] bg-gradient-to-r from-transparent via-primary/60 to-transparent z-20 opacity-70" />
       {background ? (
         <div className="pointer-events-none absolute inset-y-0 right-0 z-0 flex w-[42%] sm:w-[46%] items-center justify-end overflow-hidden rounded-xl p-3 sm:p-4 [mask-image:linear-gradient(to_left,black_35%,transparent_100%)]">
           <img
@@ -840,7 +840,7 @@ export function DashboardPage() {
           </div>
         </div>
 
-      <div className="grid gap-4 sm:grid-cols-3">
+      <div className="grid gap-4 grid-cols-1 md:grid-cols-3">
         <SummaryCard
           title="Líder do campeonato"
           icon={<Trophy className="size-4 text-amber-500" />}
@@ -849,11 +849,14 @@ export function DashboardPage() {
         >
           {topDriver ? (
             <div className="flex items-center gap-4 py-2">
-              <div className="shrink-0 transition-transform duration-500 group-hover:scale-105">
+              <div className="shrink-0">
                 <LeaderAvatar driver={topDriver} season={seasonParam} />
               </div>
               <div className="min-w-0 flex-1 space-y-1.5">
-                <div className="text-xl sm:text-2xl md:text-3xl font-bold tracking-tight truncate leading-tight">
+                <div
+                  title={topDriver.driver_name}
+                  className="text-lg sm:text-xl lg:text-2xl font-bold tracking-tight line-clamp-2 leading-snug"
+                >
                   {topDriver.driver_name}
                 </div>
                 <div className="flex flex-wrap items-center gap-2 text-sm text-muted-foreground">
@@ -877,11 +880,14 @@ export function DashboardPage() {
         >
           {topTeam ? (
             <div className="flex items-center gap-4 py-2">
-              <div className="shrink-0 transition-transform duration-500 group-hover:scale-105">
+              <div className="shrink-0">
                 <TeamBadge name={topTeam.team_name} season={seasonParam} />
               </div>
               <div className="min-w-0 flex-1 space-y-1.5">
-                <div className="text-xl sm:text-2xl md:text-3xl font-bold tracking-tight truncate leading-tight">
+                <div
+                  title={displayTeamName(topTeam.team_name, seasonParam)}
+                  className="text-lg sm:text-xl lg:text-2xl font-bold tracking-tight line-clamp-2 leading-snug"
+                >
                   {displayTeamName(topTeam.team_name, seasonParam)}
                 </div>
                 <div className="flex flex-wrap items-center gap-2 text-sm text-muted-foreground">
@@ -912,7 +918,7 @@ export function DashboardPage() {
             <p className="text-muted-foreground">Indisponível</p>
           ) : (
             <div className="flex items-center gap-4 py-2">
-              <div className="shrink-0 transition-transform duration-500 group-hover:scale-105">
+              <div className="shrink-0">
                 <SeasonProgressBadge
                   completed={completedRaces}
                   total={totalRaces}
@@ -927,22 +933,32 @@ export function DashboardPage() {
                   </span>
                 </div>
 
-                <div className="h-2 w-full rounded-full bg-secondary/80 overflow-hidden border border-border/40 p-[1px]">
+                <div
+                  role="progressbar"
+                  aria-label="Progresso da temporada"
+                  aria-valuemin={0}
+                  aria-valuemax={100}
+                  aria-valuenow={progressPercentage}
+                  aria-valuetext={`${completedRaces} de ${totalRaces} GPs (${progressPercentage}%)`}
+                  className="h-2 w-full rounded-full bg-secondary/80 overflow-hidden border border-border/40 p-[1px]"
+                >
                   <div
                     className={cn(
                       "h-full rounded-full transition-all duration-1000",
                       progressPercentage === 100
                         ? "bg-emerald-500 shadow-[0_0_8px_rgba(16,185,129,0.6)]"
-                        : "bg-gradient-to-r from-red-500 via-amber-500 to-emerald-500 shadow-[0_0_8px_rgba(239,68,68,0.5)]"
+                        : progressPercentage > 0
+                          ? "bg-gradient-to-r from-red-500 via-amber-500 to-emerald-500 shadow-[0_0_8px_rgba(239,68,68,0.5)]"
+                          : "bg-transparent"
                     )}
-                    style={{ width: `${Math.max(4, progressPercentage)}%` }}
+                    style={{ width: `${progressPercentage > 0 ? Math.max(4, progressPercentage) : 0}%` }}
                   />
                 </div>
 
                 {resultsPending ? (
                   <p
                     role="status"
-                    className="flex items-center gap-1.5 text-[11px] md:text-xs text-amber-400"
+                    className="flex items-center gap-1.5 text-[11px] md:text-xs text-amber-700 dark:text-amber-400"
                   >
                     <Clock className="size-3 shrink-0 animate-pulse" aria-hidden />
                     <span className="min-w-0">
@@ -953,11 +969,11 @@ export function DashboardPage() {
 
                 <div className="flex flex-wrap items-center gap-2 text-sm text-muted-foreground pt-0.5">
                   {completedRaces >= totalRaces && totalRaces > 0 ? (
-                    <span className="inline-flex items-center gap-1 text-[11px] md:text-xs font-semibold text-emerald-400 bg-emerald-950/60 border border-emerald-500/30 px-2 py-0.5 rounded-md font-mono">
+                    <span className="inline-flex items-center gap-1 text-[11px] md:text-xs font-semibold text-emerald-700 dark:text-emerald-400 bg-emerald-500/10 dark:bg-emerald-950/60 border border-emerald-500/30 px-2 py-0.5 rounded-md font-mono">
                       <CheckCircle2 className="size-3" /> Temporada Concluída
                     </span>
                   ) : completedRaces === 0 ? (
-                    <span className="inline-flex items-center gap-1 text-[11px] md:text-xs font-semibold text-amber-400 bg-amber-950/60 border border-amber-500/30 px-2 py-0.5 rounded-md font-mono">
+                    <span className="inline-flex items-center gap-1 text-[11px] md:text-xs font-semibold text-amber-700 dark:text-amber-400 bg-amber-500/10 dark:bg-amber-950/60 border border-amber-500/30 px-2 py-0.5 rounded-md font-mono">
                       <Clock className="size-3" /> Aguardando Início
                     </span>
                   ) : (
