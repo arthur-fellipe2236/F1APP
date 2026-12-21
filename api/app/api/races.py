@@ -22,6 +22,7 @@ from ..results_refresh import (
 from .helpers import ApiError, get_or_404, paginate, parse_int, parse_season_arg, pagination_args
 from .live import session_state
 from ..f2_f3_data import get_series_meetings, get_series_sessions, get_series_session_by_key
+from ..preseason import attach_next_race_preseason
 
 bp = Blueprint("races", __name__)
 
@@ -68,7 +69,7 @@ def _next_race_f2_f3_payload(series: str):
                 "is_time_confirmed": s.get("is_time_confirmed", False),
             })
 
-        return {
+        return attach_next_race_preseason({
             "source": f"fia-formula{series[1:]}-2026",
             "round": upcoming_meeting.get("round", 0),
             "name": upcoming_meeting.get("meeting_name"),
@@ -81,17 +82,17 @@ def _next_race_f2_f3_payload(series: str):
             "time_status": upcoming_meeting.get("time_status", "estimated"),
             "is_time_confirmed": upcoming_meeting.get("is_time_confirmed", False),
             "sessions": sessions_payload,
-        }
+        }, series, now)
 
     state = check_series_state(series)
     if state:
-        return state
-    return {
+        return attach_next_race_preseason(state, series, now)
+    return attach_next_race_preseason({
         "source": "auto",
         "offseason": True,
         "season": 2026,
         "message": f"Temporada de Fórmula {series[1:].upper()} encerrada.",
-    }
+    }, series, now)
 
 def check_series_state(series):
     state = SeriesState.query.filter_by(series=series).first()
@@ -189,7 +190,7 @@ def _next_race_payload():
     now = datetime.now(timezone.utc)
 
     # Fonte unica: schedule (OpenF1 validado, UTC). Sem calendario manual.
-    return _dynamic_next_race_payload(now)
+    return attach_next_race_preseason(_dynamic_next_race_payload(now), "f1", now)
 
 
 def _schedule_info(year):

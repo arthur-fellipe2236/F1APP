@@ -10,109 +10,15 @@ import { mediaUrl } from "@/lib/media"
 import { cn } from "@/lib/utils"
 import { formatSessionDateTime, formatSessionTime, instantMs } from "@/lib/datetime"
 import { NEXT_RACE_POLL_MS } from "@/lib/request-gate"
+import { NEXT_RACE_POLL_MS } from "@/lib/request-gate"
+import {
+  resolveNextRaceCardState,
+  selectTop5Drivers,
+  selectTop5Teams,
+  type NextEventResolution,
+} from "@/lib/next-race-resolver"
 
-export interface NextEventResolution {
-  type: "race" | "test" | "top5" | "empty"
-  race?: NextRace | null
-  standings?: DriverStanding[]
-  teamStandings?: TeamStanding[]
-  season?: number
-  isTest?: boolean
-}
-
-/**
- * Seleciona os até 5 melhores pilotos da classificação oficial, preservando
- * a ordem de desempate e critérios oficiais providos pelo backend.
- */
-export function selectTop5Drivers(standings: DriverStanding[] | null | undefined): DriverStanding[] {
-  if (!standings || !Array.isArray(standings)) return []
-  return [...standings]
-    .sort((a, b) => {
-      const posA = a.position ?? 999
-      const posB = b.position ?? 999
-      if (posA !== posB) return posA - posB
-      return (b.points ?? 0) - (a.points ?? 0)
-    })
-    .slice(0, 5)
-}
-
-/**
- * Seleciona os até 5 melhores construtores da classificação oficial, preservando
- * a ordem de desempate e pontuação oficial providos pelo backend.
- */
-export function selectTop5Teams(standings: TeamStanding[] | null | undefined): TeamStanding[] {
-  if (!standings || !Array.isArray(standings)) return []
-  return [...standings]
-    .sort((a, b) => {
-      const posA = a.position ?? 999
-      const posB = b.position ?? 999
-      if (posA !== posB) return posA - posB
-      return (b.points ?? 0) - (a.points ?? 0)
-    })
-    .slice(0, 5)
-}
-
-/**
- * Avalia a prioridade funcional mandatória (OP-06.54):
- * 1. Se houver corridas futuras, mostrar a próxima corrida.
- * 2. Se não houver corridas futuras, mas houver testes futuros, mostrar o próximo teste.
- * 3. Se não houver corridas nem testes futuros, mostrar o TOP 5 de pilotos da temporada encerrada.
- */
-export function resolveNextRaceCardState(params: {
-  nextRaceData?: NextRace | null
-  driverStandings?: DriverStanding[] | null
-  teamStandings?: TeamStanding[] | null
-  isError?: boolean
-  referenceDate?: Date
-}): NextEventResolution {
-  const { nextRaceData, driverStandings, teamStandings, isError } = params
-
-  if (isError && (!driverStandings || driverStandings.length === 0)) {
-    return { type: "empty" }
-  }
-
-  // 1 e 2: Evento futuro retornado (corrida ou teste)
-  if (nextRaceData && !nextRaceData.offseason) {
-    const isTest = Boolean(
-      nextRaceData.is_testing ||
-      nextRaceData.event_type === "test" ||
-      (nextRaceData.name && /testing|testes|pre-season|pós-temporada/i.test(nextRaceData.name))
-    )
-
-    if (isTest) {
-      return {
-        type: "test",
-        race: nextRaceData,
-        season: nextRaceData.season ?? undefined,
-        isTest: true,
-      }
-    }
-
-    return {
-      type: "race",
-      race: nextRaceData,
-      season: nextRaceData.season ?? undefined,
-      isTest: false,
-    }
-  }
-
-  // 3: Temporada encerrada / sem eventos futuros -> Top 5 oficial
-  const top5 = selectTop5Drivers(driverStandings)
-  const top5Teams = selectTop5Teams(teamStandings)
-  if (top5.length > 0 || top5Teams.length > 0) {
-    return {
-      type: "top5",
-      standings: top5,
-      teamStandings: top5Teams,
-      season: nextRaceData?.season,
-    }
-  }
-
-  return {
-    type: "empty",
-    season: nextRaceData?.season,
-  }
-}
+export { resolveNextRaceCardState, selectTop5Drivers, selectTop5Teams, type NextEventResolution }
 
 const SESSION_SHORT: Record<string, string> = {
   // Canônicos em inglês (OpenF1)
@@ -332,28 +238,29 @@ export function NextRaceCard({
     },
   }[series]
 
-  const data: any = query.data
+  const data: NextRace | null | undefined = query.data
   const isOffseason = Boolean(data?.offseason || (query.error && !query.loading))
-  const targetSeason = data?.season ?? new Date().getFullYear()
+  const shouldLoadStandings = Boolean(isOffseason || data?.preseason)
+  const targetSeason = data?.standings_season ?? data?.season ?? new Date().getFullYear()
 
   const [top5Tab, setTop5Tab] = useState<"drivers" | "teams">("drivers")
 
-  // Consulta classificação oficial de pilotos quando não há corridas futuras (OP-06.54)
+  // Consulta classificação oficial de pilotos quando em offseason ou pré-janela de pré-temporada
   const standingsQuery = useApi(
     () => {
-      if (!isOffseason) return Promise.resolve({ data: [] as DriverStanding[] })
+      if (!shouldLoadStandings) return Promise.resolve({ data: [] as DriverStanding[] })
       return api.driverStandings(targetSeason, series)
     },
-    [isOffseason, targetSeason, series],
+    [shouldLoadStandings, targetSeason, series],
   )
 
-  // Consulta classificação oficial de construtores da temporada (Frente 7)
+  // Consulta classificação oficial de construtores da temporada
   const teamStandingsQuery = useApi(
     () => {
-      if (!isOffseason) return Promise.resolve({ data: [] as TeamStanding[] })
+      if (!shouldLoadStandings) return Promise.resolve({ data: [] as TeamStanding[] })
       return api.teamStandings(targetSeason, series)
     },
-    [isOffseason, targetSeason, series],
+    [shouldLoadStandings, targetSeason, series],
   )
 
   const resolution = resolveNextRaceCardState({
@@ -361,6 +268,7 @@ export function NextRaceCard({
     driverStandings: standingsQuery.data?.data,
     teamStandings: teamStandingsQuery.data?.data,
     isError: Boolean(query.error),
+    referenceDate: new Date(now),
   })
 
   if (query.loading && !data) {
@@ -627,7 +535,9 @@ export function NextRaceCard({
     )
   }
 
-  const sessions = data.sessions ?? []
+  const eventData = resolution.race ?? data
+  if (!eventData) return null
+  const sessions = eventData.sessions ?? []
   const nextSession =
     sessions.find(
       (session: LiveSessionEntry) =>
@@ -635,10 +545,10 @@ export function NextRaceCard({
         (session.state !== "finished" &&
           (instantMs(session.date_start) ?? 0) > now),
     ) ?? null
-  const target = nextSession?.date_start ?? data.race_start
+  const target = nextSession?.date_start ?? eventData.race_start
   const targetIsRace = (nextSession?.name ?? "Race") === "Race"
   const isLive = nextSession?.state === "live"
-  const flag = mediaUrl(flagFromCountry(data.country, 640), 640)
+  const flag = mediaUrl(flagFromCountry(eventData.country, 640), 640)
 
   return (
     <Card className={cn(
@@ -683,9 +593,9 @@ export function NextRaceCard({
                 AO VIVO
               </Badge>
             ) : null}
-            {data.round && !resolution.isTest ? (
+            {eventData.round && !resolution.isTest ? (
               <Badge variant="outline" className="font-mono uppercase tracking-wider text-[10px] border-white/15 bg-black/40 backdrop-blur-xs px-2 py-0.5">
-                Etapa {data.round}
+                Etapa {eventData.round}
               </Badge>
             ) : null}
             {resolution.isTest ? (
@@ -700,11 +610,11 @@ export function NextRaceCard({
       <CardContent className="relative z-10 flex flex-col justify-between gap-4 flex-1 pt-1">
         <div>
           <div className="text-lg sm:text-xl md:text-2xl font-black tracking-tight text-foreground line-clamp-1">
-            {data.name ?? data.circuit ?? "—"}
+            {eventData.name ?? eventData.circuit ?? "—"}
           </div>
           <div className="text-xs sm:text-sm text-muted-foreground mt-0.5 font-medium flex items-center gap-1.5">
             <span className="truncate">
-              {[data.circuit, data.location, data.country].filter(Boolean).join(" · ")}
+              {[eventData.circuit, eventData.location, eventData.country].filter(Boolean).join(" · ")}
             </span>
           </div>
 
@@ -717,9 +627,16 @@ export function NextRaceCard({
                   : `${nextSession.name}: ${formatSessionDateTime(nextSession.date_start)} (Brasília)`}
               </span>
             </div>
+          ) : resolution.isTest && eventData.is_time_confirmed === false && eventData.weekend_start ? (
+            <div className="mt-2.5 flex items-start gap-1.5 text-xs text-muted-foreground font-mono">
+              <CalendarDays className={cn("size-3.5 shrink-0 mt-0.5", seriesMeta.accent)} />
+              <span className="whitespace-normal break-words leading-snug">
+                Período oficial: {eventData.weekend_start} a {eventData.weekend_end || eventData.weekend_start} (horário a confirmar)
+              </span>
+            </div>
           ) : null}
 
-          {data.schedule?.stale ? (
+          {data?.schedule?.stale ? (
             <div className="mt-1 text-[10px] text-amber-400/90" data-testid="schedule-stale">
               Horários podem estar desatualizados (fonte temporariamente indisponível)
             </div>

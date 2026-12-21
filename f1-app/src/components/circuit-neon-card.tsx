@@ -1,4 +1,5 @@
 import { useEffect, useState, useMemo } from "react"
+import { resolveNextRaceCardState } from "@/lib/next-race-resolver"
 import { type NextRace, type LiveSessionEntry } from "@/lib/api"
 import { instantMs, formatSessionDateTime } from "@/lib/datetime"
 import { cn } from "@/lib/utils"
@@ -35,26 +36,32 @@ function calculateRemaining(targetIso: string | null | undefined): RemainingTime
 }
 
 export function CircuitNeonCard({ race, series = "f1" }: CircuitNeonCardProps) {
-  const isOffseason = Boolean(race?.offseason)
+  const resolved = useMemo(() => resolveNextRaceCardState({ nextRaceData: race }), [race])
+  const activeRace = resolved.race ?? race
+  const isTesting = Boolean(resolved.isTest || activeRace?.is_testing)
+  const isOffseason = Boolean(race?.offseason && !isTesting)
 
   // Próxima sessão alvo para contagem regressiva
   const nextSession = useMemo(() => {
     if (isOffseason) {
       return { name: "Temporada em Preparação", date: null }
     }
-    if (!race?.sessions || race.sessions.length === 0) {
-      return { name: "Corrida Principal", date: race?.race_start }
+    if (isTesting && activeRace?.is_time_confirmed === false) {
+      return { name: "Pré-Temporada Oficial", date: null }
+    }
+    if (!activeRace?.sessions || activeRace.sessions.length === 0) {
+      return { name: isTesting ? "Início dos Testes" : "Corrida Principal", date: activeRace?.race_start }
     }
     const now = Date.now()
-    const upcoming = race.sessions.find((s) => {
+    const upcoming = activeRace.sessions.find((s) => {
       const ms = instantMs(s.date_start)
       return ms != null && ms > now
     })
     if (upcoming) {
       return { name: upcoming.name || upcoming.session_name || "Próxima Sessão", date: upcoming.date_start }
     }
-    return { name: "Corrida", date: race.race_start }
-  }, [race, isOffseason])
+    return { name: "Corrida", date: activeRace.race_start }
+  }, [activeRace, isOffseason, isTesting])
 
   // Contagem regressiva em tempo real (1s interval)
   const [countdown, setCountdown] = useState<RemainingTime>(() => calculateRemaining(nextSession.date))
@@ -69,18 +76,18 @@ export function CircuitNeonCard({ race, series = "f1" }: CircuitNeonCardProps) {
     return () => clearInterval(timer)
   }, [nextSession.date])
 
-  const circuitKey = (race?.circuit || race?.location || race?.name || "").toLowerCase()
+  const circuitKey = (activeRace?.circuit || activeRace?.location || activeRace?.name || "").toLowerCase()
   const isLusail = circuitKey.includes("lusail") || circuitKey.includes("qatar") || circuitKey.includes("catar")
   const isInterlagos = circuitKey.includes("interlagos") || circuitKey.includes("são paulo") || circuitKey.includes("brazil") || circuitKey.includes("brasil")
 
-  const roundNum = race?.round ?? (series === "f2" ? 13 : 22)
+  const roundNum = activeRace?.round ?? (series === "f2" ? 13 : 22)
   const eventName = isOffseason
-    ? `FIA ${series.toUpperCase()} · TEMPORADA 2026`
-    : race?.name ?? `Grande Prêmio de ${series.toUpperCase()}`
+    ? `FIA ${series.toUpperCase()} · TEMPORADA ${race?.standings_season ?? race?.season ?? 2026}`
+    : activeRace?.name ?? `Grande Prêmio de ${series.toUpperCase()}`
 
   const trackLocation = isOffseason
     ? "Calendário oficial FIA em definição"
-    : race?.circuit ? `${race.circuit} · ${race.location || ""}` : (race?.location || "Circuito Internacional")
+    : activeRace?.circuit ? `${activeRace.circuit} · ${activeRace.location || ""}` : (activeRace?.location || "Circuito Internacional")
 
   return (
     <div className="w-full rounded-2xl border border-white/10 bg-[#10121a]/95 p-4 sm:p-5 shadow-[0_8px_32px_rgba(0,0,0,0.6)] backdrop-blur-xl relative overflow-hidden flex flex-col justify-between">
@@ -91,10 +98,10 @@ export function CircuitNeonCard({ race, series = "f1" }: CircuitNeonCardProps) {
       <div>
         <div className="flex items-center justify-between gap-2 mb-2">
           <span className="px-2 py-0.5 rounded text-[10px] font-mono font-bold tracking-wider uppercase bg-white/10 text-white/90 border border-white/10">
-            {isOffseason ? "Off-Season FIA" : countdown.done ? "Grande Prêmio em Curso" : "Próxima Etapa"}
+            {isOffseason ? "Off-Season FIA" : isTesting ? "Pré-Temporada FIA" : countdown.done ? "Grande Prêmio em Curso" : "Próxima Etapa"}
           </span>
           <span className="font-racing text-base sm:text-lg text-[#FFD700] tracking-wider font-bold">
-            {isOffseason ? "2026" : `ETAPA ${roundNum} · ${series.toUpperCase()}`}
+            {isOffseason ? (race?.standings_season ?? race?.season ?? 2026) : isTesting ? `${activeRace?.season ?? 2027} · ${series.toUpperCase()}` : `ETAPA ${roundNum} · ${series.toUpperCase()}`}
           </span>
         </div>
 
@@ -303,8 +310,16 @@ export function CircuitNeonCard({ race, series = "f1" }: CircuitNeonCardProps) {
           })
         ) : (
           <div className="flex items-center justify-between py-1 text-white/60">
-            <span>{isOffseason ? "Calendário 2026" : "Grande Prêmio"}</span>
-            <span className="font-mono">{isOffseason ? "Aguardando confirmação FIA" : race?.race_start ? formatSessionDateTime(race.race_start) : "Horário a confirmar"}</span>
+            <span>{isOffseason ? "Calendário oficial" : isTesting ? "Testes de Pré-Temporada" : "Grande Prêmio"}</span>
+            <span className="font-mono">
+              {isOffseason
+                ? "Aguardando confirmação FIA"
+                : isTesting && activeRace?.is_time_confirmed === false
+                  ? `${activeRace.weekend_start} a ${activeRace.weekend_end} (horário a confirmar)`
+                  : activeRace?.race_start
+                    ? formatSessionDateTime(activeRace.race_start)
+                    : "Horário a confirmar"}
+            </span>
           </div>
         )}
       </div>
