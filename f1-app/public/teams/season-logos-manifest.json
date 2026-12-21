@@ -1142,7 +1142,7 @@
       "Ferrari": "/teams/ferrari_modern.svg",
       "Haas": "/teams/haas_f1_team.svg",
       "McLaren": "/teams/mclaren_papaya.svg",
-      "Mercedes": "/teams/mercedes_amg_petronas.svg",
+      "Mercedes": "/teams/historical/2020_mercedes.png",
       "Racing Point": "/teams/racingpoint.svg",
       "Red Bull Racing": "/teams/red_bull_racing_classic.svg",
       "Renault": "/teams/renault.svg",
@@ -1156,7 +1156,7 @@
       "Ferrari": "/teams/ferrari_modern.svg",
       "Haas": "/teams/haas_f1_team.svg",
       "McLaren": "/teams/mclaren_papaya.svg",
-      "Mercedes": "/teams/mercedes_amg_petronas.svg",
+      "Mercedes": "/teams/historical/2020_mercedes.png",
       "Red Bull Racing": "/teams/red_bull_racing_classic.svg",
       "Williams": "/teams/williams_classic.svg"
     },
@@ -1168,7 +1168,7 @@
       "Ferrari": "/teams/ferrari_modern.svg",
       "Haas": "/teams/haas_f1_team.svg",
       "McLaren": "/teams/mclaren_papaya.svg",
-      "Mercedes": "/teams/mercedes_amg_petronas.svg",
+      "Mercedes": "/teams/historical/2020_mercedes.png",
       "Red Bull Racing": "/teams/oracle_red_bull_racing.svg",
       "Williams": "/teams/williams_classic.svg"
     },
@@ -1180,7 +1180,7 @@
       "Ferrari": "/teams/ferrari_modern.svg",
       "Haas": "/teams/haas_f1_team.svg",
       "McLaren": "/teams/mclaren_papaya.svg",
-      "Mercedes": "/teams/mercedes_amg_petronas.svg",
+      "Mercedes": "/teams/historical/2020_mercedes.png",
       "Red Bull Racing": "/teams/oracle_red_bull_racing.svg",
       "Williams": "/teams/williams_classic.svg"
     },
@@ -1191,7 +1191,7 @@
       "Haas": "/teams/haas_f1_team.svg",
       "Kick Sauber": "/teams/kicksauber.svg",
       "McLaren": "/teams/mclaren_papaya.svg",
-      "Mercedes": "/teams/mercedes_amg_petronas.svg",
+      "Mercedes": "/teams/historical/2020_mercedes.png",
       "RB": "/teams/racing_bulls.svg",
       "Red Bull Racing": "/teams/oracle_red_bull_racing.svg",
       "Williams": "/teams/williams_classic.svg"
@@ -1203,7 +1203,7 @@
       "Haas": "/teams/haas_f1_team.svg",
       "Kick Sauber": "/teams/kicksauber.svg",
       "McLaren": "/teams/mclaren_papaya.svg",
-      "Mercedes": "/teams/mercedes_amg_petronas.svg",
+      "Mercedes": "/teams/historical/2020_mercedes.png",
       "Racing Bulls": "/teams/racing_bulls.svg",
       "Red Bull Racing": "/teams/oracle_red_bull_racing.svg",
       "Williams": "/teams/williams_classic.svg"
@@ -1216,7 +1216,7 @@
       "Ferrari": "/teams/ferrari_modern.svg",
       "Haas": "/teams/haas_f1_team.svg",
       "McLaren": "/teams/mclaren_papaya.svg",
-      "Mercedes": "/teams/mercedes_amg_petronas.svg",
+      "Mercedes": "/teams/historical/2020_mercedes.png",
       "Racing Bulls": "/teams/racing_bulls.svg",
       "Red Bull Racing": "/teams/oracle_red_bull_racing.svg",
       "Williams": "/teams/williams_classic.svg"
