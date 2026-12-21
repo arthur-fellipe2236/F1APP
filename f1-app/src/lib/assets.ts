@@ -3923,17 +3923,18 @@ const MERCEDES_DISPLAY_ALIASES = new Set([
 
 export function displayTeamName(name: string | null, season?: number): string {
   if (!name) return ""
-  
-  if (name === "RB" || name === "Racing Bulls" || name === "Racing Bulls F1 Team" || name === "VCARB") {
-    if (season === 2024) return "Visa Cash App RB Formula One Team"
-    if (season && season >= 2025) return "Racing Bulls F1 Team"
+  const normalized = name.trim().toLowerCase()
+
+  if (normalized === "rb" || normalized === "racing bulls" || normalized === "racing bulls f1 team" || normalized === "vcarb") {
     if (season && season >= 2020 && season <= 2023) return "Scuderia AlphaTauri"
+    if (season === 2024) return "Visa Cash App RB Formula One Team"
+    if (season && season >= 2025) return "Visa Cash App Racing Bulls F1 Team"
     return "Racing Bulls F1 Team"
   }
-  if (name === "AlphaTauri" || (name === "RB" && season && season >= 2020 && season <= 2023)) {
+  if (normalized === "alphatauri") {
     return "Scuderia AlphaTauri"
   }
-  if (MERCEDES_DISPLAY_ALIASES.has(name.trim().toLowerCase())) {
+  if (MERCEDES_DISPLAY_ALIASES.has(normalized)) {
     if (season && season >= 1954 && season <= 1955) return "Mercedes-Benz"
     if (season && season >= 2010 && season <= 2011) return "Mercedes GP Petronas F1 Team"
     if (season && season >= 2012 && season <= 2017) return "Mercedes-AMG Petronas F1 Team"
@@ -3954,33 +3955,46 @@ export function displayTeamName(name: string | null, season?: number): string {
   if (name === "Lotus F1") {
     return "Lotus F1 Team"
   }
-  if (name === "Renault") {
-    if (season && season >= 1981 && season <= 2001) return "Renault F1 Team"
+  if (normalized === "renault") {
+    if (season && season >= 1977 && season <= 1985) return "Equipe Renault"
     if (season && season >= 2002 && season <= 2006) return "Mild Seven Renault F1 Team"
     if (season && season >= 2007 && season <= 2009) return "ING Renault F1 Team"
     if (season === 2010) return "Renault F1 Team"
     if (season === 2011) return "Lotus Renault GP"
-    if (season && season >= 2016 && season <= 2020) return "Renault DP World F1 Team"
+    if (season && season >= 2016 && season <= 2018) return "Renault Sport Formula One Team"
+    if (season === 2019) return "Renault F1 Team"
+    if (season === 2020) return "Renault DP World F1 Team"
     return "Renault F1 Team"
   }
 
-  if (name === "Force India") return "Force India F1 Team"
-  if (name === "Racing Point" || name === "Racing Point F1 Team") {
+  if (normalized === "force india") return "Force India F1 Team"
+  if (normalized === "racing point" || normalized === "racing point f1 team") {
     if (season === 2019) return "SportPesa Racing Point F1 Team"
     if (season === 2020) return "BWT Racing Point F1 Team"
     return "Racing Point F1 Team"
   }
-  if (name === "Aston Martin" || name === "Aston Martin Aramco" || name === "Aston Martin F1 Team") {
+  if (normalized === "aston martin" || normalized === "aston martin aramco" || normalized === "aston martin f1 team") {
+    if (season && season >= 1959 && season <= 1960) return "Aston Martin"
     if (season === 2021) return "Aston Martin Cognizant F1 Team"
     if (season === 2022) return "Aston Martin Aramco Cognizant F1 Team"
     if (season && season >= 2023) return "Aston Martin Aramco F1 Team"
     return "Aston Martin Aramco F1 Team"
   }
-  if (name === "Sauber" || name === "Kick Sauber" || name === "Stake F1 Team") {
+  if (normalized === "sauber" || normalized === "kick sauber" || normalized === "stake f1 team") {
     if (season === 2024 || season === 2025) return "Stake F1 Team Kick Sauber"
-    if (season && season >= 1993 && season <= 2005) return "Sauber Clássica"
-    if (season && season >= 2010 && season <= 2018) return "Sauber"
+    if (season && season >= 1993 && season <= 2005) return "Sauber"
+    if (season === 2010) return "BMW Sauber F1 Team"
+    if (season && season >= 2011 && season <= 2017) return "Sauber F1 Team"
+    if (season === 2018) return "Alfa Romeo Sauber F1 Team"
     return "Kick Sauber F1 Team"
+  }
+  if (normalized === "audi" || normalized === "audi revolut f1 team") {
+    if (season && season >= 2026) return "Audi Revolut F1 Team"
+    return "Audi Revolut F1 Team"
+  }
+  if (normalized === "cadillac" || normalized === "cadillac formula 1 team") {
+    if (season && season >= 2026) return "Cadillac Formula 1 Team"
+    return "Cadillac Formula 1 Team"
   }
   if (name === "BMW Sauber") return "BMW Sauber F1 Team"
   if (name === "Virgin") {
@@ -4012,21 +4026,21 @@ export function displayTeamName(name: string | null, season?: number): string {
     if (season && season >= 2003 && season <= 2009) return "Panasonic Toyota Racing"
     return "Panasonic Toyota Racing"
   }
-  if (name === "Honda") {
+  if (normalized === "honda") {
     if (season && season >= 1964 && season <= 1968) return "Honda F1 Team"
-    if (season && season >= 1983 && season <= 1992) return "Honda F1"
     if (season && season >= 2006 && season <= 2008) return "Honda Racing F1 Team"
-    return "Honda Racing F1 Team"
+    return name
   }
-  if (name === "Super Aguri") {
+  if (normalized === "super aguri") {
     return "Super Aguri F1 Team"
   }
-  if (name === "Spyker") {
+  if (normalized === "spyker") {
     return "Spyker F1 Team"
   }
-  if (name === "Spyker MF1") return "Spyker MF1 Racing"
-  if (name === "MF1") return "MF1 Racing"
-  if (name === "BAR" || name === "BAR Honda") {
+  if (normalized === "spyker mf1") return "Spyker MF1 Racing"
+  if (normalized === "mf1") return "MF1 Racing"
+  if (normalized === "bar" || normalized === "bar honda") {
+    if (season === 1999) return "British American Racing"
     return "Lucky Strike BAR Honda"
   }
   if (name === "Jordan") {
@@ -4115,20 +4129,23 @@ export function displayTeamName(name: string | null, season?: number): string {
     if (season && season >= 2001 && season <= 2005) return "Minardi European"
     return "Minardi F1 Team"
   }
-  if (name === "Williams" || name === "Williams Racing") {
-    if (season && season >= 1978 && season <= 1993) return "Williams Grand Prix Engineering"
-    if (season && season >= 1994 && season <= 1999) return "Williams Rothmans"
+  if (normalized === "williams" || normalized === "williams racing") {
+    if (season && season >= 1975 && season <= 1976) return "Frank Williams Racing Cars"
+    if (season && season >= 1977 && season <= 1993) return "Williams Grand Prix Engineering"
+    if (season && season >= 1994 && season <= 1997) return "Williams Rothmans"
+    if (season && season >= 1998 && season <= 1999) return "Winfield Williams"
     if (season && season >= 2000 && season <= 2005) return "BMW WilliamsF1 Team"
     if (season === 2006) return "WilliamsF1 Team"
     if (season && season >= 2007 && season <= 2011) return "AT&T Williams"
     if (season && season >= 2012 && season <= 2013) return "Williams F1 Team"
     if (season && season >= 2014 && season <= 2018) return "Martini Williams Racing"
     if (season === 2019) return "ROKiT Williams Racing"
-    if (season && season >= 2020) return "Williams Racing"
+    if (season && season >= 2020 && season <= 2024) return "Williams Racing"
+    if (season && season >= 2025) return "Atlassian Williams F1 Team"
     return "Williams Racing"
   }
 
-  if (name === "Haas" || name === "Haas F1 Team") {
+  if (normalized === "haas" || normalized === "haas f1 team") {
     if (season === 2019) return "Rich Energy Haas F1 Team"
     if (season === 2020) return "Haas F1 Team"
     if (season === 2021) return "Uralkali Haas F1 Team"
@@ -4137,7 +4154,8 @@ export function displayTeamName(name: string | null, season?: number): string {
     return "MoneyGram Haas F1 Team"
   }
 
-  if (name === "Alfa Romeo" || name === "Alfa Romeo F1 Team") {
+  if (normalized === "alfa romeo" || normalized === "alfa romeo f1 team") {
+    if (season && ((season >= 1950 && season <= 1951) || (season >= 1979 && season <= 1985))) return "Alfa Romeo"
     if (season === 2019) return "Alfa Romeo Racing"
     if (season && season >= 2020 && season <= 2021) return "Alfa Romeo Racing ORLEN"
     if (season === 2022) return "Alfa Romeo F1 Team ORLEN"
@@ -4145,28 +4163,34 @@ export function displayTeamName(name: string | null, season?: number): string {
     return "Alfa Romeo F1 Team"
   }
 
-  if (name === "Red Bull" || name === "Red Bull Racing" || name === "Oracle Red Bull Racing") {
-    if (season === 2020) return "Aston Martin Red Bull Racing"
+  if (normalized === "red bull" || normalized === "red bull racing" || normalized === "oracle red bull racing") {
+    if (season && season >= 2013 && season <= 2015) return "Infiniti Red Bull Racing"
+    if (season && season >= 2018 && season <= 2020) return "Aston Martin Red Bull Racing"
     if (season === 2021) return "Red Bull Racing Honda"
     if (season && season >= 2022) return "Oracle Red Bull Racing"
     if (!season) return "Oracle Red Bull Racing"
     return "Red Bull Racing"
   }
 
-  if (name === "Ferrari" || name === "Scuderia Ferrari" || name === "Scuderia Ferrari HP") {
-    if (season && season >= 1997 && season <= 2010) return "Scuderia Ferrari Marlboro"
-    if (season === 2021) return "Scuderia Ferrari Mission Winnow"
+  if (normalized === "ferrari" || normalized === "scuderia ferrari" || normalized === "scuderia ferrari hp") {
+    // Em 2011 o sufixo Marlboro foi removido no meio da temporada (GP da Grã-Bretanha); resolução anual preserva o nome de abertura.
+    if (season && season >= 1997 && season <= 2011) return "Scuderia Ferrari Marlboro"
+    if (season && season >= 2019 && season <= 2021) return "Scuderia Ferrari Mission Winnow"
     if (season && season >= 2024) return "Scuderia Ferrari HP"
-    if (season && season >= 2020 && season <= 2023) return "Scuderia Ferrari"
     if (!season) return "Scuderia Ferrari HP"
     return "Scuderia Ferrari"
   }
 
-  if (name === "McLaren" || name === "Mclaren" || name === "McLaren F1 Team" || name === "Mclaren F1 Team") {
+  if (normalized === "mclaren" || normalized === "mclaren f1 team") {
+    if (season && season >= 1966 && season <= 1980) return "Bruce McLaren Motor Racing"
+    if (season && season >= 1981 && season <= 1996) return "Marlboro McLaren International"
     if (season && season >= 1997 && season <= 2005) return "West McLaren Mercedes"
     if (season === 2006) return "Team McLaren Mercedes"
     if (season && season >= 2007 && season <= 2013) return "Vodafone McLaren Mercedes"
-    return "Mclaren F1 Team"
+    if (season === 2014) return "McLaren Mercedes"
+    if (season && season >= 2015 && season <= 2017) return "McLaren Honda"
+    if (season && season >= 2026) return "McLaren Mastercard F1 Team"
+    return "McLaren F1 Team"
   }
 
   return name
