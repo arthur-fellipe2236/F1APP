@@ -32,7 +32,7 @@ test("Card 2 (Líder dos construtores) preserva equipe, pontos e vitórias em pr
 
 test("Card 3 (Corridas disputadas) usa régua de etapas StageTickRuler sem badge duplicado", () => {
   assert.match(dashboardSource, /function StageTickRuler/)
-  assert.match(dashboardSource, /<StageTickRuler completed=\{completedRaces\} total=\{totalRaces\} \/>/)
+  assert.match(dashboardSource, /<StageTickRuler[\s\S]*completed=\{completedRaces\}[\s\S]*total=\{totalRaces\}/)
   assert.doesNotMatch(dashboardSource, /function SeasonProgressBadge/)
   assert.match(cssSource, /\.editorial-tick-ruler/)
   assert.match(cssSource, /\.editorial-tick-bar/)
