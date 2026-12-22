@@ -44,15 +44,19 @@ async function runTests() {
     }
   }
 
-  // 1b. Specific Wave 1 (1950) checks: 5 teams, omitted founded, Talbot/Simca/Alfa rules, fallback for others
+  // 1b. Specific Wave 1 + Wave 2 (1950) checks: 9 teams, omitted founded, Talbot/Simca/Alfa/Milano rules, fallback for others
   const season1950 = validateSeasonNarrativesFile(
     JSON.parse(fs.readFileSync(path.join(PUBLIC_HISTORY_DIR, "seasons", "1950.json"), "utf8")),
   )
   assert.ok(season1950)
   assert.deepEqual(Object.keys(season1950.teams).sort(), [
     "Alfa Romeo",
+    "Alta",
+    "Cooper",
+    "ERA",
     "Ferrari",
     "Maserati",
+    "Milano",
     "Simca",
     "Talbot-Lago",
   ])
@@ -64,6 +68,7 @@ async function runTests() {
   assert.ok(!season1950.teams["Simca"].identity_override?.engine?.includes("T15SC"))
   assert.ok(season1950.teams["Simca"].editorial_notes?.includes("Gordini 15C"))
   assert.ok(season1950.teams["Simca"].editorial_notes?.includes("T15SC"))
+  assert.ok(season1950.teams["Milano"].editorial_notes?.includes("Maserati 4CLT-48 [1611]"))
 
   const modernAlfa: Team = {
     id: 13,
