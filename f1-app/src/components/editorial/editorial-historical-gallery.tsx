@@ -1,7 +1,31 @@
 import { useCallback, useEffect, useId, useRef, useState } from "react"
-import { AlertCircle, ChevronDown, History, ImageOff, RefreshCw } from "lucide-react"
+import {
+  AlertCircle,
+  Building2,
+  Calendar,
+  ChevronDown,
+  Cpu,
+  History,
+  ImageOff,
+  RefreshCw,
+  Trophy,
+  Users,
+} from "lucide-react"
 
-import { api, type Team } from "@/lib/api"
+import {
+  Dialog,
+  DialogContent,
+  DialogDescription,
+  DialogHeader,
+  DialogTitle,
+} from "@/components/ui/dialog"
+import { api, type DriverStanding, type Team, type TeamStanding } from "@/lib/api"
+import {
+  findDriverStandingsForTeam,
+  findTeamStandingForSeason,
+  getHistoricalOfficialTeamName,
+  isPreConstructorsEra,
+} from "@/lib/historical-team-modal"
 import { createRequestGate } from "@/lib/request-gate"
 import { SERIES_NAMES, type SeriesCategory } from "@/lib/series"
 import { cn } from "@/lib/utils"
@@ -57,6 +81,13 @@ export function EditorialHistoricalGallery({
   const [manifest, setManifest] = useState<SeasonLogosManifest | null>(null)
   const [teams, setTeams] = useState<Team[]>([])
   const [brokenLogos, setBrokenLogos] = useState<Record<string, boolean>>({})
+  const [selectedTeam, setSelectedTeam] = useState<Team | null>(null)
+  const [seasonStandings, setSeasonStandings] = useState<{
+    teams: TeamStanding[]
+    drivers: DriverStanding[]
+  } | null>(null)
+  const [standingsLoading, setStandingsLoading] = useState(false)
+  const [standingsError, setStandingsError] = useState<string | null>(null)
 
   const [bootstrapLoading, setBootstrapLoading] = useState(false)
   const [bootstrapError, setBootstrapError] = useState<string | null>(null)
@@ -65,8 +96,12 @@ export function EditorialHistoricalGallery({
 
   const toggleButtonRef = useRef<HTMLButtonElement | null>(null)
   const teamsCacheRef = useRef<Map<number, Team[]>>(new Map())
+  const standingsCacheRef = useRef<
+    Map<number, { teams: TeamStanding[]; drivers: DriverStanding[] }>
+  >(new Map())
   const bootstrapGateRef = useRef(createRequestGate())
   const teamsGateRef = useRef(createRequestGate())
+  const standingsGateRef = useRef(createRequestGate())
   const bootstrapDoneRef = useRef(false)
   const manifestRef = useRef<SeasonLogosManifest | null>(null)
 
@@ -179,12 +214,54 @@ export function EditorialHistoricalGallery({
     }
   }, [expanded, isF1, bootstrapLoading, loadSeasonsAndManifest])
 
+  const loadStandingsForSeason = useCallback(async (seasonYear: number) => {
+    const cached = standingsCacheRef.current.get(seasonYear)
+    if (cached) {
+      standingsGateRef.current.invalidate()
+      setSeasonStandings(cached)
+      setStandingsError(null)
+      setStandingsLoading(false)
+      return
+    }
+
+    const token = standingsGateRef.current.begin()
+    setStandingsLoading(true)
+    setStandingsError(null)
+    setSeasonStandings(null)
+
+    try {
+      const [teamRes, driverRes] = await Promise.all([
+        api.teamStandings(seasonYear, "f1"),
+        api.driverStandings(seasonYear, "f1"),
+      ])
+      if (!standingsGateRef.current.isCurrent(token)) return
+
+      const entry = {
+        teams: Array.isArray(teamRes?.data) ? teamRes.data : [],
+        drivers: Array.isArray(driverRes?.data) ? driverRes.data : [],
+      }
+      standingsCacheRef.current.set(seasonYear, entry)
+      setSeasonStandings(entry)
+      setStandingsLoading(false)
+    } catch (err: unknown) {
+      if (!standingsGateRef.current.isCurrent(token)) return
+      const msg =
+        err instanceof Error && err.message
+          ? err.message
+          : `Não foi possível carregar o desempenho da temporada ${seasonYear}.`
+      setStandingsError(msg)
+      setStandingsLoading(false)
+    }
+  }, [])
+
   useEffect(() => {
     const bootstrapGate = bootstrapGateRef.current
     const teamsGate = teamsGateRef.current
+    const standingsGate = standingsGateRef.current
     return () => {
       bootstrapGate.invalidate()
       teamsGate.invalidate()
+      standingsGate.invalidate()
     }
   }, [])
 
@@ -195,8 +272,24 @@ export function EditorialHistoricalGallery({
   const handleSeasonChange = (event: React.ChangeEvent<HTMLSelectElement>) => {
     const nextSeason = Number(event.target.value)
     if (!Number.isFinite(nextSeason) || nextSeason <= 0) return
+    standingsGateRef.current.invalidate()
+    setSelectedTeam(null)
+    setSeasonStandings(null)
+    setStandingsError(null)
     setSelectedSeason(nextSeason)
     void loadTeamsForSeason(nextSeason)
+  }
+
+  const handleSelectTeam = (team: Team) => {
+    setSelectedTeam(team)
+    if (selectedSeason != null) {
+      void loadStandingsForSeason(selectedSeason)
+    }
+  }
+
+  const handleCloseModal = () => {
+    standingsGateRef.current.invalidate()
+    setSelectedTeam(null)
   }
 
   const handlePanelKeyDown = (event: React.KeyboardEvent<HTMLDivElement>) => {
@@ -399,7 +492,12 @@ export function EditorialHistoricalGallery({
                       key={`${team.id}-${teamName}`}
                       className="rounded-lg border border-[var(--border-fine)] bg-[var(--bg-surface-elevated)] p-3 flex flex-col gap-2"
                     >
-                      <div className="h-16 rounded-md bg-black/25 border border-[var(--border-fine)] flex items-center justify-center p-2 overflow-hidden">
+                      <button
+                        type="button"
+                        onClick={() => handleSelectTeam(team)}
+                        aria-label={`Ver histórico de ${teamName} na temporada ${seasonKey}`}
+                        className="h-16 w-full rounded-md bg-black/25 border border-[var(--border-fine)] flex items-center justify-center p-2 overflow-hidden cursor-pointer hover:border-[var(--theme-primary)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--theme-primary)] transition-colors"
+                      >
                         {logoPath && !isBroken ? (
                           <img
                             src={logoPath}
@@ -415,7 +513,7 @@ export function EditorialHistoricalGallery({
                             <span>Logo indisponível para esta temporada</span>
                           </span>
                         )}
-                      </div>
+                      </button>
 
                       <h4 className="text-xs font-bold leading-snug text-[var(--text-headline)]">
                         {teamName}
@@ -433,6 +531,216 @@ export function EditorialHistoricalGallery({
           </>
         )}
       </div>
+
+      <Dialog
+        open={Boolean(selectedTeam && selectedSeason != null)}
+        onOpenChange={(open) => {
+          if (!open) handleCloseModal()
+        }}
+      >
+        <DialogContent className="sm:max-w-lg bg-[var(--bg-surface)] text-[var(--text-headline)] border border-[var(--border-medium)]">
+          {selectedTeam && selectedSeason != null && (() => {
+            const officialName = getHistoricalOfficialTeamName(
+              selectedTeam.name,
+              selectedSeason,
+            )
+            const registeredName = (selectedTeam.name ?? "").trim()
+            const modalLogoPath = resolveTeamLogoFromManifest(
+              manifest,
+              selectedSeason,
+              registeredName,
+            )
+            const modalBrokenKey = `${selectedSeason}:${registeredName}:${modalLogoPath ?? ""}`
+            const modalLogoBroken = Boolean(brokenLogos[modalBrokenKey])
+            const sedeParts = [selectedTeam.base_city, selectedTeam.base_country].filter(
+              (p): p is string => typeof p === "string" && p.trim().length > 0,
+            )
+            const sedeText = sedeParts.length > 0 ? sedeParts.join(", ") : "Não informado"
+            const engineText = selectedTeam.engine_manufacturer?.trim() || "Não informado"
+            const foundedText =
+              selectedTeam.founded_year != null ? String(selectedTeam.founded_year) : "Não informado"
+            const teamStanding = findTeamStandingForSeason(
+              selectedTeam,
+              seasonStandings?.teams,
+              selectedSeason,
+            )
+            const teamDrivers = findDriverStandingsForTeam(
+              selectedTeam,
+              seasonStandings?.drivers,
+              selectedSeason,
+            )
+            const preConstructors = isPreConstructorsEra(selectedSeason)
+
+            return (
+              <div className="space-y-4">
+                <DialogHeader className="pr-10">
+                  <div className="flex items-center gap-3">
+                    <div className="h-14 w-20 shrink-0 rounded-lg bg-black/30 border border-[var(--border-fine)] flex items-center justify-center p-2 overflow-hidden">
+                      {modalLogoPath && !modalLogoBroken ? (
+                        <img
+                          src={modalLogoPath}
+                          alt={`Logo ${officialName} (${selectedSeason})`}
+                          onError={() => markLogoBroken(modalBrokenKey)}
+                          className="max-h-10 max-w-full object-contain"
+                        />
+                      ) : (
+                        <ImageOff className="h-4 w-4 text-[var(--text-muted)]" aria-hidden="true" />
+                      )}
+                    </div>
+                    <div className="min-w-0">
+                      <span className="font-mono text-[10px] font-bold uppercase tracking-wider text-[var(--theme-primary)]">
+                        Fórmula 1 • Temporada {selectedSeason}
+                      </span>
+                      <DialogTitle className="text-lg font-bold leading-tight text-[var(--text-headline)]">
+                        {officialName}
+                      </DialogTitle>
+                      {registeredName && officialName !== registeredName && (
+                        <DialogDescription className="text-xs text-[var(--text-muted)]">
+                          Registro histórico: {registeredName}
+                        </DialogDescription>
+                      )}
+                    </div>
+                  </div>
+                </DialogHeader>
+
+                <div className="grid grid-cols-1 sm:grid-cols-3 gap-2 text-xs">
+                  <div className="rounded-lg border border-[var(--border-fine)] bg-[var(--bg-surface-elevated)] p-2.5 space-y-0.5">
+                    <div className="flex items-center gap-1.5 text-[10px] font-mono uppercase text-[var(--text-muted)]">
+                      <Building2 className="h-3 w-3" aria-hidden="true" />
+                      <span>Sede</span>
+                    </div>
+                    <div className="font-medium text-[var(--text-headline)]">{sedeText}</div>
+                  </div>
+                  <div className="rounded-lg border border-[var(--border-fine)] bg-[var(--bg-surface-elevated)] p-2.5 space-y-0.5">
+                    <div className="flex items-center gap-1.5 text-[10px] font-mono uppercase text-[var(--text-muted)]">
+                      <Cpu className="h-3 w-3" aria-hidden="true" />
+                      <span>Motor</span>
+                    </div>
+                    <div className="font-medium text-[var(--text-headline)]">{engineText}</div>
+                  </div>
+                  <div className="rounded-lg border border-[var(--border-fine)] bg-[var(--bg-surface-elevated)] p-2.5 space-y-0.5">
+                    <div className="flex items-center gap-1.5 text-[10px] font-mono uppercase text-[var(--text-muted)]">
+                      <Calendar className="h-3 w-3" aria-hidden="true" />
+                      <span>Fundação</span>
+                    </div>
+                    <div className="font-medium text-[var(--text-headline)]">{foundedText}</div>
+                  </div>
+                </div>
+
+                {standingsLoading ? (
+                  <div className="space-y-2 py-2" role="status" aria-label="Carregando histórico da temporada">
+                    <div className="h-16 rounded-lg bg-white/5 animate-pulse" />
+                    <div className="h-24 rounded-lg bg-white/5 animate-pulse" />
+                  </div>
+                ) : standingsError ? (
+                  <div
+                    role="alert"
+                    className="rounded-lg border border-[var(--border-accent)] bg-[var(--bg-surface-elevated)] p-3 space-y-2 text-xs"
+                  >
+                    <p className="flex items-start gap-2 text-[var(--text-body)]">
+                      <AlertCircle className="h-4 w-4 shrink-0 text-[var(--theme-primary)]" />
+                      <span>{standingsError}</span>
+                    </p>
+                    <button
+                      type="button"
+                      onClick={() => void loadStandingsForSeason(selectedSeason)}
+                      className="inline-flex items-center gap-1.5 rounded border border-[var(--border-medium)] px-2.5 py-1 text-[11px] font-medium hover:bg-white/5 cursor-pointer"
+                    >
+                      <RefreshCw className="h-3 w-3" />
+                      Tentar novamente
+                    </button>
+                  </div>
+                ) : (
+                  <>
+                    <div className="space-y-2">
+                      <h4 className="text-xs font-mono font-bold uppercase tracking-wider text-[var(--text-muted)] flex items-center gap-1.5">
+                        <Trophy className="h-3.5 w-3.5 text-amber-400" aria-hidden="true" />
+                        <span>Desempenho no Mundial de Construtores ({selectedSeason})</span>
+                      </h4>
+
+                      {preConstructors ? (
+                        <p className="rounded-lg border border-[var(--border-fine)] bg-[var(--bg-surface-elevated)] p-3 text-xs text-[var(--text-muted)]">
+                          Mundial de Construtores instituído em 1958.
+                        </p>
+                      ) : teamStanding ? (
+                        <div className="rounded-lg border border-[var(--border-fine)] bg-[var(--bg-surface-elevated)] p-3 space-y-2">
+                          <div className="grid grid-cols-2 sm:grid-cols-5 gap-2 text-xs">
+                            <div>
+                              <span className="block text-[10px] text-[var(--text-muted)]">Posição</span>
+                              <strong className="font-mono text-sm">
+                                {teamStanding.excluded
+                                  ? teamStanding.position_text || "EXCL"
+                                  : teamStanding.position != null
+                                    ? `${teamStanding.position}º`
+                                    : "Indisp."}
+                              </strong>
+                            </div>
+                            <div>
+                              <span className="block text-[10px] text-[var(--text-muted)]">Pontos</span>
+                              <strong className="font-mono text-sm">{teamStanding.points}</strong>
+                            </div>
+                            <div>
+                              <span className="block text-[10px] text-[var(--text-muted)]">Vitórias</span>
+                              <strong className="font-mono text-sm">{teamStanding.wins}</strong>
+                            </div>
+                            <div>
+                              <span className="block text-[10px] text-[var(--text-muted)]">Pódios</span>
+                              <strong className="font-mono text-sm">{teamStanding.podiums}</strong>
+                            </div>
+                            <div>
+                              <span className="block text-[10px] text-[var(--text-muted)]">Corridas</span>
+                              <strong className="font-mono text-sm">{teamStanding.races}</strong>
+                            </div>
+                          </div>
+                          {teamStanding.sanction_note && (
+                            <p className="text-[11px] text-amber-400">{teamStanding.sanction_note}</p>
+                          )}
+                        </div>
+                      ) : (
+                        <p className="rounded-lg border border-[var(--border-fine)] bg-[var(--bg-surface-elevated)] p-3 text-xs text-[var(--text-muted)]">
+                          Classificação de construtores indisponível para esta equipe na temporada {selectedSeason}.
+                        </p>
+                      )}
+                    </div>
+
+                    <div className="space-y-2">
+                      <h4 className="text-xs font-mono font-bold uppercase tracking-wider text-[var(--text-muted)] flex items-center gap-1.5">
+                        <Users className="h-3.5 w-3.5" aria-hidden="true" />
+                        <span>Pilotos na Temporada ({selectedSeason})</span>
+                      </h4>
+
+                      {teamDrivers.length > 0 ? (
+                        <div className="space-y-1.5">
+                          {teamDrivers.map((driver) => (
+                            <div
+                              key={driver.driver_id ?? `${driver.position}-${driver.driver_name}`}
+                              className="flex items-center justify-between gap-2 rounded-lg border border-[var(--border-fine)] bg-[var(--bg-surface-elevated)] px-3 py-2 text-xs"
+                            >
+                              <div className="flex items-center gap-2 min-w-0">
+                                <span className="font-mono font-bold text-[11px] px-1.5 py-0.5 rounded bg-white/5 border border-white/10 shrink-0">
+                                  {driver.position != null ? `${driver.position}º` : "-"}
+                                </span>
+                                <span className="font-semibold truncate">{driver.driver_name}</span>
+                              </div>
+                              <span className="font-mono font-bold shrink-0">
+                                {driver.points != null ? `${driver.points} pts` : "Dados incompletos"}
+                              </span>
+                            </div>
+                          ))}
+                        </div>
+                      ) : (
+                        <p className="rounded-lg border border-[var(--border-fine)] bg-[var(--bg-surface-elevated)] p-3 text-xs text-[var(--text-muted)]">
+                          Dados de pilotos indisponíveis ou incompletos para esta equipe em {selectedSeason}.
+                        </p>
+                      )}
+                    </div>
+                  </>
+                )}
+              </div>
+            )
+          })()}
+        </DialogContent>
+      </Dialog>
     </section>
   )
 }
