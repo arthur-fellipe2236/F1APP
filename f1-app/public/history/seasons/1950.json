@@ -376,6 +376,224 @@
           "accessed_at": "2026-12-22"
         }
       ]
+    },
+    "ERA": {
+      "team_key": "ERA",
+      "season": 1950,
+      "status": "published",
+      "identity_override": {
+        "official_name": "English Racing Automobiles (inscrições privadas)",
+        "base": "Reino Unido",
+        "chassis": "ERA A-Type / B-Type / C-Type / E-Type",
+        "engine": "ERA 1.5L 6-cilindros em linha com compressor"
+      },
+      "headline": "Construídos antes da guerra, os monopostos ERA alinharam por inscrições privadas britânicas e alcançaram dois sextos lugares com Bob Gerard em 1950.",
+      "sections": {
+        "context": "No Campeonato Mundial de Pilotos de 1950 (o Mundial de Construtores só foi instituído em 1958), a English Racing Automobiles (ERA) esteve representada exclusivamente por inscrições privadas e proprietários independentes britânicos, sem equipe oficial de fábrica no calendário.",
+        "preparation": "Os competidores mantiveram em atividade diferentes gerações do projeto pré-guerra da ERA — A-Type, B-Type, C-Type e o mais recente E-Type — adaptadas ao regulamento de 1,5 litro superalimentado.",
+        "technical": "Todos os chassis ERA inscritos em 1950 empregavam motor de 6 cilindros em linha de 1,5 litro com compressor, destacando-se pela robustez mecânica dos modelos anteriores à guerra frente a rivais mais modernos.",
+        "drivers_and_episodes": "Na prova inaugural em Silverstone, Bob Gerard (#12 F R Gerard, B-Type R14B) terminou em 6º e Cuth Harrison (#11 T C Harrison, C-Type R8C) em 7º, enquanto Leslie Johnson (E-Type, compressor) e a dupla Peter Walker / Tony Rolt (#9 P D Walker, E-Type GP1, câmbio) abandonaram. Em Mônaco, Gerard (#26, A-Type R4A) repetiu o 6º lugar e Harrison (#24) abandonou na primeira volta; Harrison também abandonou em Monza.",
+        "campaign_highlights": [
+          {
+            "round": 1,
+            "gp": "GP da Grã-Bretanha (Silverstone)",
+            "summary": "Bob Gerard termina em 6º (B-Type) e Cuth Harrison em 7º (C-Type); Leslie Johnson e Peter Walker/Tony Rolt abandonam."
+          },
+          {
+            "round": 2,
+            "gp": "GP de Mônaco (Monte Carlo)",
+            "summary": "Bob Gerard repete o 6º lugar (A-Type R4A); Cuth Harrison abandona no acidente da volta inicial."
+          },
+          {
+            "round": 7,
+            "gp": "GP da Itália (Monza)",
+            "summary": "Cuth Harrison abandona com o ERA C-Type R8C."
+          }
+        ],
+        "legacy": "Como apenas os cinco primeiros pontuavam em 1950, a ERA não marcou pontos, mas garantiu forte representação britânica na abertura histórica do Mundial em Silverstone."
+      },
+      "editorial_notes": "Todas as participações de chassis ERA no Mundial de 1950 ocorreram por inscrições privadas/independentes (F. R. Gerard, T. C. Harrison, P. D. Walker e L. Johnson). Fotografias da temporada aguardam verificação individual de licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "Silverstone, 13 May 1950 — Entries & Results",
+          "publisher": "OldRacingCars",
+          "url": "https://www.oldracingcars.com/f1/results/1950/britain/",
+          "accessed_at": "2026-12-22"
+        },
+        {
+          "title": "Monte Carlo, 21 May 1950 — Entries & Results",
+          "publisher": "OldRacingCars",
+          "url": "https://www.oldracingcars.com/f1/results/1950/monaco/",
+          "accessed_at": "2026-12-22"
+        },
+        {
+          "title": "Monza, 3 Sep 1950 — Entries & Results",
+          "publisher": "OldRacingCars",
+          "url": "https://www.oldracingcars.com/f1/results/1950/italy/",
+          "accessed_at": "2026-12-22"
+        },
+        {
+          "title": "1950 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1950/races",
+          "accessed_at": "2026-12-22"
+        }
+      ]
+    },
+    "Alta": {
+      "team_key": "Alta",
+      "season": 1950,
+      "status": "published",
+      "identity_override": {
+        "official_name": "Alta Car and Engineering Company (inscrições privadas)",
+        "base": "Reino Unido",
+        "chassis": "Alta GP (No 2 / No 3)",
+        "engine": "Alta 1.5L 4-cilindros em linha com compressor"
+      },
+      "headline": "Inscritos por proprietários privados, os monopostos britânicos Alta GP estrearam em Silverstone e alcançaram o 9º lugar na Bélgica com Geoffrey Crossley.",
+      "sections": {
+        "context": "No Campeonato Mundial de Pilotos de 1950 (anterior à criação do Mundial de Construtores em 1958), a construtora britânica Alta não competiu como equipe oficial de fábrica; seus carros foram adquiridos e inscritos por pilotos privados.",
+        "preparation": "Os exemplares Alta GP de número 2 e 3 foram preparados pelos próprios competidores Geoffrey Crossley e Joe Kelly para provas europeias selecionadas.",
+        "technical": "O Alta GP utilizava motor próprio de 4 cilindros em linha e 1,5 litro equipado com compressor, dentro da fórmula superalimentada vigente em 1950.",
+        "drivers_and_episodes": "Na abertura em Silverstone, Geoffrey Crossley (#24 G Crossley, Alta GP No 2) abandonou na volta 43 por falha de transmissão, enquanto Joe Kelly (#23 J Kelly, Alta GP No 3) cruzou a linha 13 voltas atrás e ficou sem classificação (NC) por distância insuficiente. Na Etapa 5, em Spa-Francorchamps, Crossley (#26 G Crossley, Alta GP No 2) completou a corrida em 9º lugar.",
+        "campaign_highlights": [
+          {
+            "round": 1,
+            "gp": "GP da Grã-Bretanha (Silverstone)",
+            "summary": "Geoffrey Crossley abandona na volta 43 (transmissão) e Joe Kelly termina não classificado (NC), 13 voltas atrás."
+          },
+          {
+            "round": 5,
+            "gp": "GP da Bélgica (Spa-Francorchamps)",
+            "summary": "Geoffrey Crossley conclui a prova em 9º lugar, melhor resultado de um chassi Alta no Mundial."
+          }
+        ],
+        "legacy": "Mesmo sem pontuar, o 9º lugar de Crossley em Spa permaneceu como a melhor marca obtida por um carro construído pela Alta no Campeonato Mundial de Fórmula 1."
+      },
+      "editorial_notes": "Participação exclusivamente por inscrições privadas independentes (G. Crossley e J. Kelly). Fotografias da temporada aguardam verificação individual de licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "Silverstone, 13 May 1950 — Entries & Results",
+          "publisher": "OldRacingCars",
+          "url": "https://www.oldracingcars.com/f1/results/1950/britain/",
+          "accessed_at": "2026-12-22"
+        },
+        {
+          "title": "Spa-Francorchamps, 18 Jun 1950 — Entries & Results",
+          "publisher": "OldRacingCars",
+          "url": "https://www.oldracingcars.com/f1/results/1950/belgium/",
+          "accessed_at": "2026-12-22"
+        },
+        {
+          "title": "1950 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1950/races",
+          "accessed_at": "2026-12-22"
+        }
+      ]
+    },
+    "Cooper": {
+      "team_key": "Cooper",
+      "season": 1950,
+      "status": "published",
+      "identity_override": {
+        "official_name": "Cooper Car Company (Horschell Racing Corporation)",
+        "base": "Surbiton, Reino Unido",
+        "chassis": "Cooper Mk IV (T12)",
+        "engine": "JAP 1.1L V2 refrigerado a ar"
+      },
+      "headline": "Em Mônaco, o compacto Cooper T12-JAP inscrito por Harry Schell tornou-se o primeiro carro de motor traseiro a largar em um GP do Mundial de Fórmula 1.",
+      "sections": {
+        "context": "Embora o Mundial de Construtores só tenha sido instituído em 1958, a presença da construtora britânica Cooper Car Company na temporada inaugural de 1950 ocorreu por meio da inscrição privada norte-americana Horschell Racing Corporation, ligada ao piloto Harry Schell.",
+        "preparation": "Originado dos monopostos leves britânicos de categorias menores, o chassi Cooper Mk IV (T12) foi adaptado com motor JAP de 1,1 litro para alinhar no traçado urbano de Monte Carlo.",
+        "technical": "O Cooper T12 utilizava chassi tubular leve e motor J.A.P. (J. A. Prestwich) V2 de 1,1 litro refrigerado a ar montado atrás do piloto, em contraste direto com todos os rivais de motor dianteiro do grid.",
+        "drivers_and_episodes": "No GP de Mônaco (21 de maio de 1950), Harry Schell (#8 Horschell) largou da parte final do grid, mas foi envolvido logo na primeira volta pelo engavetamento múltiplo na curva Tabac, abandonando sem completar volta.",
+        "campaign_highlights": [
+          {
+            "round": 2,
+            "gp": "GP de Mônaco (Monte Carlo)",
+            "summary": "Harry Schell (Horschell Racing Corporation) larga com o Cooper T12-JAP de motor traseiro e abandona no acidente da primeira volta."
+          }
+        ],
+        "legacy": "Apesar da breve aparição em Monte Carlo, o Cooper T12-JAP registrou o marco histórico de primeiro carro com motor traseiro a largar em uma etapa do Campeonato Mundial de Fórmula 1."
+      },
+      "editorial_notes": "Inscrição privada de Harry Schell (#8 Horschell Racing Corporation), registrada oficialmente na F1 como Cooper JAP. Fotografias da temporada aguardam verificação individual de licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "Monte Carlo, 21 May 1950 — Entries & Results",
+          "publisher": "OldRacingCars",
+          "url": "https://www.oldracingcars.com/f1/results/1950/monaco/",
+          "accessed_at": "2026-12-22"
+        },
+        {
+          "title": "1950 Monaco Grand Prix — Race Result",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1950/races/95/monaco/race-result",
+          "accessed_at": "2026-12-22"
+        }
+      ]
+    },
+    "Milano": {
+      "team_key": "Milano",
+      "season": 1950,
+      "status": "published",
+      "identity_override": {
+        "official_name": "Scuderia Milano",
+        "base": "Milão, Itália",
+        "chassis": "Maserati 4CLT-48 (1611) / Milan '1' — Speluzzi",
+        "engine": "Speluzzi 1.5L 4-cilindros em linha com compressor"
+      },
+      "headline": "Com motores preparados por Mario Speluzzi em chassis Maserati 4CLT e projeto próprio em Monza, a Scuderia Milano levou Felice Bonetto ao 5º lugar na Suíça.",
+      "sections": {
+        "context": "Operada pelos irmãos Arialdo e Emilio Ruggeri em Milão, a Scuderia Milano participou do Campeonato Mundial de Pilotos de 1950 (anterior ao Mundial de Construtores de 1958) atuando como equipe italiana independente e preparadora técnica sobre a base Maserati.",
+        "preparation": "A equipe confiou ao engenheiro Mario Speluzzi o retrabalho profundo dos motores de 1,5 litro e desenvolveu um chassi próprio (Milan '1' / Milano 1) para a etapa final em Monza.",
+        "technical": "Na maior parte da campanha, a Scuderia Milano alinhou um Maserati 4CLT-48 (chassi 1611) modificado com propulsor Speluzzi de 4 cilindros superalimentado; para o GP da Itália, estreou o chassi Milan '1' com motor Speluzzi.",
+        "drivers_and_episodes": "Na Etapa 4, na Suíça (Bremgarten), Felice Bonetto (#34 Scuderia Milan) conquistou o 5º lugar e marcou 2 pontos no Mundial de Pilotos. No GP da Itália, em Monza, a equipe inscreveu Gianfranco (Franco) Comotti no Maserati 4CLT-48 [1611] - Speluzzi (#50 / #62 na F1, abandono na volta 15) e Felice Bonetto no novo Milan '1' - Speluzzi (#52), que se classificou em 23º mas não largou (DNS).",
+        "campaign_highlights": [
+          {
+            "round": 4,
+            "gp": "GP da Suíça (Bremgarten)",
+            "summary": "Felice Bonetto termina em 5º lugar e soma 2 pontos pela Scuderia Milano (pilotando o chassi Maserati 4CLT-48 [1611] com motor Speluzzi)."
+          },
+          {
+            "round": 7,
+            "gp": "GP da Itália (Monza)",
+            "summary": "Franco Comotti abandona na volta 15 (Maserati 4CLT-48 [1611] - Speluzzi) e Felice Bonetto não larga (DNS) com o Milan '1' - Speluzzi."
+          }
+        ],
+        "legacy": "A Scuderia Milano ilustrou a vitalidade das oficinas italianas independentes na temporada inaugural da Fórmula 1, combinando preparação artesanal de motores e experimentação de chassi."
+      },
+      "editorial_notes": "Divergência documental: a classificação estatística da API atribui os 2 pontos de Felice Bonetto na Suíça diretamente à chave Milano, enquanto os registros de chassi (OldRacingCars) identificam que em Bremgarten Bonetto pilotou o Maserati 4CLT-48 [1611] com motor Speluzzi inscrito pela Scuderia Milano; o chassi próprio Milan '1' - Speluzzi apareceu apenas nos treinos em Monza (DNS). Fotografias da temporada aguardam verificação individual de licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "Bremgarten, 4 Jun 1950 — Entries & Results",
+          "publisher": "OldRacingCars",
+          "url": "https://www.oldracingcars.com/f1/results/1950/switzerland/",
+          "accessed_at": "2026-12-22"
+        },
+        {
+          "title": "Monza, 3 Sep 1950 — Entries & Results",
+          "publisher": "OldRacingCars",
+          "url": "https://www.oldracingcars.com/f1/results/1950/italy/",
+          "accessed_at": "2026-12-22"
+        },
+        {
+          "title": "1950 Italian Grand Prix — Race Result",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1950/races/100/italy/race-result",
+          "accessed_at": "2026-12-22"
+        },
+        {
+          "title": "1950 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1950/drivers",
+          "accessed_at": "2026-12-22"
+        }
+      ]
     }
   }
 }
