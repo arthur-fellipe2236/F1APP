@@ -1,0 +1,70 @@
+{
+  "season": 2004,
+  "updated_at": "2026-12-22",
+  "teams": {
+    "Ferrari": {
+      "team_key": "Ferrari",
+      "season": 2004,
+      "status": "published",
+      "identity_override": {
+        "official_name": "Scuderia Ferrari Marlboro",
+        "base": "Maranello, Itália",
+        "chassis": "Ferrari F2004",
+        "engine": "Ferrari Tipo 053 3.0L V10",
+        "founded": "1950 (estreia no Mundial de F1)",
+        "team_principal": "Jean Todt"
+      },
+      "headline": "Uma das campanhas mais dominantes da história da Fórmula 1: 15 vitórias em 18 corridas, sexto título seguido de Construtores e o heptacampeonato de Michael Schumacher.",
+      "sections": {
+        "context": "Vinda de quatro títulos consecutivos de pilotos com Michael Schumacher e cinco de construtores desde 1999, a Scuderia Ferrari entrou em 2004 mantendo a estrutura técnica liderada por Jean Todt, Ross Brawn, Rory Byrne e Paolo Martinelli.",
+        "preparation": "Em resposta ao campeonato acirrado de 2003, a equipe concentrou o desenvolvimento do inverno em eficiência aerodinâmica, redução de peso e integração estreita com os pneus Bridgestone.",
+        "technical": "O Ferrari F2004 foi uma evolução refinada do conceito vencedor da equipe, equipado com o motor V10 Tipo 053 de 3,0 litros (cerca de 865 cv a 18.300 rpm), excelente equilíbrio mecânico e confiabilidade quase absoluta ao longo das 18 etapas.",
+        "drivers_and_episodes": "Michael Schumacher venceu 12 das primeiras 13 corridas do ano e fechou a temporada com 13 triunfos (recorde histórico na época) e 148 pontos, assegurando o sétimo título mundial. Rubens Barrichello completou a dobradinha no campeonato com 114 pontos e duas vitórias marcantes na Itália e na estreia do GP da China.",
+        "campaign_highlights": [
+          {
+            "round": 1,
+            "gp": "GP da Austrália (Melbourne)",
+            "summary": "Dobradinha imediata da Ferrari com vitória de Schumacher e 2º lugar de Barrichello."
+          },
+          {
+            "round": 13,
+            "gp": "GP da Hungria (Hungaroring)",
+            "summary": "Nova dobradinha garantiu matematicamente o Mundial de Construtores com cinco etapas de antecedência."
+          },
+          {
+            "round": 14,
+            "gp": "GP da Bélgica (Spa-Francorchamps)",
+            "summary": "O 2º lugar de Schumacher confirmou o seu 7º título mundial de pilotos."
+          },
+          {
+            "round": 15,
+            "gp": "GP da Itália (Monza)",
+            "summary": "Rubens Barrichello liderou outra dobradinha da Scuderia diante dos tifosi."
+          },
+          {
+            "round": 16,
+            "gp": "GP da China (Xangai)",
+            "summary": "Barrichello conquistou a vitória na corrida inaugural da Fórmula 1 em Xangai."
+          }
+        ],
+        "legacy": "Com 262 pontos, 15 vitórias, 12 poles e 8 dobradinhas em 18 Grandes Prêmios, a temporada de 2004 consolidou o F2004 como referência de eficiência e encerrou a sequência de cinco títulos consecutivos da era Schumacher-Brawn-Todt."
+      },
+      "editorial_notes": "Fotografias da temporada 2004 aguardam verificação individual de licença para publicação; o modal utiliza o emblema oficial da Scuderia enquanto a curadoria visual é concluída.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "Ferrari F2004 — Official Car & Season Record",
+          "publisher": "Scuderia Ferrari Official",
+          "url": "https://www.ferrari.com/en-EN/formula1/f2004",
+          "accessed_at": "2026-12-22"
+        },
+        {
+          "title": "2004 Constructor & Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2004/team",
+          "accessed_at": "2026-12-22"
+        }
+      ]
+    }
+  }
+}

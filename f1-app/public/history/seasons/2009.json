@@ -1,0 +1,94 @@
+{
+  "season": 2009,
+  "updated_at": "2026-12-22",
+  "teams": {
+    "Brawn": {
+      "team_key": "Brawn",
+      "season": 2009,
+      "status": "published",
+      "identity_override": {
+        "official_name": "Brawn GP Formula 1 Team",
+        "base": "Brackley, Reino Unido",
+        "chassis": "Brawn BGP 001",
+        "engine": "Mercedes-Benz 2.4L V8",
+        "founded": "2009 (sucessora da Honda Racing F1)",
+        "team_principal": "Ross Brawn"
+      },
+      "headline": "De equipe à beira da extinção a campeã mundial em sua única temporada: a conquista histórica de Jenson Button e da Brawn GP com o BGP 001.",
+      "sections": {
+        "context": "Após a retirada repentina da Honda da Fórmula 1 no fim de 2008, o futuro da fábrica de Brackley ficou ameaçado. Em março de 2009, Ross Brawn liderou a aquisição da equipe às vésperas da abertura do campeonato.",
+        "preparation": "Com orçamento enxuto e tempo mínimo de testes, a equipe adaptou o chassi originalmente projetado para o projeto Honda ao motor cliente Mercedes-Benz V8, estreando com carroceria branca praticamente sem patrocinadores.",
+        "technical": "O BGP 001 explorou o novo regulamento aerodinâmico de 2009 por meio do difusor duplo, gerando downforce traseiro superior no início da temporada. Após protestos de equipes rivais nas primeiras etapas, a FIA confirmou a legalidade do conceito.",
+        "drivers_and_episodes": "Jenson Button venceu seis das sete primeiras corridas (Austrália, Malásia, Bahrein, Espanha, Mônaco e Turquia), abrindo vantagem decisiva antes da reação da Red Bull Racing. Rubens Barrichello conquistou duas vitórias na segunda metade do ano (Europa/Valência e Itália/Monza), ajudando a selar os dois títulos no GP do Brasil.",
+        "campaign_highlights": [
+          {
+            "round": 1,
+            "gp": "GP da Austrália (Melbourne)",
+            "summary": "Estreia histórica com pole, vitória de Button e 2º lugar de Barrichello."
+          },
+          {
+            "round": 6,
+            "gp": "GP de Mônaco (Monte Carlo)",
+            "summary": "Nova dobradinha nas ruas do principado ampliou a liderança no campeonato."
+          },
+          {
+            "round": 11,
+            "gp": "GP da Europa (Valência)",
+            "summary": "Rubens Barrichello conquistou a primeira vitória da equipe na segunda metade da temporada."
+          },
+          {
+            "round": 13,
+            "gp": "GP da Itália (Monza)",
+            "summary": "Barrichello venceu e Button foi 2º na quarta dobradinha da equipe no ano."
+          },
+          {
+            "round": 16,
+            "gp": "GP do Brasil (Interlagos)",
+            "summary": "Com a pole de Barrichello e o 5º lugar de Button, a Brawn GP selou os títulos de Pilotos (95 pts) e Construtores (172 pts)."
+          }
+        ],
+        "legacy": "A Brawn GP encerrou 2009 com 172 pontos e 8 vitórias em 17 etapas, tornando-se a única equipe da Fórmula 1 a vencer ambos os campeonatos mundiais na única temporada em que competiu com seu próprio nome, antes de ser adquirida pela Daimler e transformada na equipe oficial da Mercedes-Benz para 2010."
+      },
+      "editorial_notes": "A designação específica do propulsor Mercedes-Benz (FO 108W) aguarda vinculação a ficha técnica primária acessível. Fotografias da temporada 2009 aguardam verificação individual de licença; o modal utiliza o emblema da Brawn GP enquanto a curadoria visual é concluída.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "2009 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2009/team",
+          "accessed_at": "2026-12-22"
+        },
+        {
+          "title": "2009 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2009/drivers",
+          "accessed_at": "2026-12-22"
+        },
+        {
+          "title": "2009 Race Results (17 Grands Prix)",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2009/races",
+          "accessed_at": "2026-12-22"
+        },
+        {
+          "title": "2009 Brazilian Grand Prix — Race Result",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2009/races/858/brazil/race-result",
+          "accessed_at": "2026-12-22"
+        },
+        {
+          "title": "Brawn GP engineers ‘thought we’d got our sums wrongs’ ahead of fairytale start to 2009 season",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/latest/article/brawn-gp-engineers-thought-wed-got-our-sums-wrongs-ahead-of-fairytale-start.F0Dk8F2qr7T7LGzeJC3sd",
+          "accessed_at": "2026-12-22"
+        },
+        {
+          "title": "10 years on: the miracle of Brawn GP",
+          "publisher": "Goodwood Road & Racing",
+          "url": "https://www.goodwood.com/grr/f1/10-years-on-the-miracle-of-brawn-gp/",
+          "accessed_at": "2026-12-22"
+        }
+      ]
+    }
+  }
+}
