@@ -1753,3 +1753,46 @@ html.theme-active .editorial-drawer-shell {
     font-size: 1.0625rem;
   }
 }
+
+/* Refino Editorial V2 dos Quatro Cards da Home (OP-HOME-CARDS.04) */
+.editorial-premium-scope .editorial-summary-card {
+  position: relative;
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-fine);
+  box-shadow: none;
+  backdrop-filter: none;
+}
+
+.editorial-premium-scope .editorial-summary-card::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image: radial-gradient(rgba(128, 128, 128, 0.06) 1px, transparent 0);
+  background-size: 12px 12px;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.editorial-premium-scope .editorial-tick-ruler {
+  display: grid;
+  gap: 2px;
+  width: 100%;
+  min-width: 0;
+}
+
+.editorial-premium-scope .editorial-tick-bar {
+  height: 12px;
+  border: 1px solid var(--border-fine);
+  background: transparent;
+}
+
+.editorial-premium-scope .editorial-tick-bar[data-state="done"] {
+  background: var(--text-headline);
+  border-color: var(--text-headline);
+  opacity: 0.82;
+}
+
+.editorial-premium-scope .editorial-tick-bar[data-state="next"] {
+  background: var(--theme-primary);
+  border-color: var(--theme-primary);
+}

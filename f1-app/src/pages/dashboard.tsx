@@ -1,8 +1,8 @@
 import { useAppStore } from "@/store"
 import { SeasonSelector } from "@/components/season-selector"
-import { useEffect, useMemo, useState, type ReactNode } from "react"
+import { useEffect, useMemo, useState, type CSSProperties, type ReactNode } from "react"
 import type { TableColumn } from "react-data-table-component"
-import { Flag, Shield, Trophy, CheckCircle2, Clock, Gauge } from "lucide-react"
+import { Flag, Shield, Trophy, Clock } from "lucide-react"
 
 import { CodeBadge } from "@/components/driver-code"
 import { F1DataTable } from "@/components/data-table"
@@ -394,42 +394,21 @@ function TeamBadge({ name, season }: { name: string; season?: number }) {
   )
 }
 
-function SeasonProgressBadge({ completed, total, percentage }: { completed: number; total: number; percentage: number }) {
-  const isCompleted = completed >= total && total > 0
+function StageTickRuler({ completed, total }: { completed: number; total: number }) {
+  const safeTotal = total > 0 ? Math.min(total, 30) : 0
+  if (safeTotal === 0) return null
+
   return (
-    <div className="relative shrink-0">
-      <div
-        className={cn(
-          "flex h-16 w-20 sm:h-18 sm:w-24 md:h-20 md:w-28 shrink-0 flex-col items-center justify-center rounded-2xl p-2 shadow-md border border-border/50 transition-all overflow-hidden relative group-hover:scale-105 duration-500",
-          isCompleted
-            ? "bg-gradient-to-br from-emerald-950/60 via-zinc-900 to-black ring-2 ring-emerald-500/30"
-            : "bg-gradient-to-br from-zinc-900 via-zinc-900/90 to-black ring-2 ring-primary/30"
-        )}
-      >
-        <div
-          className="absolute inset-0 opacity-15 pointer-events-none"
-          style={{
-            backgroundImage: `radial-gradient(circle at 50% 50%, rgba(255,255,255,0.2) 1px, transparent 1px)`,
-            backgroundSize: "8px 8px",
-          }}
-        />
-        <div className="relative z-10 flex flex-col items-center justify-center">
-          <Flag className={cn("size-6 sm:size-7 transition-colors drop-shadow", isCompleted ? "text-emerald-400" : "text-primary")} />
-          <span className="text-[10px] sm:text-xs font-mono font-bold tracking-wider mt-1 text-white/90 uppercase">
-            ETAPAS
-          </span>
-        </div>
-      </div>
-      <div
-        className={cn(
-          "absolute -bottom-1 -right-1 flex items-center justify-center rounded-full font-mono font-extrabold text-[10px] md:text-xs px-1.5 py-0.5 shadow-md border-2 border-background ring-1",
-          isCompleted
-            ? "bg-emerald-500 text-black ring-emerald-500/30"
-            : "bg-primary text-primary-foreground ring-primary/30"
-        )}
-      >
-        {percentage}%
-      </div>
+    <div
+      className="editorial-tick-ruler"
+      style={{ gridTemplateColumns: `repeat(${safeTotal}, minmax(0, 1fr))` }}
+      aria-hidden="true"
+    >
+      {Array.from({ length: safeTotal }, (_, index) => {
+        const state =
+          index < completed ? "done" : index === completed && completed < total ? "next" : "remaining"
+        return <span key={index} className="editorial-tick-bar" data-state={state} />
+      })}
     </div>
   )
 }
@@ -440,34 +419,43 @@ function SummaryCard({
   loading,
   children,
   background,
+  className,
+  style,
 }: {
   title: string
   icon: ReactNode
   loading: boolean
   children: ReactNode
   background?: { url: string; className?: string } | null
+  className?: string
+  style?: CSSProperties
 }) {
   return (
-    <Card className="relative flex h-full flex-col group overflow-hidden border-white/10 bg-card/90 backdrop-blur-xl transition-colors duration-300">
-      <div className="absolute top-0 inset-x-0 h-[2px] bg-gradient-to-r from-transparent via-primary/60 to-transparent z-20 opacity-70" />
+    <Card
+      style={style}
+      className={cn(
+        "editorial-summary-card relative flex h-full flex-col overflow-hidden rounded-none",
+        className,
+      )}
+    >
       {background ? (
-        <div className="pointer-events-none absolute inset-y-0 right-0 z-0 flex w-[42%] sm:w-[46%] items-center justify-end overflow-hidden rounded-xl p-3 sm:p-4 [mask-image:linear-gradient(to_left,black_35%,transparent_100%)]">
+        <div className="pointer-events-none absolute inset-y-0 right-0 z-0 flex w-[42%] sm:w-[46%] items-center justify-end overflow-hidden p-3 sm:p-4 [mask-image:linear-gradient(to_left,black_30%,transparent_100%)]">
           <img
             src={background.url}
             alt=""
             aria-hidden
             loading="lazy"
-            className="h-[78%] sm:h-[84%] w-auto max-w-full object-contain object-right select-none opacity-[0.06] dark:opacity-[0.08] transition-all duration-700 group-hover:scale-105 group-hover:opacity-[0.10] dark:group-hover:opacity-[0.12]"
+            className="h-[76%] sm:h-[82%] w-auto max-w-full object-contain object-right select-none opacity-[0.045] dark:opacity-[0.06]"
           />
         </div>
       ) : null}
-      <CardHeader className="relative z-10">
-        <CardTitle className="flex items-center gap-2 text-sm font-medium text-muted-foreground">
+      <CardHeader className="relative z-10 pb-2">
+        <CardTitle className="flex items-center gap-2 font-mono text-[10.5px] font-bold uppercase tracking-[0.08em] text-[var(--text-muted)]">
           {icon}
           {title}
         </CardTitle>
       </CardHeader>
-      <CardContent className="relative z-10 flex-1">
+      <CardContent className="relative z-10 flex flex-1 flex-col justify-between">
         {loading ? (
           <div className="space-y-2">
             <Skeleton className="h-5 w-36" />
@@ -846,7 +834,7 @@ export function DashboardPage() {
 
         {/* COLUNA DIREITA — 1/3 (4 colunas, Hall dos Campeões no espaço da sidebar editorial) */}
         <div className="lg:col-span-4 space-y-6 lg:sticky lg:top-28 min-w-0">
-          <HallOfChampions className="scroll-mt-[116px] md:scroll-mt-[124px]" />
+          <HallOfChampions series={editorialSeries} className="scroll-mt-[116px] md:scroll-mt-[124px]" />
         </div>
       </div>
 
@@ -871,93 +859,151 @@ export function DashboardPage() {
       <div className="grid gap-4 grid-cols-1 md:grid-cols-3">
         <SummaryCard
           title="Líder do campeonato"
-          icon={<Trophy className="size-4 text-amber-500" />}
+          icon={<Trophy className="size-3.5 text-[var(--theme-primary)]" />}
           loading={driverStandings.loading}
           background={topDriver?.team_name ? teamLogo(topDriver.team_name, seasonParam) : null}
+          className="border-t-2 border-t-[var(--theme-primary)]"
         >
-          {topDriver ? (
-            <div className="flex items-center gap-4 py-2">
-              <div className="shrink-0">
-                <LeaderAvatar driver={topDriver} season={seasonParam} />
-              </div>
-              <div className="min-w-0 flex-1 space-y-1.5">
-                <div
-                  title={topDriver.driver_name}
-                  className="text-lg sm:text-xl lg:text-2xl font-bold tracking-tight line-clamp-2 leading-snug"
-                >
-                  {topDriver.driver_name}
+          {driverStandings.error ? (
+            <p className="text-sm text-[var(--text-muted)]">Indisponível no momento</p>
+          ) : topDriver ? (
+            (() => {
+              const runnerUp = driverStandingsData[1]
+              const hasGap =
+                runnerUp &&
+                typeof topDriver.points === "number" &&
+                Number.isFinite(topDriver.points) &&
+                typeof runnerUp.points === "number" &&
+                Number.isFinite(runnerUp.points)
+              const gapValue = hasGap ? Math.max(0, topDriver.points - runnerUp.points) : null
+              const gapLabel =
+                gapValue === null
+                  ? null
+                  : gapValue === 0
+                    ? "Empate P2"
+                    : `+${formatPoints(gapValue)} pts P2`
+
+              return (
+                <div className="flex h-full flex-col justify-between gap-3">
+                  <div className="flex items-center gap-3.5">
+                    <div className="shrink-0">
+                      <LeaderAvatar driver={topDriver} season={seasonParam} />
+                    </div>
+                    <div className="min-w-0 flex-1 space-y-1">
+                      <div
+                        title={topDriver.driver_name}
+                        className="editorial-title-serif text-xl sm:text-2xl font-normal tracking-tight line-clamp-2 leading-tight"
+                      >
+                        {topDriver.driver_name}
+                      </div>
+                      <div className="text-xs text-[var(--text-muted)]">
+                        <TeamInline name={topDriver.team_name} season={seasonParam} />
+                      </div>
+                    </div>
+                  </div>
+
+                  <div className="flex items-baseline justify-between gap-2 border-t border-[var(--border-fine)] pt-2.5">
+                    <span className="font-mono text-xl sm:text-2xl font-bold tabular-nums text-[var(--text-headline)]">
+                      {formatPoints(topDriver.points)}{" "}
+                      <span className="text-[11px] font-medium uppercase text-[var(--text-muted)]">pts</span>
+                    </span>
+                    {gapLabel ? (
+                      <span className="font-mono text-[11px] font-semibold tabular-nums text-[var(--text-muted)]">
+                        {gapLabel}
+                      </span>
+                    ) : null}
+                  </div>
                 </div>
-                <div className="flex flex-wrap items-center gap-2 text-sm text-muted-foreground">
-                  <TeamInline name={topDriver.team_name} season={seasonParam} />
-                  <span className="font-semibold text-foreground text-xs md:text-sm whitespace-nowrap bg-secondary/80 px-2.5 py-0.5 rounded-md border border-border/40 font-mono">
-                    {formatPoints(topDriver.points)} pts
-                  </span>
-                </div>
-              </div>
-            </div>
+              )
+            })()
           ) : (
-            <p className="text-muted-foreground">Sem dados</p>
+            <p className="text-sm text-[var(--text-muted)]">Sem dados</p>
           )}
         </SummaryCard>
 
         <SummaryCard
           title="Líder dos construtores"
-          icon={<Shield className="size-4 text-blue-500" />}
+          icon={<Shield className="size-3.5 text-[var(--text-muted)]" />}
           loading={teamStandings.loading}
           background={topTeam?.team_name ? teamLogo(topTeam.team_name, seasonParam) : null}
+          style={{
+            borderLeftWidth: "3px",
+            borderLeftColor:
+              topTeam?.team_name && teamLogo(topTeam.team_name, seasonParam)?.color
+                ? teamLogo(topTeam.team_name, seasonParam)!.color
+                : "var(--theme-primary)",
+          }}
         >
-          {topTeam ? (
-            <div className="flex items-center gap-4 py-2">
-              <div className="shrink-0">
-                <TeamBadge name={topTeam.team_name} season={seasonParam} />
+          {editorialSeries === "f1" && seasonParam != null && seasonParam < 1958 ? (
+            <div className="space-y-1.5 py-1">
+              <div className="editorial-title-serif text-xl leading-tight text-[var(--text-headline)]">
+                Anterior a 1958
               </div>
-              <div className="min-w-0 flex-1 space-y-1.5">
-                <div
-                  title={displayTeamName(topTeam.team_name, seasonParam)}
-                  className="text-lg sm:text-xl lg:text-2xl font-bold tracking-tight line-clamp-2 leading-snug"
-                >
-                  {displayTeamName(topTeam.team_name, seasonParam)}
+              <p className="text-xs leading-relaxed text-[var(--text-muted)]">
+                O Mundial de Construtores foi instituído oficialmente em 1958.
+              </p>
+            </div>
+          ) : teamStandings.error ? (
+            <p className="text-sm text-[var(--text-muted)]">Indisponível no momento</p>
+          ) : topTeam ? (
+            <div className="flex h-full flex-col justify-between gap-3">
+              <div className="flex items-center gap-3.5">
+                <div className="shrink-0">
+                  <TeamBadge name={topTeam.team_name} season={seasonParam} />
                 </div>
-                <div className="flex flex-wrap items-center gap-2 text-sm text-muted-foreground">
-                  <span className="font-semibold text-foreground text-xs md:text-sm whitespace-nowrap bg-secondary/80 px-2.5 py-0.5 rounded-md border border-border/40 font-mono">
-                    {formatPoints(topTeam.points)} pts
-                  </span>
-                  <span>·</span>
-                  <span className="text-xs md:text-sm">
-                    {topTeam.wins} {topTeam.wins === 1 ? "vitória" : "vitórias"}
-                  </span>
+                <div className="min-w-0 flex-1">
+                  <div
+                    title={displayTeamName(topTeam.team_name, seasonParam)}
+                    className="editorial-title-serif text-lg sm:text-xl font-normal tracking-tight line-clamp-2 leading-snug"
+                  >
+                    {displayTeamName(topTeam.team_name, seasonParam)}
+                  </div>
+                </div>
+              </div>
+
+              <div className="grid grid-cols-2 gap-2 border-t border-dashed border-[var(--border-fine)] pt-2.5">
+                <div>
+                  <div className="font-mono text-[10px] uppercase tracking-[0.06em] text-[var(--text-muted)]">
+                    Pontos
+                  </div>
+                  <div className="font-mono text-lg font-bold tabular-nums text-[var(--text-headline)]">
+                    {formatPoints(topTeam.points)}
+                  </div>
+                </div>
+                <div>
+                  <div className="font-mono text-[10px] uppercase tracking-[0.06em] text-[var(--text-muted)]">
+                    Vitórias
+                  </div>
+                  <div className="font-mono text-lg font-bold tabular-nums text-[var(--text-headline)]">
+                    {topTeam.wins}
+                  </div>
                 </div>
               </div>
             </div>
           ) : (
-            <p className="text-muted-foreground">Sem dados</p>
+            <p className="text-sm text-[var(--text-muted)]">Sem dados</p>
           )}
         </SummaryCard>
 
         <SummaryCard
           title="Corridas disputadas"
-          icon={<Flag className="size-4 text-emerald-500" />}
+          icon={<Flag className="size-3.5 text-[var(--text-muted)]" />}
           loading={
             (races.loading && !driverStandings.data && !teamStandings.data) ||
             (driverStandings.loading && teamStandings.loading && !races.data?.meta?.completed_races)
           }
         >
           {races.error && driverStandings.error && teamStandings.error ? (
-            <p className="text-muted-foreground">Indisponível</p>
+            <p className="text-sm text-[var(--text-muted)]">Indisponível</p>
           ) : (
-            <div className="flex items-center gap-4 py-2">
-              <div className="shrink-0">
-                <SeasonProgressBadge
-                  completed={completedRaces}
-                  total={totalRaces}
-                  percentage={progressPercentage}
-                />
-              </div>
-              <div className="min-w-0 flex-1 space-y-1.5">
-                <div className="text-xl sm:text-2xl md:text-3xl font-extrabold tracking-tight font-mono leading-tight flex items-baseline gap-2">
-                  <span>{completedRaces}</span>
-                  <span className="text-xs sm:text-sm font-semibold text-muted-foreground font-sans">
-                    de {totalRaces} GPs
+            <div className="flex h-full flex-col justify-between gap-3">
+              <div className="space-y-2.5">
+                <div className="flex items-baseline gap-1.5 font-mono leading-none">
+                  <span className="text-2xl sm:text-3xl font-bold tabular-nums text-[var(--text-headline)]">
+                    {completedRaces}
+                  </span>
+                  <span className="text-sm font-medium text-[var(--text-muted)]">
+                    /{totalRaces} GPs
                   </span>
                 </div>
 
@@ -968,25 +1014,14 @@ export function DashboardPage() {
                   aria-valuemax={100}
                   aria-valuenow={progressPercentage}
                   aria-valuetext={`${completedRaces} de ${totalRaces} GPs (${progressPercentage}%)`}
-                  className="h-2 w-full rounded-full bg-secondary/80 overflow-hidden border border-border/40 p-[1px]"
                 >
-                  <div
-                    className={cn(
-                      "h-full rounded-full transition-all duration-1000",
-                      progressPercentage === 100
-                        ? "bg-emerald-500 shadow-[0_0_8px_rgba(16,185,129,0.6)]"
-                        : progressPercentage > 0
-                          ? "bg-gradient-to-r from-red-500 via-amber-500 to-emerald-500 shadow-[0_0_8px_rgba(239,68,68,0.5)]"
-                          : "bg-transparent"
-                    )}
-                    style={{ width: `${progressPercentage > 0 ? Math.max(4, progressPercentage) : 0}%` }}
-                  />
+                  <StageTickRuler completed={completedRaces} total={totalRaces} />
                 </div>
 
                 {resultsPending ? (
                   <p
                     role="status"
-                    className="flex items-center gap-1.5 text-[11px] md:text-xs text-amber-700 dark:text-amber-400"
+                    className="flex items-center gap-1.5 text-[11px] text-amber-700 dark:text-amber-400"
                   >
                     <Clock className="size-3 shrink-0 animate-pulse" aria-hidden />
                     <span className="min-w-0">
@@ -994,29 +1029,19 @@ export function DashboardPage() {
                     </span>
                   </p>
                 ) : null}
+              </div>
 
-                <div className="flex flex-wrap items-center gap-2 text-sm text-muted-foreground pt-0.5">
-                  {completedRaces >= totalRaces && totalRaces > 0 ? (
-                    <span className="inline-flex items-center gap-1 text-[11px] md:text-xs font-semibold text-emerald-700 dark:text-emerald-400 bg-emerald-500/10 dark:bg-emerald-950/60 border border-emerald-500/30 px-2 py-0.5 rounded-md font-mono">
-                      <CheckCircle2 className="size-3" /> Temporada Concluída
-                    </span>
-                  ) : completedRaces === 0 ? (
-                    <span className="inline-flex items-center gap-1 text-[11px] md:text-xs font-semibold text-amber-700 dark:text-amber-400 bg-amber-500/10 dark:bg-amber-950/60 border border-amber-500/30 px-2 py-0.5 rounded-md font-mono">
-                      <Clock className="size-3" /> Aguardando Início
-                    </span>
-                  ) : (
-                    <>
-                      <span className="font-semibold text-foreground text-xs md:text-sm whitespace-nowrap bg-secondary/80 px-2 py-0.5 rounded-md border border-border/40 font-mono flex items-center gap-1">
-                        <Gauge className="size-3 text-red-500" />
-                        {progressPercentage}% Concluído
-                      </span>
-                      <span>·</span>
-                      <span className="text-xs md:text-sm font-mono">
-                        {remainingRaces} {remainingRaces === 1 ? "restante" : "restantes"}
-                      </span>
-                    </>
-                  )}
-                </div>
+              <div className="flex items-center justify-between gap-2 border-t border-[var(--border-fine)] pt-2.5 font-mono text-[11px] text-[var(--text-muted)]">
+                <span>
+                  {completedRaces >= totalRaces && totalRaces > 0
+                    ? "Temporada Concluída"
+                    : completedRaces === 0
+                      ? "Aguardando Início"
+                      : `${remainingRaces} ${remainingRaces === 1 ? "restante" : "restantes"}`}
+                </span>
+                <span className="font-bold tabular-nums text-[var(--text-headline)]">
+                  {progressPercentage}%
+                </span>
               </div>
             </div>
           )}
