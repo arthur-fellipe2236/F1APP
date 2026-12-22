@@ -2,7 +2,8 @@ import { useAppStore } from "@/store"
 import { SeasonSelector } from "@/components/season-selector"
 import { useEffect, useMemo, useState, type CSSProperties, type ReactNode } from "react"
 import type { TableColumn } from "react-data-table-component"
-import { Flag, Shield, Trophy, Clock } from "lucide-react"
+import { Flag, Shield, Trophy, Clock, RefreshCw } from "lucide-react"
+import { formatRunnerUpGap, isConfirmedOfficialChampion } from "@/lib/home-cards"
 
 import { CodeBadge } from "@/components/driver-code"
 import { F1DataTable } from "@/components/data-table"
@@ -409,6 +410,28 @@ function StageTickRuler({ completed, total }: { completed: number; total: number
           index < completed ? "done" : index === completed && completed < total ? "next" : "remaining"
         return <span key={index} className="editorial-tick-bar" data-state={state} />
       })}
+    </div>
+  )
+}
+
+function SummaryCardError({
+  message,
+  onRetry,
+}: {
+  message: string
+  onRetry: () => void
+}) {
+  return (
+    <div className="flex flex-col items-start gap-2.5 py-1">
+      <p className="text-sm text-[var(--text-muted)]">{message}</p>
+      <button
+        type="button"
+        onClick={onRetry}
+        className="inline-flex min-h-8 items-center gap-1.5 border border-[var(--border-fine)] bg-[var(--bg-surface-elevated)] px-2.5 py-1 font-mono text-[10.5px] font-semibold uppercase tracking-[0.06em] text-[var(--text-headline)] transition-colors hover:border-[var(--theme-primary)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--theme-primary)]"
+      >
+        <RefreshCw className="size-3" aria-hidden="true" />
+        Tentar novamente
+      </button>
     </div>
   )
 }
@@ -865,23 +888,19 @@ export function DashboardPage() {
           className="border-t-2 border-t-[var(--theme-primary)]"
         >
           {driverStandings.error ? (
-            <p className="text-sm text-[var(--text-muted)]">Indisponível no momento</p>
+            <SummaryCardError
+              message="Indisponível no momento"
+              onRetry={driverStandings.reload}
+            />
           ) : topDriver ? (
             (() => {
-              const runnerUp = driverStandingsData[1]
-              const hasGap =
-                runnerUp &&
-                typeof topDriver.points === "number" &&
-                Number.isFinite(topDriver.points) &&
-                typeof runnerUp.points === "number" &&
-                Number.isFinite(runnerUp.points)
-              const gapValue = hasGap ? Math.max(0, topDriver.points - runnerUp.points) : null
-              const gapLabel =
-                gapValue === null
-                  ? null
-                  : gapValue === 0
-                    ? "Empate P2"
-                    : `+${formatPoints(gapValue)} pts P2`
+              const gapLabel = formatRunnerUpGap(
+                topDriver.points,
+                driverStandingsData[1]?.points,
+              )
+              const showChampionTag = isConfirmedOfficialChampion(
+                driverStandings.data?.official,
+              )
 
               return (
                 <div className="flex h-full flex-col justify-between gap-3">
@@ -890,11 +909,18 @@ export function DashboardPage() {
                       <LeaderAvatar driver={topDriver} season={seasonParam} />
                     </div>
                     <div className="min-w-0 flex-1 space-y-1">
-                      <div
-                        title={topDriver.driver_name}
-                        className="editorial-title-serif text-xl sm:text-2xl font-normal tracking-tight line-clamp-2 leading-tight"
-                      >
-                        {topDriver.driver_name}
+                      <div className="flex flex-wrap items-center gap-1.5">
+                        <div
+                          title={topDriver.driver_name}
+                          className="editorial-title-serif text-xl sm:text-2xl font-normal tracking-tight line-clamp-2 leading-tight"
+                        >
+                          {topDriver.driver_name}
+                        </div>
+                        {showChampionTag ? (
+                          <span className="border border-amber-500/40 px-1.5 py-0.5 font-mono text-[9.5px] font-bold uppercase tracking-[0.06em] text-amber-700 dark:text-amber-300">
+                            Campeão
+                          </span>
+                        ) : null}
                       </div>
                       <div className="text-xs text-[var(--text-muted)]">
                         <TeamInline name={topDriver.team_name} season={seasonParam} />
@@ -938,10 +964,20 @@ export function DashboardPage() {
             const isPre1958F1 = editorialSeries === "f1" && seasonParam != null && seasonParam < 1958
 
             if (teamStandings.error) {
-              return <p className="text-sm text-[var(--text-muted)]">Indisponível no momento</p>
+              return (
+                <SummaryCardError
+                  message="Indisponível no momento"
+                  onRetry={teamStandings.reload}
+                />
+              )
             }
 
             if (topTeam) {
+              const teamGapLabel = formatRunnerUpGap(
+                topTeam.points,
+                teamStandingsData[1]?.points,
+              )
+
               return (
                 <div className="flex h-full flex-col justify-between gap-3">
                   <div className="space-y-2">
@@ -969,23 +1005,30 @@ export function DashboardPage() {
                     ) : null}
                   </div>
 
-                  <div className="grid grid-cols-2 gap-2 border-t border-dashed border-[var(--border-fine)] pt-2.5">
-                    <div>
-                      <div className="font-mono text-[10px] uppercase tracking-[0.06em] text-[var(--text-muted)]">
-                        Pontos
+                  <div className="flex items-end justify-between gap-2 border-t border-dashed border-[var(--border-fine)] pt-2.5">
+                    <div className="flex items-baseline gap-4">
+                      <div>
+                        <div className="font-mono text-[10px] uppercase tracking-[0.06em] text-[var(--text-muted)]">
+                          Pontos
+                        </div>
+                        <div className="font-mono text-lg font-bold tabular-nums text-[var(--text-headline)]">
+                          {formatPoints(topTeam.points)}
+                        </div>
                       </div>
-                      <div className="font-mono text-lg font-bold tabular-nums text-[var(--text-headline)]">
-                        {formatPoints(topTeam.points)}
+                      <div>
+                        <div className="font-mono text-[10px] uppercase tracking-[0.06em] text-[var(--text-muted)]">
+                          Vitórias
+                        </div>
+                        <div className="font-mono text-lg font-bold tabular-nums text-[var(--text-headline)]">
+                          {topTeam.wins}
+                        </div>
                       </div>
                     </div>
-                    <div>
-                      <div className="font-mono text-[10px] uppercase tracking-[0.06em] text-[var(--text-muted)]">
-                        Vitórias
-                      </div>
-                      <div className="font-mono text-lg font-bold tabular-nums text-[var(--text-headline)]">
-                        {topTeam.wins}
-                      </div>
-                    </div>
+                    {teamGapLabel ? (
+                      <span className="font-mono text-[11px] font-semibold tabular-nums text-[var(--text-muted)]">
+                        {teamGapLabel}
+                      </span>
+                    ) : null}
                   </div>
                 </div>
               )
@@ -1012,7 +1055,14 @@ export function DashboardPage() {
           }
         >
           {races.error && driverStandings.error && teamStandings.error ? (
-            <p className="text-sm text-[var(--text-muted)]">Indisponível</p>
+            <SummaryCardError
+              message="Indisponível"
+              onRetry={() => {
+                races.reload()
+                driverStandings.reload()
+                teamStandings.reload()
+              }}
+            />
           ) : (
             <div className="flex h-full flex-col justify-between gap-3">
               <div className="space-y-2.5">
