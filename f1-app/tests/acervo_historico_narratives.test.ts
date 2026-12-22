@@ -32,7 +32,14 @@ async function runTests() {
     const seasonFile = validateSeasonNarrativesFile(rawSeason)
     assert.ok(seasonFile, `seasons/${season}.json must validate`)
     for (const narrative of Object.values(seasonFile.teams)) {
-      assert.ok(narrative.sources.length >= 1, `${season}/${narrative.team_key} needs sources`)
+      assert.ok(narrative.sources.length >= 2, `${season}/${narrative.team_key} needs >= 2 verified sources`)
+      for (const src of narrative.sources) {
+        assert.ok(src.url.startsWith("https://"), `source must use https: ${src.url}`)
+        assert.ok(
+          !src.url.includes("statsf1.com") && !src.url.includes("mercedes-benz-publicarchive.com"),
+          `unverified/error-page source must not be present: ${src.url}`,
+        )
+      }
       assert.deepEqual(narrative.photos ?? [], [], "pilot entries must not ship unverified photos")
     }
   }
