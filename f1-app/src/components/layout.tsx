@@ -247,7 +247,7 @@ export function Layout() {
         }}
       >
         {/* DESKTOP HEADER (MD+) — CAMADA 1: MASTHEAD PRINCIPAL */}
-        <div className="mx-auto hidden md:flex items-center justify-between h-14 max-w-6xl px-3 sm:px-4 relative z-10 w-full gap-3 lg:gap-4">
+        <div className="mx-auto hidden md:flex items-center justify-between h-14 max-w-6xl min-[1440px]:max-w-[1320px] 2xl:max-w-[1440px] px-3 sm:px-4 2xl:px-6 relative z-10 w-full gap-3 lg:gap-4">
           <Link
             to="/"
             className="flex items-center gap-2.5 hover:opacity-95 transition-opacity shrink-0 group select-none"
@@ -319,7 +319,7 @@ export function Layout() {
         <div className="hidden md:block w-full border-t border-[var(--eh-border-fine)]">
           <div
             className={cn(
-              "mx-auto max-w-6xl px-3 sm:px-4 min-h-[42px] py-1.5 flex items-center gap-3 select-none",
+              "mx-auto max-w-6xl min-[1440px]:max-w-[1320px] 2xl:max-w-[1440px] px-3 sm:px-4 2xl:px-6 min-h-[42px] py-1.5 flex items-center gap-3 select-none",
               isHomePage ? "justify-between" : "justify-center"
             )}
           >
@@ -609,13 +609,13 @@ export function Layout() {
           </div>
         </div>
       )}
-      <main className="mx-auto max-w-6xl w-full px-3 sm:px-4 py-4 sm:py-8 relative z-10 flex-1 pb-24 md:pb-8">
+      <main className="mx-auto max-w-6xl min-[1440px]:max-w-[1320px] 2xl:max-w-[1440px] w-full px-3 sm:px-4 2xl:px-6 py-4 sm:py-8 relative z-10 flex-1 pb-24 md:pb-8">
         <Outlet />
       </main>
       {!location.pathname.startsWith("/novatos") && (
         <RadioPlayer hideFloating={isMobileMenuOpen} />
       )}
-      <footer className="mx-auto max-w-6xl w-full px-4 pb-24 md:pb-8 relative z-10 text-center space-y-1.5">
+      <footer className="mx-auto max-w-6xl min-[1440px]:max-w-[1320px] 2xl:max-w-[1440px] w-full px-4 2xl:px-6 pb-24 md:pb-8 relative z-10 text-center space-y-1.5">
         <p className="font-f1 text-sm font-semibold tracking-wider text-foreground">
           ALÉM DA PISTA
         </p>
