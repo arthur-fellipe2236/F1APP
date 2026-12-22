@@ -1,0 +1,71 @@
+{
+  "season": 1954,
+  "updated_at": "2026-12-22",
+  "teams": {
+    "Mercedes": {
+      "team_key": "Mercedes",
+      "season": 1954,
+      "status": "published",
+      "identity_override": {
+        "official_name": "Daimler-Benz AG (Mercedes-Benz)",
+        "base": "Stuttgart, Alemanha",
+        "chassis": "Mercedes-Benz W196",
+        "engine": "Mercedes-Benz M196 2.5L 8-cilindros em linha",
+        "founded": "1954 (retorno oficial ao Mundial de F1)",
+        "team_principal": "Alfred Neubauer"
+      },
+      "headline": "O retorno triunfal das Flechas de Prata ao Mundial de Fórmula 1 com o revolucionário W196 e o bicampeonato de Juan Manuel Fangio.",
+      "sections": {
+        "context": "Após a ausência do pós-guerra nos Grandes Prêmios internacionais, a Daimler-Benz retornou ao Campeonato Mundial de Fórmula 1 aproveitando a introdução do novo regulamento técnico de motores aspirados de 2,5 litros em 1954.",
+        "preparation": "Sob liderança do chefe de equipe Alfred Neubauer, a equipe de fábrica sediada em Stuttgart desenvolveu um programa técnico completo antes da estreia na quarta etapa do campeonato, em Reims.",
+        "technical": "O Mercedes-Benz W196 combinou chassi tubular espacial leve ao motor M196 de 8 cilindros em linha com comando de válvulas desmodrômico e injeção direta de combustível. Para pistas de alta velocidade como Reims, o carro estreou com carroceria carenada (streamliner), adotando posteriormente a configuração de rodas descobertas para circuitos mais travados.",
+        "drivers_and_episodes": "Na estreia no GP da França, Juan Manuel Fangio largou na pole position e venceu diante de Karl Kling, garantindo uma dobradinha imediata, enquanto Hans Herrmann cravou a volta mais rápida antes de abandonar por falha de motor. O veterano Hermann Lang também integrou a equipe oficial em provas selecionadas, como o GP da Alemanha.",
+        "campaign_highlights": [
+          {
+            "round": 4,
+            "gp": "GP da França (Reims-Gueux)",
+            "summary": "Estreia oficial da equipe na temporada com pole e vitória de Fangio e 2º lugar de Karl Kling no W196 carenado."
+          },
+          {
+            "round": 6,
+            "gp": "GP da Alemanha (Nürburgring)",
+            "summary": "Estreia da versão de rodas descobertas do W196; Fangio venceu diante da torcida alemã."
+          },
+          {
+            "round": 7,
+            "gp": "GP da Suíça (Bremgarten)",
+            "summary": "Nova vitória de Fangio consolidou a liderança absoluta no Mundial de Pilotos."
+          },
+          {
+            "round": 8,
+            "gp": "GP da Itália (Monza)",
+            "summary": "Fangio venceu novamente com o W196 carenado após duelo intenso em alta velocidade."
+          }
+        ],
+        "legacy": "Fangio assegurou o título mundial de pilotos de 1954 e estabeleceu as bases técnicas para o domínio da Mercedes-Benz também na temporada de 1955. Como o Mundial de Construtores só foi criado em 1958, não há classificação oficial de equipes para 1954."
+      },
+      "editorial_notes": "Em 1954 o campeonato oficial premiava apenas pilotos (Mundial de Construtores instituído em 1958). Os registros de pontuação de Fangio na temporada também incluem suas duas vitórias iniciais pela Maserati antes da estreia do W196 na França. Fotografias da época aguardam liberação documental de licença antes de publicação.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1954 Driver Standings & Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1954/races",
+          "accessed_at": "2026-12-22"
+        },
+        {
+          "title": "Mercedes-Benz W196 & 1954 French Grand Prix Archive",
+          "publisher": "Mercedes-AMG PETRONAS F1 / Mercedes-Benz Classic",
+          "url": "https://www.mercedesamgf1.com/news/1954-french-grand-prix-reims",
+          "accessed_at": "2026-12-22"
+        },
+        {
+          "title": "Mercedes-Benz 1954 — Stats & Grands Prix",
+          "publisher": "StatsF1",
+          "url": "https://www.statsf1.com/en/1954.aspx",
+          "accessed_at": "2026-12-22"
+        }
+      ]
+    }
+  }
+}
