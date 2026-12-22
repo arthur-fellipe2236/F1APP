@@ -86,10 +86,6 @@ export function EditorialHero({
     nextRace?.location?.trim() ||
     "Circuito Internacional"
   const countryName = nextRace?.country?.trim() || ""
-  const trackTemp =
-    liveTower?.weather?.track_temperature != null
-      ? `${Math.round(liveTower.weather.track_temperature)}°C`
-      : null
 
   const kickerLabel = isLive
     ? `Ao Vivo • ${seriesName}`
@@ -154,9 +150,6 @@ export function EditorialHero({
               </span>
               {isLive && currentLap != null && (
                 <span className="editorial-hero-meta-chip">Volta {currentLap}</span>
-              )}
-              {trackTemp && (
-                <span className="editorial-hero-meta-chip">Pista {trackTemp}</span>
               )}
             </div>
 
