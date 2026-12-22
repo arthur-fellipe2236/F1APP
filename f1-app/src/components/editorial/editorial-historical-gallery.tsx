@@ -100,6 +100,7 @@ export function EditorialHistoricalGallery({
   const [standingsError, setStandingsError] = useState<string | null>(null)
   const [seasonNarratives, setSeasonNarratives] = useState<SeasonNarrativesFile | null>(null)
   const [narrativeLoading, setNarrativeLoading] = useState(false)
+  const [narrativeError, setNarrativeError] = useState<string | null>(null)
   const [activeModalTab, setActiveModalTab] = useState<"historia" | "campanha" | "numeros">("historia")
 
   const [bootstrapLoading, setBootstrapLoading] = useState(false)
@@ -271,6 +272,7 @@ export function EditorialHistoricalGallery({
   const loadNarrativeForSeason = useCallback(async (seasonYear: number) => {
     const token = narrativeGateRef.current.begin()
     setNarrativeLoading(true)
+    setNarrativeError(null)
     setSeasonNarratives(null)
 
     try {
@@ -278,9 +280,14 @@ export function EditorialHistoricalGallery({
       if (!narrativeGateRef.current.isCurrent(token)) return
       setSeasonNarratives(file)
       setNarrativeLoading(false)
-    } catch {
+    } catch (err: unknown) {
       if (!narrativeGateRef.current.isCurrent(token)) return
+      const msg =
+        err instanceof Error && err.message
+          ? err.message
+          : `Não foi possível carregar a narrativa da temporada ${seasonYear}.`
       setSeasonNarratives(null)
+      setNarrativeError(msg)
       setNarrativeLoading(false)
     }
   }, [])
@@ -310,6 +317,7 @@ export function EditorialHistoricalGallery({
     setSelectedTeam(null)
     setSeasonStandings(null)
     setSeasonNarratives(null)
+    setNarrativeError(null)
     setNarrativeLoading(false)
     setStandingsError(null)
     setActiveModalTab("historia")
@@ -720,6 +728,24 @@ export function EditorialHistoricalGallery({
                         <div className="space-y-2 py-2" role="status" aria-label="Carregando narrativa histórica">
                           <div className="h-16 rounded-lg bg-white/5 animate-pulse" />
                           <div className="h-24 rounded-lg bg-white/5 animate-pulse" />
+                        </div>
+                      ) : narrativeError ? (
+                        <div
+                          role="alert"
+                          className="rounded-lg border border-[var(--border-accent)] bg-[var(--bg-surface-elevated)] p-3 space-y-2 text-xs"
+                        >
+                          <p className="flex items-start gap-2 text-[var(--text-body)]">
+                            <AlertCircle className="h-4 w-4 shrink-0 text-[var(--theme-primary)]" />
+                            <span>{narrativeError}</span>
+                          </p>
+                          <button
+                            type="button"
+                            onClick={() => void loadNarrativeForSeason(selectedSeason)}
+                            className="inline-flex items-center gap-1.5 rounded border border-[var(--border-medium)] px-2.5 py-1 text-[11px] font-medium hover:bg-white/5 cursor-pointer"
+                          >
+                            <RefreshCw className="h-3 w-3" />
+                            Tentar novamente
+                          </button>
                         </div>
                       ) : narrative ? (
                         <>

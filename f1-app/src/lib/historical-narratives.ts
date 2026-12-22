@@ -265,65 +265,32 @@ export function resolveHistoricalIdentity(
   const fallbackOfficial = registeredName ? displayTeamName(registeredName, season) : "Equipe sem nome"
   const override = narrative?.identity_override
 
-  const isAnachronisticRecord =
-    team.founded_year != null && Number.isFinite(team.founded_year) && team.founded_year > season
-
-  const sedeParts = [team.base_city, team.base_country].filter(
-    (p): p is string => typeof p === "string" && p.trim().length > 0,
-  )
-
   const officialName = override?.official_name?.trim() || fallbackOfficial
 
   if (override) {
     return {
       officialName,
       registeredName,
-      base:
-        override.base?.trim() ||
-        (!isAnachronisticRecord && sedeParts.length > 0
-          ? sedeParts.join(", ")
-          : "Não informado para esta temporada"),
-      engine:
-        override.engine?.trim() ||
-        (!isAnachronisticRecord && team.engine_manufacturer?.trim()
-          ? team.engine_manufacturer.trim()
-          : "Não informado para esta temporada"),
+      base: override.base?.trim() || `Não informado para ${season}`,
+      engine: override.engine?.trim() || `Não informado para ${season}`,
       chassis: override.chassis?.trim() || null,
-      founded:
-        override.founded?.trim() ||
-        (!isAnachronisticRecord && team.founded_year != null
-          ? String(team.founded_year)
-          : "Não informado para esta temporada"),
+      founded: override.founded?.trim() || `Não informado para ${season}`,
       teamPrincipal: override.team_principal?.trim() || null,
       isSeasonSpecific: true,
-      anachronismPrevented: isAnachronisticRecord,
-    }
-  }
-
-  if (isAnachronisticRecord) {
-    return {
-      officialName,
-      registeredName,
-      base: `Não cadastrado para ${season}`,
-      engine: `Não cadastrado para ${season}`,
-      chassis: null,
-      founded: `Não cadastrado para ${season}`,
-      teamPrincipal: null,
-      isSeasonSpecific: false,
-      anachronismPrevented: true,
+      anachronismPrevented: false,
     }
   }
 
   return {
     officialName,
     registeredName,
-    base: sedeParts.length > 0 ? sedeParts.join(", ") : "Não informado",
-    engine: team.engine_manufacturer?.trim() || "Não informado",
+    base: `Não cadastrado para ${season}`,
+    engine: `Não cadastrado para ${season}`,
     chassis: null,
-    founded: team.founded_year != null ? String(team.founded_year) : "Não informado",
+    founded: `Não cadastrado para ${season}`,
     teamPrincipal: null,
     isSeasonSpecific: false,
-    anachronismPrevented: false,
+    anachronismPrevented: true,
   }
 }
 
@@ -332,6 +299,20 @@ export type NarrativeFetcher = (path: string) => Promise<{
   status: number
   json: () => Promise<unknown>
 }>
+
+export class TransientNarrativeError extends Error {
+  status?: number
+
+  constructor(message: string, status?: number) {
+    super(message)
+    this.name = "TransientNarrativeError"
+    this.status = status
+  }
+}
+
+function isTransientHttpStatus(status: number): boolean {
+  return status === 408 || status === 429 || status >= 500
+}
 
 const defaultFetcher: NarrativeFetcher = (path) =>
   fetch(path, { headers: { Accept: "application/json" } })
@@ -350,15 +331,27 @@ export function createHistoricalNarrativeStore(fetcher: NarrativeFetcher = defau
       try {
         const res = await fetcher("/history/index.json")
         if (!res.ok) {
+          if (isTransientHttpStatus(res.status)) {
+            throw new TransientNarrativeError(
+              `Falha transitória ao carregar índice histórico (HTTP ${res.status}).`,
+              res.status,
+            )
+          }
           indexCache = null
           return null
         }
         const parsed = validateNarrativesIndex(await res.json())
         indexCache = parsed
         return parsed
-      } catch {
-        indexCache = null
-        return null
+      } catch (err) {
+        if (err instanceof TransientNarrativeError) {
+          throw err
+        }
+        throw new TransientNarrativeError(
+          err instanceof Error && err.message
+            ? err.message
+            : "Erro de rede ao carregar índice histórico.",
+        )
       } finally {
         indexInFlight = null
       }
@@ -385,15 +378,28 @@ export function createHistoricalNarrativeStore(fetcher: NarrativeFetcher = defau
 
         const res = await fetcher(`/history/seasons/${season}.json`)
         if (!res.ok) {
+          if (isTransientHttpStatus(res.status)) {
+            throw new TransientNarrativeError(
+              `Falha transitória ao carregar narrativa da temporada ${season} (HTTP ${res.status}).`,
+              res.status,
+            )
+          }
+          // Resposta definitiva (ex.: 404) indica temporada sem narrativa publicada.
           seasonCache.set(season, null)
           return null
         }
         const parsed = validateSeasonNarrativesFile(await res.json())
         seasonCache.set(season, parsed)
         return parsed
-      } catch {
-        seasonCache.set(season, null)
-        return null
+      } catch (err) {
+        if (err instanceof TransientNarrativeError) {
+          throw err
+        }
+        throw new TransientNarrativeError(
+          err instanceof Error && err.message
+            ? err.message
+            : `Erro de rede ao carregar narrativa da temporada ${season}.`,
+        )
       } finally {
         seasonInFlight.delete(season)
       }

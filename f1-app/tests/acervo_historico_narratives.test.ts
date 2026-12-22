@@ -85,14 +85,19 @@ async function runTests() {
   })
   assert.equal(invalidPhotoLicense, null)
 
-  // 3. Loader caches season, deduplicates concurrent requests, and skips unindexed seasons
+  // 3. Loader caches season, deduplicates concurrent requests, skips unindexed, and retries after transient errors
   const calls: string[] = []
+  let failOnce = true
   const store = createHistoricalNarrativeStore(async (reqPath) => {
     calls.push(reqPath)
     if (reqPath === "/history/index.json") {
       return { ok: true, status: 200, json: async () => rawIndex }
     }
     if (reqPath === "/history/seasons/1954.json") {
+      if (failOnce) {
+        failOnce = false
+        return { ok: false, status: 503, json: async () => ({}) }
+      }
       const data = JSON.parse(
         fs.readFileSync(path.join(PUBLIC_HISTORY_DIR, "seasons/1954.json"), "utf8"),
       )
@@ -101,18 +106,24 @@ async function runTests() {
     return { ok: false, status: 404, json: async () => ({}) }
   })
 
+  await assert.rejects(
+    () => store.loadSeason(1954),
+    /Falha transitória/,
+    "503 should reject instead of caching null",
+  )
+
   const [p1, p2] = await Promise.all([store.loadSeason(1954), store.loadSeason(1954)])
   assert.ok(p1 && p2)
   assert.equal(
     calls.filter((c) => c === "/history/seasons/1954.json").length,
-    1,
-    "concurrent requests for 1954 should deduplicate",
+    2,
+    "retry after transient error should succeed and deduplicate concurrent requests",
   )
 
   await store.loadSeason(1954)
   assert.equal(
     calls.filter((c) => c === "/history/seasons/1954.json").length,
-    1,
+    2,
     "cached 1954 should not refetch",
   )
 
@@ -124,7 +135,43 @@ async function runTests() {
     "unindexed season should not trigger season JSON fetch",
   )
 
-  // 4. Historical identity override and anachronism guard
+  // Definitive 404 on season JSON caches null without retrying
+  let calls404 = 0
+  const store404 = createHistoricalNarrativeStore(async (reqPath) => {
+    if (reqPath === "/history/index.json") {
+      return {
+        ok: true,
+        status: 200,
+        json: async () => ({ ...rawIndex, available_seasons: [1954, 1999] }),
+      }
+    }
+    calls404 += 1
+    return { ok: false, status: 404, json: async () => ({}) }
+  })
+  assert.equal(await store404.loadSeason(1999), null)
+  assert.equal(await store404.loadSeason(1999), null)
+  assert.equal(calls404, 1, "definitive 404 should be cached")
+
+  // Network rejection on index does not poison indexCache
+  let indexFail = true
+  const storeNetErr = createHistoricalNarrativeStore(async (reqPath) => {
+    if (reqPath === "/history/index.json") {
+      if (indexFail) {
+        indexFail = false
+        throw new Error("Network timeout")
+      }
+      return { ok: true, status: 200, json: async () => rawIndex }
+    }
+    const data = JSON.parse(
+      fs.readFileSync(path.join(PUBLIC_HISTORY_DIR, "seasons/1954.json"), "utf8"),
+    )
+    return { ok: true, status: 200, json: async () => data }
+  })
+  await assert.rejects(() => storeNetErr.loadSeason(1954), /Network timeout/)
+  const recovered = await storeNetErr.loadSeason(1954)
+  assert.ok(recovered, "store should recover after transient index network error")
+
+  // 4. Historical identity override and strict anachronism guard (even when founded_year <= season)
   const modernMercedes: Team = {
     id: 1,
     name: "Mercedes",
@@ -132,6 +179,15 @@ async function runTests() {
     base_country: "Alemanha",
     engine_manufacturer: "Mercedes",
     founded_year: 2010,
+  } as Team
+
+  const modernFerrari: Team = {
+    id: 2,
+    name: "Ferrari",
+    base_city: "Maranello",
+    base_country: "Itália",
+    engine_manufacturer: "Ferrari V6 Turbo Hybrid",
+    founded_year: 1950,
   } as Team
 
   const merc1954Narrative = findNarrativeForTeam(p1, "Mercedes", 1954)
@@ -147,7 +203,13 @@ async function runTests() {
   const merc1955Unpublished = resolveHistoricalIdentity(modernMercedes, 1955, null)
   assert.equal(merc1955Unpublished.anachronismPrevented, true)
   assert.equal(merc1955Unpublished.base, "Não cadastrado para 1955")
+  assert.equal(merc1955Unpublished.engine, "Não cadastrado para 1955")
   assert.equal(merc1955Unpublished.founded, "Não cadastrado para 1955")
+
+  const ferrari1950Unpublished = resolveHistoricalIdentity(modernFerrari, 1950, null)
+  assert.equal(ferrari1950Unpublished.anachronismPrevented, true)
+  assert.equal(ferrari1950Unpublished.engine, "Não cadastrado para 1950")
+  assert.ok(!ferrari1950Unpublished.engine.includes("V6 Turbo Hybrid"))
 
   // 5. UI contract check on EditorialHistoricalGallery
   const gallerySrc = fs.readFileSync(
