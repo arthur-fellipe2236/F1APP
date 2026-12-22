@@ -4,18 +4,20 @@ import fs from "node:fs"
 import path from "node:path"
 
 const dashboardPath = path.resolve(__dirname, "../src/pages/dashboard.tsx")
+const homeCardsPath = path.resolve(__dirname, "../src/lib/home-cards.ts")
 const hallPath = path.resolve(__dirname, "../src/components/editorial/hall-of-champions.tsx")
 const cssPath = path.resolve(__dirname, "../src/index.css")
 
 const dashboardSource = fs.readFileSync(dashboardPath, "utf8")
+const homeCardsSource = fs.readFileSync(homeCardsPath, "utf8")
 const hallSource = fs.readFileSync(hallPath, "utf8")
 const cssSource = fs.readFileSync(cssPath, "utf8")
 
 test("Card 1 (Líder do campeonato) inclui gap P2, tipografia editorial e estado de erro", () => {
   assert.match(dashboardSource, /title="Líder do campeonato"/)
-  assert.match(dashboardSource, /const runnerUp = driverStandingsData\[1\]/)
-  assert.match(dashboardSource, /pts P2/)
-  assert.match(dashboardSource, /Empate P2/)
+  assert.match(dashboardSource, /driverStandingsData\[1\]\?\.points/)
+  assert.match(homeCardsSource, /pts P2/)
+  assert.match(homeCardsSource, /Empate P2/)
   assert.match(dashboardSource, /driverStandings\.error \?/)
 })
 
