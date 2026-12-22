@@ -19,13 +19,13 @@ test("Card 1 (Líder do campeonato) inclui gap P2, tipografia editorial e estado
   assert.match(dashboardSource, /driverStandings\.error \?/)
 })
 
-test("Card 2 (Líder dos construtores) inclui aviso pré-1958, ledger Pontos/Vitórias e estado de erro", () => {
+test("Card 2 (Líder dos construtores) preserva equipe, pontos e vitórias em pré-1958 com aviso complementar", () => {
   assert.match(dashboardSource, /title="Líder dos construtores"/)
-  assert.match(dashboardSource, /editorialSeries === "f1" && seasonParam != null && seasonParam < 1958/)
-  assert.match(dashboardSource, /Anterior a 1958/)
+  assert.match(dashboardSource, /const isPre1958F1 = editorialSeries === "f1" && seasonParam != null && seasonParam < 1958/)
+  assert.doesNotMatch(dashboardSource, /Anterior a 1958/)
   assert.match(dashboardSource, /O Mundial de Construtores foi instituído oficialmente em 1958\./)
-  assert.match(dashboardSource, /Pontos[\s\S]*Vitórias/)
-  assert.match(dashboardSource, /teamStandings\.error \?/)
+  assert.match(dashboardSource, /if \(topTeam\) \{[\s\S]*isPre1958F1[\s\S]*Pontos[\s\S]*Vitórias/)
+  assert.match(dashboardSource, /if \(teamStandings\.error\)/)
 })
 
 test("Card 3 (Corridas disputadas) usa régua de etapas StageTickRuler sem badge duplicado", () => {

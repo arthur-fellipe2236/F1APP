@@ -934,55 +934,73 @@ export function DashboardPage() {
                 : "var(--theme-primary)",
           }}
         >
-          {editorialSeries === "f1" && seasonParam != null && seasonParam < 1958 ? (
-            <div className="space-y-1.5 py-1">
-              <div className="editorial-title-serif text-xl leading-tight text-[var(--text-headline)]">
-                Anterior a 1958
-              </div>
-              <p className="text-xs leading-relaxed text-[var(--text-muted)]">
-                O Mundial de Construtores foi instituído oficialmente em 1958.
-              </p>
-            </div>
-          ) : teamStandings.error ? (
-            <p className="text-sm text-[var(--text-muted)]">Indisponível no momento</p>
-          ) : topTeam ? (
-            <div className="flex h-full flex-col justify-between gap-3">
-              <div className="flex items-center gap-3.5">
-                <div className="shrink-0">
-                  <TeamBadge name={topTeam.team_name} season={seasonParam} />
-                </div>
-                <div className="min-w-0 flex-1">
-                  <div
-                    title={displayTeamName(topTeam.team_name, seasonParam)}
-                    className="editorial-title-serif text-lg sm:text-xl font-normal tracking-tight line-clamp-2 leading-snug"
-                  >
-                    {displayTeamName(topTeam.team_name, seasonParam)}
-                  </div>
-                </div>
-              </div>
+          {(() => {
+            const isPre1958F1 = editorialSeries === "f1" && seasonParam != null && seasonParam < 1958
 
-              <div className="grid grid-cols-2 gap-2 border-t border-dashed border-[var(--border-fine)] pt-2.5">
-                <div>
-                  <div className="font-mono text-[10px] uppercase tracking-[0.06em] text-[var(--text-muted)]">
-                    Pontos
+            if (teamStandings.error) {
+              return <p className="text-sm text-[var(--text-muted)]">Indisponível no momento</p>
+            }
+
+            if (topTeam) {
+              return (
+                <div className="flex h-full flex-col justify-between gap-3">
+                  <div className="space-y-2">
+                    <div className="flex items-center gap-3.5">
+                      <div className="shrink-0">
+                        <TeamBadge name={topTeam.team_name} season={seasonParam} />
+                      </div>
+                      <div className="min-w-0 flex-1">
+                        <div
+                          title={displayTeamName(topTeam.team_name, seasonParam)}
+                          className="editorial-title-serif text-lg sm:text-xl font-normal tracking-tight line-clamp-2 leading-snug"
+                        >
+                          {displayTeamName(topTeam.team_name, seasonParam)}
+                        </div>
+                      </div>
+                    </div>
+
+                    {isPre1958F1 ? (
+                      <p
+                        role="note"
+                        className="border-l-2 border-l-amber-500/60 bg-[var(--bg-surface-elevated)] px-2 py-1 text-[11px] leading-snug text-[var(--text-muted)]"
+                      >
+                        O Mundial de Construtores foi instituído oficialmente em 1958.
+                      </p>
+                    ) : null}
                   </div>
-                  <div className="font-mono text-lg font-bold tabular-nums text-[var(--text-headline)]">
-                    {formatPoints(topTeam.points)}
+
+                  <div className="grid grid-cols-2 gap-2 border-t border-dashed border-[var(--border-fine)] pt-2.5">
+                    <div>
+                      <div className="font-mono text-[10px] uppercase tracking-[0.06em] text-[var(--text-muted)]">
+                        Pontos
+                      </div>
+                      <div className="font-mono text-lg font-bold tabular-nums text-[var(--text-headline)]">
+                        {formatPoints(topTeam.points)}
+                      </div>
+                    </div>
+                    <div>
+                      <div className="font-mono text-[10px] uppercase tracking-[0.06em] text-[var(--text-muted)]">
+                        Vitórias
+                      </div>
+                      <div className="font-mono text-lg font-bold tabular-nums text-[var(--text-headline)]">
+                        {topTeam.wins}
+                      </div>
+                    </div>
                   </div>
                 </div>
-                <div>
-                  <div className="font-mono text-[10px] uppercase tracking-[0.06em] text-[var(--text-muted)]">
-                    Vitórias
-                  </div>
-                  <div className="font-mono text-lg font-bold tabular-nums text-[var(--text-headline)]">
-                    {topTeam.wins}
-                  </div>
-                </div>
-              </div>
-            </div>
-          ) : (
-            <p className="text-sm text-[var(--text-muted)]">Sem dados</p>
-          )}
+              )
+            }
+
+            if (isPre1958F1) {
+              return (
+                <p className="text-xs leading-relaxed text-[var(--text-muted)]">
+                  O Mundial de Construtores foi instituído oficialmente em 1958.
+                </p>
+              )
+            }
+
+            return <p className="text-sm text-[var(--text-muted)]">Sem dados</p>
+          })()}
         </SummaryCard>
 
         <SummaryCard
