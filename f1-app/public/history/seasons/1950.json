@@ -1,0 +1,381 @@
+{
+  "season": 1950,
+  "updated_at": "2026-12-22",
+  "teams": {
+    "Alfa Romeo": {
+      "team_key": "Alfa Romeo",
+      "season": 1950,
+      "status": "published",
+      "identity_override": {
+        "official_name": "Alfa Corse (SpA Alfa Romeo)",
+        "base": "Portello, Milão, Itália",
+        "chassis": "Alfa Romeo 158",
+        "engine": "Alfa Romeo 1.5L 8-cilindros em linha com compressor"
+      },
+      "headline": "As invictas 'Alfettas' de Portello vencem todas as seis etapas europeias da temporada inaugural e consagram Nino Farina como o primeiro campeão mundial da Fórmula 1.",
+      "sections": {
+        "context": "Com a criação do Campeonato Mundial de Pilotos pela FIA em 1950 (o Mundial de Construtores só seria instituído em 1958), a Alfa Romeo estreou no Mundial com estrutura oficial de fábrica (Alfa Corse / Alfa Romeo SpA), sediada em Portello, Milão, retomando um programa cujo monoposto 158 havia sido preservado desde antes da Segunda Guerra Mundial.",
+        "preparation": "A equipe de fábrica estruturou a campanha em torno do trio Giuseppe \"Nino\" Farina, Juan Manuel Fangio e Luigi Fagioli, contando ainda com Reg Parnell em Silverstone e Consalvo Sanesi e Piero Taruffi em Monza.",
+        "technical": "Projetado por Gioachino Colombo em 1937–1938, o Alfa Romeo 158 (\"Alfetta\") utilizava motor 8-cilindros em linha de 1,5 litro superalimentado por compressor (cerca de 350 cv em 1950), mantendo ampla vantagem de velocidade e confiabilidade sobre os adversários.",
+        "drivers_and_episodes": "Farina venceu a prova inaugural em Silverstone (13 de maio de 1950), liderando um pódio integral da Alfa Romeo com Fagioli (2º) e Parnell (3º), além de triunfar na Suíça e na Itália para conquistar o título com 30 pontos. Fangio venceu em Mônaco, Bélgica e França (27 pontos, vice-campeão), e Fagioli somou 24 pontos (3º lugar). As 500 Milhas de Indianápolis — sétima etapa do calendário oficial de 1950 — não contaram com participação da Alfa Romeo.",
+        "campaign_highlights": [
+          {
+            "round": 1,
+            "gp": "GP da Grã-Bretanha (Silverstone)",
+            "summary": "Vitória de Nino Farina na prova inaugural do Mundial, com Luigi Fagioli em 2º e Reg Parnell em 3º."
+          },
+          {
+            "round": 2,
+            "gp": "GP de Mônaco (Monte Carlo)",
+            "summary": "Vitória de Juan Manuel Fangio após escapar do acidente múltiplo da primeira volta."
+          },
+          {
+            "round": 4,
+            "gp": "GP da Suíça (Bremgarten)",
+            "summary": "Vitória de Nino Farina e 2º lugar de Luigi Fagioli."
+          },
+          {
+            "round": 5,
+            "gp": "GP da Bélgica (Spa-Francorchamps)",
+            "summary": "Vitória de Juan Manuel Fangio e 2º lugar de Luigi Fagioli."
+          },
+          {
+            "round": 6,
+            "gp": "GP da França (Reims-Gueux)",
+            "summary": "Nova dobradinha com vitória de Fangio e 2º lugar de Fagioli."
+          },
+          {
+            "round": 7,
+            "gp": "GP da Itália (Monza)",
+            "summary": "Vitória decisiva de Nino Farina para assegurar o primeiro título mundial de pilotos."
+          }
+        ],
+        "legacy": "A Alfa Romeo venceu todas as seis provas europeias que disputou em 1950 (em um calendário de sete etapas que incluiu Indianápolis sem presença europeia), estabelecendo a referência técnica inicial da Fórmula 1."
+      },
+      "editorial_notes": "Em 1950 o campeonato oficial premiava apenas pilotos (Mundial de Construtores instituído em 1958). Fotografias da temporada 1950 aguardam verificação individual de licença; o modal utiliza o emblema histórico da equipe.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1950 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1950/races",
+          "accessed_at": "2026-12-22"
+        },
+        {
+          "title": "1950 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1950/drivers",
+          "accessed_at": "2026-12-22"
+        },
+        {
+          "title": "Alfa Romeo 158 (1950) — Alfetta",
+          "publisher": "Museo Storico Alfa Romeo",
+          "url": "https://www.museoalfaromeo.com/it-it/storia/Pages/1950-Alfetta-158.aspx",
+          "accessed_at": "2026-12-22"
+        }
+      ]
+    },
+    "Ferrari": {
+      "team_key": "Ferrari",
+      "season": 1950,
+      "status": "published",
+      "identity_override": {
+        "official_name": "Scuderia Ferrari",
+        "base": "Maranello, Itália",
+        "chassis": "Ferrari 125 / 275 / 375",
+        "engine": "Ferrari V12 (1.5L com compressor no 125; 3.3L aspirado no 275; 4.5L aspirado no 375)"
+      },
+      "headline": "Da estreia no Mundial em Mônaco com o 125 à transição progressiva pelos projetos 275, 340 e 375, a Ferrari construiu a base técnica para desafiar a Alfa Romeo.",
+      "sections": {
+        "context": "Ausente da abertura em Silverstone, a Scuderia Ferrari estreou no Campeonato Mundial na segunda etapa, em Mônaco (21 de maio de 1950), operando como equipe oficial de Maranello e também fornecendo carros a inscrições privadas apoiadas pela fábrica, como a de Peter Whitehead.",
+        "preparation": "Ao constatar os limites do motor 125 de 1,5 litro com compressor frente às Alfa Romeo 158, a equipe acelerou o programa de motores V12 naturalmente aspirados projetados por Aurelio Lampredi.",
+        "technical": "A evolução técnica de 1950 seguiu quatro degraus documentados: o 125 F1 (1,5 L V12 com compressor, usado desde Mônaco), o 275 F1 (3,3 L V12 aspirado, conduzido por Alberto Ascari no GP da Bélgica), o 340 F1 (4,1 L V12 aspirado, evolução testada no GP das Nações em Genebra, prova fora do Mundial) e o 375 F1 (4,5 L V12 aspirado, estreado em etapa do campeonato no GP da Itália, em Monza).",
+        "drivers_and_episodes": "Alberto Ascari conquistou o primeiro pódio da Scuderia na estreia em Mônaco (2º lugar, 125 F1), terminou em 5º lugar na Bélgica com o 275 F1 (3,3 L) e fechou a temporada em 2º lugar em Monza compartilhando o novo 375 F1 (4,5 L) com Dorino Serafini (11 pontos de Ascari e 3 de Serafini). Luigi Villoresi e Raymond Sommer também defenderam a equipe oficial em etapas selecionadas, enquanto Peter Whitehead somou 4 pontos inscrito como piloto privado em um 125 F1 (3º lugar na França).",
+        "campaign_highlights": [
+          {
+            "round": 2,
+            "gp": "GP de Mônaco (Monte Carlo)",
+            "summary": "Estreia oficial da Scuderia no Mundial; 2º lugar de Alberto Ascari com o Ferrari 125 F1."
+          },
+          {
+            "round": 5,
+            "gp": "GP da Bélgica (Spa-Francorchamps)",
+            "summary": "5º lugar de Alberto Ascari conduzindo o Ferrari 275 F1 (3,3 L aspirado)."
+          },
+          {
+            "round": 6,
+            "gp": "GP da França (Reims-Gueux)",
+            "summary": "3º lugar de Peter Whitehead inscrito como piloto privado em um Ferrari 125."
+          },
+          {
+            "round": 7,
+            "gp": "GP da Itália (Monza)",
+            "summary": "Estreia do Ferrari 375 F1 (4,5 L aspirado) em etapa do campeonato, com 2º lugar compartilhado entre Ascari e Dorino Serafini."
+          }
+        ],
+        "legacy": "Sem vitórias em 1950 e sem Mundial de Construtores vigente à época, o amadurecimento dos motores aspirados de Lampredi — passando pelo 275, pelo teste extracampeonato do 340 em Genebra e pelo 375 em Monza — pavimentou a primeira vitória da Ferrari no Mundial em 1951."
+      },
+      "editorial_notes": "O Ferrari 340 F1 (4,1 L) foi avaliado no GP das Nações, em Genebra, prova não válida pelo Campeonato Mundial de 1950. Fotografias da temporada aguardam verificação individual de licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1950 Belgian Grand Prix — Race Result",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1950/races/98/belgium/race-result",
+          "accessed_at": "2026-12-22"
+        },
+        {
+          "title": "1950 French Grand Prix — Race Result",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1950/races/99/france/race-result",
+          "accessed_at": "2026-12-22"
+        },
+        {
+          "title": "1950 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1950/drivers",
+          "accessed_at": "2026-12-22"
+        },
+        {
+          "title": "Silverstone 14 Juillet 1951, une première pour Gonzalez et pour Ferrari",
+          "publisher": "Classic Courses",
+          "url": "https://www.classiccourses.fr/silverstone-14-juillet-1951-une-premiere-pour-gonzalez-et-pour-ferrari/",
+          "accessed_at": "2026-12-22"
+        },
+        {
+          "title": "Ferrari Formula 1 Car by Car: Every Race Car Since 1950",
+          "publisher": "Documentação histórica (PDF)",
+          "url": "https://porschecarshistory.com/wp-content/old/biblio5/74/Ferrari_Formula_1_Car_by_Car_Every_Race_Car_Since_1950.pdf",
+          "accessed_at": "2026-12-22"
+        }
+      ]
+    },
+    "Maserati": {
+      "team_key": "Maserati",
+      "season": 1950,
+      "status": "published",
+      "identity_override": {
+        "official_name": "Officine Alfieri Maserati (construtor e escuderias privadas)",
+        "base": "Modena, Itália",
+        "chassis": "Maserati 4CLT/48",
+        "engine": "Maserati 1.5L 4-cilindros em linha com compressor de dois estágios"
+      },
+      "headline": "Com o 4CLT/48 inscrito pela equipe de fábrica e por escuderias privadas como Enrico Platé, a Maserati garantiu presença constante no grid inaugural.",
+      "sections": {
+        "context": "Na temporada inaugural de 1950, a Maserati esteve presente por meio da equipe oficial (Officine Alfieri Maserati) e de diversas escuderias privadas clientes, entre elas Enrico Platé, Scuderia Ambrosiana e Scuderia Achille Varzi.",
+        "preparation": "Como o 4CLT/48 (Sanremo) era amplamente comercializado a competidores independentes, formou a base numérica do grid europeu ao lado dos modelos franceses.",
+        "technical": "Equipado com chassi leve e motor 4-cilindros em linha de 1,5 litro com compressor de dois estágios, o 4CLT/48 oferecia boa agilidade, porém menor velocidade final que as Alfa Romeo 158.",
+        "drivers_and_episodes": "O melhor resultado da marca no Mundial de 1950 foi o 3º lugar de Louis Chiron em Mônaco pela equipe oficial (4 pontos). Pela escuderia privada suíça Enrico Platé, Prince Bira somou 5 pontos (5º em Mônaco e 4º na Suíça), ao lado de Toulo de Graffenried. Reg Parnell disputou o GP da França em um Maserati inscrito pela Scuderia Ambrosiana, porém abandonou a prova; seus 4 pontos no campeonato de 1950 vieram exclusivamente do 3º lugar em Silverstone pela Alfa Romeo.",
+        "campaign_highlights": [
+          {
+            "round": 2,
+            "gp": "GP de Mônaco (Monte Carlo)",
+            "summary": "Louis Chiron conquista o 3º lugar pela equipe oficial e Prince Bira termina em 5º pela Enrico Platé."
+          },
+          {
+            "round": 4,
+            "gp": "GP da Suíça (Bremgarten)",
+            "summary": "Prince Bira termina em 4º lugar pela escuderia privada Enrico Platé."
+          },
+          {
+            "round": 6,
+            "gp": "GP da França (Reims-Gueux)",
+            "summary": "Reg Parnell abandona com Maserati inscrito pela Scuderia Ambrosiana, sem pontuar pela marca."
+          }
+        ],
+        "legacy": "Apesar de distante das vitórias, a plataforma 4CLT/48 manteve equipes independentes ativas no campeonato de estreia da Fórmula 1."
+      },
+      "editorial_notes": "A aplicação agrupa inscrições oficiais e privadas sob a chave Maserati no manifesto de 1950. Fotografias da temporada aguardam verificação individual de licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1950 French Grand Prix — Race Result",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1950/races/99/france/race-result",
+          "accessed_at": "2026-12-22"
+        },
+        {
+          "title": "Reims, 2 Jul 1950 — Entries & Results",
+          "publisher": "OldRacingCars",
+          "url": "https://www.oldracingcars.com/f1/results/1950/france/",
+          "accessed_at": "2026-12-22"
+        },
+        {
+          "title": "1950 British Grand Prix — Race Result",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1950/races/94/great-britain/race-result",
+          "accessed_at": "2026-12-22"
+        },
+        {
+          "title": "1950 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1950/drivers",
+          "accessed_at": "2026-12-22"
+        },
+        {
+          "title": "1950 F1 World Championship Season",
+          "publisher": "GP Racing Stats",
+          "url": "https://gpracingstats.com/seasons/1950-world-championship/",
+          "accessed_at": "2026-12-22"
+        }
+      ]
+    },
+    "Talbot-Lago": {
+      "team_key": "Talbot-Lago",
+      "season": 1950,
+      "status": "published",
+      "identity_override": {
+        "official_name": "Automobiles Talbot-Darracq SA",
+        "base": "Suresnes, França",
+        "chassis": "Talbot-Lago T26C / T26C-DA / T26C-GS",
+        "engine": "Talbot 4.5L 6-cilindros em linha aspirado"
+      },
+      "headline": "Apostando em motores aspirados de 4,5 litros e autonomia em corrida, a Automobiles Talbot-Darracq SA e inscrições privadas levaram o T26C a pódios e ao 4º lugar de Louis Rosier no campeonato.",
+      "sections": {
+        "context": "Sediada em Suresnes, a Automobiles Talbot-Darracq SA atuou como equipe oficial de fábrica em 1950, enquanto parte expressiva dos T26C alinhou por estruturas e inscrições privadas separadas — como a Écurie Rosier, além de inscritos individuais como Philippe Étancelin e Charles Pozzi.",
+        "preparation": "Enquanto os construtores italianos adotavam motores 1,5 L superalimentados, Anthony Lago utilizou a fórmula aspirada de 4,5 litros, reduzindo paradas para reabastecimento em provas longas.",
+        "technical": "O Talbot-Lago T26C (e evoluções T26C-DA / T26C-GS) combinava motor 6-cilindros em linha de 4,5 litros naturalmente aspirado a caixa pré-seletiva Wilson.",
+        "drivers_and_episodes": "Louis Rosier somou 13 pontos e terminou em 4º no campeonato: conquistou o 5º lugar em Silverstone pela inscrição privada Écurie Rosier, obteve dois pódios consecutivos em 3º lugar na Suíça e na Bélgica pela equipe oficial Automobiles Talbot-Darracq SA, e compartilhou o carro inscrito por Charles Pozzi no 6º lugar na França. Pela equipe oficial Automobiles Talbot-Darracq SA, Yves Giraud-Cabantous foi 4º em Silverstone (3 pontos). Em inscrições privadas independentes, Philippe Étancelin (3 pontos) compartilhou o 5º lugar na França com Eugène Chaboud (1 ponto) e foi 5º na Itália, enquanto Raymond Sommer (3 pontos) terminou em 4º na Bélgica em Talbot-Lago privado.",
+        "campaign_highlights": [
+          {
+            "round": 1,
+            "gp": "GP da Grã-Bretanha (Silverstone)",
+            "summary": "Yves Giraud-Cabantous termina em 4º pela equipe oficial Automobiles Talbot-Darracq SA, e Louis Rosier termina em 5º inscrito pela privada Écurie Rosier."
+          },
+          {
+            "round": 4,
+            "gp": "GP da Suíça (Bremgarten)",
+            "summary": "Louis Rosier conquista o 3º lugar pela equipe oficial Automobiles Talbot-Darracq SA."
+          },
+          {
+            "round": 5,
+            "gp": "GP da Bélgica (Spa-Francorchamps)",
+            "summary": "Louis Rosier repete o 3º lugar pela equipe oficial Automobiles Talbot-Darracq SA, enquanto Raymond Sommer termina em 4º em inscrição privada."
+          },
+          {
+            "round": 6,
+            "gp": "GP da França (Reims-Gueux)",
+            "summary": "Philippe Étancelin e Eugène Chaboud compartilham o 5º lugar em inscrição privada de Étancelin; Louis Rosier compartilha o 6º lugar no carro inscrito por Charles Pozzi."
+          }
+        ],
+        "legacy": "A regularidade do T26C validou a competitividade dos motores aspirados de 4,5 litros na abertura da era do Mundial de Fórmula 1."
+      },
+      "editorial_notes": "As inscrições da equipe oficial Automobiles Talbot-Darracq SA são diferenciadas das participações privadas de Écurie Rosier, P. Étancelin e C. Pozzi. Outras escuderias privadas aguardam levantamento corrida a corrida dedicado. Fotografias da temporada aguardam verificação individual de licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1950 British Grand Prix — Race Result",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1950/races/94/great-britain/race-result",
+          "accessed_at": "2026-12-22"
+        },
+        {
+          "title": "Silverstone, 13 May 1950 — Entries & Results",
+          "publisher": "OldRacingCars",
+          "url": "https://www.oldracingcars.com/f1/results/1950/britain/",
+          "accessed_at": "2026-12-22"
+        },
+        {
+          "title": "1950 Swiss Grand Prix — Race Result",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1950/races/97/switzerland/race-result",
+          "accessed_at": "2026-12-22"
+        },
+        {
+          "title": "Bremgarten, 4 Jun 1950 — Entries & Results",
+          "publisher": "OldRacingCars",
+          "url": "https://www.oldracingcars.com/f1/results/1950/switzerland/",
+          "accessed_at": "2026-12-22"
+        },
+        {
+          "title": "1950 Belgian Grand Prix — Race Result",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1950/races/98/belgium/race-result",
+          "accessed_at": "2026-12-22"
+        },
+        {
+          "title": "Spa-Francorchamps, 18 Jun 1950 — Entries & Results",
+          "publisher": "OldRacingCars",
+          "url": "https://www.oldracingcars.com/f1/results/1950/belgium/",
+          "accessed_at": "2026-12-22"
+        },
+        {
+          "title": "Reims, 2 Jul 1950 — Entries & Results",
+          "publisher": "OldRacingCars",
+          "url": "https://www.oldracingcars.com/f1/results/1950/france/",
+          "accessed_at": "2026-12-22"
+        },
+        {
+          "title": "1950 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1950/drivers",
+          "accessed_at": "2026-12-22"
+        }
+      ]
+    },
+    "Simca": {
+      "team_key": "Simca",
+      "season": 1950,
+      "status": "published",
+      "identity_override": {
+        "official_name": "Equipe Gordini (Simca-Gordini)",
+        "base": "Suresnes, França",
+        "chassis": "Simca-Gordini T15",
+        "engine": "Motor Gordini de 1,5 L, quatro cilindros em linha, superalimentado"
+      },
+      "headline": "Com chassi leve e orçamento enxuto, a Equipe Gordini conquistou pontos no GP da França com o 4º lugar de Robert Manzon.",
+      "sections": {
+        "context": "Operada por Amédée Gordini com apoio da Simca, a Equipe Gordini competiu em 1950 como equipe oficial francesa de recursos modestos, estreando no Mundial em Mônaco.",
+        "preparation": "A equipe concentrou esforços em dois carros para Robert Manzon e Maurice Trintignant.",
+        "technical": "O Simca-Gordini T15 empregava chassi tubular leve com carroceria de alumínio e motor Gordini de 1,5 L, quatro cilindros em linha, superalimentado.",
+        "drivers_and_episodes": "Em Mônaco, Manzon e Trintignant abandonaram ainda na primeira volta em meio ao acidente múltiplo da chicane do porto. Em Reims, diante do público francês, Robert Manzon completou a corrida em 4º lugar, garantindo os 3 pontos da equipe no campeonato; em Monza, ambos abandonaram por falhas mecânicas.",
+        "campaign_highlights": [
+          {
+            "round": 2,
+            "gp": "GP de Mônaco (Monte Carlo)",
+            "summary": "Estreia da equipe no Mundial, interrompida na primeira volta após acidente múltiplo."
+          },
+          {
+            "round": 6,
+            "gp": "GP da França (Reims-Gueux)",
+            "summary": "4º lugar de Robert Manzon, somando 3 pontos para a Equipe Gordini."
+          },
+          {
+            "round": 7,
+            "gp": "GP da Itália (Monza)",
+            "summary": "Abandonos mecânicos de Robert Manzon e Maurice Trintignant."
+          }
+        ],
+        "legacy": "O resultado em Reims consolidou a participação francesa de carros leves na temporada inaugural da Fórmula 1."
+      },
+      "editorial_notes": "Registros de inscrição de provas (como o GP da França em OldRacingCars) identificam o propulsor como Gordini 15C, enquanto fichas técnicas de referência também utilizam a designação T15SC; ambas são preservadas documentalmente sem padronização forçada. Fotografias da temporada aguardam verificação individual de licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "Reims, 2 Jul 1950 — Entries & Results (Gordini 15C)",
+          "publisher": "OldRacingCars",
+          "url": "https://www.oldracingcars.com/f1/results/1950/france/",
+          "accessed_at": "2026-12-22"
+        },
+        {
+          "title": "Simca Gordini T15 / T15SC — Ficha Técnica",
+          "publisher": "Un tributo al chueco (jmfangio.org)",
+          "url": "https://www.jmfangio.org/simcagordinit15.htm",
+          "accessed_at": "2026-12-22"
+        },
+        {
+          "title": "1950 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1950/drivers",
+          "accessed_at": "2026-12-22"
+        },
+        {
+          "title": "1950 Monaco Grand Prix — Race Result",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1950/races/95/monaco/race-result",
+          "accessed_at": "2026-12-22"
+        }
+      ]
+    }
+  }
+}

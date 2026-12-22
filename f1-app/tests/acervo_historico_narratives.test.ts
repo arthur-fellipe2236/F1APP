@@ -23,7 +23,7 @@ async function runTests() {
   )
   const index = validateNarrativesIndex(rawIndex)
   assert.ok(index, "index.json must validate")
-  assert.deepEqual(index.available_seasons, [1954, 2004, 2009])
+  assert.deepEqual(index.available_seasons, [1950, 1954, 2004, 2009])
 
   for (const season of index.available_seasons) {
     const rawSeason = JSON.parse(
@@ -43,6 +43,50 @@ async function runTests() {
       assert.deepEqual(narrative.photos ?? [], [], "pilot entries must not ship unverified photos")
     }
   }
+
+  // 1b. Specific Wave 1 (1950) checks: 5 teams, omitted founded, Talbot/Simca/Alfa rules, fallback for others
+  const season1950 = validateSeasonNarrativesFile(
+    JSON.parse(fs.readFileSync(path.join(PUBLIC_HISTORY_DIR, "seasons", "1950.json"), "utf8")),
+  )
+  assert.ok(season1950)
+  assert.deepEqual(Object.keys(season1950.teams).sort(), [
+    "Alfa Romeo",
+    "Ferrari",
+    "Maserati",
+    "Simca",
+    "Talbot-Lago",
+  ])
+  for (const entry of Object.values(season1950.teams)) {
+    assert.equal(entry.identity_override?.founded, undefined, `${entry.team_key} 1950 must omit founded`)
+  }
+  assert.equal(season1950.teams["Talbot-Lago"].identity_override?.official_name, "Automobiles Talbot-Darracq SA")
+  assert.ok(!season1950.teams["Simca"].identity_override?.engine?.includes("15C"))
+  assert.ok(!season1950.teams["Simca"].identity_override?.engine?.includes("T15SC"))
+  assert.ok(season1950.teams["Simca"].editorial_notes?.includes("Gordini 15C"))
+  assert.ok(season1950.teams["Simca"].editorial_notes?.includes("T15SC"))
+
+  const modernAlfa: Team = {
+    id: 13,
+    name: "Alfa Romeo",
+    base_city: "Hinwil",
+    base_country: "Suíça",
+    engine_manufacturer: "Ferrari",
+    founded_year: 2018,
+  } as Team
+  const alfa1950 = findNarrativeForTeam(season1950, "Alfa Romeo", 1950)
+  assert.ok(alfa1950)
+  const alfaIdentity = resolveHistoricalIdentity(modernAlfa, 1950, alfa1950)
+  assert.equal(alfaIdentity.base, "Portello, Milão, Itália")
+  assert.ok(!alfaIdentity.base.includes("Hinwil"))
+
+  assert.equal(findNarrativeForTeam(season1950, "Kurtis Kraft", 1950), null)
+  const uncurated1950 = resolveHistoricalIdentity(
+    { id: 130, name: "Kurtis Kraft", base_country: "Estados Unidos", engine_manufacturer: null, founded_year: null } as Team,
+    1950,
+    null,
+  )
+  assert.equal(uncurated1950.anachronismPrevented, true)
+  assert.equal(uncurated1950.base, "Não cadastrado para 1950")
 
   // 2. Schema rejects missing sources or photos without license/credit
   const invalidNoSources = validateTeamSeasonNarrative({
