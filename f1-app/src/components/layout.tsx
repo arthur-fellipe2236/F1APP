@@ -1,4 +1,4 @@
-import { useEffect, useState } from "react"
+import { useEffect, useRef, useState } from "react"
 import { Link, NavLink, Outlet, useLocation } from "react-router-dom"
 import { useTheme } from "next-themes"
 import {
@@ -154,6 +154,20 @@ export function Layout() {
   const effectiveSeason = resolveEffectiveSeason(season, series, seasons)
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false)
   const [prevPathname, setPrevPathname] = useState(location.pathname)
+  const headerRef = useRef<HTMLElement | null>(null)
+  const [mobileDrawerTop, setMobileDrawerTop] = useState(95)
+
+  useEffect(() => {
+    const syncHeaderBottom = () => {
+      const bottom = headerRef.current?.getBoundingClientRect().bottom
+      if (typeof bottom === "number" && Number.isFinite(bottom) && bottom > 0) {
+        setMobileDrawerTop(Math.round(bottom))
+      }
+    }
+    syncHeaderBottom()
+    window.addEventListener("resize", syncHeaderBottom)
+    return () => window.removeEventListener("resize", syncHeaderBottom)
+  }, [isMobileMenuOpen, isHomePage, location.pathname])
 
   // Close mobile menu on page navigation without cascading effect renders
   if (prevPathname !== location.pathname) {
@@ -226,6 +240,7 @@ export function Layout() {
       />
 
       <header
+        ref={headerRef}
         className="editorial-header-shell sticky top-0 z-50 backdrop-blur-xl transition-colors duration-500 team-header-layer"
         style={{
           boxShadow: isThemed ? "0 4px 28px var(--eh-glow)" : undefined,
@@ -370,15 +385,15 @@ export function Layout() {
         </div>
 
         {/* MOBILE HEADER BAR (< MD) — FAIXA 1: MARCA E CONTROLES */}
-        <div className="mx-auto flex md:hidden h-13 w-full items-center justify-between px-3 relative z-10 gap-2">
+        <div className="mx-auto flex md:hidden h-13 w-full items-center justify-between px-2.5 min-[360px]:px-3 relative z-10 gap-1.5 min-[360px]:gap-2">
           <Link
             to="/"
-            className="flex items-center gap-2 shrink-0 min-w-0"
+            className="flex items-center gap-1.5 min-[360px]:gap-2 min-w-0 flex-1"
             onClick={() => setIsMobileMenuOpen(false)}
           >
-            <AlemDaPistaLogo className="h-8 w-8 shrink-0" />
+            <AlemDaPistaLogo className="h-7 w-7 min-[360px]:h-8 min-[360px]:w-8 shrink-0" />
             <div className="flex flex-col text-left min-w-0">
-              <span className="editorial-header-brand text-xl font-normal whitespace-nowrap">
+              <span className="editorial-header-brand text-lg min-[360px]:text-xl font-normal whitespace-nowrap truncate">
                 Além da <span>Pista</span>
               </span>
               <span className="hidden min-[430px]:block text-[7.5px] uppercase tracking-[0.07em] text-[var(--eh-text-muted)] font-medium truncate max-w-[180px]">
@@ -493,10 +508,33 @@ export function Layout() {
       {/* MOBILE DRAWER / SHEET OVERLAY (fora de <header> para evitar containing block do backdrop-blur) */}
       {isMobileMenuOpen && (
         <div
-          className="editorial-drawer-shell md:hidden fixed inset-x-0 top-[54px] bottom-0 z-[60] backdrop-blur-xl border-t border-[var(--eh-border-fine)] flex flex-col overflow-y-auto animate-in slide-in-from-top-2 duration-200"
-          style={{ backgroundColor: "var(--eh-drawer-bg)", color: "var(--eh-text)" }}
+          className="editorial-drawer-shell md:hidden fixed inset-x-0 bottom-0 z-[60] backdrop-blur-xl border-t border-[var(--eh-border-fine)] flex flex-col overflow-y-auto overscroll-contain animate-in slide-in-from-top-2 duration-200"
+          style={{
+            backgroundColor: "var(--eh-drawer-bg)",
+            color: "var(--eh-text)",
+            top: `${mobileDrawerTop}px`,
+          }}
         >
           <div className="p-4 flex flex-col gap-2.5 flex-1 pb-24">
+            {isHomePage && (
+              <div className="space-y-2 pb-2 border-b border-[var(--eh-border-fine)]">
+                <span className="text-[11px] font-bold uppercase tracking-widest text-[var(--eh-text-muted)] px-1">
+                  Atalhos do Painel
+                </span>
+                <div className="flex flex-wrap gap-1.5">
+                  {editorialAnchors.map((anchor) => (
+                    <a
+                      key={anchor.href}
+                      href={anchor.href}
+                      onClick={() => setIsMobileMenuOpen(false)}
+                      className="px-2.5 py-1.5 rounded-lg text-[11px] font-semibold bg-[var(--eh-surface-elevated)] border border-[var(--eh-border-fine)] text-[var(--eh-text)] hover:bg-[var(--eh-surface-hover)] transition-colors"
+                    >
+                      {anchor.label}
+                    </a>
+                  ))}
+                </div>
+              </div>
+            )}
             <span className="text-[11px] font-bold uppercase tracking-widest text-[var(--eh-text-muted)] px-1 pt-1">
               Navegação
             </span>
@@ -574,8 +612,10 @@ export function Layout() {
       <main className="mx-auto max-w-6xl w-full px-3 sm:px-4 py-4 sm:py-8 relative z-10 flex-1 pb-24 md:pb-8">
         <Outlet />
       </main>
-      {!location.pathname.startsWith("/novatos") && <RadioPlayer />}
-      <footer className="mx-auto max-w-6xl w-full px-4 pb-8 relative z-10 text-center space-y-1.5">
+      {!location.pathname.startsWith("/novatos") && (
+        <RadioPlayer hideFloating={isMobileMenuOpen} />
+      )}
+      <footer className="mx-auto max-w-6xl w-full px-4 pb-24 md:pb-8 relative z-10 text-center space-y-1.5">
         <p className="font-f1 text-sm font-semibold tracking-wider text-foreground">
           ALÉM DA PISTA
         </p>

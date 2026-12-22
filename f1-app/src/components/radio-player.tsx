@@ -124,7 +124,11 @@ function playRadioChirp(type: "start" | "end" = "start") {
   }
 }
 
-export function RadioPlayer() {
+export interface RadioPlayerProps {
+  hideFloating?: boolean
+}
+
+export function RadioPlayer({ hideFloating = false }: RadioPlayerProps = {}) {
   const { series, token, user: appUser } = useAppStore()
   const [mode, setMode] = useState<"news" | "music">("news")
   const [isPlaying, setIsPlaying] = useState(false)
@@ -522,7 +526,12 @@ export function RadioPlayer() {
   // Minimized pill button
   if (isMinimized) {
     return (
-      <div className="fixed bottom-4 right-4 z-50">
+      <div
+        className={cn(
+          "fixed bottom-3 right-3 sm:bottom-4 sm:right-4 z-50",
+          hideFloating && "hidden md:block",
+        )}
+      >
         <button
           type="button"
           onClick={() => setIsMinimized(false)}
@@ -562,10 +571,15 @@ export function RadioPlayer() {
 
   return (
     <>
-      <div className="fixed bottom-4 left-4 right-4 sm:left-auto z-50 sm:w-full sm:max-w-[440px]">
+      <div
+        className={cn(
+          "fixed bottom-3 left-3 right-3 sm:bottom-4 sm:left-auto sm:right-4 z-50 sm:w-full sm:max-w-[440px]",
+          hideFloating && "hidden md:block",
+        )}
+      >
         <div
           className={cn(
-            "w-full bg-black/95 backdrop-blur-md border rounded-2xl shadow-2xl overflow-visible transition-all duration-300",
+            "w-full max-h-[70dvh] sm:max-h-[80vh] overflow-y-auto bg-black/95 backdrop-blur-md border rounded-2xl shadow-2xl transition-all duration-300",
             mode === "music"
               ? "border-[#1DB954]/30"
               : isPlaying
