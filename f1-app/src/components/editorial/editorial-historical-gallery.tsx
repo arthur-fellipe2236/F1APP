@@ -587,7 +587,7 @@ export function EditorialHistoricalGallery({
           if (!open) handleCloseModal()
         }}
       >
-        <DialogContent className="sm:max-w-2xl max-h-[90dvh] flex flex-col overflow-hidden bg-[var(--bg-surface)] text-[var(--text-headline)] border border-[var(--border-medium)]">
+        <DialogContent className="sm:max-w-2xl !flex !flex-col !max-h-[90dvh] !overflow-hidden p-3 sm:p-5 bg-[var(--bg-surface)] text-[var(--text-headline)] border border-[var(--border-medium)]">
           {selectedTeam && selectedSeason != null && (() => {
             const narrative = findNarrativeForTeam(
               seasonNarratives,
@@ -628,23 +628,23 @@ export function EditorialHistoricalGallery({
               : "Em curadoria"
 
             return (
-              <div className="flex flex-col min-h-0 flex-1 gap-4">
-                <DialogHeader className="pr-10 shrink-0 space-y-2.5">
+              <div className="flex flex-col min-h-0 flex-1 gap-3 overflow-hidden">
+                <DialogHeader className="pr-10 shrink-0">
                   <div className="flex items-start gap-3">
-                    <div className="h-14 w-20 shrink-0 rounded-lg bg-black/30 border border-[var(--border-fine)] flex items-center justify-center p-2 overflow-hidden">
+                    <div className="h-12 w-16 sm:h-14 sm:w-20 shrink-0 rounded-lg bg-black/30 border border-[var(--border-fine)] flex items-center justify-center p-1.5 sm:p-2 overflow-hidden">
                       {modalLogoPath && !modalLogoBroken ? (
                         <img
                           src={modalLogoPath}
                           alt={`Logo ${officialName} (${selectedSeason})`}
                           onError={() => markLogoBroken(modalBrokenKey)}
-                          className="max-h-10 max-w-full object-contain"
+                          className="max-h-9 sm:max-h-10 max-w-full object-contain"
                         />
                       ) : (
                         <ImageOff className="h-4 w-4 text-[var(--text-muted)]" aria-hidden="true" />
                       )}
                     </div>
                     <div className="min-w-0 flex-1">
-                      <div className="flex flex-wrap items-center gap-2">
+                      <div className="flex flex-wrap items-center gap-1.5 sm:gap-2">
                         <span className="font-mono text-[10px] font-bold uppercase tracking-wider text-[var(--theme-primary)]">
                           Fórmula 1 • Temporada {selectedSeason}
                         </span>
@@ -652,7 +652,7 @@ export function EditorialHistoricalGallery({
                           {statusBadgeLabel}
                         </span>
                       </div>
-                      <DialogTitle className="text-lg font-bold leading-tight text-[var(--text-headline)] mt-0.5">
+                      <DialogTitle className="text-base sm:text-lg font-bold leading-tight text-[var(--text-headline)] mt-0.5">
                         {officialName}
                       </DialogTitle>
                       {registeredName && officialName !== registeredName && (
@@ -662,7 +662,9 @@ export function EditorialHistoricalGallery({
                       )}
                     </div>
                   </div>
+                </DialogHeader>
 
+                <div className="flex-1 min-h-0 overflow-y-auto pr-1 space-y-3">
                   {narrative?.headline && (
                     <p className="text-xs sm:text-sm leading-relaxed text-[var(--text-body)] border-l-2 border-[var(--theme-primary)] pl-3">
                       {narrative.headline}
@@ -670,14 +672,14 @@ export function EditorialHistoricalGallery({
                   )}
 
                   <div className="grid grid-cols-1 sm:grid-cols-3 gap-2 text-xs">
-                    <div className="rounded-lg border border-[var(--border-fine)] bg-[var(--bg-surface-elevated)] p-2.5 space-y-0.5">
+                    <div className="rounded-lg border border-[var(--border-fine)] bg-[var(--bg-surface-elevated)] p-2 sm:p-2.5 space-y-0.5">
                       <div className="flex items-center gap-1.5 text-[10px] font-mono uppercase text-[var(--text-muted)]">
                         <Building2 className="h-3 w-3" aria-hidden="true" />
                         <span>Sede</span>
                       </div>
                       <div className="font-medium text-[var(--text-headline)]">{identity.base}</div>
                     </div>
-                    <div className="rounded-lg border border-[var(--border-fine)] bg-[var(--bg-surface-elevated)] p-2.5 space-y-0.5">
+                    <div className="rounded-lg border border-[var(--border-fine)] bg-[var(--bg-surface-elevated)] p-2 sm:p-2.5 space-y-0.5">
                       <div className="flex items-center gap-1.5 text-[10px] font-mono uppercase text-[var(--text-muted)]">
                         <Cpu className="h-3 w-3" aria-hidden="true" />
                         <span>{identity.chassis ? "Chassi & Motor" : "Motor"}</span>
@@ -686,7 +688,7 @@ export function EditorialHistoricalGallery({
                         {identity.chassis ? `${identity.chassis} • ${identity.engine}` : identity.engine}
                       </div>
                     </div>
-                    <div className="rounded-lg border border-[var(--border-fine)] bg-[var(--bg-surface-elevated)] p-2.5 space-y-0.5">
+                    <div className="rounded-lg border border-[var(--border-fine)] bg-[var(--bg-surface-elevated)] p-2 sm:p-2.5 space-y-0.5">
                       <div className="flex items-center gap-1.5 text-[10px] font-mono uppercase text-[var(--text-muted)]">
                         <Calendar className="h-3 w-3" aria-hidden="true" />
                         <span>{identity.teamPrincipal ? "Chefia / Fundação" : "Fundação"}</span>
@@ -698,31 +700,30 @@ export function EditorialHistoricalGallery({
                       </div>
                     </div>
                   </div>
-                </DialogHeader>
 
-                <Tabs
-                  value={activeModalTab}
-                  onValueChange={(value) =>
-                    setActiveModalTab(value as "historia" | "campanha" | "numeros")
-                  }
-                  className="flex flex-col min-h-0 flex-1"
-                >
-                  <TabsList className="w-full grid grid-cols-3 shrink-0 bg-[var(--bg-surface-elevated)] border border-[var(--border-fine)]">
-                    <TabsTrigger value="historia" className="text-xs">
-                      <BookOpen className="h-3.5 w-3.5" aria-hidden="true" />
-                      <span>História</span>
-                    </TabsTrigger>
-                    <TabsTrigger value="campanha" className="text-xs">
-                      <Flag className="h-3.5 w-3.5" aria-hidden="true" />
-                      <span>Campanha</span>
-                    </TabsTrigger>
-                    <TabsTrigger value="numeros" className="text-xs">
-                      <Trophy className="h-3.5 w-3.5" aria-hidden="true" />
-                      <span>Números &amp; Fontes</span>
-                    </TabsTrigger>
-                  </TabsList>
+                  <Tabs
+                    value={activeModalTab}
+                    onValueChange={(value) =>
+                      setActiveModalTab(value as "historia" | "campanha" | "numeros")
+                    }
+                    className="flex flex-col gap-3"
+                  >
+                    <TabsList className="w-full grid grid-cols-3 shrink-0 bg-[var(--bg-surface-elevated)] border border-[var(--border-fine)] sticky top-0 z-10">
+                      <TabsTrigger value="historia" className="text-[11px] sm:text-xs">
+                        <BookOpen className="h-3.5 w-3.5" aria-hidden="true" />
+                        <span>História</span>
+                      </TabsTrigger>
+                      <TabsTrigger value="campanha" className="text-[11px] sm:text-xs">
+                        <Flag className="h-3.5 w-3.5" aria-hidden="true" />
+                        <span>Campanha</span>
+                      </TabsTrigger>
+                      <TabsTrigger value="numeros" className="text-[11px] sm:text-xs">
+                        <Trophy className="h-3.5 w-3.5" aria-hidden="true" />
+                        <span className="truncate">Números &amp; Fontes</span>
+                      </TabsTrigger>
+                    </TabsList>
 
-                  <div className="flex-1 min-h-0 overflow-y-auto pr-1 mt-3 space-y-4">
+                    <div className="space-y-4">
                     <TabsContent value="historia" className="space-y-3 mt-0">
                       {narrativeLoading ? (
                         <div className="space-y-2 py-2" role="status" aria-label="Carregando narrativa histórica">
@@ -1018,8 +1019,9 @@ export function EditorialHistoricalGallery({
                         )}
                       </div>
                     </TabsContent>
-                  </div>
-                </Tabs>
+                    </div>
+                  </Tabs>
+                </div>
               </div>
             )
           })()}
