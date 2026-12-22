@@ -2,7 +2,14 @@ import { useEffect, useState } from "react"
 import { AlertCircle, Radio } from "lucide-react"
 
 import { EditorialTrackPanel } from "@/components/editorial/editorial-track-panel"
-import { api, type LiveTower, type NewsItem, type NextRace } from "@/lib/api"
+import {
+  api,
+  type DriverStanding,
+  type LiveTower,
+  type NewsItem,
+  type NextRace,
+  type TeamStanding,
+} from "@/lib/api"
 import { mediaUrl } from "@/lib/media"
 import { SERIES_NAMES, type SeriesCategory } from "@/lib/series"
 import { cn } from "@/lib/utils"
@@ -11,6 +18,8 @@ export interface EditorialHeroProps {
   series: SeriesCategory
   effectiveSeason: number | string
   nextRace: NextRace | null
+  driverStandings?: DriverStanding[] | null
+  teamStandings?: TeamStanding[] | null
   nextRaceLoading?: boolean
   nextRaceError?: string
   onRetryNextRace?: () => void
@@ -31,6 +40,8 @@ export function EditorialHero({
   series,
   effectiveSeason,
   nextRace,
+  driverStandings,
+  teamStandings,
   nextRaceLoading = false,
   nextRaceError,
   onRetryNextRace,
@@ -194,6 +205,8 @@ export function EditorialHero({
             series={series}
             effectiveSeason={effectiveSeason}
             race={nextRace}
+            driverStandings={driverStandings}
+            teamStandings={teamStandings}
             loading={nextRaceLoading}
             error={nextRaceError}
             onRetry={onRetryNextRace}

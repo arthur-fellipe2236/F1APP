@@ -763,6 +763,32 @@ export function DashboardPage() {
     [editorialSeries],
   )
 
+  const heroStandingsSeason = nextRaceState.data?.standings_season ?? null
+  const heroUsesSeparateSeason =
+    heroStandingsSeason != null && heroStandingsSeason !== seasonParam
+
+  const heroDriverStandingsFallback = useApi(
+    () =>
+      heroUsesSeparateSeason
+        ? api.driverStandings(heroStandingsSeason, series)
+        : Promise.resolve(null),
+    [heroUsesSeparateSeason, heroStandingsSeason, series],
+  )
+  const heroTeamStandingsFallback = useApi(
+    () =>
+      heroUsesSeparateSeason
+        ? api.teamStandings(heroStandingsSeason, series)
+        : Promise.resolve(null),
+    [heroUsesSeparateSeason, heroStandingsSeason, series],
+  )
+
+  const heroDriverStandings = heroUsesSeparateSeason
+    ? (heroDriverStandingsFallback.data?.data ?? [])
+    : (driverStandings.data?.data ?? [])
+  const heroTeamStandings = heroUsesSeparateSeason
+    ? (heroTeamStandingsFallback.data?.data ?? [])
+    : (teamStandings.data?.data ?? [])
+
   const newsState = useApi(
     () => withTimeout(api.latestNews(series, 4)),
     [series],
@@ -789,6 +815,8 @@ export function DashboardPage() {
         series={editorialSeries}
         effectiveSeason={effectiveSeason}
         nextRace={nextRaceState.data ?? null}
+        driverStandings={heroDriverStandings}
+        teamStandings={heroTeamStandings}
         nextRaceLoading={nextRaceState.loading}
         nextRaceError={nextRaceState.error}
         onRetryNextRace={nextRaceState.reload}

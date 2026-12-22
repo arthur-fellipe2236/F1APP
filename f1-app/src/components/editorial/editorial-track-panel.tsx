@@ -1,9 +1,17 @@
 import { useEffect, useMemo, useState } from "react"
-import { AlertCircle, CalendarClock, RefreshCw } from "lucide-react"
+import { AlertCircle, CalendarClock, RefreshCw, Trophy } from "lucide-react"
 
 import { resolveCatalogedCircuitTrack } from "@/lib/circuit-tracks"
-import { type LiveSessionEntry, type NextRace } from "@/lib/api"
+import {
+  type DriverStanding,
+  type LiveSessionEntry,
+  type NextRace,
+  type TeamStanding,
+} from "@/lib/api"
 import { formatSessionDateTime, instantMs } from "@/lib/datetime"
+import {
+  resolveEditorialTrackPanelView,
+} from "@/lib/next-race-resolver"
 import { SERIES_NAMES, type SeriesCategory } from "@/lib/series"
 import { cn } from "@/lib/utils"
 
@@ -11,6 +19,9 @@ export interface EditorialTrackPanelProps {
   series: SeriesCategory
   effectiveSeason?: number | string
   race: NextRace | null
+  driverStandings?: DriverStanding[] | null
+  teamStandings?: TeamStanding[] | null
+  referenceDate?: Date
   loading?: boolean
   error?: string
   onRetry?: () => void
@@ -55,25 +66,55 @@ export function EditorialTrackPanel({
   series,
   effectiveSeason,
   race,
+  driverStandings,
+  teamStandings,
+  referenceDate,
   loading = false,
   error,
   onRetry,
   className,
 }: EditorialTrackPanelProps) {
   const seriesName = SERIES_NAMES[series] ?? series.toUpperCase()
-  const seasonYear = race?.season ?? (Number(effectiveSeason) || 2026)
+  const panelView = useMemo(
+    () =>
+      resolveEditorialTrackPanelView({
+        race,
+        effectiveSeason,
+        driverStandings,
+        teamStandings,
+        error,
+        referenceDate,
+      }),
+    [race, effectiveSeason, driverStandings, teamStandings, error, referenceDate],
+  )
+  const {
+    resolved,
+    activeRace,
+    seasonLabel: seasonYear,
+    isTesting,
+    isDateOnlyPreseason,
+    preseasonPeriodText,
+  } = panelView
 
   const [trackSurface, setTrackSurface] = useState<"dark" | "light">("dark")
+  const [top5Tab, setTop5Tab] = useState<"drivers" | "teams">("drivers")
 
   const nextSession = useMemo(() => {
-    if (!race || race.offseason) {
+    if (resolved.type === "top5" || !activeRace || (activeRace.offseason && !isTesting)) {
       return { key: null as number | null, name: "Temporada em Preparação", date: null as string | null }
     }
-    if (!race.sessions || race.sessions.length === 0) {
-      return { key: null as number | null, name: "Corrida Principal", date: race.race_start ?? null }
+    if (isTesting && activeRace.is_time_confirmed === false) {
+      return { key: null as number | null, name: "Pré-Temporada Oficial", date: null as string | null }
+    }
+    if (!activeRace.sessions || activeRace.sessions.length === 0) {
+      return {
+        key: null as number | null,
+        name: isTesting ? "Início dos Testes" : "Corrida Principal",
+        date: activeRace.race_start ?? null,
+      }
     }
     const now = Date.now()
-    const liveSession = race.sessions.find((s) => s.state === "live")
+    const liveSession = activeRace.sessions.find((s) => s.state === "live")
     if (liveSession) {
       return {
         key: liveSession.key ?? null,
@@ -81,7 +122,7 @@ export function EditorialTrackPanel({
         date: liveSession.date_start,
       }
     }
-    const upcoming = race.sessions.find((s) => {
+    const upcoming = activeRace.sessions.find((s) => {
       const ms = instantMs(s.date_start)
       return ms != null && ms > now
     })
@@ -92,8 +133,8 @@ export function EditorialTrackPanel({
         date: upcoming.date_start,
       }
     }
-    return { key: null as number | null, name: "Corrida", date: race.race_start ?? null }
-  }, [race])
+    return { key: null as number | null, name: "Corrida", date: activeRace.race_start ?? null }
+  }, [resolved.type, activeRace, isTesting])
 
   const [countdown, setCountdown] = useState<RemainingTime>(() =>
     calculateRemaining(nextSession.date),
@@ -211,7 +252,147 @@ export function EditorialTrackPanel({
     )
   }
 
-  if (!race || race.offseason) {
+  if (resolved.type === "top5") {
+    const top5Drivers = resolved.standings ?? []
+    const top5Teams = resolved.teamStandings ?? []
+    const showTeamsTab = top5Tab === "teams" && top5Teams.length > 0
+    const seasonLabel = resolved.season ?? seasonYear
+
+    return (
+      <article
+        aria-label={`Top 5 oficial de ${seriesName} — Temporada ${seasonLabel}`}
+        className={cn(
+          "editorial-surface p-5 sm:p-6 min-h-[360px] lg:min-h-[430px] flex flex-col justify-between gap-4",
+          className,
+        )}
+      >
+        <div className="space-y-1.5">
+          <div className="flex items-center justify-between gap-2">
+            <span className="editorial-kicker inline-flex items-center gap-1.5">
+              <Trophy className="h-3.5 w-3.5 text-amber-400" aria-hidden="true" />
+              <span>Classificação Oficial FIA • {seriesName}</span>
+            </span>
+            <span className="font-mono text-xs font-bold text-[var(--text-muted)]">
+              {seasonLabel}
+            </span>
+          </div>
+
+          <div className="flex items-center justify-between gap-2 flex-wrap">
+            <h2 className="editorial-title-serif text-2xl sm:text-[26px] leading-tight">
+              Top 5 {showTeamsTab ? "Construtores" : "Pilotos"} • {seasonLabel}
+            </h2>
+            {top5Teams.length > 0 && (
+              <div
+                role="tablist"
+                aria-label="Alternar Top 5 entre pilotos e equipes"
+                className="inline-flex items-center rounded-md border border-[var(--border-fine)] bg-[var(--bg-surface-elevated)] p-0.5 text-[11px] font-semibold"
+              >
+                <button
+                  type="button"
+                  role="tab"
+                  aria-selected={!showTeamsTab}
+                  onClick={() => setTop5Tab("drivers")}
+                  className={cn(
+                    "px-2.5 py-1 rounded transition-colors cursor-pointer",
+                    !showTeamsTab
+                      ? "bg-[var(--theme-primary)] text-white"
+                      : "text-[var(--text-muted)] hover:text-[var(--text-headline)]",
+                  )}
+                >
+                  Pilotos
+                </button>
+                <button
+                  type="button"
+                  role="tab"
+                  aria-selected={showTeamsTab}
+                  onClick={() => setTop5Tab("teams")}
+                  className={cn(
+                    "px-2.5 py-1 rounded transition-colors cursor-pointer",
+                    showTeamsTab
+                      ? "bg-[var(--theme-primary)] text-white"
+                      : "text-[var(--text-muted)] hover:text-[var(--text-headline)]",
+                  )}
+                >
+                  Equipes
+                </button>
+              </div>
+            )}
+          </div>
+        </div>
+
+        <div className="space-y-2 flex-1">
+          {showTeamsTab
+            ? top5Teams.map((team) => (
+                <div
+                  key={team.team_id ?? `${team.position}-${team.team_name}`}
+                  className="flex items-center justify-between gap-3 rounded-lg border border-[var(--border-fine)] bg-[var(--bg-surface-elevated)] px-3 py-2"
+                >
+                  <div className="flex items-center gap-2.5 min-w-0">
+                    <span
+                      className={cn(
+                        "font-mono text-xs font-bold size-6 rounded flex items-center justify-center shrink-0",
+                        team.position === 1
+                          ? "bg-amber-500/20 text-amber-300 border border-amber-500/40"
+                          : "bg-white/5 text-[var(--text-muted)] border border-white/10",
+                      )}
+                    >
+                      {team.position ?? "-"}
+                    </span>
+                    <div className="min-w-0">
+                      <div className="text-sm font-semibold text-[var(--text-headline)] truncate">
+                        {team.team_name}
+                      </div>
+                      <div className="text-[11px] text-[var(--text-muted)] truncate">
+                        {team.wins} {team.wins === 1 ? "vitória" : "vitórias"} • {team.podiums} pódios
+                      </div>
+                    </div>
+                  </div>
+                  <span className="font-mono text-xs font-bold text-[var(--text-headline)] shrink-0">
+                    {team.points} pts
+                  </span>
+                </div>
+              ))
+            : top5Drivers.map((driver) => (
+                <div
+                  key={driver.driver_id ?? `${driver.position}-${driver.driver_name}`}
+                  className="flex items-center justify-between gap-3 rounded-lg border border-[var(--border-fine)] bg-[var(--bg-surface-elevated)] px-3 py-2"
+                >
+                  <div className="flex items-center gap-2.5 min-w-0">
+                    <span
+                      className={cn(
+                        "font-mono text-xs font-bold size-6 rounded flex items-center justify-center shrink-0",
+                        driver.position === 1
+                          ? "bg-amber-500/20 text-amber-300 border border-amber-500/40"
+                          : "bg-white/5 text-[var(--text-muted)] border border-white/10",
+                      )}
+                    >
+                      {driver.position ?? "-"}
+                    </span>
+                    <div className="min-w-0">
+                      <div className="text-sm font-semibold text-[var(--text-headline)] truncate">
+                        {driver.driver_name}
+                      </div>
+                      <div className="text-[11px] text-[var(--text-muted)] truncate">
+                        {driver.team_name || seriesName}
+                      </div>
+                    </div>
+                  </div>
+                  <span className="font-mono text-xs font-bold text-[var(--text-headline)] shrink-0">
+                    {driver.points} pts
+                  </span>
+                </div>
+              ))}
+        </div>
+
+        <div className="border-t border-[var(--border-fine)] pt-3 text-xs text-[var(--text-muted)] flex items-center justify-between gap-2">
+          <span>Temporada {seasonLabel} encerrada</span>
+          <span className="font-mono">Homologada pela FIA</span>
+        </div>
+      </article>
+    )
+  }
+
+  if (!activeRace || (activeRace.offseason && !isTesting)) {
     const statusMessage =
       race?.message?.trim() ||
       `As etapas oficiais de ${seriesName} para a temporada ${seasonYear} aguardam confirmação da FIA. Programação e sessões serão sincronizadas automaticamente.`
@@ -262,27 +443,37 @@ export function EditorialTrackPanel({
     )
   }
 
-  const sessions = Array.isArray(race.sessions) ? race.sessions : []
+  const sessions = Array.isArray(activeRace.sessions) ? activeRace.sessions : []
   const anyLive = sessions.some((s) => s.state === "live")
-  const roundLabel = race.round ? `${race.round}ª Etapa` : "Próxima Etapa"
-  const gpName = race.name?.trim() || `Grande Prêmio de ${series.toUpperCase()}`
+  const roundLabel = isTesting
+    ? "Pré-Temporada"
+    : activeRace.round
+      ? `${activeRace.round}ª Etapa`
+      : "Próxima Etapa"
+  const gpName = activeRace.name?.trim() || `Grande Prêmio de ${series.toUpperCase()}`
   const circuitName =
-    race.circuit?.trim() || race.location?.trim() || "Circuito Homologado FIA"
-  const locationParts = [race.location?.trim(), race.country?.trim()].filter(
+    activeRace.circuit?.trim() || activeRace.location?.trim() || "Circuito Homologado FIA"
+  const locationParts = [activeRace.location?.trim(), activeRace.country?.trim()].filter(
     (part, index, list): part is string => Boolean(part) && list.indexOf(part) === index,
   )
   const locationText =
     locationParts.length > 0 ? locationParts.join(" · ") : "Calendário Oficial FIA"
-  const stageKicker = anyLive
-    ? "Sessão Oficial em Curso"
-    : countdown.done
-      ? "Fim de Semana de GP"
-      : "Próxima Etapa"
-  const targetMetaText = nextSession.date ? formatSessionDateTime(nextSession.date) : ""
+  const stageKicker = isTesting
+    ? "Pré-Temporada Oficial FIA"
+    : anyLive
+      ? "Sessão Oficial em Curso"
+      : countdown.done
+        ? "Fim de Semana de GP"
+        : "Próxima Etapa"
+  const targetMetaText = isDateOnlyPreseason
+    ? preseasonPeriodText
+    : nextSession.date
+      ? formatSessionDateTime(nextSession.date)
+      : ""
   const trackGeometry = resolveCatalogedCircuitTrack({
-    circuit: race.circuit,
-    location: race.location,
-    name: race.name,
+    circuit: activeRace.circuit,
+    location: activeRace.location,
+    name: activeRace.name,
   })
   const corner1 = trackGeometry?.corners.find((corner) => corner.number === 1) ?? null
 
@@ -432,7 +623,11 @@ export function EditorialTrackPanel({
         <div className="editorial-session-countdown-bar">
           <div className="editorial-countdown-heading">
             <span className="editorial-countdown-eyebrow">
-              {anyLive ? "Sessão ao Vivo na Pista" : "Contagem Regressiva"}
+              {isDateOnlyPreseason
+                ? "Pré-Temporada Oficial"
+                : anyLive
+                  ? "Sessão ao Vivo na Pista"
+                  : "Contagem Regressiva"}
             </span>
             <h3 className="editorial-countdown-target">{nextSession.name}</h3>
             {targetMetaText && (
@@ -440,36 +635,47 @@ export function EditorialTrackPanel({
             )}
           </div>
 
-          <div
-            className="editorial-countdown-grid"
-            role="timer"
-            aria-label={`Tempo restante até ${nextSession.name}`}
-          >
-            <div className="editorial-countdown-unit">
-              <span className="editorial-countdown-value">
-                {String(countdown.days).padStart(2, "0")}
+          {isDateOnlyPreseason ? (
+            <div className="editorial-session-item">
+              <div className="editorial-session-item-top">
+                <span className="editorial-session-name">Período oficial</span>
+              </div>
+              <span className="editorial-session-datetime">
+                Horário oficial a confirmar pela FIA
               </span>
-              <span className="editorial-countdown-label">Dias</span>
             </div>
-            <div className="editorial-countdown-unit">
-              <span className="editorial-countdown-value">
-                {String(countdown.hours).padStart(2, "0")}
-              </span>
-              <span className="editorial-countdown-label">Horas</span>
+          ) : (
+            <div
+              className="editorial-countdown-grid"
+              role="timer"
+              aria-label={`Tempo restante até ${nextSession.name}`}
+            >
+              <div className="editorial-countdown-unit">
+                <span className="editorial-countdown-value">
+                  {String(countdown.days).padStart(2, "0")}
+                </span>
+                <span className="editorial-countdown-label">Dias</span>
+              </div>
+              <div className="editorial-countdown-unit">
+                <span className="editorial-countdown-value">
+                  {String(countdown.hours).padStart(2, "0")}
+                </span>
+                <span className="editorial-countdown-label">Horas</span>
+              </div>
+              <div className="editorial-countdown-unit">
+                <span className="editorial-countdown-value">
+                  {String(countdown.minutes).padStart(2, "0")}
+                </span>
+                <span className="editorial-countdown-label">Minutos</span>
+              </div>
+              <div className="editorial-countdown-unit">
+                <span className="editorial-countdown-value is-accent">
+                  {String(countdown.seconds).padStart(2, "0")}
+                </span>
+                <span className="editorial-countdown-label">Segundos</span>
+              </div>
             </div>
-            <div className="editorial-countdown-unit">
-              <span className="editorial-countdown-value">
-                {String(countdown.minutes).padStart(2, "0")}
-              </span>
-              <span className="editorial-countdown-label">Minutos</span>
-            </div>
-            <div className="editorial-countdown-unit">
-              <span className="editorial-countdown-value is-accent">
-                {String(countdown.seconds).padStart(2, "0")}
-              </span>
-              <span className="editorial-countdown-label">Segundos</span>
-            </div>
-          </div>
+          )}
         </div>
 
         {sessions.length > 0 ? (
@@ -512,10 +718,14 @@ export function EditorialTrackPanel({
         ) : (
           <div className="editorial-session-item">
             <div className="editorial-session-item-top">
-              <span className="editorial-session-name">Grande Prêmio</span>
+              <span className="editorial-session-name">
+                {isTesting ? "Testes de Pré-Temporada" : "Grande Prêmio"}
+              </span>
             </div>
             <span className="editorial-session-datetime">
-              {race.race_start ? formatSessionDateTime(race.race_start) : "Horário a confirmar"}
+              {!isDateOnlyPreseason && activeRace.race_start
+                ? formatSessionDateTime(activeRace.race_start)
+                : "Horário oficial a confirmar"}
             </span>
           </div>
         )}

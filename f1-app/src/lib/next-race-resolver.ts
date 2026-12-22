@@ -190,3 +190,83 @@ export function resolveNextRaceCardState(params: {
     season: standingsSeason,
   }
 }
+
+export interface EditorialTrackPanelView {
+  mode: "top5" | "offseason" | "test" | "race"
+  resolved: NextEventResolution
+  activeRace: NextRace | null
+  seasonLabel: number
+  isTesting: boolean
+  isDateOnlyPreseason: boolean
+  preseasonPeriodText: string
+  top5Drivers: DriverStanding[]
+  top5Teams: TeamStanding[]
+}
+
+export function resolveEditorialTrackPanelView(params: {
+  race: NextRace | null
+  effectiveSeason?: number | string
+  driverStandings?: DriverStanding[] | null
+  teamStandings?: TeamStanding[] | null
+  error?: string
+  referenceDate?: Date
+}): EditorialTrackPanelView {
+  const { race, effectiveSeason, driverStandings, teamStandings, error, referenceDate } = params
+  const resolved = resolveNextRaceCardState({
+    nextRaceData: race,
+    driverStandings,
+    teamStandings,
+    isError: Boolean(error),
+    referenceDate,
+  })
+  const activeRace = resolved.race ?? race
+  const isTesting = Boolean(resolved.isTest || activeRace?.is_testing)
+  const seasonLabel = resolved.season ?? activeRace?.season ?? (Number(effectiveSeason) || 2026)
+  const isDateOnlyPreseason = isTesting && activeRace?.is_time_confirmed === false
+  const preseasonPeriodText =
+    isDateOnlyPreseason && activeRace?.weekend_start
+      ? activeRace.weekend_end && activeRace.weekend_end !== activeRace.weekend_start
+        ? `${activeRace.weekend_start} a ${activeRace.weekend_end}`
+        : activeRace.weekend_start
+      : ""
+
+  if (resolved.type === "top5") {
+    return {
+      mode: "top5",
+      resolved,
+      activeRace,
+      seasonLabel,
+      isTesting: false,
+      isDateOnlyPreseason: false,
+      preseasonPeriodText: "",
+      top5Drivers: resolved.standings ?? [],
+      top5Teams: resolved.teamStandings ?? [],
+    }
+  }
+
+  if (!activeRace || (activeRace.offseason && !isTesting)) {
+    return {
+      mode: "offseason",
+      resolved,
+      activeRace,
+      seasonLabel,
+      isTesting: false,
+      isDateOnlyPreseason: false,
+      preseasonPeriodText: "",
+      top5Drivers: [],
+      top5Teams: [],
+    }
+  }
+
+  return {
+    mode: isTesting ? "test" : "race",
+    resolved,
+    activeRace,
+    seasonLabel,
+    isTesting,
+    isDateOnlyPreseason,
+    preseasonPeriodText,
+    top5Drivers: [],
+    top5Teams: [],
+  }
+}
