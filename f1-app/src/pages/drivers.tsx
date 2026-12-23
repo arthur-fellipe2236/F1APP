@@ -3,7 +3,9 @@ import { SeasonSelector } from "@/components/season-selector"
 import { SeriesSelector } from "@/components/series-selector"
 import { useMemo, useState, useEffect } from "react"
 import type { TableColumn } from "react-data-table-component"
+import { LayoutGrid, Table as TableIcon } from "lucide-react"
 
+import { DriverCollectibleCard } from "@/components/driver-collectible-card"
 import { VirtualDataTable } from "@/components/virtual-table"
 import { ErrorState } from "@/components/error-state"
 import { Flag } from "@/components/flag"
@@ -17,9 +19,10 @@ import {
   SelectTrigger,
   SelectValue,
 } from "@/components/ui/select"
+import { Skeleton } from "@/components/ui/skeleton"
 import { useApi } from "@/hooks/use-api"
 import { useSeasons } from "@/hooks/use-seasons"
-import { api, type Driver } from "@/lib/api"
+import { api, type Driver, type DriverStanding } from "@/lib/api"
 import { flagFromNationality, formatNationality, getTeamStandingsOrder, teamLogo } from "@/lib/assets"
 
 async function fetchAllDrivers(params: { team_id?: number; season?: number; series?: string }) {
@@ -63,6 +66,7 @@ const F1_2026_TEAM_ORDER: Record<string, number> = {
 export function DriversPage() {
   const { series, setSeries, season, setSeason } = useAppStore()
   const [teamId, setTeamId] = useState("all")
+  const [viewMode, setViewMode] = useState<"cards" | "table">("cards")
 
   // Reset team filter when series changes
   useEffect(() => {
@@ -99,6 +103,19 @@ export function DriversPage() {
       }),
     [teamId, seasonParam, series],
   )
+
+  const driverStandings = useApi(
+    () => api.driverStandings(seasonParam, series),
+    [seasonParam, series],
+  )
+
+  const standingsByDriverId = useMemo(() => {
+    const map = new Map<number, DriverStanding>()
+    for (const row of driverStandings.data?.data ?? []) {
+      map.set(row.driver_id, row)
+    }
+    return map
+  }, [driverStandings.data])
 
   const teamNames = useMemo(() => {
     const map = new Map<number, string>()
@@ -255,11 +272,73 @@ export function DriversPage() {
               </SelectContent>
             </Select>
           </div>
+          <div className="inline-flex items-center border border-border/70 bg-muted/40 p-0.5">
+            <button
+              type="button"
+              onClick={() => setViewMode("cards")}
+              aria-pressed={viewMode === "cards"}
+              className={`inline-flex items-center gap-1.5 px-2.5 py-1 text-xs font-medium transition-colors ${
+                viewMode === "cards"
+                  ? "bg-background text-foreground shadow-xs"
+                  : "text-muted-foreground hover:text-foreground"
+              }`}
+            >
+              <LayoutGrid className="size-3.5" aria-hidden="true" />
+              Cartões
+            </button>
+            <button
+              type="button"
+              onClick={() => setViewMode("table")}
+              aria-pressed={viewMode === "table"}
+              className={`inline-flex items-center gap-1.5 px-2.5 py-1 text-xs font-medium transition-colors ${
+                viewMode === "table"
+                  ? "bg-background text-foreground shadow-xs"
+                  : "text-muted-foreground hover:text-foreground"
+              }`}
+            >
+              <TableIcon className="size-3.5" aria-hidden="true" />
+              Tabela
+            </button>
+          </div>
         </div>
       </PageHeader>
 
       {drivers.error ? (
         <ErrorState message={drivers.error} onRetry={drivers.reload} />
+      ) : viewMode === "cards" ? (
+        drivers.loading ? (
+          <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
+            {Array.from({ length: 8 }, (_, index) => (
+              <div key={index} className="space-y-3 border border-border/70 bg-card p-4">
+                <Skeleton className="h-28 w-full" />
+                <Skeleton className="h-6 w-3/4" />
+                <Skeleton className="h-4 w-1/2" />
+                <Skeleton className="h-10 w-full" />
+              </div>
+            ))}
+          </div>
+        ) : driversData.length === 0 ? (
+          <div className="border border-border/70 bg-card p-8 text-center text-sm text-muted-foreground">
+            Nenhum piloto encontrado para os filtros selecionados.
+          </div>
+        ) : (
+          <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
+            {driversData.map((driver) => {
+              const resolvedTeamName =
+                driver.team_name ?? (driver.team_id ? (teamNames.get(driver.team_id) ?? null) : null)
+              return (
+                <DriverCollectibleCard
+                  key={driver.id}
+                  driver={driver}
+                  standing={standingsByDriverId.get(driver.id) ?? null}
+                  teamName={resolvedTeamName}
+                  season={seasonParam}
+                  seriesLabel={series.toUpperCase()}
+                />
+              )
+            })}
+          </div>
+        )
       ) : (
         <VirtualDataTable
           columns={columns}
