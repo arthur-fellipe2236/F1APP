@@ -1008,6 +1008,9 @@ export function DashboardPage() {
                 topTeam.points,
                 teamStandingsData[1]?.points,
               )
+              const showTeamChampionTag =
+                !isPre1958F1 &&
+                isConfirmedOfficialChampion(teamStandings.data?.official)
 
               return (
                 <div className="flex h-full flex-col justify-between gap-3">
@@ -1017,11 +1020,18 @@ export function DashboardPage() {
                         <TeamBadge name={topTeam.team_name} season={seasonParam} />
                       </div>
                       <div className="min-w-0 flex-1">
-                        <div
-                          title={displayTeamName(topTeam.team_name, seasonParam)}
-                          className="editorial-title-serif text-lg sm:text-xl font-normal tracking-tight line-clamp-2 leading-snug"
-                        >
-                          {displayTeamName(topTeam.team_name, seasonParam)}
+                        <div className="flex flex-wrap items-center gap-1.5">
+                          <div
+                            title={displayTeamName(topTeam.team_name, seasonParam)}
+                            className="editorial-title-serif text-lg sm:text-xl font-normal tracking-tight line-clamp-2 leading-snug"
+                          >
+                            {displayTeamName(topTeam.team_name, seasonParam)}
+                          </div>
+                          {showTeamChampionTag ? (
+                            <span className="border border-amber-500/40 px-1.5 py-0.5 font-mono text-[9.5px] font-bold uppercase tracking-[0.06em] text-amber-700 dark:text-amber-300">
+                              Campeã
+                            </span>
+                          ) : null}
                         </div>
                       </div>
                     </div>
@@ -1085,16 +1095,29 @@ export function DashboardPage() {
             (driverStandings.loading && teamStandings.loading && !races.data?.meta?.completed_races)
           }
         >
-          {races.error && driverStandings.error && teamStandings.error ? (
-            <SummaryCardError
-              message="Indisponível"
-              onRetry={() => {
-                races.reload()
-                driverStandings.reload()
-                teamStandings.reload()
-              }}
-            />
-          ) : (
+          {(() => {
+            const hasValidRacesProgress =
+              totalRaces > 0 ||
+              completedRaces > 0 ||
+              (races.data?.meta?.completed_races != null && races.data.meta.completed_races > 0)
+            const showRacesError =
+              (races.error && driverStandings.error && teamStandings.error) ||
+              (races.error && !hasValidRacesProgress)
+
+            if (showRacesError) {
+              return (
+                <SummaryCardError
+                  message="Indisponível"
+                  onRetry={() => {
+                    races.reload()
+                    if (driverStandings.error) driverStandings.reload()
+                    if (teamStandings.error) teamStandings.reload()
+                  }}
+                />
+              )
+            }
+
+            return (
             <div className="flex h-full flex-col justify-between gap-3">
               <div className="space-y-2.5">
                 <div className="flex items-baseline gap-1.5 font-mono leading-none">
@@ -1156,7 +1179,8 @@ export function DashboardPage() {
                 </span>
               </div>
             </div>
-          )}
+            )
+          })()}
         </SummaryCard>
       </div>
 
