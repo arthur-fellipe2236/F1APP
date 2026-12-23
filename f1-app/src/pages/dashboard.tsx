@@ -3,7 +3,11 @@ import { SeasonSelector } from "@/components/season-selector"
 import { useEffect, useMemo, useState, type CSSProperties, type ReactNode } from "react"
 import type { TableColumn } from "react-data-table-component"
 import { Flag, Shield, Trophy, Clock, RefreshCw } from "lucide-react"
-import { formatRunnerUpGap, isConfirmedOfficialChampion } from "@/lib/home-cards"
+import {
+  buildRacesCardMetadata,
+  formatRunnerUpGap,
+  isConfirmedOfficialChampion,
+} from "@/lib/home-cards"
 
 import { CodeBadge } from "@/components/driver-code"
 import { F1DataTable } from "@/components/data-table"
@@ -395,7 +399,15 @@ function TeamBadge({ name, season }: { name: string; season?: number }) {
   )
 }
 
-function StageTickRuler({ completed, total }: { completed: number; total: number }) {
+function StageTickRuler({
+  completed,
+  total,
+  tickTitles,
+}: {
+  completed: number
+  total: number
+  tickTitles?: string[]
+}) {
   const safeTotal = total > 0 ? Math.min(total, 30) : 0
   if (safeTotal === 0) return null
 
@@ -408,7 +420,14 @@ function StageTickRuler({ completed, total }: { completed: number; total: number
       {Array.from({ length: safeTotal }, (_, index) => {
         const state =
           index < completed ? "done" : index === completed && completed < total ? "next" : "remaining"
-        return <span key={index} className="editorial-tick-bar" data-state={state} />
+        return (
+          <span
+            key={index}
+            title={tickTitles?.[index]}
+            className="editorial-tick-bar"
+            data-state={state}
+          />
+        )
       })}
     </div>
   )
@@ -613,7 +632,7 @@ export function DashboardPage() {
     pendingPoll,
   )
   const races = useApi(
-    () => api.races({ page: 1, per_page: 1, season: seasonParam, series }),
+    () => api.races({ page: 1, per_page: 50, season: seasonParam, series }),
     [seasonParam, series],
     (data) =>
       seasonProgressPollInterval({
@@ -731,6 +750,18 @@ export function DashboardPage() {
     progressPercentage,
     resultsPending,
   } = seasonProgress
+
+  const racesCardMetadata = useMemo(
+    () =>
+      buildRacesCardMetadata({
+        races: races.data?.data,
+        completedRaces,
+        totalRaces,
+        expectedSeason: seasonParam,
+        expectedSeries: series,
+      }),
+    [races.data?.data, completedRaces, totalRaces, seasonParam, series],
+  )
 
   const editorialSeries: SeriesCategory =
     series === "f2" || series === "f3" ? series : "f1"
@@ -1083,8 +1114,21 @@ export function DashboardPage() {
                   aria-valuenow={progressPercentage}
                   aria-valuetext={`${completedRaces} de ${totalRaces} GPs (${progressPercentage}%)`}
                 >
-                  <StageTickRuler completed={completedRaces} total={totalRaces} />
+                  <StageTickRuler
+                    completed={completedRaces}
+                    total={totalRaces}
+                    tickTitles={racesCardMetadata.tickTitles}
+                  />
                 </div>
+
+                {racesCardMetadata.summaryLine ? (
+                  <p
+                    title={racesCardMetadata.summaryLine}
+                    className="min-w-0 truncate font-mono text-[11px] text-[var(--text-muted)]"
+                  >
+                    {racesCardMetadata.summaryLine}
+                  </p>
+                ) : null}
 
                 {resultsPending ? (
                   <p
