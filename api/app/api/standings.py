@@ -4,6 +4,7 @@ from sqlalchemy import case, desc, func
 
 from ..extensions import db
 from ..models import Driver, Race, RaceResult, Team
+from .driver_photos import resolve_driver_season_photos
 from .helpers import parse_season_arg
 from ..scraper import get_standings
 from ..results_refresh import (
@@ -310,6 +311,10 @@ def driver_standings():
         .all()
     )
 
+    resolved_photos = resolve_driver_season_photos(
+        [(driver.id, driver.full_name, driver.headshot_url) for driver, *_ in rows],
+        season,
+    )
     standing = []
     for driver, points, wins, podiums, races_count, team_at_time in rows:
         standing.append(
@@ -318,7 +323,7 @@ def driver_standings():
                 "driver_name": driver.full_name,
                 "driver_code": driver.code,
                 "nationality": driver.nationality,
-                "headshot_url": driver.headshot_url,
+                "headshot_url": resolved_photos.get(driver.id, driver.headshot_url),
                 "team_name": team_at_time
                 or (driver.team.name if driver.team else None),
                 "points": float(points or 0),

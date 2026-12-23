@@ -33,6 +33,7 @@ export interface Driver {
   team_id: number | null
   team_name?: string | null
   season_number?: number | null
+  headshot_url?: string | null
 }
 
 export interface DriverDetail extends Driver {
