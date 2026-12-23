@@ -20,20 +20,28 @@ test("getDriverMonogram prioriza código FIA válido e gera iniciais no fallback
   assert.equal(getDriverMonogram("", null), "F1")
 })
 
-test("DriverCollectibleCard implementa padrão colecionável aprovado (Foil Crest, máscara suave, 4 stats)", () => {
+test("DriverCollectibleCard implementa padrão Apex Edition V6 (5 identidades de equipe, sem estatísticas/posições)", () => {
   assert.match(cardSource, /driverPhoto\(driver\.name, season, standing\?\.headshot_url \?\? null\)/)
   assert.match(cardSource, /onError=\{\(\) => setBroken\(true\)\}/)
   assert.match(cardSource, /Foil Crest/)
   assert.match(cardSource, /\{monogram\}/)
   assert.match(cardSource, /maskImage/)
-  assert.match(cardSource, /editionStamp/)
   assert.match(cardSource, /break-words/)
   assert.doesNotMatch(cardSource, /truncate\s+.*\{driver\.name\}/)
-  assert.match(cardSource, />\s*PTS\s*</)
-  assert.match(cardSource, />\s*VIT\s*</)
-  assert.match(cardSource, />\s*PÓD\s*</)
-  assert.match(cardSource, />\s*CORR\s*</)
-  assert.match(cardSource, /\?\s*formatPoints\(standing\.points\)\s*:\s*"—"/)
+
+  // Identidades exclusivas V6
+  assert.match(cardSource, /Silver Arrows/)
+  assert.match(cardSource, /Bull & Sun/)
+  assert.match(cardSource, /Papaya Speed/)
+  assert.match(cardSource, /Rosso Corsa/)
+  assert.match(cardSource, /Vorsprung/)
+
+  // Remoção obrigatória de estatísticas e posições
+  assert.doesNotMatch(cardSource, />\s*PTS\s*</)
+  assert.doesNotMatch(cardSource, />\s*VIT\s*</)
+  assert.doesNotMatch(cardSource, />\s*PÓD\s*</)
+  assert.doesNotMatch(cardSource, />\s*CORR\s*</)
+  assert.doesNotMatch(cardSource, /P\{position\}/)
 })
 
 test("DriversPage preserva alternância Cartões/Tabela, filtros e grid responsivo", () => {
