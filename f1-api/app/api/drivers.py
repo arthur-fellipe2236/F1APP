@@ -5,6 +5,7 @@ from sqlalchemy import case, func, or_
 from ..extensions import db
 from ..models import Driver, Race, RaceResult, Team
 from .admin import admin_required
+from .driver_photos import resolve_driver_season_photos
 from .helpers import (
     ApiError,
     commit_unique,
@@ -166,6 +167,35 @@ def list_drivers():
                 query = query.filter(Driver.team_id == team_id)
             order_case = case(*[(Driver.id == d_id, idx) for idx, d_id in enumerate(f1_2026_ids)], else_=99)
             query = query.order_by(order_case)
+        elif series == "f1" and season == 2027:
+            haas_team = Team.query.filter(
+                Team.series == "f1",
+                func.lower(Team.name).like("%haas%"),
+            ).first()
+            camara = Driver.query.filter(
+                or_(
+                    Driver.id == 826,
+                    func.lower(Driver.last_name).in_(["camara", "câmara"]),
+                )
+            ).first()
+            f1_2027_ids = [34, 39, 36, 238, 13, 46, 32, 1, 35, 9, 20, 29, 31, 49]
+            if camara and camara.id not in f1_2027_ids:
+                f1_2027_ids.append(camara.id)
+            f1_2027_ids.extend([236, 47, 45, 48, 237, 18])
+            if team_id:
+                if haas_team and team_id == haas_team.id:
+                    query = query.filter(Driver.id == camara.id) if camara else query.filter(Driver.id == -1)
+                else:
+                    query = query.filter(
+                        Driver.id.in_(f1_2027_ids),
+                        Driver.team_id == team_id,
+                    )
+                    if camara:
+                        query = query.filter(Driver.id != camara.id)
+            else:
+                query = query.filter(Driver.id.in_(f1_2027_ids))
+            order_case = case(*[(Driver.id == d_id, idx) for idx, d_id in enumerate(f1_2027_ids)], else_=99)
+            query = query.order_by(order_case)
         else:
             season_sq_query = (
                 db.session.query(RaceResult.driver_id)
@@ -211,12 +241,37 @@ def list_drivers():
             .all()
         )
         team_by_driver = {driver_id: (t_id, name) for driver_id, t_id, name in team_rows}
+        haas_team_2027 = (
+            Team.query.filter(
+                Team.series == "f1",
+                func.lower(Team.name).like("%haas%"),
+            ).first()
+            if (season == 2027 and series == "f1")
+            else None
+        )
+        resolved_photos = resolve_driver_season_photos(
+            [(row["id"], row.get("name", ""), row.get("headshot_url")) for row in result["data"]],
+            season,
+        )
         for row in result["data"]:
-            if season == 2026 and series == "f1":
+            if row["id"] in resolved_photos:
+                row["headshot_url"] = resolved_photos[row["id"]]
+            if season in (2026, 2027) and series == "f1":
                 d = db.session.get(Driver, row["id"])
-                row["team_id"] = d.team_id if d else None
-                row["team_name"] = d.team.name if (d and d.team) else None
-                row["team"] = d.team.to_dict() if (d and d.team) else None
+                is_camara_2027 = (
+                    season == 2027
+                    and haas_team_2027 is not None
+                    and d is not None
+                    and (d.id == 826 or (d.last_name or "").lower() in ("camara", "câmara"))
+                )
+                if is_camara_2027:
+                    row["team_id"] = haas_team_2027.id
+                    row["team_name"] = haas_team_2027.name
+                    row["team"] = haas_team_2027.to_dict()
+                else:
+                    row["team_id"] = d.team_id if d else None
+                    row["team_name"] = d.team.name if (d and d.team) else None
+                    row["team"] = d.team.to_dict() if (d and d.team) else None
             else:
                 t_id, t_name = team_by_driver.get(row["id"], (None, None))
                 row["team_id"] = t_id

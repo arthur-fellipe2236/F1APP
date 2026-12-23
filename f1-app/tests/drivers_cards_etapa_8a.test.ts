@@ -21,7 +21,9 @@ test("getDriverMonogram prioriza código FIA válido e gera iniciais no fallback
 })
 
 test("DriverCollectibleCard implementa padrão Apex Edition V6 (5 identidades de equipe, sem estatísticas/posições)", () => {
-  assert.match(cardSource, /driverPhoto\(driver\.name, season, standing\?\.headshot_url \?\? null\)/)
+  assert.match(cardSource, /driver\.headshot_url \?\? standing\?\.headshot_url \?\? null/)
+  assert.match(cardSource, /mediaUrl\(rawPhoto, 960\)/)
+  assert.doesNotMatch(cardSource, /mediaUrl\(rawPhoto, 240\)/)
   assert.match(cardSource, /onError=\{\(\) => setBroken\(true\)\}/)
   assert.match(cardSource, /Foil Crest/)
   assert.match(cardSource, /\{monogram\}/)

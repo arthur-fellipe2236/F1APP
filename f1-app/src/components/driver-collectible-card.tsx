@@ -372,12 +372,16 @@ export function DriverCollectibleCard({
   const flagSrc = flagFromNationality(driver.nationality)
   const nationalityLabel = formatNationality(driver.nationality)
 
-  const rawPhoto = driverPhoto(driver.name, season, standing?.headshot_url ?? null)
+  const rawPhoto = driverPhoto(
+    driver.name,
+    season,
+    driver.headshot_url ?? standing?.headshot_url ?? null,
+  )
   const resolvedPhoto =
     rawPhoto && !broken
       ? rawPhoto.startsWith("/drivers/")
         ? rawPhoto
-        : (mediaUrl(rawPhoto, 240) ?? rawPhoto)
+        : (mediaUrl(rawPhoto, 960) ?? rawPhoto)
       : null
   const isWiki = Boolean(resolvedPhoto && resolvedPhoto.includes("wikimedia"))
   const isTall2026Cutout = Boolean(
