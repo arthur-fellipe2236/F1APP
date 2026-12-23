@@ -83,6 +83,17 @@ def test_2026_replaces_highres_legacy_and_outdated_season_photo_while_preserving
             season=2026,
             photo_url="https://media.formula1.com/image/upload/v1740000001/common/f1/2025/racingbulls/isahad01/2025racingbullsisahad01right.webp",
         ))
+        # Registro 2026 com caminho /common/f1/2026/ mas equipe/uniforme incorreto tambem deve ser substituido
+        db.session.add(DriverSeasonPhoto(
+            driver_id=bortoleto.id,
+            season=2026,
+            photo_url="https://media.formula1.com/image/upload/v1740000001/common/f1/2026/kicksauber/gabbor01/2026kicksaubergabbor01right.webp",
+        ))
+        db.session.add(DriverSeasonPhoto(
+            driver_id=hulkenberg.id,
+            season=2026,
+            photo_url="https://media.formula1.com/image/upload/v1740000001/common/f1/2026/haas/nichul01/2026haasnichul01right.webp",
+        ))
         # Registro valido 2026 em DriverSeasonPhoto deve ser respeitado
         valid_bottas_2026 = "https://media.formula1.com/image/upload/v1740000001/common/f1/2026/cadillac/valbot01/2026cadillacvalbot01right.webp"
         db.session.add(DriverSeasonPhoto(driver_id=bottas.id, season=2026, photo_url=valid_bottas_2026))

@@ -47,10 +47,10 @@ def _normalize_name(name: str | None) -> str:
     return " ".join(ascii_only.lower().split())
 
 
-def _is_current_2026_official_url(url: str | None) -> bool:
+def _is_current_2026_official_url(url: str | None, verified_url: str) -> bool:
     if not url:
         return False
-    return "/common/f1/2026/" in url and ".transform/1col/" not in url
+    return url.strip() == verified_url
 
 
 def resolve_driver_season_photos(
@@ -62,9 +62,9 @@ def resolve_driver_season_photos(
     Regras:
     - Para temporadas ``>= 2026``, pilotos em ``VERIFIED_2026_PLUS_SEASON_PHOTOS``
       recebem sempre o retrato oficial corrigido de 2026+ (substituindo também URLs
-      antigas em alta resolução ou registros desatualizados em ``DriverSeasonPhoto``).
-      Um registro de ``DriverSeasonPhoto`` só prevalece se já apontar para URL oficial
-      atualizada (``/common/f1/2026/`` sem ``.transform/1col/``).
+      antigas em alta resolução ou registros em ``DriverSeasonPhoto`` com equipe/uniforme
+      incorreto). Um registro de ``DriverSeasonPhoto`` só prevalece quando corresponde
+      exatamente à URL oficial verificada daquele piloto.
     - Para demais pilotos ou temporadas históricas (``< 2026``), prioriza
       ``DriverSeasonPhoto`` e faz fallback para ``headshot_url``.
     """
@@ -86,8 +86,8 @@ def resolve_driver_season_photos(
         if season is not None and season >= 2026:
             verified = VERIFIED_2026_PLUS_SEASON_PHOTOS.get(_normalize_name(full_name))
             if verified:
-                if db_url and _is_current_2026_official_url(db_url):
-                    resolved[driver_id] = db_url
+                if db_url and _is_current_2026_official_url(db_url, verified):
+                    resolved[driver_id] = db_url.strip()
                 else:
                     resolved[driver_id] = verified
                 continue
