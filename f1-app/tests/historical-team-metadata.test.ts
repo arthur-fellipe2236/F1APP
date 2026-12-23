@@ -386,4 +386,100 @@ test("OP-08.08H — Suíte de Testes de Metadados Históricos de Equipes (Tempor
     assert.equal(displayTeamName("minardi", 2003), "Minardi European")
     assert.equal(displayTeamName("Equipe Inexistente", 1999), "Equipe Inexistente")
   })
+
+  await t.test("3.9 Onda 2 (1950–1969): Matriz histórica, limites temporais, Indy 500 e sem vazamento pós-1969", () => {
+    // 14 equipes prioritárias
+    assert.equal(displayTeamName("Brabham", 1962), "Brabham Racing Organisation")
+    assert.equal(displayTeamName("Brabham", 1968), "Brabham Racing Organisation")
+    assert.equal(displayTeamName("Brabham", 1969), "Motor Racing Developments")
+    assert.equal(displayTeamName("Brabham", 1970), "Brabham")
+    assert.equal(displayTeamName("Brabham"), "Brabham")
+
+    assert.equal(displayTeamName("BRM", 1951), "British Racing Motors")
+    assert.equal(displayTeamName("BRM", 1953), "British Racing Motors")
+    assert.equal(displayTeamName("BRM", 1954), "BRM")
+    assert.equal(displayTeamName("BRM", 1955), "BRM")
+    assert.equal(displayTeamName("BRM", 1956), "British Racing Motors")
+    assert.equal(displayTeamName("BRM", 1969), "British Racing Motors")
+    assert.equal(displayTeamName("BRM", 1970), "BRM")
+    assert.equal(displayTeamName("BRM"), "BRM")
+
+    assert.equal(displayTeamName("Cooper", 1950), "Cooper Car Company")
+    assert.equal(displayTeamName("Cooper", 1969), "Cooper Car Company")
+    assert.equal(displayTeamName("Cooper", 1970), "Cooper")
+    assert.equal(displayTeamName("Cooper"), "Cooper")
+
+    assert.equal(displayTeamName("Maserati", 1950), "Officine Alfieri Maserati")
+    assert.equal(displayTeamName("Maserati", 1960), "Officine Alfieri Maserati")
+    assert.equal(displayTeamName("Maserati", 1961), "Maserati")
+
+    assert.equal(displayTeamName("Vanwall", 1954), "Vandervell Products")
+    assert.equal(displayTeamName("Vanwall", 1960), "Vandervell Products")
+    assert.equal(displayTeamName("Vanwall", 1961), "Vanwall")
+
+    assert.equal(displayTeamName("Connaught", 1952), "Connaught Engineering")
+    assert.equal(displayTeamName("Connaught", 1959), "Connaught Engineering")
+    assert.equal(displayTeamName("Connaught", 1960), "Connaught")
+
+    assert.equal(displayTeamName("Gordini", 1952), "Equipe Gordini")
+    assert.equal(displayTeamName("Gordini", 1956), "Equipe Gordini")
+    assert.equal(displayTeamName("Gordini", 1957), "Gordini")
+
+    assert.equal(displayTeamName("Simca", 1950), "Simca-Gordini")
+    assert.equal(displayTeamName("Simca", 1953), "Simca-Gordini")
+    assert.equal(displayTeamName("Simca", 1954), "Simca")
+
+    assert.equal(displayTeamName("Alta", 1950), "Alta Car and Engineering Co.")
+    assert.equal(displayTeamName("Alta", 1952), "Alta Car and Engineering Co.")
+    assert.equal(displayTeamName("Alta", 1953), "Alta")
+
+    assert.equal(displayTeamName("ERA", 1950), "English Racing Automobiles")
+    assert.equal(displayTeamName("ERA", 1952), "English Racing Automobiles")
+    assert.equal(displayTeamName("ERA", 1953), "ERA")
+
+    assert.equal(displayTeamName("Veritas", 1951), "Veritas")
+    assert.equal(displayTeamName("Veritas", 1953), "Veritas")
+    assert.equal(displayTeamName("AFM", 1952), "Alex von Falkenhausen Motorenbau")
+    assert.equal(displayTeamName("AFM", 1954), "AFM")
+    assert.equal(displayTeamName("BMW", 1952), "BMW")
+    assert.equal(displayTeamName("BMW", 1953), "BMW")
+    assert.equal(displayTeamName("Frazer Nash", 1952), "Frazer Nash")
+
+    // Complementares 1950-1969 (case-insensitive, limites e sem vazamento)
+    assert.equal(displayTeamName("Lotus", 1967), "Team Lotus")
+    assert.equal(displayTeamName("Lotus", 1968), "Gold Leaf Team Lotus")
+    assert.equal(displayTeamName("Lotus", 1969), "Gold Leaf Team Lotus")
+    assert.equal(displayTeamName("Lotus", 1970), "Team Lotus")
+
+    assert.equal(displayTeamName("Matra", 1967), "Matra Sports")
+    assert.equal(displayTeamName("Matra", 1968), "Matra International")
+    assert.equal(displayTeamName("Matra", 1969), "Matra International")
+    assert.equal(displayTeamName("Matra", 1970), "Matra")
+
+    assert.equal(displayTeamName("talbot-lago", 1950), "Automobiles Talbot-Darracq SA")
+    assert.equal(displayTeamName("Lancia", 1955), "Scuderia Lancia")
+    assert.equal(displayTeamName("HWM", 1951), "Hersham and Walton Motors")
+    assert.equal(displayTeamName("OSCA", 1954), "Officine Specializzate Costruzione Automobili")
+    assert.equal(displayTeamName("Milano", 1950), "Scuderia Milano")
+    assert.equal(displayTeamName("BRP", 1963), "British Racing Partnership")
+    assert.equal(displayTeamName("EMW", 1953), "Eisenacher Motorenwerk")
+    assert.equal(displayTeamName("Klenk", 1954), "Hans Klenk")
+
+    assert.equal(displayTeamName("Porsche", 1960), "Porsche")
+    assert.equal(displayTeamName("Porsche", 1961), "Porsche System Engineering")
+    assert.equal(displayTeamName("Porsche", 1962), "Porsche System Engineering")
+    assert.equal(displayTeamName("Porsche", 1963), "Porsche")
+
+    assert.equal(displayTeamName("Eagle", 1967), "Anglo American Racers")
+    assert.equal(displayTeamName("Eagle", 1968), "Anglo American Racers")
+    assert.equal(displayTeamName("Eagle", 1969), "Eagle")
+
+    // Indy 500 (1950-1960) e pontuais/híbridas: retorno neutro preservado
+    for (const indyTeam of ["Kurtis Kraft", "Watson", "Epperly", "Kuzma", "Lesovsky", "Deidt", "Adams", "Wetteroth"]) {
+      assert.equal(displayTeamName(indyTeam, 1950), indyTeam)
+      assert.equal(displayTeamName(indyTeam, 1955), indyTeam)
+    }
+    assert.equal(displayTeamName("Bugatti", 1956), "Bugatti")
+    assert.equal(displayTeamName("LDS-Alfa Romeo", 1965), "LDS-Alfa Romeo")
+  })
 })

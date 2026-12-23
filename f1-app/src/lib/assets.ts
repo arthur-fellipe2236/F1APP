@@ -4010,6 +4010,7 @@ export function displayTeamName(name: string | null, season?: number): string {
   if (normalized === "lotus") {
     if (season === 2010) return "Lotus Racing"
     if (season === 2011) return "Team Lotus"
+    if (season && season >= 1968 && season <= 1969) return "Gold Leaf Team Lotus"
     return "Team Lotus"
   }
   if (normalized === "caterham") return "Caterham F1 Team"
@@ -4198,6 +4199,112 @@ export function displayTeamName(name: string | null, season?: number): string {
     if (season && season >= 2015 && season <= 2017) return "McLaren Honda"
     if (season && season >= 2026) return "McLaren Mastercard F1 Team"
     return "McLaren F1 Team"
+  }
+
+  // Onda 2 (1950-1969): delimitacao estrita por temporada, sem vazamento para 1970+
+  if (normalized === "brabham") {
+    if (season && season >= 1962 && season <= 1968) return "Brabham Racing Organisation"
+    if (season === 1969) return "Motor Racing Developments"
+    return name
+  }
+  if (normalized === "brm") {
+    if (season && ((season >= 1951 && season <= 1953) || (season >= 1956 && season <= 1969))) {
+      return "British Racing Motors"
+    }
+    return name
+  }
+  if (normalized === "cooper") {
+    if (season && season >= 1950 && season <= 1969) return "Cooper Car Company"
+    return name
+  }
+  if (normalized === "maserati") {
+    if (season && season >= 1950 && season <= 1960) return "Officine Alfieri Maserati"
+    return name
+  }
+  if (normalized === "vanwall") {
+    if (season && season >= 1954 && season <= 1960) return "Vandervell Products"
+    return name
+  }
+  if (normalized === "connaught") {
+    if (season && season >= 1952 && season <= 1959) return "Connaught Engineering"
+    return name
+  }
+  if (normalized === "gordini") {
+    if (season && season >= 1952 && season <= 1956) return "Equipe Gordini"
+    return name
+  }
+  if (normalized === "simca") {
+    if (season && season >= 1950 && season <= 1953) return "Simca-Gordini"
+    return name
+  }
+  if (normalized === "alta") {
+    if (season && season >= 1950 && season <= 1952) return "Alta Car and Engineering Co."
+    return name
+  }
+  if (normalized === "era") {
+    if (season && season >= 1950 && season <= 1952) return "English Racing Automobiles"
+    return name
+  }
+  if (normalized === "veritas") {
+    if (season && season >= 1951 && season <= 1953) return "Veritas"
+    return name
+  }
+  if (normalized === "afm") {
+    if (season && season >= 1952 && season <= 1953) return "Alex von Falkenhausen Motorenbau"
+    return name
+  }
+  if (normalized === "bmw") {
+    if (season && season >= 1952 && season <= 1953) return "BMW"
+    return name
+  }
+  if (normalized === "frazer nash") {
+    if (season === 1952) return "Frazer Nash"
+    return name
+  }
+  if (normalized === "matra") {
+    if (season === 1967) return "Matra Sports"
+    if (season && season >= 1968 && season <= 1969) return "Matra International"
+    return name
+  }
+  if (normalized === "talbot-lago") {
+    if (season && season >= 1950 && season <= 1951) return "Automobiles Talbot-Darracq SA"
+    return name
+  }
+  if (normalized === "lancia") {
+    if (season && season >= 1954 && season <= 1955) return "Scuderia Lancia"
+    return name
+  }
+  if (normalized === "hwm") {
+    if (season && season >= 1951 && season <= 1954) return "Hersham and Walton Motors"
+    return name
+  }
+  if (normalized === "osca") {
+    if (season && season >= 1951 && season <= 1958) return "Officine Specializzate Costruzione Automobili"
+    return name
+  }
+  if (normalized === "milano") {
+    if (season && season >= 1950 && season <= 1953) return "Scuderia Milano"
+    return name
+  }
+  if (normalized === "brp") {
+    if (season && season >= 1963 && season <= 1964) return "British Racing Partnership"
+    return name
+  }
+  if (normalized === "emw") {
+    if (season === 1953) return "Eisenacher Motorenwerk"
+    return name
+  }
+  if (normalized === "klenk") {
+    if (season === 1954) return "Hans Klenk"
+    return name
+  }
+  if (normalized === "porsche") {
+    if (season && season >= 1961 && season <= 1962) return "Porsche System Engineering"
+    return name
+  }
+  if (normalized === "eagle") {
+    if (season && season >= 1966 && season <= 1968) return "Anglo American Racers"
+    return name
   }
 
   return name
