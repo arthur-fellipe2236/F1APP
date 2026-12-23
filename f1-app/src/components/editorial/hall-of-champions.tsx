@@ -2,7 +2,12 @@ import { useId, useMemo, useRef, useState, type KeyboardEvent } from "react"
 import { Trophy } from "lucide-react"
 
 import { Card } from "@/components/ui/card"
-import { buildHallOfChampionsTable, type ChampionCategory, type HallOfChampionsRow } from "@/lib/champions"
+import {
+  buildHallOfChampionsTable,
+  formatTitleYears,
+  type ChampionCategory,
+  type HallOfChampionsRow,
+} from "@/lib/champions"
 import { type SeriesCategory } from "@/lib/series"
 import { cn } from "@/lib/utils"
 
@@ -57,6 +62,7 @@ function ChampionTable({
             <tbody className="divide-y divide-[var(--border-fine)]">
               {rows.map((row, index) => {
                 const isLeader = index === 0
+                const yearsLabel = formatTitleYears(row.titleYears)
 
                 return (
                   <tr
@@ -69,7 +75,7 @@ function ChampionTable({
                     <td className="px-2.5 py-2 text-center align-middle font-mono text-[11px] font-bold tabular-nums text-[var(--text-muted)]">
                       {index + 1}º
                     </td>
-                    <td className="px-3 py-2 align-middle font-semibold text-[var(--text-primary)]">
+                    <td className="min-w-0 px-3 py-2 align-middle font-semibold text-[var(--text-primary)]">
                       <div className="flex min-w-0 flex-wrap items-center gap-1.5">
                         <span className="leading-snug">{row.champion}</span>
                         {isLeader && (
@@ -78,6 +84,11 @@ function ChampionTable({
                           </span>
                         )}
                       </div>
+                      {yearsLabel ? (
+                        <div className="mt-0.5 font-mono text-[10.5px] font-normal leading-snug text-[var(--text-muted)] break-words">
+                          {yearsLabel}
+                        </div>
+                      ) : null}
                     </td>
                     <td className="px-3 py-2 text-right align-middle font-mono text-xs font-bold tabular-nums text-[var(--text-primary)]">
                       {row.titlesCount}×
