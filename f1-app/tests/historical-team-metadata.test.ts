@@ -311,7 +311,8 @@ test("OP-08.08H — Suíte de Testes de Metadados Históricos de Equipes (Tempor
 
   await t.test("3.7 F1 (excluindo Mercedes): Correções factuais de denominações históricas e patrocínios", () => {
     // McLaren
-    assert.equal(displayTeamName("McLaren", 1974), "Bruce McLaren Motor Racing")
+    assert.equal(displayTeamName("McLaren", 1970), "Bruce McLaren Motor Racing")
+    assert.equal(displayTeamName("McLaren", 1974), "Marlboro Team Texaco")
     assert.equal(displayTeamName("McLaren", 1988), "Marlboro McLaren International")
     assert.equal(displayTeamName("McLaren", 2014), "McLaren Mercedes")
     assert.equal(displayTeamName("McLaren", 2016), "McLaren Honda")
@@ -343,7 +344,7 @@ test("OP-08.08H — Suíte de Testes de Metadados Históricos de Equipes (Tempor
     assert.equal(displayTeamName("Sauber", 2010), "BMW Sauber F1 Team")
     assert.equal(displayTeamName("Sauber", 2018), "Alfa Romeo Sauber F1 Team")
     assert.equal(displayTeamName("Alfa Romeo", 1950), "Alfa Romeo")
-    assert.equal(displayTeamName("Alfa Romeo", 1982), "Alfa Romeo")
+    assert.equal(displayTeamName("Alfa Romeo", 1982), "Marlboro Team Alfa Romeo")
     assert.equal(displayTeamName("Aston Martin", 1959), "Aston Martin")
     assert.equal(displayTeamName("Audi", 2026), "Audi Revolut F1 Team")
     assert.equal(displayTeamName("Cadillac", 2026), "Cadillac Formula 1 Team")
@@ -392,7 +393,7 @@ test("OP-08.08H — Suíte de Testes de Metadados Históricos de Equipes (Tempor
     assert.equal(displayTeamName("Brabham", 1962), "Brabham Racing Organisation")
     assert.equal(displayTeamName("Brabham", 1968), "Brabham Racing Organisation")
     assert.equal(displayTeamName("Brabham", 1969), "Motor Racing Developments")
-    assert.equal(displayTeamName("Brabham", 1970), "Brabham")
+    assert.equal(displayTeamName("Brabham", 1993), "Brabham")
     assert.equal(displayTeamName("Brabham"), "Brabham")
 
     assert.equal(displayTeamName("BRM", 1951), "British Racing Motors")
@@ -401,7 +402,7 @@ test("OP-08.08H — Suíte de Testes de Metadados Históricos de Equipes (Tempor
     assert.equal(displayTeamName("BRM", 1955), "BRM")
     assert.equal(displayTeamName("BRM", 1956), "British Racing Motors")
     assert.equal(displayTeamName("BRM", 1969), "British Racing Motors")
-    assert.equal(displayTeamName("BRM", 1970), "BRM")
+    assert.equal(displayTeamName("BRM", 1978), "BRM")
     assert.equal(displayTeamName("BRM"), "BRM")
 
     assert.equal(displayTeamName("Cooper", 1950), "Cooper Car Company")
@@ -449,12 +450,13 @@ test("OP-08.08H — Suíte de Testes de Metadados Históricos de Equipes (Tempor
     assert.equal(displayTeamName("Lotus", 1967), "Team Lotus")
     assert.equal(displayTeamName("Lotus", 1968), "Gold Leaf Team Lotus")
     assert.equal(displayTeamName("Lotus", 1969), "Gold Leaf Team Lotus")
-    assert.equal(displayTeamName("Lotus", 1970), "Team Lotus")
+    assert.equal(displayTeamName("Lotus", 1970), "Gold Leaf Team Lotus")
+    assert.equal(displayTeamName("Lotus", 1991), "Team Lotus")
 
     assert.equal(displayTeamName("Matra", 1967), "Matra Sports")
     assert.equal(displayTeamName("Matra", 1968), "Matra International")
     assert.equal(displayTeamName("Matra", 1969), "Matra International")
-    assert.equal(displayTeamName("Matra", 1970), "Matra")
+    assert.equal(displayTeamName("Matra", 1973), "Matra")
 
     assert.equal(displayTeamName("talbot-lago", 1950), "Automobiles Talbot-Darracq SA")
     assert.equal(displayTeamName("Lancia", 1955), "Scuderia Lancia")
@@ -481,5 +483,104 @@ test("OP-08.08H — Suíte de Testes de Metadados Históricos de Equipes (Tempor
     }
     assert.equal(displayTeamName("Bugatti", 1956), "Bugatti")
     assert.equal(displayTeamName("LDS-Alfa Romeo", 1965), "LDS-Alfa Romeo")
+  })
+
+  await t.test("3.10 Onda 3 (1970–1993): Denominações comerciais/oficiais, transições e limites temporais", () => {
+    // Correções Tyrrell, Benetton, Lotus, McLaren, Jordan, Fittipaldi
+    assert.equal(displayTeamName("Tyrrell", 1970), "Tyrrell Racing Organisation")
+    assert.equal(displayTeamName("Tyrrell", 1975), "Elf Team Tyrrell")
+    assert.equal(displayTeamName("Tyrrell", 1979), "Team Tyrrell")
+    assert.equal(displayTeamName("Tyrrell", 1980), "Candy Team Tyrrell")
+    assert.equal(displayTeamName("Tyrrell", 1981), "Tyrrell Racing Team")
+    assert.equal(displayTeamName("Tyrrell", 1982), "Team Tyrrell")
+    assert.equal(displayTeamName("Tyrrell", 1983), "Benetton Tyrrell Team")
+    assert.equal(displayTeamName("Tyrrell", 1984), "Tyrrell Racing Organisation")
+    assert.equal(displayTeamName("Tyrrell", 1985), "Tyrrell Team")
+    assert.equal(displayTeamName("Tyrrell", 1986), "Data General Team Tyrrell")
+    assert.equal(displayTeamName("Tyrrell", 1991), "Braun Tyrrell Honda")
+    assert.equal(displayTeamName("Tyrrell", 1993), "Tyrrell Racing Organisation")
+    assert.equal(displayTeamName("Tyrrell", 1994), "Tyrrell Mild Seven")
+
+    assert.equal(displayTeamName("Benetton", 1990), "Benetton Formula United Colors of Benetton")
+    assert.equal(displayTeamName("Benetton", 1991), "Camel Benetton Ford")
+    assert.equal(displayTeamName("Benetton", 1993), "Camel Benetton Ford")
+    assert.equal(displayTeamName("Benetton", 1994), "Benetton Formula Mild Seven")
+
+    assert.equal(displayTeamName("Lotus", 1970), "Gold Leaf Team Lotus")
+    assert.equal(displayTeamName("Lotus", 1975), "John Player Team Lotus")
+    assert.equal(displayTeamName("Lotus", 1979), "Martini Racing Team Lotus")
+    assert.equal(displayTeamName("Lotus", 1980), "Team Essex Lotus")
+    assert.equal(displayTeamName("Lotus", 1985), "John Player Team Lotus")
+    assert.equal(displayTeamName("Lotus", 1987), "Camel Team Lotus")
+    assert.equal(displayTeamName("Lotus", 1991), "Team Lotus")
+
+    assert.equal(displayTeamName("McLaren", 1971), "Bruce McLaren Motor Racing")
+    assert.equal(displayTeamName("McLaren", 1972), "Yardley Team McLaren")
+    assert.equal(displayTeamName("McLaren", 1974), "Marlboro Team Texaco")
+    assert.equal(displayTeamName("McLaren", 1978), "Marlboro Team McLaren")
+    assert.equal(displayTeamName("McLaren", 1981), "Marlboro McLaren International")
+
+    assert.equal(displayTeamName("Jordan", 1991), "Team 7UP Jordan")
+    assert.equal(displayTeamName("Jordan", 1992), "Sasol Jordan")
+    assert.equal(displayTeamName("Jordan", 1994), "Jordan Grand Prix")
+
+    assert.equal(displayTeamName("Fittipaldi", 1975), "Copersucar-Fittipaldi")
+    assert.equal(displayTeamName("Fittipaldi", 1980), "Fittipaldi Automotive")
+
+    // 12 equipes P1
+    assert.equal(displayTeamName("Brabham", 1970), "Motor Racing Developments")
+    assert.equal(displayTeamName("Brabham", 1976), "Martini Racing")
+    assert.equal(displayTeamName("Brabham", 1981), "Parmalat Racing Team")
+    assert.equal(displayTeamName("Brabham", 1983), "Fila Sport")
+    assert.equal(displayTeamName("Brabham", 1984), "MRD International")
+    assert.equal(displayTeamName("Brabham", 1986), "Motor Racing Developments Ltd.")
+    assert.equal(displayTeamName("Brabham", 1990), "Motor Racing Developments")
+
+    assert.equal(displayTeamName("BRM", 1970), "Yardley Team BRM")
+    assert.equal(displayTeamName("BRM", 1972), "Marlboro BRM")
+    assert.equal(displayTeamName("BRM", 1974), "Team Motul BRM")
+    assert.equal(displayTeamName("BRM", 1976), "Stanley BRM")
+
+    assert.equal(displayTeamName("Matra", 1970), "Equipe Matra Sports")
+    assert.equal(displayTeamName("March", 1971), "March Engineering")
+    assert.equal(displayTeamName("March", 1988), "Leyton House March Racing Team")
+    assert.equal(displayTeamName("Leyton House", 1990), "Leyton House Racing")
+
+    assert.equal(displayTeamName("Arrows", 1980), "Arrows Grand Prix International")
+    assert.equal(displayTeamName("Arrows", 1998), "Arrows")
+    assert.equal(displayTeamName("Footwork", 1992), "Arrows Footwork")
+
+    assert.equal(displayTeamName("Surtees", 1974), "Surtees Racing Organisation")
+    assert.equal(displayTeamName("Wolf", 1976), "Wolf")
+    assert.equal(displayTeamName("Wolf", 1977), "Walter Wolf Racing")
+    assert.equal(displayTeamName("Toleman", 1984), "Toleman Group Motorsport")
+    assert.equal(displayTeamName("Hesketh", 1975), "Hesketh Racing")
+    assert.equal(displayTeamName("Penske", 1975), "Penske Cars")
+
+    assert.equal(displayTeamName("Alfa Romeo", 1979), "Autodelta")
+    assert.equal(displayTeamName("Alfa Romeo", 1980), "Marlboro Team Alfa Romeo")
+    assert.equal(displayTeamName("Alfa Romeo", 1984), "Benetton Team Alfa Romeo")
+    assert.equal(displayTeamName("Alfa Romeo", 1986), "Alfa Romeo")
+
+    assert.equal(displayTeamName("Sauber", 1993), "Team Sauber Formula 1")
+    assert.equal(displayTeamName("Sauber", 1994), "Sauber")
+
+    // P2 e neutros (Onyx 1990, Dallara 1988-1992, Lola, P3)
+    assert.equal(displayTeamName("Osella", 1985), "Osella Squadra Corse")
+    assert.equal(displayTeamName("Larrousse", 1990), "Equipe Larrousse")
+    assert.equal(displayTeamName("Larrousse", 1994), "Larrousse")
+    assert.equal(displayTeamName("AGS", 1989), "Automobiles Gonfaronnaises Sportives")
+    assert.equal(displayTeamName("Zakspeed", 1987), "West Zakspeed Racing")
+    assert.equal(displayTeamName("Coloni", 1988), "Coloni Racing")
+    assert.equal(displayTeamName("Onyx", 1989), "Moneytron Onyx Formula One")
+    assert.equal(displayTeamName("Onyx", 1990), "Onyx")
+    assert.equal(displayTeamName("Rial", 1988), "Rial Racing")
+    assert.equal(displayTeamName("Dallara", 1989), "BMS Scuderia Italia")
+    assert.equal(displayTeamName("Dallara", 1993), "Dallara")
+
+    assert.equal(displayTeamName("Lola", 1986), "Lola")
+    assert.equal(displayTeamName("Parnelli", 1975), "Parnelli")
+    assert.equal(displayTeamName("De Tomaso", 1970), "De Tomaso")
+    assert.equal(displayTeamName("Rebaque", 1979), "Rebaque")
   })
 })
