@@ -24,6 +24,10 @@ test("DriverCollectibleCard implementa padrão Apex Edition V6 (5 identidades de
   assert.match(cardSource, /driver\.headshot_url \?\? standing\?\.headshot_url \?\? null/)
   assert.match(cardSource, /mediaUrl\(rawPhoto, 960\)/)
   assert.doesNotMatch(cardSource, /mediaUrl\(rawPhoto, 240\)/)
+
+  // Enquadramento global sem corte superior (OP-PILOTOS.08)
+  assert.match(cardSource, /origin-top translate-y-\[4px\] scale-\[2\.55\]/)
+  assert.doesNotMatch(cardSource, /origin-\[50%_5%\]/)
   assert.match(cardSource, /onError=\{\(\) => setBroken\(true\)\}/)
   assert.match(cardSource, /Foil Crest/)
   assert.match(cardSource, /\{monogram\}/)

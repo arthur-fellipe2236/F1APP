@@ -490,7 +490,7 @@ export function DriverCollectibleCard({
                 className={cn(
                   "h-full max-h-full w-auto max-w-full transition-transform duration-300",
                   isTall2026Cutout
-                    ? "origin-[50%_5%] translate-y-[10px] scale-[2.82] object-contain object-top"
+                    ? "origin-top translate-y-[4px] scale-[2.55] object-contain object-top"
                     : isWiki
                       ? "object-cover object-top"
                       : "origin-bottom scale-[1.02] object-contain object-bottom",
