@@ -210,3 +210,53 @@ def test_2026_ocon_camara_and_full_2027_grid_haas_only_camara(client, app):
     assert len(haas_2027) == 1
     assert haas_2027[0]["id"] == 826
     assert "2026haasrafcam01right.webp" in haas_2027[0]["headshot_url"]
+
+
+def test_2026_replaces_14_thumbnail_urls_with_official_highres_portraits(client, app):
+    with app.app_context():
+        RaceResult.query.delete()
+        DriverSeasonPhoto.query.delete()
+        Driver.query.delete()
+        db.session.flush()
+
+        teams = {
+            "McLaren": _get_or_create_team("McLaren", base_country="UK", engine_manufacturer="Mercedes", founded_year=1966),
+            "Mercedes": _get_or_create_team("Mercedes", base_country="Germany", engine_manufacturer="Mercedes", founded_year=1954),
+            "Red Bull Racing": _get_or_create_team("Red Bull Racing", base_country="Austria", engine_manufacturer="Honda", founded_year=2005),
+            "Ferrari": _get_or_create_team("Ferrari", base_country="Italy", engine_manufacturer="Ferrari", founded_year=1950),
+            "Williams": _get_or_create_team("Williams", base_country="UK", engine_manufacturer="Mercedes", founded_year=1977),
+            "Aston Martin": _get_or_create_team("Aston Martin", base_country="UK", engine_manufacturer="Honda", founded_year=2021),
+            "Alpine": _get_or_create_team("Alpine", base_country="France", engine_manufacturer="Mercedes", founded_year=2021),
+            "Haas": _get_or_create_team("Haas", base_country="USA", engine_manufacturer="Ferrari", founded_year=2016),
+            "Racing Bulls": _get_or_create_team("Racing Bulls", base_country="Italy", engine_manufacturer="Honda", founded_year=2024),
+        }
+
+        drivers_14 = [
+            (34, "Lando", "Norris", "NOR", 1, "British", "McLaren", "2026mclarenlannor01right.webp"),
+            (39, "Oscar", "Piastri", "PIA", 81, "Australian", "McLaren", "2026mclarenoscpia01right.webp"),
+            (36, "George", "Russell", "RUS", 63, "British", "Mercedes", "2026mercedesgeorus01right.webp"),
+            (13, "Max", "Verstappen", "VER", 3, "Dutch", "Red Bull Racing", "2026redbullracingmaxver01right.webp"),
+            (32, "Charles", "Leclerc", "LEC", 16, "Monegasque", "Ferrari", "2026ferrarichalec01right.webp"),
+            (1, "Lewis", "Hamilton", "HAM", 44, "British", "Ferrari", "2026ferrarilewham01right.webp"),
+            (35, "Alexander", "Albon", "ALB", 23, "Thai", "Williams", "2026williamsalealb01right.webp"),
+            (9, "Carlos", "Sainz", "SAI", 55, "Spanish", "Williams", "2026williamscarsai01right.webp"),
+            (20, "Fernando", "Alonso", "ALO", 14, "Spanish", "Aston Martin", "2026astonmartinferalo01right.webp"),
+            (29, "Lance", "Stroll", "STR", 18, "Canadian", "Aston Martin", "2026astonmartinlanstr01right.webp"),
+            (31, "Pierre", "Gasly", "GAS", 10, "French", "Alpine", "2026alpinepiegas01right.webp"),
+            (49, "Franco", "Colapinto", "COL", 43, "Argentine", "Alpine", "2026alpinefracol01right.webp"),
+            (43, "Oliver", "Bearman", "BEA", 87, "British", "Haas", "2026haasolibea01right.webp"),
+            (45, "Liam", "Lawson", "LAW", 30, "New Zealander", "Racing Bulls", "2026racingbullslialaw01right.webp"),
+        ]
+        for d_id, fn, ln, code, num, nat, t_name, _ in drivers_14:
+            thumb = f"https://media.formula1.com/d_driver_fallback_image.png/content/dam/fom-website/drivers/{fn[0]}/{code}_{fn}_{ln}/{code.lower()}.png.transform/1col/image.png"
+            _get_or_create_driver(d_id, fn, ln, code=code, permanent_number=num, nationality=nat, team_id=teams[t_name].id, headshot_url=thumb)
+            db.session.add(DriverSeasonPhoto(driver_id=d_id, season=2026, photo_url=thumb))
+        db.session.commit()
+
+    resp = client.get("/api/v1/drivers?series=f1&season=2026&per_page=50")
+    assert resp.status_code == 200
+    by_id = {d["id"]: d for d in resp.get_json()["data"]}
+    for d_id, _, _, _, _, _, _, expected_file in drivers_14:
+        url = by_id[d_id]["headshot_url"]
+        assert ".transform/1col/image.png" not in url
+        assert expected_file in url
