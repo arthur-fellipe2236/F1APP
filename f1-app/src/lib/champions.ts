@@ -527,3 +527,48 @@ export function buildHallOfChampionsTable(
     lastSeason: Number.isFinite(maxSeason) ? maxSeason : LAST_OFFICIAL_CHAMPIONSHIP_SEASON,
   }
 }
+
+/**
+ * Formata anos de títulos agrupando sequências consecutivas (ex.: 1999–2004).
+ * Ignora valores inválidos ou duplicados e retorna null quando não há anos válidos.
+ */
+export function formatTitleYears(
+  years: readonly number[] | null | undefined,
+): string | null {
+  if (!Array.isArray(years) || years.length === 0) {
+    return null
+  }
+
+  const valid = Array.from(
+    new Set(
+      years.filter(
+        (year): year is number =>
+          typeof year === "number" &&
+          Number.isInteger(year) &&
+          year >= FIRST_DRIVERS_CHAMPIONSHIP_SEASON,
+      ),
+    ),
+  ).sort((a, b) => a - b)
+
+  if (valid.length === 0) {
+    return null
+  }
+
+  const segments: string[] = []
+  let start = valid[0]
+  let end = valid[0]
+
+  for (let i = 1; i < valid.length; i += 1) {
+    const current = valid[i]
+    if (current === end + 1) {
+      end = current
+    } else {
+      segments.push(start === end ? `${start}` : `${start}–${end}`)
+      start = current
+      end = current
+    }
+  }
+  segments.push(start === end ? `${start}` : `${start}–${end}`)
+
+  return segments.join(", ")
+}
