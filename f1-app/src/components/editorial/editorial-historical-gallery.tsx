@@ -14,6 +14,7 @@ import {
   RefreshCw,
   Trophy,
   Users,
+  X,
 } from "lucide-react"
 
 import {
@@ -25,6 +26,7 @@ import {
 } from "@/components/ui/dialog"
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs"
 import { api, type DriverStanding, type Team, type TeamStanding } from "@/lib/api"
+import { formatPoints } from "@/lib/format"
 import {
   findNarrativeForTeam,
   historicalNarrativeStore,
@@ -32,8 +34,12 @@ import {
   type SeasonNarrativesFile,
 } from "@/lib/historical-narratives"
 import {
+  filterScoringTeams,
   findDriverStandingsForTeam,
+  findScoringDriversForTeam,
   findTeamStandingForSeason,
+  getHistoricalOfficialTeamName,
+  getHistoricalStandingsEraLabel,
   isPreConstructorsEra,
 } from "@/lib/historical-team-modal"
 import { createRequestGate } from "@/lib/request-gate"
@@ -91,6 +97,7 @@ export function EditorialHistoricalGallery({
   const [manifest, setManifest] = useState<SeasonLogosManifest | null>(null)
   const [teams, setTeams] = useState<Team[]>([])
   const [brokenLogos, setBrokenLogos] = useState<Record<string, boolean>>({})
+  const [activeBubbleTeam, setActiveBubbleTeam] = useState<Team | null>(null)
   const [selectedTeam, setSelectedTeam] = useState<Team | null>(null)
   const [seasonStandings, setSeasonStandings] = useState<{
     teams: TeamStanding[]
@@ -109,6 +116,8 @@ export function EditorialHistoricalGallery({
   const [teamsError, setTeamsError] = useState<string | null>(null)
 
   const toggleButtonRef = useRef<HTMLButtonElement | null>(null)
+  const bubbleRef = useRef<HTMLDivElement | null>(null)
+  const bubbleTriggerRef = useRef<HTMLButtonElement | null>(null)
   const teamsCacheRef = useRef<Map<number, Team[]>>(new Map())
   const standingsCacheRef = useRef<
     Map<number, { teams: TeamStanding[]; drivers: DriverStanding[] }>
@@ -269,6 +278,11 @@ export function EditorialHistoricalGallery({
     }
   }, [])
 
+  useEffect(() => {
+    if (!expanded || !isF1 || selectedSeason == null) return
+    void loadStandingsForSeason(selectedSeason)
+  }, [expanded, isF1, selectedSeason, loadStandingsForSeason])
+
   const loadNarrativeForSeason = useCallback(async (seasonYear: number) => {
     const token = narrativeGateRef.current.begin()
     setNarrativeLoading(true)
@@ -314,6 +328,7 @@ export function EditorialHistoricalGallery({
     if (!Number.isFinite(nextSeason) || nextSeason <= 0) return
     standingsGateRef.current.invalidate()
     narrativeGateRef.current.invalidate()
+    setActiveBubbleTeam(null)
     setSelectedTeam(null)
     setSeasonStandings(null)
     setSeasonNarratives(null)
@@ -325,7 +340,18 @@ export function EditorialHistoricalGallery({
     void loadTeamsForSeason(nextSeason)
   }
 
+  const handleToggleBubble = (team: Team, trigger?: HTMLButtonElement | null) => {
+    setActiveBubbleTeam((prev) => {
+      if (prev && prev.id === team.id && prev.name === team.name) {
+        return null
+      }
+      bubbleTriggerRef.current = trigger ?? null
+      return team
+    })
+  }
+
   const handleSelectTeam = (team: Team) => {
+    setActiveBubbleTeam(null)
     setSelectedTeam(team)
     setActiveModalTab("historia")
     if (selectedSeason != null) {
@@ -335,35 +361,72 @@ export function EditorialHistoricalGallery({
   }
 
   const handleCloseModal = () => {
-    standingsGateRef.current.invalidate()
-    narrativeGateRef.current.invalidate()
     setSelectedTeam(null)
     setActiveModalTab("historia")
   }
 
   const handlePanelKeyDown = (event: React.KeyboardEvent<HTMLDivElement>) => {
-    if (event.key === "Escape" && expanded) {
-      event.preventDefault()
-      setExpanded(false)
-      toggleButtonRef.current?.focus()
+    if (event.key === "Escape") {
+      if (activeBubbleTeam) {
+        event.preventDefault()
+        event.stopPropagation()
+        setActiveBubbleTeam(null)
+        bubbleTriggerRef.current?.focus()
+        return
+      }
+      if (expanded) {
+        event.preventDefault()
+        setExpanded(false)
+        toggleButtonRef.current?.focus()
+      }
     }
   }
+
+  useEffect(() => {
+    if (!activeBubbleTeam) return
+    const handlePointerDown = (event: PointerEvent) => {
+      const target = event.target as Node | null
+      if (!target) return
+      if (bubbleRef.current?.contains(target)) return
+      if (bubbleTriggerRef.current?.contains(target)) return
+      setActiveBubbleTeam(null)
+    }
+    const handleKeyDown = (event: KeyboardEvent) => {
+      if (event.key === "Escape") {
+        event.preventDefault()
+        event.stopPropagation()
+        setActiveBubbleTeam(null)
+        bubbleTriggerRef.current?.focus()
+      }
+    }
+    document.addEventListener("pointerdown", handlePointerDown)
+    document.addEventListener("keydown", handleKeyDown, true)
+    return () => {
+      document.removeEventListener("pointerdown", handlePointerDown)
+      document.removeEventListener("keydown", handleKeyDown, true)
+    }
+  }, [activeBubbleTeam])
 
   const markLogoBroken = (key: string) => {
     setBrokenLogos((prev) => (prev[key] ? prev : { ...prev, [key]: true }))
   }
 
+  const scoringTeams = filterScoringTeams(teams, seasonStandings?.teams, selectedSeason)
+
   const statusText = (() => {
     if (!isF1) return `Acervo histórico disponível exclusivamente para Fórmula 1.`
     if (bootstrapLoading) return "Carregando temporadas disponíveis..."
     if (bootstrapError) return bootstrapError
-    if (teamsLoading && selectedSeason) return `Carregando equipes da temporada ${selectedSeason}...`
-    if (teamsError) return teamsError
-    if (selectedSeason && teams.length === 0) {
-      return `Nenhuma equipe encontrada para a temporada ${selectedSeason}.`
+    if ((teamsLoading || standingsLoading) && selectedSeason) {
+      return `Carregando equipes da temporada ${selectedSeason}...`
     }
-    if (selectedSeason && teams.length > 0) {
-      return `${teams.length} equipes carregadas para a temporada ${selectedSeason}.`
+    if (teamsError) return teamsError
+    if (standingsError) return standingsError
+    if (selectedSeason && scoringTeams.length === 0) {
+      return `Nenhuma equipe pontuadora encontrada para a temporada ${selectedSeason}.`
+    }
+    if (selectedSeason && scoringTeams.length > 0) {
+      return `${scoringTeams.length} equipes pontuadoras carregadas para a temporada ${selectedSeason}.`
     }
     return ""
   })()
@@ -486,25 +549,28 @@ export function EditorialHistoricalGallery({
                   Tentar novamente
                 </button>
               </div>
-            ) : teamsError && selectedSeason ? (
+            ) : (teamsError || standingsError) && selectedSeason ? (
               <div
                 role="alert"
                 className="rounded-lg border border-[var(--border-accent)] bg-[var(--bg-surface-elevated)] p-4 flex flex-col gap-2"
               >
                 <p className="text-xs text-[var(--text-body)] flex items-start gap-2">
                   <AlertCircle className="h-4 w-4 shrink-0 text-[var(--theme-primary)]" />
-                  <span>{teamsError}</span>
+                  <span>{teamsError || standingsError}</span>
                 </p>
                 <button
                   type="button"
-                  onClick={() => void loadTeamsForSeason(selectedSeason)}
+                  onClick={() => {
+                    void loadTeamsForSeason(selectedSeason)
+                    void loadStandingsForSeason(selectedSeason)
+                  }}
                   className="self-start inline-flex items-center gap-1.5 rounded border border-[var(--border-medium)] px-2.5 py-1 text-[11px] font-medium text-[var(--text-headline)] hover:bg-white/5 transition-colors cursor-pointer"
                 >
                   <RefreshCw className="h-3 w-3" />
                   Tentar novamente
                 </button>
               </div>
-            ) : bootstrapLoading || teamsLoading ? (
+            ) : bootstrapLoading || teamsLoading || standingsLoading ? (
               <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-3">
                 {[0, 1, 2, 3].map((idx) => (
                   <div
@@ -517,13 +583,15 @@ export function EditorialHistoricalGallery({
                   </div>
                 ))}
               </div>
-            ) : selectedSeason && teams.length === 0 ? (
+            ) : selectedSeason && scoringTeams.length === 0 ? (
               <p className="text-xs text-[var(--text-muted)]">
-                Nenhuma equipe retornada pela API oficial para a temporada {selectedSeason}.
+                Nenhuma equipe pontuadora encontrada para a temporada {selectedSeason}.
               </p>
             ) : (
               <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-3">
-                {teams.map((team) => {
+                {scoringTeams.map((team, index) => {
+                  const isSmLastCol = (index + 1) % 3 === 0
+                  const isMdLastCol = (index + 1) % 4 === 0
                   const teamName =
                     typeof team.name === "string" && team.name.trim().length > 0
                       ? team.name.trim()
@@ -535,15 +603,31 @@ export function EditorialHistoricalGallery({
                   const metaText = [team.base_country, team.engine_manufacturer]
                     .filter((part): part is string => typeof part === "string" && part.trim().length > 0)
                     .join(" • ")
+                  const isBubbleOpen = Boolean(
+                    activeBubbleTeam &&
+                      activeBubbleTeam.id === team.id &&
+                      activeBubbleTeam.name === team.name,
+                  )
+                  const bubbleStanding =
+                    selectedSeason != null
+                      ? findTeamStandingForSeason(team, seasonStandings?.teams, selectedSeason)
+                      : null
+                  const bubbleDrivers =
+                    selectedSeason != null
+                      ? findScoringDriversForTeam(team, seasonStandings?.drivers, selectedSeason)
+                      : []
+                  const bubbleOfficialName = getHistoricalOfficialTeamName(teamName, selectedSeason)
+                  const bubbleEraLabel = getHistoricalStandingsEraLabel(selectedSeason)
 
                   return (
                     <article
                       key={`${team.id}-${teamName}`}
-                      className="rounded-lg border border-[var(--border-fine)] bg-[var(--bg-surface-elevated)] p-3 flex flex-col gap-2"
+                      className="relative rounded-lg border border-[var(--border-fine)] bg-[var(--bg-surface-elevated)] p-3 flex flex-col gap-2"
                     >
                       <button
                         type="button"
-                        onClick={() => handleSelectTeam(team)}
+                        onClick={(event) => handleToggleBubble(team, event.currentTarget)}
+                        aria-expanded={isBubbleOpen}
                         aria-label={`Ver histórico de ${teamName} na temporada ${seasonKey}`}
                         className="h-16 w-full rounded-md bg-black/25 border border-[var(--border-fine)] flex items-center justify-center p-2 overflow-hidden cursor-pointer hover:border-[var(--theme-primary)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--theme-primary)] transition-colors"
                       >
@@ -572,6 +656,93 @@ export function EditorialHistoricalGallery({
                           {metaText}
                         </p>
                       )}
+
+                      {isBubbleOpen && selectedSeason != null ? (
+                        <>
+                          <div
+                            className="fixed inset-0 z-30 bg-black/40 sm:hidden"
+                            aria-hidden="true"
+                            onClick={() => setActiveBubbleTeam(null)}
+                          />
+                          <div
+                            ref={bubbleRef}
+                            role="dialog"
+                            aria-label={`Resumo histórico de ${bubbleOfficialName} (${selectedSeason})`}
+                            className={cn(
+                              "fixed inset-x-3 bottom-3 z-40 rounded-lg border border-[var(--border-medium)] bg-[var(--bg-surface)] p-3.5 shadow-xl sm:inset-x-auto sm:bottom-auto sm:absolute sm:top-full sm:mt-2 sm:w-80 sm:max-w-[calc(100vw-2rem)] sm:z-30 space-y-2.5",
+                              isSmLastCol ? "sm:right-0 sm:left-auto" : "sm:left-0 sm:right-auto",
+                              isMdLastCol ? "md:right-0 md:left-auto" : "md:left-0 md:right-auto",
+                            )}
+                          >
+                            <div className="flex items-start justify-between gap-2">
+                              <div className="min-w-0">
+                                <span className="block font-mono text-[9.5px] font-bold uppercase tracking-wider text-[var(--theme-primary)]">
+                                  {bubbleEraLabel} · {selectedSeason}
+                                </span>
+                                <h5 className="text-sm font-bold leading-snug text-[var(--text-headline)] break-words">
+                                  {bubbleOfficialName}
+                                </h5>
+                              </div>
+                              <button
+                                type="button"
+                                onClick={() => {
+                                  setActiveBubbleTeam(null)
+                                  bubbleTriggerRef.current?.focus()
+                                }}
+                                aria-label="Fechar resumo da equipe"
+                                className="shrink-0 rounded p-1 text-[var(--text-muted)] hover:bg-white/10 hover:text-[var(--text-headline)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--theme-primary)] cursor-pointer"
+                              >
+                                <X className="h-3.5 w-3.5" aria-hidden="true" />
+                              </button>
+                            </div>
+
+                            <div className="flex items-center justify-between gap-2 rounded border border-[var(--border-fine)] bg-[var(--bg-surface-elevated)] px-2.5 py-1.5 font-mono text-xs">
+                              <span className="text-[var(--text-muted)]">
+                                Posição:{" "}
+                                <strong className="text-[var(--text-headline)]">
+                                  {bubbleStanding?.position != null
+                                    ? `${bubbleStanding.position}º`
+                                    : "—"}
+                                </strong>
+                              </span>
+                              <span className="font-bold text-[var(--text-headline)] tabular-nums">
+                                {bubbleStanding?.points != null
+                                  ? `${formatPoints(bubbleStanding.points)} pts`
+                                  : "—"}
+                              </span>
+                            </div>
+
+                            {bubbleDrivers.length > 0 ? (
+                              <div className="space-y-1">
+                                <div className="font-mono text-[9.5px] font-bold uppercase tracking-wider text-[var(--text-muted)]">
+                                  Pilotos pontuadores
+                                </div>
+                                <ul className="space-y-1 max-h-28 overflow-y-auto pr-1 text-xs">
+                                  {bubbleDrivers.map((driver) => (
+                                    <li
+                                      key={`${driver.driver_id}:${driver.driver_name}`}
+                                      className="flex items-center justify-between gap-2 text-[var(--text-body)]"
+                                    >
+                                      <span className="min-w-0 truncate">{driver.driver_name}</span>
+                                      <span className="shrink-0 font-mono text-[11px] font-semibold tabular-nums text-[var(--text-headline)]">
+                                        {formatPoints(driver.points)} pts
+                                      </span>
+                                    </li>
+                                  ))}
+                                </ul>
+                              </div>
+                            ) : null}
+
+                            <button
+                              type="button"
+                              onClick={() => handleSelectTeam(team)}
+                              className="w-full rounded border border-[var(--border-medium)] bg-[var(--bg-surface-elevated)] px-3 py-1.5 text-xs font-semibold text-[var(--text-headline)] hover:border-[var(--theme-primary)] transition-colors cursor-pointer"
+                            >
+                              Ver ficha completa
+                            </button>
+                          </div>
+                        </>
+                      ) : null}
                     </article>
                   )
                 })}

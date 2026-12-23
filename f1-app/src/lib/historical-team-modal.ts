@@ -14,6 +14,46 @@ export function isPreConstructorsEra(season: number | null | undefined): boolean
   return typeof season === "number" && season >= 1950 && season <= 1957
 }
 
+export function getHistoricalStandingsEraLabel(season: number | null | undefined): string {
+  return isPreConstructorsEra(season)
+    ? "Classificação Operacional F1APP"
+    : "Campeonato de Construtores"
+}
+
+export function hasTeamScoredInSeason(
+  team: Team,
+  teamStandings: TeamStanding[] | null | undefined,
+  season: number | null | undefined,
+): boolean {
+  if (typeof season !== "number" || !Number.isFinite(season)) return false
+  const standing = findTeamStandingForSeason(team, teamStandings, season)
+  return Boolean(
+    standing &&
+      typeof standing.points === "number" &&
+      Number.isFinite(standing.points) &&
+      standing.points > 0,
+  )
+}
+
+export function filterScoringTeams(
+  teams: Team[],
+  teamStandings: TeamStanding[] | null | undefined,
+  season: number | null | undefined,
+): Team[] {
+  if (!Array.isArray(teams) || teams.length === 0) return []
+  return teams.filter((team) => hasTeamScoredInSeason(team, teamStandings, season))
+}
+
+export function findScoringDriversForTeam(
+  team: Team,
+  driverStandings: DriverStanding[] | null | undefined,
+  season: number,
+): DriverStanding[] {
+  return findDriverStandingsForTeam(team, driverStandings, season).filter(
+    (driver) => typeof driver.points === "number" && Number.isFinite(driver.points) && driver.points > 0,
+  )
+}
+
 export function getHistoricalOfficialTeamName(
   teamName: string | null | undefined,
   season: number | null | undefined,
