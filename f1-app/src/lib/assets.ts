@@ -3981,7 +3981,8 @@ export function displayTeamName(name: string | null, season?: number): string {
   }
   if (normalized === "sauber" || normalized === "kick sauber" || normalized === "stake f1 team") {
     if (season === 2024 || season === 2025) return "Stake F1 Team Kick Sauber"
-    if (season && season >= 1993 && season <= 2005) return "Sauber"
+    if (season === 1993) return "Team Sauber Formula 1"
+    if (season && season >= 1994 && season <= 2005) return "Sauber"
     if (season === 2010) return "BMW Sauber F1 Team"
     if (season && season >= 2011 && season <= 2017) return "Sauber F1 Team"
     if (season === 2018) return "Alfa Romeo Sauber F1 Team"
@@ -4010,7 +4011,12 @@ export function displayTeamName(name: string | null, season?: number): string {
   if (normalized === "lotus") {
     if (season === 2010) return "Lotus Racing"
     if (season === 2011) return "Team Lotus"
-    if (season && season >= 1968 && season <= 1969) return "Gold Leaf Team Lotus"
+    if (season && season >= 1968 && season <= 1971) return "Gold Leaf Team Lotus"
+    if (season && season >= 1972 && season <= 1978) return "John Player Team Lotus"
+    if (season === 1979) return "Martini Racing Team Lotus"
+    if (season === 1980) return "Team Essex Lotus"
+    if (season && season >= 1981 && season <= 1986) return "John Player Team Lotus"
+    if (season && season >= 1987 && season <= 1990) return "Camel Team Lotus"
     return "Team Lotus"
   }
   if (normalized === "caterham") return "Caterham F1 Team"
@@ -4049,7 +4055,9 @@ export function displayTeamName(name: string | null, season?: number): string {
     return "Lucky Strike BAR Honda"
   }
   if (normalized === "jordan") {
-    if (season && season >= 1991 && season <= 1995) return "Jordan Grand Prix"
+    if (season === 1991) return "Team 7UP Jordan"
+    if (season && season >= 1992 && season <= 1993) return "Sasol Jordan"
+    if (season && season >= 1994 && season <= 1995) return "Jordan Grand Prix"
     if (season && season >= 1996 && season <= 2002) return "Jordan Grand Prix Buzzin Hornets"
     if (season && season >= 2003 && season <= 2005) return "Jordan Grand Prix Bitten Hisses"
     return "Jordan Grand Prix"
@@ -4061,12 +4069,13 @@ export function displayTeamName(name: string | null, season?: number): string {
   }
   if (normalized === "footwork") return "Arrows Footwork"
   if (normalized === "arrows") {
+    if (season && season >= 1978 && season <= 1990) return "Arrows Grand Prix International"
     if (season && season >= 2000 && season <= 2002) return "Orange Arrows"
     return "Arrows"
   }
   if (normalized === "benetton") {
     if (season && season >= 1986 && season <= 1990) return "Benetton Formula United Colors of Benetton"
-    if (season && season >= 1991 && season <= 1993) return "Benetton Formula United Colors"
+    if (season && season >= 1991 && season <= 1993) return "Camel Benetton Ford"
     if (season && season >= 1994 && season <= 2001) return "Benetton Formula Mild Seven"
     return "Benetton Formula"
   }
@@ -4083,9 +4092,20 @@ export function displayTeamName(name: string | null, season?: number): string {
     return "Stewart Grand Prix"
   }
   if (normalized === "tyrrell") {
-    if (season && season >= 1970 && season <= 1979) return "Tyrrell Racing One Team Elf"
-    if (season && season >= 1980 && season <= 1992) return "Tyrrell Candy Braun"
-    if (season && season >= 1993 && season <= 1998) return "Tyrrell Mild Seven"
+    if (season === 1970) return "Tyrrell Racing Organisation"
+    if (season && season >= 1971 && season <= 1978) return "Elf Team Tyrrell"
+    if (season === 1979) return "Team Tyrrell"
+    if (season === 1980) return "Candy Team Tyrrell"
+    if (season === 1981) return "Tyrrell Racing Team"
+    if (season === 1982) return "Team Tyrrell"
+    if (season === 1983) return "Benetton Tyrrell Team"
+    if (season === 1984) return "Tyrrell Racing Organisation"
+    if (season === 1985) return "Tyrrell Team"
+    if (season && season >= 1986 && season <= 1987) return "Data General Team Tyrrell"
+    if (season && season >= 1988 && season <= 1990) return "Tyrrell Racing Organisation"
+    if (season === 1991) return "Braun Tyrrell Honda"
+    if (season && season >= 1992 && season <= 1993) return "Tyrrell Racing Organisation"
+    if (season && season >= 1994 && season <= 1998) return "Tyrrell Mild Seven"
     return "Tyrrell Racing"
   }
   if (normalized === "ligier") {
@@ -4113,6 +4133,7 @@ export function displayTeamName(name: string | null, season?: number): string {
     return "Modena Team Lambo"
   }
   if (normalized === "fittipaldi") {
+    if (season && season >= 1975 && season <= 1979) return "Copersucar-Fittipaldi"
     return "Fittipaldi Automotive"
   }
   if (normalized === "theodore") {
@@ -4163,7 +4184,10 @@ export function displayTeamName(name: string | null, season?: number): string {
   }
 
   if (normalized === "alfa romeo" || normalized === "alfa romeo f1 team") {
-    if (season && ((season >= 1950 && season <= 1951) || (season >= 1979 && season <= 1985))) return "Alfa Romeo"
+    if (season && season >= 1950 && season <= 1951) return "Alfa Romeo"
+    if (season === 1979) return "Autodelta"
+    if (season && season >= 1980 && season <= 1983) return "Marlboro Team Alfa Romeo"
+    if (season && season >= 1984 && season <= 1985) return "Benetton Team Alfa Romeo"
     if (season === 2019) return "Alfa Romeo Racing"
     if (season && season >= 2020 && season <= 2021) return "Alfa Romeo Racing ORLEN"
     if (season === 2022) return "Alfa Romeo F1 Team ORLEN"
@@ -4190,7 +4214,10 @@ export function displayTeamName(name: string | null, season?: number): string {
   }
 
   if (normalized === "mclaren" || normalized === "mclaren f1 team") {
-    if (season && season >= 1966 && season <= 1980) return "Bruce McLaren Motor Racing"
+    if (season && season >= 1966 && season <= 1971) return "Bruce McLaren Motor Racing"
+    if (season && season >= 1972 && season <= 1973) return "Yardley Team McLaren"
+    if (season && season >= 1974 && season <= 1977) return "Marlboro Team Texaco"
+    if (season && season >= 1978 && season <= 1980) return "Marlboro Team McLaren"
     if (season && season >= 1981 && season <= 1996) return "Marlboro McLaren International"
     if (season && season >= 1997 && season <= 2005) return "West McLaren Mercedes"
     if (season === 2006) return "Team McLaren Mercedes"
@@ -4201,16 +4228,27 @@ export function displayTeamName(name: string | null, season?: number): string {
     return "McLaren F1 Team"
   }
 
-  // Onda 2 (1950-1969): delimitacao estrita por temporada, sem vazamento para 1970+
+  // Onda 2 (1950-1969) e Onda 3 (1970-1993): delimitacao estrita por temporada
   if (normalized === "brabham") {
     if (season && season >= 1962 && season <= 1968) return "Brabham Racing Organisation"
-    if (season === 1969) return "Motor Racing Developments"
+    if (season && ((season >= 1969 && season <= 1974) || (season >= 1989 && season <= 1992))) {
+      return "Motor Racing Developments"
+    }
+    if (season && season >= 1975 && season <= 1977) return "Martini Racing"
+    if (season && season >= 1978 && season <= 1982) return "Parmalat Racing Team"
+    if (season === 1983) return "Fila Sport"
+    if (season === 1984) return "MRD International"
+    if (season && season >= 1985 && season <= 1987) return "Motor Racing Developments Ltd."
     return name
   }
   if (normalized === "brm") {
     if (season && ((season >= 1951 && season <= 1953) || (season >= 1956 && season <= 1969))) {
       return "British Racing Motors"
     }
+    if (season && season >= 1970 && season <= 1971) return "Yardley Team BRM"
+    if (season && season >= 1972 && season <= 1973) return "Marlboro BRM"
+    if (season === 1974) return "Team Motul BRM"
+    if (season && season >= 1975 && season <= 1977) return "Stanley BRM"
     return name
   }
   if (normalized === "cooper") {
@@ -4264,6 +4302,7 @@ export function displayTeamName(name: string | null, season?: number): string {
   if (normalized === "matra") {
     if (season === 1967) return "Matra Sports"
     if (season && season >= 1968 && season <= 1969) return "Matra International"
+    if (season && season >= 1970 && season <= 1972) return "Equipe Matra Sports"
     return name
   }
   if (normalized === "talbot-lago") {
@@ -4304,6 +4343,70 @@ export function displayTeamName(name: string | null, season?: number): string {
   }
   if (normalized === "eagle") {
     if (season && season >= 1966 && season <= 1968) return "Anglo American Racers"
+    return name
+  }
+
+  // Onda 3 (1970-1993): P1 e P2 documentadas, sem vazamento para 1994+
+  if (normalized === "march") {
+    if (
+      season &&
+      ((season >= 1970 && season <= 1977) || (season >= 1981 && season <= 1982) || season === 1992)
+    ) {
+      return "March Engineering"
+    }
+    if (season && season >= 1987 && season <= 1989) return "Leyton House March Racing Team"
+    return name
+  }
+  if (normalized === "surtees") {
+    if (season && season >= 1970 && season <= 1978) return "Surtees Racing Organisation"
+    return name
+  }
+  if (normalized === "wolf") {
+    if (season && season >= 1977 && season <= 1979) return "Walter Wolf Racing"
+    return name
+  }
+  if (normalized === "toleman") {
+    if (season && season >= 1981 && season <= 1985) return "Toleman Group Motorsport"
+    return name
+  }
+  if (normalized === "hesketh") {
+    if (season && season >= 1974 && season <= 1978) return "Hesketh Racing"
+    return name
+  }
+  if (normalized === "penske") {
+    if (season && season >= 1974 && season <= 1977) return "Penske Cars"
+    return name
+  }
+  if (normalized === "osella") {
+    if (season && season >= 1980 && season <= 1990) return "Osella Squadra Corse"
+    return name
+  }
+  if (normalized === "larrousse") {
+    if (season && season >= 1987 && season <= 1993) return "Equipe Larrousse"
+    return name
+  }
+  if (normalized === "ags") {
+    if (season && season >= 1986 && season <= 1991) return "Automobiles Gonfaronnaises Sportives"
+    return name
+  }
+  if (normalized === "zakspeed") {
+    if (season && season >= 1985 && season <= 1989) return "West Zakspeed Racing"
+    return name
+  }
+  if (normalized === "coloni") {
+    if (season && season >= 1987 && season <= 1989) return "Coloni Racing"
+    return name
+  }
+  if (normalized === "onyx") {
+    if (season === 1989) return "Moneytron Onyx Formula One"
+    return name
+  }
+  if (normalized === "rial") {
+    if (season && season >= 1988 && season <= 1989) return "Rial Racing"
+    return name
+  }
+  if (normalized === "dallara") {
+    if (season && season >= 1988 && season <= 1992) return "BMS Scuderia Italia"
     return name
   }
 
