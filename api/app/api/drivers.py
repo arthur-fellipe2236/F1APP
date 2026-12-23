@@ -178,10 +178,41 @@ def list_drivers():
                     func.lower(Driver.last_name).in_(["camara", "câmara"]),
                 )
             ).first()
-            f1_2027_ids = [34, 39, 36, 238, 13, 46, 32, 1, 35, 9, 20, 29, 31, 49]
+            # Mantem os 20 pilotos das demais equipes do grid sem excluir nenhum outro piloto,
+            # e substitui a dupla da Haas (Ocon/Bearman) exclusivamente por Rafael Camara.
+            f1_2027_non_haas_ids = [
+                34, 39, 36, 238, 13, 46, 32, 1, 35, 9,
+                20, 29, 31, 49, 236, 47, 45, 48, 237, 18,
+            ]
+            race_2027_ids = [
+                row[0]
+                for row in (
+                    db.session.query(RaceResult.driver_id)
+                    .join(Race, RaceResult.race_id == Race.id)
+                    .filter(Race.season == 2027, Race.series == "f1")
+                    .distinct()
+                    .all()
+                )
+            ]
+            excluded_haas_ids = {27, 43}
+            if haas_team:
+                haas_driver_ids = [
+                    row[0]
+                    for row in db.session.query(Driver.id)
+                    .filter(Driver.team_id == haas_team.id)
+                    .all()
+                ]
+                excluded_haas_ids.update(haas_driver_ids)
+            if camara:
+                excluded_haas_ids.discard(camara.id)
+
+            f1_2027_ids = list(f1_2027_non_haas_ids)
             if camara and camara.id not in f1_2027_ids:
-                f1_2027_ids.append(camara.id)
-            f1_2027_ids.extend([236, 47, 45, 48, 237, 18])
+                f1_2027_ids.insert(14, camara.id)
+            for d_id in race_2027_ids:
+                if d_id not in excluded_haas_ids and d_id not in f1_2027_ids:
+                    f1_2027_ids.append(d_id)
+
             if team_id:
                 if haas_team and team_id == haas_team.id:
                     query = query.filter(Driver.id == camara.id) if camara else query.filter(Driver.id == -1)
