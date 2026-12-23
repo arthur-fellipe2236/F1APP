@@ -3942,16 +3942,16 @@ export function displayTeamName(name: string | null, season?: number): string {
     if (season === 2026) return "Mercedes-AMG PETRONAS Formula One Team"
     return name
   }
-  if (name === "Toro Rosso") {
+  if (normalized === "toro rosso") {
     return "Scuderia Toro Rosso"
   }
   
-  if (name === "Alpine" || name === "Alpine F1 Team" || name === "BWT Alpine" || name === "BWT Alpine F1 Team") {
+  if (normalized === "alpine" || normalized === "alpine f1 team" || normalized === "bwt alpine" || normalized === "bwt alpine f1 team") {
     if (season === 2021) return "Alpine F1 Team"
     if (season && season >= 2022) return "BWT Alpine F1 Team"
     return "BWT Alpine F1 Team"
   }
-  if (name === "Lotus F1") {
+  if (normalized === "lotus f1") {
     return "Lotus F1 Team"
   }
   if (normalized === "renault") {
@@ -3995,32 +3995,37 @@ export function displayTeamName(name: string | null, season?: number): string {
     if (season && season >= 2026) return "Cadillac Formula 1 Team"
     return "Cadillac Formula 1 Team"
   }
-  if (name === "BMW Sauber") return "BMW Sauber F1 Team"
-  if (name === "Virgin") {
+  if (normalized === "bmw sauber") return "BMW Sauber F1 Team"
+  if (normalized === "virgin") {
     if (season === 2010) return "Virgin Racing"
     if (season === 2011) return "Marussia Virgin"
     return "Virgin Racing"
   }
-  if (name === "Marussia") return "Marussia F1 Team"
-  if (name === "Manor Marussia") {
+  if (normalized === "marussia") return "Marussia F1 Team"
+  if (normalized === "manor marussia") {
     if (season === 2015) return "Manor Marussia F1 Team"
     if (season && season >= 2016) return "Manor Racing"
     return "Manor Racing"
   }
-  if (name === "Lotus") {
+  if (normalized === "lotus") {
     if (season === 2010) return "Lotus Racing"
     if (season === 2011) return "Team Lotus"
     return "Team Lotus"
   }
-  if (name === "Caterham") return "Caterham F1 Team"
-  if (name === "HRT") {
+  if (normalized === "caterham") return "Caterham F1 Team"
+  if (normalized === "hrt") {
     if (season === 2010) return "Hispania Racing Team"
     return "HRT F1 Team"
   }
-  if (name === "Brawn") {
-    return "Brawn GP Formula One Team"
+  if (
+    normalized === "brawn" ||
+    normalized === "brawn gp" ||
+    normalized === "brawn gp formula 1 team" ||
+    normalized === "brawn gp formula one team"
+  ) {
+    return "Brawn GP Formula 1 Team"
   }
-  if (name === "Toyota") {
+  if (normalized === "toyota") {
     if (season === 2002) return "Toyota Racing"
     if (season && season >= 2003 && season <= 2009) return "Panasonic Toyota Racing"
     return "Panasonic Toyota Racing"
@@ -4042,89 +4047,91 @@ export function displayTeamName(name: string | null, season?: number): string {
     if (season === 1999) return "British American Racing"
     return "Lucky Strike BAR Honda"
   }
-  if (name === "Jordan") {
+  if (normalized === "jordan") {
     if (season && season >= 1991 && season <= 1995) return "Jordan Grand Prix"
     if (season && season >= 1996 && season <= 2002) return "Jordan Grand Prix Buzzin Hornets"
     if (season && season >= 2003 && season <= 2005) return "Jordan Grand Prix Bitten Hisses"
     return "Jordan Grand Prix"
   }
-  if (name === "Jaguar") {
+  if (normalized === "jaguar") {
     if (season === 2000) return "Jaguar Racing Beck"
     if (season === 2001) return "Jaguar Racing HSBC"
     return "Jaguar Racing"
   }
-  if (name === "Footwork") return "Arrows Footwork"
-  if (name === "Arrows") {
+  if (normalized === "footwork") return "Arrows Footwork"
+  if (normalized === "arrows") {
     if (season && season >= 2000 && season <= 2002) return "Orange Arrows"
     return "Arrows"
   }
-  if (name === "Benetton") {
+  if (normalized === "benetton") {
     if (season && season >= 1986 && season <= 1990) return "Benetton Formula United Colors of Benetton"
     if (season && season >= 1991 && season <= 1993) return "Benetton Formula United Colors"
     if (season && season >= 1994 && season <= 2001) return "Benetton Formula Mild Seven"
     return "Benetton Formula"
   }
-  if (name === "Prost") {
+  if (normalized === "prost") {
     if (season === 1997) return "Prost Grand Prix Formula One Team"
     if (season && season >= 1998 && season <= 2000) return "Prost Grand Prix Yahoo!"
     if (season === 2001) return "Prost Grand Prix Acer"
     return "Prost Grand Prix"
   }
-  if (name === "Stewart") {
+  if (normalized === "stewart") {
     if (season === 1997) return "Stewart Grand Prix Formula One Team"
     if (season === 1998) return "Stewart Grand Prix MCI Worldcom"
     if (season === 1999) return "Stewart Lear"
     return "Stewart Grand Prix"
   }
-  if (name === "Tyrrell") {
+  if (normalized === "tyrrell") {
     if (season && season >= 1970 && season <= 1979) return "Tyrrell Racing One Team Elf"
     if (season && season >= 1980 && season <= 1992) return "Tyrrell Candy Braun"
     if (season && season >= 1993 && season <= 1998) return "Tyrrell Mild Seven"
     return "Tyrrell Racing"
   }
-  if (name === "Ligier") {
+  if (normalized === "ligier") {
     if (season && season >= 1976 && season <= 1985) return "Ligier F1 Team Gitanes"
     if (season && season >= 1986 && season <= 1992) return "Ligier Gitanes Blondes"
     if (season && season >= 1993 && season <= 1996) return "Ligier F1 Gauloises"
     return "Equipe Ligier"
   }
-  if (name === "Forti") {
+  if (normalized === "forti") {
     return "Forti Corse"
   }
-  if (name === "Pacific") {
+  if (normalized === "pacific") {
     return "Pacific Grand Prix"
   }
-  if (name === "Simtek") {
+  if (normalized === "simtek") {
     return "MTV Simtek Ford"
   }
-  if (name === "Leyton House") {
+  if (normalized === "leyton house") {
     return "Leyton House Racing"
   }
-  if (name === "Fondmetal") {
+  if (normalized === "fondmetal") {
     return "Fondmetal Corse"
   }
-  if (name === "Lambo" || name === "Modena Team") {
+  if (normalized === "lambo" || normalized === "modena team") {
     return "Modena Team Lambo"
   }
-  if (name === "Fittipaldi") {
+  if (normalized === "fittipaldi") {
     return "Fittipaldi Automotive"
   }
-  if (name === "Theodore") {
+  if (normalized === "theodore") {
     return "Theodore Racing"
   }
-  if (name === "Ensign") {
+  if (normalized === "ensign") {
     return "Team Ensign"
   }
-  if (name === "Shadow") {
+  if (normalized === "shadow") {
     return "Shadow Racing Cars"
   }
-  if (name === "ATS") {
-    return "ATS Wheels F1 Team"
+  if (normalized === "ats") {
+    if (season === 1963) return "Automobili Turismo e Sport"
+    if (season && season >= 1977 && season <= 1984) return "ATS Wheels F1 Team"
+    return "ATS"
   }
-  if (name === "Andrea Moda") {
+  if (normalized === "andrea moda") {
     return "Andrea Moda Formula"
   }
-  if (name === "Minardi") {
+  if (normalized === "minardi") {
     if (season && season >= 2001 && season <= 2005) return "Minardi European"
     return "Minardi F1 Team"
   }
@@ -4145,12 +4152,13 @@ export function displayTeamName(name: string | null, season?: number): string {
   }
 
   if (normalized === "haas" || normalized === "haas f1 team") {
+    if (season && season >= 2016 && season <= 2018) return "Haas F1 Team"
     if (season === 2019) return "Rich Energy Haas F1 Team"
     if (season === 2020) return "Haas F1 Team"
     if (season === 2021) return "Uralkali Haas F1 Team"
     if (season === 2022) return "Haas F1 Team"
     if (season && season >= 2023) return "MoneyGram Haas F1 Team"
-    return "MoneyGram Haas F1 Team"
+    return "Haas F1 Team"
   }
 
   if (normalized === "alfa romeo" || normalized === "alfa romeo f1 team") {
@@ -4159,7 +4167,7 @@ export function displayTeamName(name: string | null, season?: number): string {
     if (season && season >= 2020 && season <= 2021) return "Alfa Romeo Racing ORLEN"
     if (season === 2022) return "Alfa Romeo F1 Team ORLEN"
     if (season === 2023) return "Alfa Romeo F1 Team Stake"
-    return "Alfa Romeo F1 Team"
+    return "Alfa Romeo"
   }
 
   if (normalized === "red bull" || normalized === "red bull racing" || normalized === "oracle red bull racing") {

@@ -304,7 +304,9 @@ test("OP-08.08H — Suíte de Testes de Metadados Históricos de Equipes (Tempor
     assert.equal(displayTeamName("BAR", 2005), "Lucky Strike BAR Honda")
     assert.equal(displayTeamName("Honda", 2008), "Honda Racing F1 Team")
     assert.equal(displayTeamName("Honda", 1988), "Honda")
-    assert.equal(displayTeamName("Brawn", 2009), "Brawn GP Formula One Team")
+    assert.equal(displayTeamName("Brawn", 2009), "Brawn GP Formula 1 Team")
+    assert.equal(displayTeamName("brawn gp", 2009), "Brawn GP Formula 1 Team")
+    assert.equal(displayTeamName("Brawn GP Formula One Team", 2009), "Brawn GP Formula 1 Team")
   })
 
   await t.test("3.7 F1 (excluindo Mercedes): Correções factuais de denominações históricas e patrocínios", () => {
@@ -345,5 +347,43 @@ test("OP-08.08H — Suíte de Testes de Metadados Históricos de Equipes (Tempor
     assert.equal(displayTeamName("Aston Martin", 1959), "Aston Martin")
     assert.equal(displayTeamName("Audi", 2026), "Audi Revolut F1 Team")
     assert.equal(displayTeamName("Cadillac", 2026), "Cadillac Formula 1 Team")
+  })
+
+  await t.test("3.8 Onda 1: Colisão ATS, fallbacks Alfa Romeo/Haas, case-insensitivity e Brawn", () => {
+    // ATS: 1963 (Automobili Turismo e Sport) vs 1977-1984 (ATS Wheels F1 Team) vs neutro
+    assert.equal(displayTeamName("ATS", 1963), "Automobili Turismo e Sport")
+    assert.equal(displayTeamName("ats", 1963), "Automobili Turismo e Sport")
+    assert.equal(displayTeamName("ATS", 1978), "ATS Wheels F1 Team")
+    assert.equal(displayTeamName("ats", 1984), "ATS Wheels F1 Team")
+    assert.equal(displayTeamName("ATS", 1990), "ATS")
+    assert.equal(displayTeamName("ATS"), "ATS")
+
+    // Alfa Romeo: 1963-1965 e fallback neutro sem anacronismo, preservando 2019-2023
+    assert.equal(displayTeamName("Alfa Romeo", 1963), "Alfa Romeo")
+    assert.equal(displayTeamName("Alfa Romeo", 1965), "Alfa Romeo")
+    assert.equal(displayTeamName("Alfa Romeo"), "Alfa Romeo")
+    assert.equal(displayTeamName("Alfa Romeo", 2019), "Alfa Romeo Racing")
+    assert.equal(displayTeamName("Alfa Romeo", 2021), "Alfa Romeo Racing ORLEN")
+    assert.equal(displayTeamName("Alfa Romeo", 2022), "Alfa Romeo F1 Team ORLEN")
+    assert.equal(displayTeamName("Alfa Romeo", 2023), "Alfa Romeo F1 Team Stake")
+
+    // Haas: 2016-2018 e fallback neutro sem MoneyGram, preservando 2019-2026
+    assert.equal(displayTeamName("Haas", 2016), "Haas F1 Team")
+    assert.equal(displayTeamName("Haas", 2017), "Haas F1 Team")
+    assert.equal(displayTeamName("Haas", 2018), "Haas F1 Team")
+    assert.equal(displayTeamName("Haas"), "Haas F1 Team")
+    assert.equal(displayTeamName("Haas", 2019), "Rich Energy Haas F1 Team")
+    assert.equal(displayTeamName("Haas", 2021), "Uralkali Haas F1 Team")
+    assert.equal(displayTeamName("Haas", 2023), "MoneyGram Haas F1 Team")
+    assert.equal(displayTeamName("Haas", 2026), "MoneyGram Haas F1 Team")
+
+    // Normalização case-insensitive e preservação de chaves não mapeadas
+    assert.equal(displayTeamName("toro rosso", 2018), "Scuderia Toro Rosso")
+    assert.equal(displayTeamName("tyrrell", 1998), "Tyrrell Mild Seven")
+    assert.equal(displayTeamName("jordan", 1999), "Jordan Grand Prix Buzzin Hornets")
+    assert.equal(displayTeamName("benetton", 1995), "Benetton Formula Mild Seven")
+    assert.equal(displayTeamName("lotus", 2010), "Lotus Racing")
+    assert.equal(displayTeamName("minardi", 2003), "Minardi European")
+    assert.equal(displayTeamName("Equipe Inexistente", 1999), "Equipe Inexistente")
   })
 })
