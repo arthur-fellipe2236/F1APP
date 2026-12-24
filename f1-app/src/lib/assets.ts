@@ -371,12 +371,6 @@ export const TEAM_SEASON_LOGOS: Record<string, Record<number, TeamLogoAsset>> = 
     ...Object.fromEntries(Array.from({ length: 8 }, (_, i) => [2012 + i, { url: "/teams/historical/2012_mercedes.png", color: "#0A141A", className: "object-contain p-0.5 filter-none" }])),
     ...Object.fromEntries(Array.from({ length: 8 }, (_, i) => [2020 + i, { url: "/teams/historical/2020_mercedes.png", color: "#0A141A", className: "object-contain p-0.5 filter-none" }])),
   },
-  "Mercedes-AMG Petronas": {
-    ...Object.fromEntries(Array.from({ length: 18 }, (_, i) => [2010 + i, { url: "/teams/mercedes_amg_petronas.svg", color: "#0A141A", className: "object-contain p-0.5 filter-none" }])),
-  },
-  "Mercedes-AMG Petronas F1 Team": {
-    ...Object.fromEntries(Array.from({ length: 18 }, (_, i) => [2010 + i, { url: "/teams/mercedes_amg_petronas.svg", color: "#0A141A", className: "object-contain p-0.5 filter-none" }])),
-  },
   "Red Bull": {
     ...Object.fromEntries(Array.from({ length: 13 }, (_, i) => [2005 + i, { url: "/teams/red_bull_racing_classic.svg", color: "#001A30", className: "object-contain p-0.5 filter-none" }])),
     ...Object.fromEntries(Array.from({ length: 4 }, (_, i) => [2018 + i, { url: "/teams/aston_martin_red_bull_racing.svg", color: "#001A30", className: "object-contain p-0.5 filter-none" }])),
