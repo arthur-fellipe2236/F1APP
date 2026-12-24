@@ -6,9 +6,12 @@ import path from "node:path"
 import { getDriverMonogram } from "../src/lib/driver-cards"
 
 const cardPath = path.resolve(__dirname, "../src/components/driver-collectible-card.tsx")
+const shellPath = path.resolve(__dirname, "../src/components/apex-card-shell.tsx")
 const driversPagePath = path.resolve(__dirname, "../src/pages/drivers.tsx")
 
 const cardSource = fs.readFileSync(cardPath, "utf8")
+const shellSource = fs.readFileSync(shellPath, "utf8")
+const combinedCardSource = `${cardSource}\n${shellSource}`
 const driversPageSource = fs.readFileSync(driversPagePath, "utf8")
 
 test("getDriverMonogram prioriza código FIA válido e gera iniciais no fallback", () => {
@@ -36,11 +39,11 @@ test("DriverCollectibleCard implementa padrão Apex Edition V6 (5 identidades de
   assert.doesNotMatch(cardSource, /truncate\s+.*\{driver\.name\}/)
 
   // Identidades exclusivas V6
-  assert.match(cardSource, /Silver Arrows/)
-  assert.match(cardSource, /Bull & Sun/)
-  assert.match(cardSource, /Papaya Speed/)
-  assert.match(cardSource, /Rosso Corsa/)
-  assert.match(cardSource, /Vorsprung/)
+  assert.match(combinedCardSource, /Silver Arrows/)
+  assert.match(combinedCardSource, /Bull & Sun/)
+  assert.match(combinedCardSource, /Papaya Speed/)
+  assert.match(combinedCardSource, /Rosso Corsa/)
+  assert.match(combinedCardSource, /Vorsprung/)
 
   // Remoção obrigatória de estatísticas e posições
   assert.doesNotMatch(cardSource, />\s*PTS\s*</)

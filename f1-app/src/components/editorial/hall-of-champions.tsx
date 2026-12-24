@@ -1,6 +1,7 @@
 import { useId, useMemo, useRef, useState, type KeyboardEvent } from "react"
 import { Trophy } from "lucide-react"
 
+import { APEX_HERITAGE_BEZEL, ApexCardShell } from "@/components/apex-card-shell"
 import { Card } from "@/components/ui/card"
 import {
   buildHallOfChampionsTable,
@@ -156,8 +157,9 @@ export function HallOfChampions({ className, series = "f1" }: HallOfChampionsPro
         </span>
       </div>
 
-      <Card className="editorial-summary-card gap-4 rounded-none border-t-2 border-t-[var(--text-headline)] p-4 sm:p-5">
-        <p className="font-mono text-[10px] uppercase tracking-[0.08em] text-[var(--text-muted)] tabular-nums">
+      <ApexCardShell edition="heritage" bezelGradient={APEX_HERITAGE_BEZEL} className="w-full">
+        <Card className="editorial-summary-card relative z-10 gap-4 rounded-none border-0 bg-transparent p-3.5 shadow-none sm:p-4">
+          <p className="font-mono text-[10px] uppercase tracking-[0.08em] text-[var(--text-muted)] tabular-nums">
           {summary.uniqueDrivers} pilotos · {summary.uniqueConstructors} equipes · {summary.totalDriverSeasons} temporadas
         </p>
 
@@ -232,7 +234,8 @@ export function HallOfChampions({ className, series = "f1" }: HallOfChampionsPro
           }
         />
         </div>
-      </Card>
+        </Card>
+      </ApexCardShell>
     </section>
   )
 }
