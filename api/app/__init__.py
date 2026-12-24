@@ -3,6 +3,7 @@ import sys
 
 from flask import Flask, jsonify
 from sqlalchemy.engine.url import make_url
+from sqlalchemy.pool import NullPool
 
 from .extensions import db, migrate
 from .api.helpers import ApiError
@@ -60,6 +61,7 @@ def create_app(config_overrides=None):
     testing = bool(config_overrides and config_overrides.get("TESTING"))
 
     from .serverless_db import (
+        _is_serverless_environment,
         ensure_writable_sqlite_uri,
         is_production_environment,
         normalize_database_uri,
@@ -90,6 +92,9 @@ def create_app(config_overrides=None):
 
     app.config["SQLALCHEMY_DATABASE_URI"] = db_uri
     app.config["SQLALCHEMY_TRACK_MODIFICATIONS"] = False
+    is_serverless = _is_serverless_environment() or os.environ.get("F1_SERVERLESS") == "1"
+    if not testing and not db_uri.startswith("sqlite:") and is_serverless:
+        app.config["SQLALCHEMY_ENGINE_OPTIONS"] = {"poolclass": NullPool}
     from .security import resolve_secret_key, init_security
 
     app.config["SECRET_KEY"] = resolve_secret_key(db_uri)
