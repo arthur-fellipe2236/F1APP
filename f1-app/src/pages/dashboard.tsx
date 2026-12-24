@@ -10,6 +10,12 @@ import {
 } from "@/lib/home-cards"
 
 import { CodeBadge } from "@/components/driver-code"
+import {
+  APEX_STEEL_BEZEL,
+  ApexCardShell,
+  resolveTeamEdition,
+  type TeamEditionKey,
+} from "@/components/apex-card-shell"
 import { F1DataTable } from "@/components/data-table"
 import { VirtualDataTable } from "@/components/virtual-table"
 import { ErrorState } from "@/components/error-state"
@@ -280,15 +286,28 @@ function LeaderAvatar({ driver, season }: { driver: DriverStanding; season?: num
   }
 
   const isWiki = photoUrl.includes("wikimedia")
+  const isTall2026Cutout =
+    photoUrl.includes("/common/f1/2026/") || driver.driver_name.toLowerCase().includes("antonelli")
+  const resolvedSrc = photoUrl.startsWith("/drivers/")
+    ? photoUrl
+    : (mediaUrl(photoUrl, 960) ?? photoUrl)
+
   return (
     <div className="relative shrink-0">
-      <div className="size-20 md:size-24 shrink-0 overflow-hidden rounded-2xl bg-secondary ring-2 ring-amber-500/30 dark:ring-amber-400/20 shadow-lg border border-border/50">
+      <div className="h-[96px] w-[84px] md:h-[104px] md:w-[92px] shrink-0 overflow-hidden rounded-lg border-[1.5px] border-amber-300/65 bg-secondary shadow-md">
         <img
-          src={photoUrl.startsWith("/drivers/") ? photoUrl : (mediaUrl(photoUrl, 200) ?? photoUrl)}
+          src={resolvedSrc}
           alt={driver.driver_name}
           loading="lazy"
           onError={() => setBroken(true)}
-          className={`size-full object-cover ${isWiki ? "object-center" : "object-top"} transition-transform duration-500 group-hover:scale-105`}
+          className={cn(
+            "size-full",
+            isTall2026Cutout
+              ? "origin-top translate-y-[3px] scale-[2.55] object-contain object-top"
+              : isWiki
+                ? "object-cover object-center"
+                : "object-cover object-top",
+          )}
         />
       </div>
       <div className="absolute -bottom-1 -right-1 flex items-center justify-center rounded-full bg-amber-500 text-black font-extrabold text-[10px] md:text-xs px-1.5 py-0.5 shadow-md border-2 border-background ring-1 ring-amber-500/30">
@@ -461,6 +480,9 @@ function SummaryCard({
   loading,
   children,
   background,
+  apexEdition,
+  apexBezelGradient,
+  apexAccentColor,
   className,
   style,
 }: {
@@ -469,14 +491,18 @@ function SummaryCard({
   loading: boolean
   children: ReactNode
   background?: { url: string; className?: string } | null
+  apexEdition?: TeamEditionKey
+  apexBezelGradient?: string
+  apexAccentColor?: string
   className?: string
   style?: CSSProperties
 }) {
-  return (
+  const cardContent = (
     <Card
-      style={style}
+      style={apexEdition ? undefined : style}
       className={cn(
         "editorial-summary-card relative flex h-full flex-col overflow-hidden rounded-none",
+        apexEdition && "border-0 bg-transparent shadow-none",
         className,
       )}
     >
@@ -509,6 +535,21 @@ function SummaryCard({
       </CardContent>
     </Card>
   )
+
+  if (apexEdition && apexBezelGradient) {
+    return (
+      <ApexCardShell
+        edition={apexEdition}
+        bezelGradient={apexBezelGradient}
+        accentColor={apexAccentColor}
+        className="h-full"
+      >
+        {cardContent}
+      </ApexCardShell>
+    )
+  }
+
+  return cardContent
 }
 
 const F1_2021_DRIVERS = [
@@ -911,185 +952,212 @@ export function DashboardPage() {
         </div>
 
       <div className="grid gap-4 grid-cols-1 md:grid-cols-3">
-        <SummaryCard
-          title="Líder do campeonato"
-          icon={<Trophy className="size-3.5 text-[var(--theme-primary)]" />}
-          loading={driverStandings.loading}
-          background={topDriver?.team_name ? teamLogo(topDriver.team_name, seasonParam) : null}
-          className="border-t-2 border-t-[var(--theme-primary)]"
-        >
-          {driverStandings.error ? (
-            <SummaryCardError
-              message="Indisponível no momento"
-              onRetry={driverStandings.reload}
-            />
-          ) : topDriver ? (
-            (() => {
-              const gapLabel = formatRunnerUpGap(
-                topDriver.points,
-                driverStandingsData[1]?.points,
-              )
-              const showChampionTag = isConfirmedOfficialChampion(
-                driverStandings.data?.official,
-              )
+        {(() => {
+          const driverLogo = topDriver?.team_name ? teamLogo(topDriver.team_name, seasonParam) : null
+          const driverAccent = driverLogo?.color || "var(--theme-primary)"
+          const driverEdition = topDriver
+            ? resolveTeamEdition(topDriver.driver_name, topDriver.team_name, editorialSeries, driverAccent)
+            : { key: "steel" as const, bezelGradient: APEX_STEEL_BEZEL }
 
-              return (
-                <div className="flex h-full flex-col justify-between gap-3">
-                  <div className="flex items-center gap-3.5">
-                    <div className="shrink-0">
-                      <LeaderAvatar driver={topDriver} season={seasonParam} />
-                    </div>
-                    <div className="min-w-0 flex-1 space-y-1">
-                      <div className="flex flex-wrap items-center gap-1.5">
-                        <div
-                          title={topDriver.driver_name}
-                          className="editorial-title-serif text-xl sm:text-2xl font-normal tracking-tight line-clamp-2 leading-tight"
-                        >
-                          {topDriver.driver_name}
+          return (
+            <SummaryCard
+              title="Líder do campeonato"
+              icon={<Trophy className="size-3.5 text-[var(--theme-primary)]" />}
+              loading={driverStandings.loading}
+              background={driverLogo}
+              apexEdition={driverEdition.key}
+              apexBezelGradient={driverEdition.bezelGradient}
+              apexAccentColor={driverAccent}
+            >
+              {driverStandings.error ? (
+                <SummaryCardError
+                  message="Indisponível no momento"
+                  onRetry={driverStandings.reload}
+                />
+              ) : topDriver ? (
+                (() => {
+                  const gapLabel = formatRunnerUpGap(
+                    topDriver.points,
+                    driverStandingsData[1]?.points,
+                  )
+                  const showChampionTag = isConfirmedOfficialChampion(
+                    driverStandings.data?.official,
+                  )
+
+                  return (
+                    <div className="flex h-full flex-col justify-between gap-3">
+                      <div className="flex items-center gap-3.5">
+                        <div className="shrink-0">
+                          <LeaderAvatar driver={topDriver} season={seasonParam} />
                         </div>
-                        {showChampionTag ? (
-                          <span className="border border-amber-500/40 px-1.5 py-0.5 font-mono text-[9.5px] font-bold uppercase tracking-[0.06em] text-amber-700 dark:text-amber-300">
-                            Campeão
+                        <div className="min-w-0 flex-1 space-y-1">
+                          <div className="flex flex-wrap items-center gap-1.5">
+                            <div
+                              title={topDriver.driver_name}
+                              className="editorial-title-serif text-xl sm:text-2xl font-normal tracking-tight leading-tight break-words"
+                            >
+                              {topDriver.driver_name}
+                            </div>
+                            {showChampionTag ? (
+                              <span className="border border-amber-500/40 px-1.5 py-0.5 font-mono text-[9.5px] font-bold uppercase tracking-[0.06em] text-amber-700 dark:text-amber-300">
+                                Campeão
+                              </span>
+                            ) : null}
+                          </div>
+                          <div className="text-xs text-[var(--text-muted)]">
+                            <TeamInline name={topDriver.team_name} season={seasonParam} />
+                          </div>
+                        </div>
+                      </div>
+
+                      <div
+                        style={{ borderLeftColor: driverAccent }}
+                        className="flex items-baseline justify-between gap-2 rounded-[5px] border border-slate-900/15 border-l-[3px] bg-gradient-to-b from-white to-[#eae3d4] px-3 py-2 shadow-xs dark:border-white/20 dark:from-[#232a38]/95 dark:to-[#0f131b]"
+                      >
+                        <span className="font-mono text-xl sm:text-2xl font-bold tabular-nums text-[var(--text-headline)]">
+                          {formatPoints(topDriver.points)}{" "}
+                          <span className="text-[11px] font-medium uppercase text-[var(--text-muted)]">pts</span>
+                        </span>
+                        {gapLabel ? (
+                          <span className="font-mono text-[11px] font-semibold tabular-nums text-[var(--text-muted)]">
+                            {gapLabel}
                           </span>
                         ) : null}
                       </div>
-                      <div className="text-xs text-[var(--text-muted)]">
-                        <TeamInline name={topDriver.team_name} season={seasonParam} />
-                      </div>
                     </div>
-                  </div>
+                  )
+                })()
+              ) : (
+                <p className="text-sm text-[var(--text-muted)]">Sem dados</p>
+              )}
+            </SummaryCard>
+          )
+        })()}
 
-                  <div className="flex items-baseline justify-between gap-2 border-t border-[var(--border-fine)] pt-2.5">
-                    <span className="font-mono text-xl sm:text-2xl font-bold tabular-nums text-[var(--text-headline)]">
-                      {formatPoints(topDriver.points)}{" "}
-                      <span className="text-[11px] font-medium uppercase text-[var(--text-muted)]">pts</span>
-                    </span>
-                    {gapLabel ? (
-                      <span className="font-mono text-[11px] font-semibold tabular-nums text-[var(--text-muted)]">
-                        {gapLabel}
-                      </span>
-                    ) : null}
-                  </div>
-                </div>
-              )
-            })()
-          ) : (
-            <p className="text-sm text-[var(--text-muted)]">Sem dados</p>
-          )}
-        </SummaryCard>
+        {(() => {
+          const constructorLogo = topTeam?.team_name ? teamLogo(topTeam.team_name, seasonParam) : null
+          const constructorAccent = constructorLogo?.color || "var(--theme-primary)"
+          const constructorEdition = topTeam
+            ? resolveTeamEdition("", topTeam.team_name, editorialSeries, constructorAccent)
+            : { key: "steel" as const, bezelGradient: APEX_STEEL_BEZEL }
 
-        <SummaryCard
-          title="Líder dos construtores"
-          icon={<Shield className="size-3.5 text-[var(--text-muted)]" />}
-          loading={teamStandings.loading}
-          background={topTeam?.team_name ? teamLogo(topTeam.team_name, seasonParam) : null}
-          style={{
-            borderLeftWidth: "3px",
-            borderLeftColor:
-              topTeam?.team_name && teamLogo(topTeam.team_name, seasonParam)?.color
-                ? teamLogo(topTeam.team_name, seasonParam)!.color
-                : "var(--theme-primary)",
-          }}
-        >
-          {(() => {
-            const isPre1958F1 = editorialSeries === "f1" && seasonParam != null && seasonParam < 1958
+          return (
+            <SummaryCard
+              title="Líder dos construtores"
+              icon={<Shield className="size-3.5 text-[var(--text-muted)]" />}
+              loading={teamStandings.loading}
+              background={constructorLogo}
+              apexEdition={constructorEdition.key}
+              apexBezelGradient={constructorEdition.bezelGradient}
+              apexAccentColor={constructorAccent}
+            >
+              {(() => {
+                const isPre1958F1 = editorialSeries === "f1" && seasonParam != null && seasonParam < 1958
 
-            if (teamStandings.error) {
-              return (
-                <SummaryCardError
-                  message="Indisponível no momento"
-                  onRetry={teamStandings.reload}
-                />
-              )
-            }
+                if (teamStandings.error) {
+                  return (
+                    <SummaryCardError
+                      message="Indisponível no momento"
+                      onRetry={teamStandings.reload}
+                    />
+                  )
+                }
 
-            if (topTeam) {
-              const teamGapLabel = formatRunnerUpGap(
-                topTeam.points,
-                teamStandingsData[1]?.points,
-              )
-              const showTeamChampionTag =
-                !isPre1958F1 &&
-                isConfirmedOfficialChampion(teamStandings.data?.official)
+                if (topTeam) {
+                  const teamGapLabel = formatRunnerUpGap(
+                    topTeam.points,
+                    teamStandingsData[1]?.points,
+                  )
+                  const showTeamChampionTag =
+                    !isPre1958F1 &&
+                    isConfirmedOfficialChampion(teamStandings.data?.official)
 
-              return (
-                <div className="flex h-full flex-col justify-between gap-3">
-                  <div className="space-y-2">
-                    <div className="flex items-center gap-3.5">
-                      <div className="shrink-0">
-                        <TeamBadge name={topTeam.team_name} season={seasonParam} />
-                      </div>
-                      <div className="min-w-0 flex-1">
-                        <div className="flex flex-wrap items-center gap-1.5">
-                          <div
-                            title={displayTeamName(topTeam.team_name, seasonParam)}
-                            className="editorial-title-serif text-lg sm:text-xl font-normal tracking-tight line-clamp-2 leading-snug"
-                          >
-                            {displayTeamName(topTeam.team_name, seasonParam)}
+                  return (
+                    <div className="flex h-full flex-col justify-between gap-3">
+                      <div className="space-y-2">
+                        <div className="flex items-center gap-3.5">
+                          <div className="shrink-0">
+                            <TeamBadge name={topTeam.team_name} season={seasonParam} />
                           </div>
-                          {showTeamChampionTag ? (
-                            <span className="border border-amber-500/40 px-1.5 py-0.5 font-mono text-[9.5px] font-bold uppercase tracking-[0.06em] text-amber-700 dark:text-amber-300">
-                              Campeã
-                            </span>
-                          ) : null}
+                          <div className="min-w-0 flex-1">
+                            <div className="flex flex-wrap items-center gap-1.5">
+                              <div
+                                title={displayTeamName(topTeam.team_name, seasonParam)}
+                                className="editorial-title-serif text-lg sm:text-xl font-normal tracking-tight leading-snug break-words"
+                              >
+                                {displayTeamName(topTeam.team_name, seasonParam)}
+                              </div>
+                              {showTeamChampionTag ? (
+                                <span className="border border-amber-500/40 px-1.5 py-0.5 font-mono text-[9.5px] font-bold uppercase tracking-[0.06em] text-amber-700 dark:text-amber-300">
+                                  Campeã
+                                </span>
+                              ) : null}
+                            </div>
+                          </div>
                         </div>
-                      </div>
-                    </div>
 
-                    {isPre1958F1 ? (
-                      <p
-                        role="note"
-                        className="border-l-2 border-l-amber-500/60 bg-[var(--bg-surface-elevated)] px-2 py-1 text-[11px] leading-snug text-[var(--text-muted)]"
+                        {isPre1958F1 ? (
+                          <p
+                            role="note"
+                            className="border-l-2 border-l-amber-500/60 bg-[var(--bg-surface-elevated)] px-2 py-1 text-[11px] leading-snug text-[var(--text-muted)]"
+                          >
+                            O Mundial de Construtores foi instituído oficialmente em 1958.
+                          </p>
+                        ) : null}
+                      </div>
+
+                      <div
+                        style={{ borderLeftColor: constructorAccent }}
+                        className="flex items-end justify-between gap-2 rounded-[5px] border border-slate-900/15 border-l-[3px] bg-gradient-to-b from-white to-[#eae3d4] px-3 py-2 shadow-xs dark:border-white/20 dark:from-[#232a38]/95 dark:to-[#0f131b]"
                       >
-                        O Mundial de Construtores foi instituído oficialmente em 1958.
-                      </p>
-                    ) : null}
-                  </div>
-
-                  <div className="flex items-end justify-between gap-2 border-t border-dashed border-[var(--border-fine)] pt-2.5">
-                    <div className="flex items-baseline gap-4">
-                      <div>
-                        <div className="font-mono text-[10px] uppercase tracking-[0.06em] text-[var(--text-muted)]">
-                          Pontos
+                        <div className="flex items-baseline gap-4">
+                          <div>
+                            <div className="font-mono text-[10px] uppercase tracking-[0.06em] text-[var(--text-muted)]">
+                              Pontos
+                            </div>
+                            <div className="font-mono text-lg font-bold tabular-nums text-[var(--text-headline)]">
+                              {formatPoints(topTeam.points)}
+                            </div>
+                          </div>
+                          <div>
+                            <div className="font-mono text-[10px] uppercase tracking-[0.06em] text-[var(--text-muted)]">
+                              Vitórias
+                            </div>
+                            <div className="font-mono text-lg font-bold tabular-nums text-[var(--text-headline)]">
+                              {topTeam.wins}
+                            </div>
+                          </div>
                         </div>
-                        <div className="font-mono text-lg font-bold tabular-nums text-[var(--text-headline)]">
-                          {formatPoints(topTeam.points)}
-                        </div>
-                      </div>
-                      <div>
-                        <div className="font-mono text-[10px] uppercase tracking-[0.06em] text-[var(--text-muted)]">
-                          Vitórias
-                        </div>
-                        <div className="font-mono text-lg font-bold tabular-nums text-[var(--text-headline)]">
-                          {topTeam.wins}
-                        </div>
+                        {teamGapLabel ? (
+                          <span className="font-mono text-[11px] font-semibold tabular-nums text-[var(--text-muted)]">
+                            {teamGapLabel}
+                          </span>
+                        ) : null}
                       </div>
                     </div>
-                    {teamGapLabel ? (
-                      <span className="font-mono text-[11px] font-semibold tabular-nums text-[var(--text-muted)]">
-                        {teamGapLabel}
-                      </span>
-                    ) : null}
-                  </div>
-                </div>
-              )
-            }
+                  )
+                }
 
-            if (isPre1958F1) {
-              return (
-                <p className="text-xs leading-relaxed text-[var(--text-muted)]">
-                  O Mundial de Construtores foi instituído oficialmente em 1958.
-                </p>
-              )
-            }
+                if (isPre1958F1) {
+                  return (
+                    <p className="text-xs leading-relaxed text-[var(--text-muted)]">
+                      O Mundial de Construtores foi instituído oficialmente em 1958.
+                    </p>
+                  )
+                }
 
-            return <p className="text-sm text-[var(--text-muted)]">Sem dados</p>
-          })()}
-        </SummaryCard>
+                return <p className="text-sm text-[var(--text-muted)]">Sem dados</p>
+              })()}
+            </SummaryCard>
+          )
+        })()}
 
         <SummaryCard
           title="Corridas disputadas"
           icon={<Flag className="size-3.5 text-[var(--text-muted)]" />}
+          apexEdition="steel"
+          apexBezelGradient={APEX_STEEL_BEZEL}
+          apexAccentColor="#e10600"
           loading={
             (races.loading && !driverStandings.data && !teamStandings.data) ||
             (driverStandings.loading && teamStandings.loading && !races.data?.meta?.completed_races)
