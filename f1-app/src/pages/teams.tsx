@@ -1,7 +1,9 @@
-import { useMemo, useEffect } from "react"
+import { useMemo, useEffect, useState } from "react"
+import { LayoutGrid, Table as TableIcon } from "lucide-react"
 import { useAppStore } from "@/store"
 import { SeasonSelector } from "@/components/season-selector"
 import { SeriesSelector } from "@/components/series-selector"
+import { TeamCollectibleCard } from "@/components/team-collectible-card"
 import { TeamInline } from "@/components/team-name"
 
 import { VirtualDataTable } from "@/components/virtual-table"
@@ -10,6 +12,7 @@ import type { TableColumn } from "react-data-table-component"
 import { TeamName } from "@/components/team-name"
 import { PageHeader } from "@/components/page-header"
 import { Label } from "@/components/ui/label"
+import { Skeleton } from "@/components/ui/skeleton"
 import { useApi } from "@/hooks/use-api"
 import { useSeasons } from "@/hooks/use-seasons"
 import { api, fetchAll, type Team } from "@/lib/api"
@@ -108,6 +111,7 @@ const getColumns = (seasonParam?: number): TableColumn<Team>[] => [
 
 export function TeamsPage() {
   const { series, setSeries, season, setSeason } = useAppStore()
+  const [viewMode, setViewMode] = useState<"cards" | "table">("cards")
 
   const seasons = useSeasons(series)
   const defaultSeason = String(seasons[0] ?? "")
@@ -166,11 +170,67 @@ export function TeamsPage() {
               className="w-[180px]"
             />
           </div>
+          <div className="inline-flex items-center border border-border/70 bg-muted/40 p-0.5">
+            <button
+              type="button"
+              onClick={() => setViewMode("cards")}
+              aria-pressed={viewMode === "cards"}
+              className={`inline-flex items-center gap-1.5 px-2.5 py-1 text-xs font-medium transition-colors ${
+                viewMode === "cards"
+                  ? "bg-background text-foreground shadow-xs"
+                  : "text-muted-foreground hover:text-foreground"
+              }`}
+            >
+              <LayoutGrid className="size-3.5" aria-hidden="true" />
+              Cartões
+            </button>
+            <button
+              type="button"
+              onClick={() => setViewMode("table")}
+              aria-pressed={viewMode === "table"}
+              className={`inline-flex items-center gap-1.5 px-2.5 py-1 text-xs font-medium transition-colors ${
+                viewMode === "table"
+                  ? "bg-background text-foreground shadow-xs"
+                  : "text-muted-foreground hover:text-foreground"
+              }`}
+            >
+              <TableIcon className="size-3.5" aria-hidden="true" />
+              Tabela
+            </button>
+          </div>
         </div>
       </PageHeader>
 
       {teams.error ? (
         <ErrorState message={teams.error} onRetry={teams.reload} />
+      ) : viewMode === "cards" ? (
+        teams.loading ? (
+          <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
+            {Array.from({ length: 8 }, (_, index) => (
+              <div key={index} className="space-y-3 border border-border/70 bg-card p-4">
+                <Skeleton className="h-5 w-28" />
+                <Skeleton className="h-28 w-full" />
+                <Skeleton className="h-6 w-3/4" />
+                <Skeleton className="h-14 w-full" />
+              </div>
+            ))}
+          </div>
+        ) : sortedTeams.length === 0 ? (
+          <div className="border border-border/70 bg-card p-8 text-center text-sm text-muted-foreground">
+            Nenhuma equipe encontrada para os filtros selecionados.
+          </div>
+        ) : (
+          <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
+            {sortedTeams.map((team) => (
+              <TeamCollectibleCard
+                key={team.id}
+                team={team}
+                season={seasonParam}
+                series={series}
+              />
+            ))}
+          </div>
+        )
       ) : (
         <VirtualDataTable
           columns={getColumns(seasonParam)}
