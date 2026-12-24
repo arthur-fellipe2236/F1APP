@@ -32,6 +32,8 @@ test("TeamCollectibleCard reutiliza ApexCardShell e preserva dados e tratamento 
   assert.match(teamCardSource, /from "@\/components\/apex-card-shell"/)
   assert.match(teamCardSource, /<ApexCardShell/)
   assert.match(teamCardSource, /resolveTeamEdition\(/)
+  assert.match(teamCardSource, /logo\?\.color \|\| team\.color_hex \|\| "#E10600"/)
+  assert.match(teamCardSource, /season \? `\$\{seriesLabel\} · \$\{season\}` : seriesLabel/)
   assert.match(teamCardSource, /displayTeamName\(team\.name, season\)/)
   assert.match(teamCardSource, /getTeamEngine\(team\.name, season, team\.engine_manufacturer\)/)
   assert.match(teamCardSource, /engineLogo\(engineName\)/)
@@ -69,7 +71,7 @@ test("TeamCollectibleCard renderiza equipe moderna, nome histórico e logo 1950 
 
   assert.match(ferrariHtml, /data-edition="ferrari"/)
   assert.match(ferrariHtml, /Rosso Corsa/)
-  assert.match(ferrariHtml, /F1/)
+  assert.match(ferrariHtml, /F1 · 2026/)
   assert.match(ferrariHtml, new RegExp(displayTeamName("Ferrari", 2026).replace(/[.*+?^${}()|[\]\\]/g, "\\$&")))
   assert.match(ferrariHtml, /Maranello, Itália/)
   assert.match(ferrariHtml, /Ferrari/)
@@ -94,6 +96,7 @@ test("TeamCollectibleCard renderiza equipe moderna, nome histórico e logo 1950 
   )
 
   assert.match(alfa1950Html, /bg-transparent border-0 shadow-none ring-0 p-0/)
+  assert.match(alfa1950Html, /F1 · 1950/)
   assert.match(alfa1950Html, /Alfa Romeo/)
 
   const williams1992: Team = {
@@ -114,21 +117,22 @@ test("TeamCollectibleCard renderiza equipe moderna, nome histórico e logo 1950 
     }),
   )
 
+  assert.match(williams1992Html, /F1 · 1992/)
   assert.match(
     williams1992Html,
     new RegExp(displayTeamName("Williams", 1992).replace(/[.*+?^${}()|[\]\\]/g, "\\$&")),
   )
 })
 
-test("TeamCollectibleCard suporta F2/F3 e fallback de monograma sem logo", () => {
-  const customF2Team: Team = {
+test("TeamCollectibleCard suporta F2/F3, prioridade de color_hex e ausência de temporada", () => {
+  const customF2Team: Team & { color_hex?: string | null } = {
     id: 999,
     name: "Campos Racing Test",
     base_city: "Alzira",
     base_country: "Spain",
     engine_manufacturer: "Mecachrome",
     founded_year: 1997,
-    color_hex: null,
+    color_hex: "#0055FF",
   }
 
   const html = renderToStaticMarkup(
@@ -139,11 +143,23 @@ test("TeamCollectibleCard suporta F2/F3 e fallback de monograma sem logo", () =>
     }),
   )
 
-  assert.match(html, /F2/)
+  assert.match(html, /F2 · 2026/)
   assert.match(html, /Campos Racing Test/)
   assert.match(html, /CRT/)
+  assert.match(html, /background-color:#0055FF/)
   assert.match(html, /Mecachrome/)
   assert.match(html, /1\.?997/)
+
+  const noSeasonF3Html = renderToStaticMarkup(
+    React.createElement(TeamCollectibleCard, {
+      team: { ...customF2Team, color_hex: null },
+      series: "f3",
+    }),
+  )
+
+  assert.match(noSeasonF3Html, />F3</)
+  assert.doesNotMatch(noSeasonF3Html, /F3 ·/)
+  assert.match(noSeasonF3Html, /background-color:#E10600/)
 })
 
 test("TeamsPage inicia em Cartões, preserva alternância Cartões | Tabela e grid responsivo", () => {

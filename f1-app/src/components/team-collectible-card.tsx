@@ -14,7 +14,7 @@ import { formatNumber } from "@/lib/format"
 import { cn } from "@/lib/utils"
 
 interface TeamCollectibleCardProps {
-  team: Team
+  team: Team & { color_hex?: string | null }
   season?: number
   series: string
 }
@@ -49,8 +49,9 @@ export function TeamCollectibleCard({
 
   const fullName = displayTeamName(team.name, season)
   const logo = teamLogo(team.name, season)
-  const accentColor = logo?.color || "#E10600"
+  const accentColor = logo?.color || team.color_hex || "#E10600"
   const seriesLabel = series.toUpperCase()
+  const headerPeriodLabel = season ? `${seriesLabel} · ${season}` : seriesLabel
   const edition = resolveTeamEdition(fullName, team.name, seriesLabel, accentColor)
 
   const meta = getTeamMetadata(team.name, season)
@@ -108,7 +109,7 @@ export function TeamCollectibleCard({
           <span className="truncate">{edition.label}</span>
         </span>
         <span className="shrink-0 rounded-md border border-border/60 bg-background/80 px-2 py-0.5 font-mono text-[10px] font-bold uppercase tracking-wider text-muted-foreground">
-          {seriesLabel}
+          {headerPeriodLabel}
         </span>
       </div>
 
