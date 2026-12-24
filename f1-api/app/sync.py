@@ -1185,7 +1185,7 @@ def _int_or_none(value):
     return int(text) if text.isdigit() else None
 
 
-def _upsert_ergast_row(row):
+def _upsert_ergast_row(row, commit=True):
     driver_data = row.get("Driver", {})
     constructor_name = (row.get("Constructor") or {}).get("name")
     driver = _upsert_driver({
@@ -1194,15 +1194,18 @@ def _upsert_ergast_row(row):
         "first_name": driver_data.get("givenName"),
         "last_name": driver_data.get("familyName"),
         "country_code": None,
-    })
+    }, commit=commit)
     # Temporadas antigas (Jolpica) nunca sobrescrevem a equipe "atual" do
     # piloto: ela e definida pelo resultado mais recente (e o sync OpenF1
     # roda em ordem crescente de temporada).
     nationality = _to_nationality(driver_data.get("nationality"))
     if nationality:
         driver.nationality = nationality
-    team = _upsert_team(constructor_name) if constructor_name else None
-    db.session.commit()
+    team = _upsert_team(constructor_name, commit=commit) if constructor_name else None
+    if commit:
+        db.session.commit()
+    else:
+        db.session.flush()
     return driver, team
 
 
