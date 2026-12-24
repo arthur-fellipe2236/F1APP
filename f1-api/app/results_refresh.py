@@ -575,7 +575,53 @@ def season_progress(season, series="f1", today=None, scraped_rows=None):
 # --- importacao leve de resultados pendentes (Jolpica + fallback OpenF1) -----
 
 
-def _resolve_driver(row, season):
+def _find_driver_readonly(row, season):
+    """Consulta somente leitura para localizar piloto existente sem criar ou commitar registros."""
+    driver_data = row.get("Driver") or {}
+    code = (driver_data.get("code") or "").strip().upper() or None
+    first_name = (driver_data.get("givenName") or "").strip()
+    last_name = (driver_data.get("familyName") or "").strip()
+
+    if code:
+        match = (
+            Driver.query.join(RaceResult, RaceResult.driver_id == Driver.id)
+            .join(Race, RaceResult.race_id == Race.id)
+            .filter(
+                Race.season == season,
+                Race.series == "f1",
+                Driver.code == code,
+            )
+            .first()
+        )
+        if match is not None:
+            return match
+
+    if first_name and last_name:
+        match = Driver.query.filter_by(
+            first_name=first_name,
+            last_name=last_name,
+            series="f1",
+        ).first()
+        if match is not None:
+            return match
+
+    if code:
+        from .sync import _names_compatible
+
+        candidates = Driver.query.filter_by(code=code, series="f1").all()
+        compatible = [
+            c
+            for c in candidates
+            if (not first_name and not last_name)
+            or _names_compatible(first_name, last_name, c.first_name, c.last_name)
+        ]
+        if len(compatible) == 1:
+            return compatible[0]
+
+    return None
+
+
+def _resolve_driver(row, season, commit=True):
     """Reaproveita o piloto ja cadastrado na temporada (por codigo) antes de criar outro."""
     from .sync import _upsert_ergast_row, _upsert_team
 
@@ -593,9 +639,9 @@ def _resolve_driver(row, season):
             .first()
         )
         if match is not None:
-            team = _upsert_team(constructor) if constructor else None
+            team = _upsert_team(constructor, commit=commit) if constructor else None
             return match, team
-    return _upsert_ergast_row(row)
+    return _upsert_ergast_row(row, commit=commit)
 
 
 def _invalidate_progress_caches():
@@ -733,7 +779,7 @@ def is_results_payload_identical(existing_results, rows, season, race_id=None):
         existing_by_driver[r.driver_id] = r
 
     for row in rows:
-        driver, _team = _resolve_driver(row, season)
+        driver = _find_driver_readonly(row, season)
         if driver is None or driver.id not in existing_by_driver:
             return False
 
@@ -924,7 +970,7 @@ def import_results_for_race(race, fencing_context=None, fencing_token=None, leas
             RaceResult.query.filter_by(race_id=race_id).delete()
             seen = set()
             for row in rows:
-                driver, team = _resolve_driver(row, season)
+                driver, team = _resolve_driver(row, season, commit=False)
                 if driver.id in seen:
                     continue
                 seen.add(driver.id)
@@ -959,7 +1005,7 @@ def import_results_for_race(race, fencing_context=None, fencing_token=None, leas
                     points = float(row.get("points") or 0)
                     if points <= 0:
                         continue
-                    driver, _team = _resolve_driver(row, season)
+                    driver, _team = _resolve_driver(row, season, commit=False)
                     sprint_entries.append((driver, points, _int_or_none(row.get("laps"))))
                 if sprint_entries:
                     _store_sprint_points(
