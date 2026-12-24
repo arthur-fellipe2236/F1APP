@@ -64,13 +64,19 @@ class TestOp07ConnectDiagnostics(unittest.TestCase):
             "Execute Alembic Migration (flask db upgrade e4f9b2c8a170)",
             "Post-validation — Migration Integrity Check",
         ):
-            pattern = rf"- name:\s*{re.escape(step_name)}\n\s*if:\s*\$\{{\{{\s*false\s*\}}\}}"
-            self.assertRegex(raw, pattern)
+            self.assertIn(f"- name: {step_name}", raw)
+            blocked_pattern = rf"- name:\s*{re.escape(step_name)}\n\s*if:\s*\$\{{\{{\s*false\s*\}}\}}"
+            self.assertNotRegex(raw, blocked_pattern)
 
     def test_classifier_allowlist_and_sanitization(self):
         cases = [
             ("FATAL: Tenant or user not found for secret_host.pooler.supabase.com", "SUPAVISOR_TENANT_OR_USER_NOT_FOUND"),
+            ("FATAL: Circuit breaker open: Unable to establish connection to upstream database", "SUPAVISOR_CIRCUIT_BREAKER"),
+            ("FATAL: Too many authentication errors", "SUPAVISOR_CIRCUIT_BREAKER"),
+            ("Unable to establish connection to upstream database", "SUPAVISOR_UPSTREAM_CONNECT_ERROR"),
+            ("FATAL: Address not in tenant allow_list: 198.51.100.10", "SUPAVISOR_ADDRESS_BLOCKED"),
             ("FATAL: password authentication failed for user postgres.ropnzcaeyveakxlvnimo", "AUTH_FAILED"),
+            ("FATAL: role postgres.ropnzcaeyveakxlvnimo is not permitted to log in", "AUTH_ROLE_OR_SCRAM_ERROR"),
             ("FATAL: unsupported startup parameter: lock_timeout", "UNSUPPORTED_STARTUP_OPTION"),
             ("FATAL: Max client connections reached", "POOL_CAPACITY_EXCEEDED"),
             ("could not translate host name 'aws-0-sa-east-1.pooler.supabase.com' to address", "DNS_RESOLUTION_ERROR"),
@@ -92,6 +98,64 @@ class TestOp07ConnectDiagnostics(unittest.TestCase):
             self.assertNotIn("supersecret", reason)
             self.assertNotIn("198.51.100.10", reason)
             self.assertNotIn("supabase", reason)
+
+    def test_sqlstate_orig_class_and_secret_redaction(self):
+        class FakePsycopg2Error(Exception):
+            def __init__(self, msg, pgcode=None):
+                super().__init__(msg)
+                self.pgcode = pgcode
+
+        class FakePsycopg3Error(Exception):
+            def __init__(self, msg, sqlstate=None):
+                super().__init__(msg)
+                self.sqlstate = sqlstate
+
+        err_pg2 = FakePsycopg2Error("Circuit breaker open", pgcode="XX000")
+        wrap_pg2 = RuntimeError("outer")
+        wrap_pg2.orig = err_pg2
+        self.assertEqual(self.guard.extract_safe_sqlstate(wrap_pg2), "XX000")
+        self.assertEqual(self.guard.extract_safe_orig_class(wrap_pg2), "FakePsycopg2Error")
+
+        err_pg3 = FakePsycopg3Error("auth failed", sqlstate="28P01")
+        wrap_pg3 = RuntimeError("outer")
+        wrap_pg3.__cause__ = err_pg3
+        self.assertEqual(self.guard.extract_safe_sqlstate(wrap_pg3), "28P01")
+        self.assertEqual(self.guard.extract_safe_orig_class(wrap_pg3), "FakePsycopg3Error")
+
+        ctx_err = RuntimeError("SQLSTATE[08006] failure")
+        wrap_ctx = RuntimeError("outer")
+        wrap_ctx.__context__ = ctx_err
+        self.assertEqual(self.guard.extract_safe_sqlstate(wrap_ctx), "08006")
+
+        no_sqlstate = RuntimeError("plain failure without code")
+        self.assertIsNone(self.guard.extract_safe_sqlstate(no_sqlstate))
+
+        leaky_msg = (
+            "Circuit breaker open on postgresql+psycopg2://postgres.ropnzcaeyveakxlvnimo:"
+            "MinhaSenhaSecreta@aws-0-us-east-1.pooler.supabase.com:5432/postgres?sslmode=require "
+            "password=OutraSenha 198.51.100.10"
+        )
+        redacted = self.guard.redact_sensitive_text(leaky_msg)
+        for secret_frag in ("MinhaSenhaSecreta", "OutraSenha", "ropnzcaeyveakxlvnimo", "198.51.100.10"):
+            self.assertNotIn(secret_frag, redacted)
+
+        leaky_orig = FakePsycopg2Error(leaky_msg, pgcode="XX000")
+        leaky_wrap = RuntimeError(leaky_msg)
+        leaky_wrap.orig = leaky_orig
+        meta = {"hostname": "aws-0-us-east-1.pooler.supabase.com", "port": 5432, "sslmode": "require"}
+        with patch.object(
+            self.guard,
+            "probe_postgres_connectivity",
+            return_value={"dns": "OK", "tcp": "OK", "tls": "OK", "errno": None},
+        ):
+            diag = self.guard.format_preflight_diagnostic(leaky_wrap, phase="CATALOG_CONNECT", meta=meta)
+
+        self.assertIn("phase=CATALOG_CONNECT", diag)
+        self.assertIn("orig_class=FakePsycopg2Error", diag)
+        self.assertIn("sqlstate=XX000", diag)
+        self.assertIn("reason=SUPAVISOR_CIRCUIT_BREAKER", diag)
+        for secret_frag in ("MinhaSenhaSecreta", "OutraSenha", "ropnzcaeyveakxlvnimo", "198.51.100.10", "supabase"):
+            self.assertNotIn(secret_frag, diag)
 
     def test_probe_dns_failure(self):
         with patch.object(self.guard.socket, "getaddrinfo", side_effect=socket.gaierror(socket.EAI_NONAME, "bad host")):

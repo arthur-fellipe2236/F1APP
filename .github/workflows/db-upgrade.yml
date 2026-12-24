@@ -128,7 +128,7 @@ jobs:
       - name: Deploy Ephemeral Migration Guard Module to Runner Temp
         env:
           TARGET_DIR: ${{ runner.temp }}
-          EXPECTED_GUARD_SHA: "fff9912d3d273d1fe5fa02c8efbba5895e356669c5f5e861485f7640cf7a3801"
+          EXPECTED_GUARD_SHA: "dcb971d5a1a06d8d16adbb2f84bf031f04512a417ee89de495f95cf7c45207a2"
         run: |
           umask 077
           cat << 'EOF' > "$TARGET_DIR/db_migration_guard.py"
@@ -377,7 +377,11 @@ jobs:
 
           LIBPQ_REASON_RULES = (
               ("SUPAVISOR_TENANT_OR_USER_NOT_FOUND", ("tenant or user not found",)),
+              ("SUPAVISOR_CIRCUIT_BREAKER", ("circuit breaker open", "too many authentication errors")),
+              ("SUPAVISOR_UPSTREAM_CONNECT_ERROR", ("unable to establish connection to upstream", "upstream database", "failed to connect to upstream")),
+              ("SUPAVISOR_ADDRESS_BLOCKED", ("not in tenant allow_list", "address not allowed", "ip not allowed")),
               ("AUTH_FAILED", ("password authentication failed", "authentication failed", "sasl")),
+              ("AUTH_ROLE_OR_SCRAM_ERROR", ("is not permitted to log in", "scram")),
               ("UNSUPPORTED_STARTUP_OPTION", ("unsupported startup parameter", "unrecognized configuration parameter")),
               ("POOL_CAPACITY_EXCEEDED", ("max client connections reached", "too many clients", "remaining connection slots")),
               ("DNS_RESOLUTION_ERROR", ("could not translate host name", "name or service not known", "temporary failure in name resolution")),
@@ -389,19 +393,64 @@ jobs:
               ("SERVER_CLOSED_CONNECTION", ("server closed the connection unexpectedly", "connection reset by peer")),
           )
 
-          def classify_libpq_operational_error(exc: Exception) -> str:
-              original = getattr(exc, "orig", None)
-              candidates = (original, getattr(exc, "__cause__", None), getattr(exc, "__context__", None), exc)
-              parts = []
-              for item in candidates:
-                  if item is None:
+          def _iter_exception_chain(exc: Exception):
+              seen = set()
+              stack = [getattr(exc, "orig", None), getattr(exc, "__cause__", None), getattr(exc, "__context__", None), exc]
+              while stack:
+                  item = stack.pop(0)
+                  if item is None or id(item) in seen:
                       continue
+                  seen.add(id(item))
+                  yield item
+                  for attr in ("orig", "__cause__", "__context__"):
+                      nested = getattr(item, attr, None)
+                      if nested is not None and id(nested) not in seen:
+                          stack.append(nested)
+
+          def redact_sensitive_text(raw_text: str) -> str:
+              if not raw_text:
+                  return ""
+              text_val = re.sub(r"postgres(?:ql)?(?:\+psycopg2?)?://\S+", "[REDACTED_URI]", raw_text, flags=re.IGNORECASE)
+              text_val = re.sub(r"\b(password|passwd|pwd|secret|token|apikey|api_key)\s*=\s*\S+", r"\1=[REDACTED]", text_val, flags=re.IGNORECASE)
+              text_val = re.sub(r"\b[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\b", "[REDACTED_ADDR]", text_val)
+              text_val = re.sub(r"\b(?:\d{1,3}\.){3}\d{1,3}\b", "[REDACTED_IP]", text_val)
+              text_val = re.sub(r"\b[a-z0-9.-]+\.supabase\.(?:co|com)\b", "[REDACTED_HOST]", text_val, flags=re.IGNORECASE)
+              return text_val
+
+          def extract_safe_sqlstate(exc: Exception) -> str | None:
+              for item in _iter_exception_chain(exc):
+                  for attr in ("sqlstate", "pgcode"):
+                      candidate = getattr(item, attr, None)
+                      if isinstance(candidate, str) and re.fullmatch(r"[0-9A-Z]{5}", candidate):
+                          return candidate
+              for item in _iter_exception_chain(exc):
+                  try:
+                      text_val = redact_sensitive_text(str(item))
+                  except Exception:
+                      continue
+                  match = re.search(r"(?:\bSQLSTATE\[([0-9A-Z]{5})\]|\bsqlstate[=: ]+([0-9A-Z]{5})\b)", text_val, flags=re.IGNORECASE)
+                  if match:
+                      code = (match.group(1) or match.group(2) or "").upper()
+                      if re.fullmatch(r"[0-9A-Z]{5}", code):
+                          return code
+              return None
+
+          def extract_safe_orig_class(exc: Exception) -> str | None:
+              target = getattr(exc, "orig", None) or getattr(exc, "__cause__", None)
+              if target is None:
+                  return None
+              name = re.sub(r"[^A-Za-z0-9_]", "", type(target).__name__)
+              return name or None
+
+          def classify_libpq_operational_error(exc: Exception) -> str:
+              parts = []
+              for item in _iter_exception_chain(exc):
                   try:
                       args = getattr(item, "args", ()) or ()
                       for arg in args:
                           if isinstance(arg, str) and arg:
-                              parts.append(arg.lower())
-                      text_val = str(item)
+                              parts.append(redact_sensitive_text(arg).lower())
+                      text_val = redact_sensitive_text(str(item))
                       if text_val:
                           parts.append(text_val.lower())
                   except Exception:
@@ -411,6 +460,43 @@ jobs:
                   if any(needle in haystack for needle in needles):
                       return code
               return "UNKNOWN_LIBPQ_OPERATIONAL_ERROR"
+
+          def format_preflight_diagnostic(exc: Exception, phase: str, meta: dict | None = None) -> str:
+              category = re.sub(r"[^A-Za-z0-9_]", "", type(exc).__name__) or "Exception"
+              orig_class = extract_safe_orig_class(exc)
+              safe_code = None
+              if isinstance(exc, (ValueError, RuntimeError)):
+                  match = re.search(r"\b(ERR_[A-Z0-9_]+)\b", str(exc))
+                  if match:
+                      safe_code = match.group(1)
+
+              sqlstate = extract_safe_sqlstate(exc)
+              diagnostic = f"phase={phase}, category={category}"
+              if orig_class and orig_class != category:
+                  diagnostic += f", orig_class={orig_class}"
+              if safe_code:
+                  diagnostic += f", code={safe_code}"
+              if sqlstate:
+                  diagnostic += f", sqlstate={sqlstate}"
+
+              probe_errno = None
+              if phase == "CATALOG_CONNECT" and meta is not None:
+                  probe = probe_postgres_connectivity(
+                      meta["hostname"],
+                      meta["port"],
+                      timeout=10.0,
+                      sslmode=meta["sslmode"],
+                  )
+                  reason = classify_libpq_operational_error(exc)
+                  diagnostic += f", dns={probe['dns']}, tcp={probe['tcp']}, tls={probe['tls']}, reason={reason}"
+                  probe_errno = probe.get("errno")
+
+              original = getattr(exc, "orig", None)
+              original_args = getattr(original, "args", ())
+              safe_errno = original_args[0] if original_args and isinstance(original_args[0], int) else probe_errno
+              if safe_errno is not None and safe_errno in errno.errorcode:
+                  diagnostic += f", errno={safe_errno}:{errno.errorcode[safe_errno]}"
+              return diagnostic
 
           def probe_postgres_connectivity(hostname: str, port: int, timeout: float = 10.0, sslmode: str = "verify-full") -> dict:
               result = {"dns": "SKIPPED", "tcp": "SKIPPED", "tls": "SKIPPED", "errno": None}
@@ -500,8 +586,7 @@ jobs:
           sys.path.insert(0, os.environ["RUNNER_TEMP_DIR"])
           from db_migration_guard import (
               build_validated_sqlalchemy_engine,
-              classify_libpq_operational_error,
-              probe_postgres_connectivity,
+              format_preflight_diagnostic,
               run_catalog_audit,
           )
 
@@ -516,47 +601,11 @@ jobs:
               print("Preflight: Pré-condições de banco validadas com sucesso.")
           except Exception as exc:
               # Nunca registrar mensagem bruta, URI, parâmetros SQL ou traceback.
-              category = type(exc).__name__
-              safe_code = None
-              if isinstance(exc, (ValueError, RuntimeError)):
-                  match = re.search(r"\b(ERR_[A-Z0-9_]+)\b", str(exc))
-                  if match:
-                      safe_code = match.group(1)
-
-              sqlstate = None
-              original = getattr(exc, "orig", None)
-              candidate_sqlstate = (
-                  getattr(original, "sqlstate", None)
-                  or getattr(original, "pgcode", None)
-                  or getattr(exc, "sqlstate", None)
-                  or getattr(exc, "pgcode", None)
+              diagnostic = format_preflight_diagnostic(
+                  exc,
+                  phase=getattr(exc, "safe_phase", phase),
+                  meta=meta,
               )
-              if isinstance(candidate_sqlstate, str) and re.fullmatch(r"[0-9A-Z]{5}", candidate_sqlstate):
-                  sqlstate = candidate_sqlstate
-
-              phase = getattr(exc, "safe_phase", phase)
-              diagnostic = f"phase={phase}, category={category}"
-              if safe_code:
-                  diagnostic += f", code={safe_code}"
-              if sqlstate:
-                  diagnostic += f", sqlstate={sqlstate}"
-
-              probe_errno = None
-              if phase == "CATALOG_CONNECT" and meta is not None:
-                  probe = probe_postgres_connectivity(
-                      meta["hostname"],
-                      meta["port"],
-                      timeout=10.0,
-                      sslmode=meta["sslmode"],
-                  )
-                  reason = classify_libpq_operational_error(exc)
-                  diagnostic += f", dns={probe['dns']}, tcp={probe['tcp']}, tls={probe['tls']}, reason={reason}"
-                  probe_errno = probe.get("errno")
-
-              original_args = getattr(original, "args", ())
-              safe_errno = original_args[0] if original_args and isinstance(original_args[0], int) else probe_errno
-              if safe_errno is not None and safe_errno in errno.errorcode:
-                  diagnostic += f", errno={safe_errno}:{errno.errorcode[safe_errno]}"
               print(f"::error::Preflight failed: {diagnostic}", file=sys.stderr)
               sys.exit(1)
           EOF
