@@ -39,4 +39,4 @@ jobs:
 
       - name: Run preseason pytest suite
         working-directory: f1-api
-        run: python -m pytest tests/test_next_race_preseason.py
+        run: python -m pytest tests/test_next_race_preseason.py tests/test_op07_connect_diagnostics.py
