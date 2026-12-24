@@ -437,7 +437,7 @@ export const HISTORICAL_REGISTRY: readonly TeamLogoRecord[] = [
     official_entrant_name: "Mercedes-AMG Petronas F1 Team",
     lineage_id: "LIN-BRACKLEY",
     season_start: 2020,
-    season_end: 2026,
+    season_end: 2027,
     logo_id: "MER-2020",
     asset_path: "/teams/historical/2020_mercedes.png",
     asset_format: "PNG",
