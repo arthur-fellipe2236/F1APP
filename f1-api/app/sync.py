@@ -628,13 +628,16 @@ def _to_nationality(raw):
     return NATIONALITY_PT.get(raw, raw)
 
 
-def _upsert_team(name):
+def _upsert_team(name, commit=True):
     name = TEAM_ALIASES.get(name, name)
     team = Team.query.filter_by(name=name, series="f1").first()
     if team is None:
         team = Team(name=name)
         db.session.add(team)
-        db.session.commit()
+        if commit:
+            db.session.commit()
+        else:
+            db.session.flush()
     return team
 
 
@@ -704,7 +707,7 @@ def _is_country_placeholder(city, country):
     return bool(city_norm and country_norm and city_norm == country_norm)
 
 
-def _upsert_circuit(meeting, laps):
+def _upsert_circuit(meeting, laps, commit=True):
     normalized = schedule.apply_display_overrides(dict(meeting))
     if normalized.get("meeting_key") == 1308 or _place_key(normalized.get("circuit_short_name")) == "kuala lumpur":
         normalized["circuit_short_name"] = "Sepang"
@@ -727,7 +730,10 @@ def _upsert_circuit(meeting, laps):
         circuit.country = country
     if laps and not circuit.laps:
         circuit.laps = laps
-    db.session.commit()
+    if commit:
+        db.session.commit()
+    else:
+        db.session.flush()
     return circuit
 
 
@@ -753,7 +759,7 @@ def _names_compatible(first_a, last_a, first_b, last_b):
     return len(smaller) >= 2 and smaller.issubset(larger)
 
 
-def _upsert_driver(info):
+def _upsert_driver(info, commit=True):
     first_name = (info.get("first_name") or "").strip()
     last_name = (info.get("last_name") or "").strip()
     if (not first_name or not last_name) and info.get("full_name"):
@@ -846,8 +852,11 @@ def _upsert_driver(info):
 
     team_name = info.get("team_name")
     if team_name:
-        driver.team = _upsert_team(team_name)
-    db.session.commit()
+        driver.team = _upsert_team(team_name, commit=commit)
+    if commit:
+        db.session.commit()
+    else:
+        db.session.flush()
     return driver
 
 
@@ -884,44 +893,69 @@ def _result_status(row):
     return "finished"
 
 
-def _store_sprint_points(race_id, entries):
+def _store_sprint_points(race_id, entries, fencing_context=None, commit=True):
     """entries: lista de (driver, points, laps) vindos da classificacao do sprint."""
-    existing = {
-        result.driver_id: result
-        for result in RaceResult.query.filter_by(race_id=race_id).all()
-    }
-    for driver, points, laps in entries:
-        if points <= 0:
-            continue
-        result = existing.get(driver.id)
-        if result is None:
-            result = RaceResult(
-                race_id=race_id,
-                driver_id=driver.id,
-                team_id=driver.team_id,
-                position=None,
-                points=0.0,
-                grid=None,
-                laps=laps,
-                status="dns",
-            )
-            db.session.add(result)
-            existing[driver.id] = result
-        result.sprint_points = points
-    db.session.commit()
+    def _apply(should_commit):
+        existing = {
+            result.driver_id: result
+            for result in RaceResult.query.filter_by(race_id=race_id).all()
+        }
+        for driver, points, laps in entries:
+            if points <= 0:
+                continue
+            result = existing.get(driver.id)
+            if result is None:
+                result = RaceResult(
+                    race_id=race_id,
+                    driver_id=driver.id,
+                    team_id=driver.team_id,
+                    position=None,
+                    points=0.0,
+                    grid=None,
+                    laps=laps,
+                    status="dns",
+                )
+                db.session.add(result)
+                existing[driver.id] = result
+            result.sprint_points = points
+        if should_commit:
+            db.session.commit()
+        else:
+            db.session.flush()
+
+    if fencing_context is not None and commit:
+        from .sync_lease import atomic_sync_write
+
+        l_id = fencing_context.get("lease_id", "f1_sync")
+        w_uuid = fencing_context.get("worker_uuid")
+        f_token = fencing_context.get("fencing_token")
+        with atomic_sync_write(l_id, w_uuid, f_token):
+            _apply(should_commit=False)
+        return
+
+    _apply(should_commit=(commit and fencing_context is None))
 
 
-def _attach_sprint_points(race_id, sprint_session):
+def _attach_sprint_points(
+    race_id,
+    sprint_session,
+    fencing_context=None,
+    commit=True,
+    sprint_results=None,
+    sprint_info=None,
+):
     """Pontos de sprint acumulam no resultado da corrida principal do round."""
     sprint_sk = sprint_session["session_key"]
-    sprint_results = openf1.get("session_result", session_key=sprint_sk) or []
+    if sprint_results is None:
+        sprint_results = openf1.get("session_result", session_key=sprint_sk) or []
     if not sprint_results:
         return
 
-    sprint_info = {
-        info["driver_number"]: info
-        for info in (openf1.get("drivers", session_key=sprint_sk) or [])
-    }
+    if sprint_info is None:
+        sprint_info = {
+            info["driver_number"]: info
+            for info in (openf1.get("drivers", session_key=sprint_sk) or [])
+        }
 
     entries = []
     for row in sprint_results:
@@ -932,15 +966,36 @@ def _attach_sprint_points(race_id, sprint_session):
         if info is None:
             continue
         entries.append(
-            (_upsert_driver(info), points, row.get("number_of_laps"))
+            (_upsert_driver(info, commit=commit), points, row.get("number_of_laps"))
         )
-    _store_sprint_points(race_id, entries)
+    _store_sprint_points(
+        race_id,
+        entries,
+        fencing_context=fencing_context,
+        commit=commit,
+    )
 
 
-def _sync_race(session, meeting, season, round_, force, sessions, now):
+def _sync_race(
+    session,
+    meeting,
+    season,
+    round_,
+    force,
+    sessions,
+    now,
+    fencing_context=None,
+    target_race_id=None,
+    preserve_name=None,
+    preserve_date=None,
+):
     session_key = session["session_key"]
 
-    race = Race.query.filter_by(season=season, round=round_, series="f1").first()
+    race = None
+    if target_race_id is not None:
+        race = db.session.get(Race, target_race_id)
+    if race is None:
+        race = Race.query.filter_by(season=season, round=round_, series="f1").first()
     if race is not None and race.results and not force:
         return False
 
@@ -963,48 +1018,96 @@ def _sync_race(session, meeting, season, round_, force, sessions, now):
         _fastest_lap_driver(session_key) if fastest_lap_enabled() else None
     )
 
-    if race is None:
-        race = Race(season=season, round=round_, series="f1")
-        db.session.add(race)
-    race.name = meeting["meeting_name"]
-    race.date = _parse_dt(meeting["date_start"]).date()
-    db.session.commit()
-
-    RaceResult.query.filter_by(race_id=race.id).delete()
-    db.session.commit()
-
-    winner_laps = None
-    for row in results:
-        info = info_by_number.get(row["driver_number"])
-        if info is None:
-            continue
-        driver = _upsert_driver(info)
-        if row.get("position") == 1:
-            winner_laps = row.get("number_of_laps")
-        db.session.add(
-            RaceResult(
-                race_id=race.id,
-                driver_id=driver.id,
-                team_id=driver.team_id,
-                position=row.get("position"),
-                points=float(row.get("points") or 0),
-                grid=grid_by_number.get(row["driver_number"]),
-                laps=row.get("number_of_laps"),
-                status=_result_status(row),
-                fastest_lap=row["driver_number"] == fastest_number,
-            )
-        )
-    race.circuit = _upsert_circuit(meeting, winner_laps)
-    db.session.commit()
-
     sprint_session = next(
         (s for s in sessions if s.get("session_name") == "Sprint"), None
     )
+    sprint_results = None
+    sprint_info = None
     if (
         sprint_session is not None
         and _parse_dt(sprint_session["date_end"]) <= now
     ):
-        _attach_sprint_points(race.id, sprint_session)
+        sprint_sk = sprint_session["session_key"]
+        sprint_results = openf1.get("session_result", session_key=sprint_sk) or []
+        if sprint_results:
+            sprint_info = {
+                info["driver_number"]: info
+                for info in (openf1.get("drivers", session_key=sprint_sk) or [])
+            }
+
+    def _persist(commit_each):
+        target_race = race
+        if target_race is None:
+            target_race = Race(season=season, round=round_, series="f1")
+            db.session.add(target_race)
+        target_race.name = (
+            preserve_name if preserve_name is not None else meeting["meeting_name"]
+        )
+        target_race.date = (
+            preserve_date
+            if preserve_date is not None
+            else _parse_dt(meeting["date_start"]).date()
+        )
+        if commit_each:
+            db.session.commit()
+        else:
+            db.session.flush()
+
+        RaceResult.query.filter_by(race_id=target_race.id).delete()
+        if commit_each:
+            db.session.commit()
+        else:
+            db.session.flush()
+
+        winner_laps = None
+        for row in results:
+            info = info_by_number.get(row["driver_number"])
+            if info is None:
+                continue
+            driver = _upsert_driver(info, commit=commit_each)
+            if row.get("position") == 1:
+                winner_laps = row.get("number_of_laps")
+            db.session.add(
+                RaceResult(
+                    race_id=target_race.id,
+                    driver_id=driver.id,
+                    team_id=driver.team_id,
+                    position=row.get("position"),
+                    points=float(row.get("points") or 0),
+                    grid=grid_by_number.get(row["driver_number"]),
+                    laps=row.get("number_of_laps"),
+                    status=_result_status(row),
+                    fastest_lap=row["driver_number"] == fastest_number,
+                )
+            )
+        target_race.circuit = _upsert_circuit(meeting, winner_laps, commit=commit_each)
+        if commit_each:
+            db.session.commit()
+        else:
+            db.session.flush()
+
+        if sprint_results:
+            _attach_sprint_points(
+                target_race.id,
+                sprint_session,
+                fencing_context=fencing_context,
+                commit=commit_each,
+                sprint_results=sprint_results,
+                sprint_info=sprint_info,
+            )
+
+    if fencing_context is not None:
+        from .sync_lease import atomic_sync_write
+
+        l_id = fencing_context.get("lease_id", "f1_sync")
+        w_uuid = fencing_context.get("worker_uuid")
+        f_token = fencing_context.get("fencing_token")
+        # Libera qualquer transacao de leitura antes da escrita protegida
+        db.session.rollback()
+        with atomic_sync_write(l_id, w_uuid, f_token):
+            _persist(commit_each=False)
+    else:
+        _persist(commit_each=True)
     return True
 
 

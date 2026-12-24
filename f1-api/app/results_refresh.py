@@ -676,30 +676,19 @@ def _import_from_openf1(
         from .sync_lease import FencingContextRequiredError
         raise FencingContextRequiredError("Escrita de fallback em Serverless exige fencing_context.")
 
-    try:
-        ok = _sync_race(
-            race_session,
-            target_meeting,
-            season,
-            round_number,
-            True,
-            sessions,
-            now,
-            fencing_context=fencing_context,
-            target_race_id=race_id,
-            preserve_name=race_name,
-            preserve_date=race_date,
-        )
-    except TypeError:
-        ok = _sync_race(
-            race_session,
-            target_meeting,
-            season,
-            round_number,
-            True,
-            sessions,
-            now,
-        )
+    ok = _sync_race(
+        race_session,
+        target_meeting,
+        season,
+        round_number,
+        True,
+        sessions,
+        now,
+        fencing_context=fencing_context,
+        target_race_id=race_id,
+        preserve_name=race_name,
+        preserve_date=race_date,
+    )
     if ok:
         _invalidate_progress_caches()
     return bool(ok)
@@ -973,7 +962,12 @@ def import_results_for_race(race, fencing_context=None, fencing_token=None, leas
                     driver, _team = _resolve_driver(row, season)
                     sprint_entries.append((driver, points, _int_or_none(row.get("laps"))))
                 if sprint_entries:
-                    _store_sprint_points(race_id, sprint_entries, fencing_context=fencing_context)
+                    _store_sprint_points(
+                        race_id,
+                        sprint_entries,
+                        fencing_context=fencing_context,
+                        commit=False,
+                    )
 
         _invalidate_progress_caches()
         return True
