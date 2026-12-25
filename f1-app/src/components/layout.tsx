@@ -609,7 +609,7 @@ export function Layout() {
           </div>
         </div>
       )}
-      <main className="mx-auto max-w-6xl min-[1440px]:max-w-[1320px] 2xl:max-w-[1440px] w-full px-3 sm:px-4 2xl:px-6 py-4 sm:py-8 relative z-10 flex-1 pb-24 md:pb-8">
+      <main className="mx-auto max-w-6xl lg:max-w-[1260px] min-[1440px]:max-w-[1400px] 2xl:max-w-[1520px] w-full px-3 sm:px-4 2xl:px-6 py-4 sm:py-8 relative z-10 flex-1 pb-24 md:pb-8">
         <Outlet />
       </main>
       {!location.pathname.startsWith("/novatos") && (
