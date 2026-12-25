@@ -513,12 +513,12 @@ function SummaryCard({
             alt=""
             aria-hidden
             loading="lazy"
-            className="h-[76%] sm:h-[82%] w-auto max-w-full object-contain object-right select-none opacity-[0.045] dark:opacity-[0.06]"
+            className="h-[76%] sm:h-[82%] w-auto max-w-full object-contain object-right select-none opacity-[0.045] dark:opacity-[0.075]"
           />
         </div>
       ) : null}
       <CardHeader className="relative z-10 pb-2">
-        <CardTitle className="flex items-center gap-2 font-mono text-[10.5px] font-bold uppercase tracking-[0.08em] text-[var(--text-muted)]">
+        <CardTitle className="flex items-center gap-2 font-mono text-[11px] font-bold uppercase tracking-[0.08em] text-[var(--text-muted)]">
           {icon}
           {title}
         </CardTitle>
@@ -999,7 +999,7 @@ export function DashboardPage() {
                               {topDriver.driver_name}
                             </div>
                             {showChampionTag ? (
-                              <span className="border border-amber-500/40 px-1.5 py-0.5 font-mono text-[9.5px] font-bold uppercase tracking-[0.06em] text-amber-700 dark:text-amber-300">
+                              <span className="border border-amber-500/40 px-1.5 py-0.5 font-mono text-[10.5px] font-bold uppercase tracking-[0.06em] text-amber-700 dark:text-amber-300">
                                 Campeão
                               </span>
                             ) : null}
@@ -1016,10 +1016,10 @@ export function DashboardPage() {
                       >
                         <span className="font-mono text-xl sm:text-2xl font-bold tabular-nums text-[var(--text-headline)]">
                           {formatPoints(topDriver.points)}{" "}
-                          <span className="text-[11px] font-medium uppercase text-[var(--text-muted)]">pts</span>
+                          <span className="text-[11.5px] font-medium uppercase text-[var(--text-muted)]">pts</span>
                         </span>
                         {gapLabel ? (
-                          <span className="font-mono text-[11px] font-semibold tabular-nums text-[var(--text-muted)]">
+                          <span className="font-mono text-[11.5px] font-semibold tabular-nums text-[var(--text-muted)]">
                             {gapLabel}
                           </span>
                         ) : null}
@@ -1083,12 +1083,12 @@ export function DashboardPage() {
                             <div className="flex flex-wrap items-center gap-1.5">
                               <div
                                 title={displayTeamName(topTeam.team_name, seasonParam)}
-                                className="editorial-title-serif text-lg sm:text-xl font-normal tracking-tight leading-snug break-words"
+                                className="editorial-title-serif text-xl sm:text-2xl font-normal tracking-tight leading-tight break-words"
                               >
                                 {displayTeamName(topTeam.team_name, seasonParam)}
                               </div>
                               {showTeamChampionTag ? (
-                                <span className="border border-amber-500/40 px-1.5 py-0.5 font-mono text-[9.5px] font-bold uppercase tracking-[0.06em] text-amber-700 dark:text-amber-300">
+                                <span className="border border-amber-500/40 px-1.5 py-0.5 font-mono text-[10.5px] font-bold uppercase tracking-[0.06em] text-amber-700 dark:text-amber-300">
                                   Campeã
                                 </span>
                               ) : null}
@@ -1099,7 +1099,7 @@ export function DashboardPage() {
                         {isPre1958F1 ? (
                           <p
                             role="note"
-                            className="border-l-2 border-l-amber-500/60 bg-[var(--bg-surface-elevated)] px-2 py-1 text-[11px] leading-snug text-[var(--text-muted)]"
+                            className="border-l-2 border-l-amber-500/60 bg-[var(--bg-surface-elevated)] px-2 py-1 text-[11.5px] leading-snug text-[var(--text-muted)]"
                           >
                             O Mundial de Construtores foi instituído oficialmente em 1958.
                           </p>
@@ -1108,28 +1108,28 @@ export function DashboardPage() {
 
                       <div
                         style={{ borderLeftColor: constructorAccent }}
-                        className="flex items-end justify-between gap-2 rounded-[5px] border border-slate-900/15 border-l-[3px] bg-gradient-to-b from-white to-[#eae3d4] px-3 py-2 shadow-xs dark:border-white/20 dark:from-[#232a38]/95 dark:to-[#0f131b]"
+                        className="flex items-baseline justify-between gap-2 rounded-[5px] border border-slate-900/15 border-l-[3px] bg-gradient-to-b from-white to-[#eae3d4] px-3 py-2 shadow-xs dark:border-white/20 dark:from-[#232a38]/95 dark:to-[#0f131b]"
                       >
                         <div className="flex items-baseline gap-4">
                           <div>
-                            <div className="font-mono text-[10px] uppercase tracking-[0.06em] text-[var(--text-muted)]">
+                            <div className="font-mono text-[10.5px] uppercase tracking-[0.06em] text-[var(--text-muted)]">
                               Pontos
                             </div>
-                            <div className="font-mono text-lg font-bold tabular-nums text-[var(--text-headline)]">
+                            <div className="font-mono text-xl sm:text-2xl font-bold tabular-nums text-[var(--text-headline)]">
                               {formatPoints(topTeam.points)}
                             </div>
                           </div>
                           <div>
-                            <div className="font-mono text-[10px] uppercase tracking-[0.06em] text-[var(--text-muted)]">
+                            <div className="font-mono text-[10.5px] uppercase tracking-[0.06em] text-[var(--text-muted)]">
                               Vitórias
                             </div>
-                            <div className="font-mono text-lg font-bold tabular-nums text-[var(--text-headline)]">
+                            <div className="font-mono text-xl sm:text-2xl font-bold tabular-nums text-[var(--text-headline)]">
                               {topTeam.wins}
                             </div>
                           </div>
                         </div>
                         {teamGapLabel ? (
-                          <span className="font-mono text-[11px] font-semibold tabular-nums text-[var(--text-muted)]">
+                          <span className="font-mono text-[11.5px] font-semibold tabular-nums text-[var(--text-muted)]">
                             {teamGapLabel}
                           </span>
                         ) : null}
@@ -1224,7 +1224,7 @@ export function DashboardPage() {
                 {resultsPending ? (
                   <p
                     role="status"
-                    className="flex items-center gap-1.5 text-[11px] text-amber-700 dark:text-amber-400"
+                    className="flex items-center gap-1.5 text-[11.5px] text-amber-700 dark:text-amber-400"
                   >
                     <Clock className="size-3 shrink-0 animate-pulse" aria-hidden />
                     <span className="min-w-0">
@@ -1234,7 +1234,10 @@ export function DashboardPage() {
                 ) : null}
               </div>
 
-              <div className="flex items-center justify-between gap-2 border-t border-[var(--border-fine)] pt-2.5 font-mono text-[11px] text-[var(--text-muted)]">
+              <div
+                style={{ borderLeftColor: "#e10600" }}
+                className="flex items-baseline justify-between gap-2 rounded-[5px] border border-slate-900/15 border-l-[3px] bg-gradient-to-b from-white to-[#eae3d4] px-3 py-2 shadow-xs font-mono text-[11.5px] text-[var(--text-muted)] dark:border-white/20 dark:from-[#232a38]/95 dark:to-[#0f131b]"
+              >
                 <span>
                   {completedRaces >= totalRaces && totalRaces > 0
                     ? "Temporada Concluída"
@@ -1242,7 +1245,7 @@ export function DashboardPage() {
                       ? "Aguardando Início"
                       : `${remainingRaces} ${remainingRaces === 1 ? "restante" : "restantes"}`}
                 </span>
-                <span className="font-bold tabular-nums text-[var(--text-headline)]">
+                <span className="font-mono text-xl sm:text-2xl font-bold tabular-nums text-[var(--text-headline)]">
                   {progressPercentage}%
                 </span>
               </div>
