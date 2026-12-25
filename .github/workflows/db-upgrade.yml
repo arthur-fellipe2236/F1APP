@@ -2,6 +2,12 @@ name: Apply Database Migration
 
 on:
   workflow_dispatch:
+    inputs:
+      preflight_only:
+        description: "Run Preflight validation only without applying Alembic migration"
+        required: false
+        default: false
+        type: boolean
 
 permissions:
   contents: read
@@ -611,6 +617,7 @@ jobs:
           EOF
 
       - name: Pre-Upgrade Remote Drift Check
+        if: ${{ inputs.preflight_only != true }}
         env:
           EVENT_SHA: ${{ github.sha }}
           GH_TOKEN: ${{ github.token }}
@@ -647,6 +654,7 @@ jobs:
           echo "Pre-upgrade check confirmed: remote main is strictly at authorized commit $EVENT_SHA."
 
       - name: Execute Alembic Migration (flask db upgrade e4f9b2c8a170)
+        if: ${{ inputs.preflight_only != true }}
         working-directory: f1-api
         env:
           FLASK_APP: run.py
@@ -763,6 +771,7 @@ jobs:
           exit 0
 
       - name: Post-validation — Migration Integrity Check
+        if: ${{ inputs.preflight_only != true }}
         env:
           F1_DATABASE_URI: ${{ secrets.F1_DATABASE_URI }}
           SUPABASE_APPROVED_POOLER_HOST: ${{ vars.SUPABASE_APPROVED_POOLER_HOST }}
