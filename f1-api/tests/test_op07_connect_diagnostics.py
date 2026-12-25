@@ -259,6 +259,30 @@ class TestOp07ConnectDiagnostics(unittest.TestCase):
             mock_tls_sock.close.assert_called_once()
             mock_sock.close.assert_called_once()
 
+    def test_preflight_only_input_and_step_conditions(self):
+        raw = WORKFLOW_PATH.read_text(encoding="utf-8").replace("\r\n", "\n")
+
+        self.assertRegex(
+            raw,
+            r"workflow_dispatch:\n\s+inputs:\n\s+preflight_only:\n(?:[^\n]*\n)*?\s+required:\s*false\n\s+default:\s*false\n\s+type:\s*boolean",
+        )
+
+        gated_steps = (
+            "Pre-Upgrade Remote Drift Check",
+            "Execute Alembic Migration (flask db upgrade e4f9b2c8a170)",
+            "Post-validation — Migration Integrity Check",
+        )
+        for step_name in gated_steps:
+            pattern = (
+                rf"- name:\s*{re.escape(step_name)}\n"
+                r"\s+if:\s*\$\{\{\s*inputs\.preflight_only\s*!=\s*true\s*\}\}"
+            )
+            self.assertRegex(raw, pattern)
+
+        # Ensure no step runs after Post-validation so preflight_only=true terminates after Preflight
+        after_post_val = raw.split("- name: Post-validation — Migration Integrity Check", 1)[1]
+        self.assertNotIn("\n      - name:", after_post_val)
+
 
 if __name__ == "__main__":
     unittest.main(verbosity=2)
