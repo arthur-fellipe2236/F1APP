@@ -84,13 +84,27 @@ def test_seasons_endpoint_isolation(client):
     assert res_f3.get_json()["data"] == [2026]
 
 
-def test_next_race_multi_series_and_cache_isolation(client):
+def test_next_race_multi_series_and_cache_isolation(client, monkeypatch):
     """Testa a próxima corrida e garante separação de cache entre séries."""
+    from datetime import datetime, timezone
+    from app.api import races as races_mod
+
+    frozen_now = datetime(2026, 11, 15, 12, 0, tzinfo=timezone.utc)
+
+    class _FixedDatetime(datetime):
+        @classmethod
+        def now(cls, tz=None):
+            if tz is None:
+                return frozen_now.replace(tzinfo=None)
+            return frozen_now.astimezone(tz)
+
+    monkeypatch.setattr(races_mod, "datetime", _FixedDatetime)
+
     # F1
     res_f1 = client.get("/api/v1/next-race?series=f1")
     assert res_f1.status_code in (200, 503)
 
-    # F2
+    # F2 (em 2026-11-15, próxima etapa é Round 13 Lusail)
     res_f2 = client.get("/api/v1/next-race?series=f2")
     assert res_f2.status_code == 200
     data_f2 = res_f2.get_json()

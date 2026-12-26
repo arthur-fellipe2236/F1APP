@@ -30,31 +30,9 @@ ALLOWED_FIELDS = {
 }
 
 
-def _get_f2_f3_drivers(series, team_id=None):
-    if series == "f2":
-        from app.mock_data import F2_2026_DRIVERS, F2_2026_TEAMS
-        team_map = {t["name"]: t["id"] for t in F2_2026_TEAMS}
-        raw_drivers = F2_2026_DRIVERS
-    elif series == "f3":
-        from app.mock_data import F3_2026_DRIVERS, F3_2026_TEAMS
-        team_map = {t["name"]: t["id"] for t in F3_2026_TEAMS}
-        raw_drivers = F3_2026_DRIVERS
-    else:
-        return []
-
-    drivers = []
-    for d in raw_drivers:
-        tid = team_map.get(d.get("team_name"))
-        if team_id is not None and tid != team_id:
-            continue
-        item = dict(d)
-        item["name"] = f"{d['first_name']} {d['last_name']}"
-        item["series"] = series
-        item["team_id"] = tid
-        item.setdefault("permanent_number", None)
-        item.setdefault("season_number", None)
-        drivers.append(item)
-    return drivers
+def _get_f2_f3_drivers(series, team_id=None, season=None):
+    from app.f2_f3_roster import get_f2_f3_drivers
+    return get_f2_f3_drivers(series, season=season, team_id=team_id)
 
 
 def _check_team(team_id):
@@ -128,17 +106,7 @@ def list_drivers():
 
     if series in ("f2", "f3"):
         page, per_page = pagination_args()
-        if season is not None and season != 2026:
-            return jsonify({
-                "data": [],
-                "meta": {
-                    "page": page,
-                    "per_page": per_page,
-                    "total": 0,
-                    "pages": 0,
-                }
-            })
-        items = _get_f2_f3_drivers(series, team_id=team_id)
+        items = _get_f2_f3_drivers(series, team_id=team_id, season=season)
         total = len(items)
         pages = (total + per_page - 1) // per_page if total > 0 else 0
         start = (page - 1) * per_page
@@ -400,10 +368,10 @@ def get_driver(driver_id):
     series = series_param.lower() if series_param else None
 
     if series in ("f2", "f3"):
+        from app.f2_f3_roster import get_f2_f3_teams
+        teams_list = get_f2_f3_teams(series)
         for d in _get_f2_f3_drivers(series):
             if d["id"] == driver_id:
-                from app.mock_data import F2_2026_TEAMS, F3_2026_TEAMS
-                teams_list = F2_2026_TEAMS if series == "f2" else F3_2026_TEAMS
                 team_obj = next((t for t in teams_list if t["id"] == d.get("team_id")), None)
                 detail = dict(d)
                 detail["team"] = team_obj
@@ -415,11 +383,11 @@ def get_driver(driver_id):
         return jsonify(driver.to_dict_detail())
 
     if series != "f1":
+        from app.f2_f3_roster import get_f2_f3_teams
         for s in ("f2", "f3"):
+            teams_list = get_f2_f3_teams(s)
             for d in _get_f2_f3_drivers(s):
                 if d["id"] == driver_id:
-                    from app.mock_data import F2_2026_TEAMS, F3_2026_TEAMS
-                    teams_list = F2_2026_TEAMS if s == "f2" else F3_2026_TEAMS
                     team_obj = next((t for t in teams_list if t["id"] == d.get("team_id")), None)
                     detail = dict(d)
                     detail["team"] = team_obj

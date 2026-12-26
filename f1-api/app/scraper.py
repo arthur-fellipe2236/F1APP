@@ -36,7 +36,9 @@ DRIVER_DATA = {
     "Emerson Fittipaldi": {"nationality": "Brasileiro", "team": "AIX Racing", "wins": 0, "podiums": 0},
     "Cian Shields": {"nationality": "Britânico", "team": "AIX Racing", "wins": 0, "podiums": 0},
     "Gabriele Mini": {"nationality": "Italiano", "team": "MP Motorsport", "wins": 2, "podiums": 7},
-    "Hiyu Yamakoshi": {"nationality": "Japonês", "team": "Trident", "wins": 0, "podiums": 0},
+}
+
+_F3_ONLY_DRIVER_DATA = {
     "Ugo Ugochukwu": {"nationality": "Estadunidense", "team": "Prema Racing", "wins": 0, "podiums": 0, "headshot": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Ugo_Ugochukwu_2026_%28headshot%29.jpg"},
     "Freddie Slater": {"nationality": "Britânico", "team": "Prema Racing", "wins": 0, "podiums": 0},
     "Tuukka Taponen": {"nationality": "Finlandês", "team": "ART Grand Prix", "wins": 0, "podiums": 0},
@@ -67,7 +69,7 @@ DRIVER_DATA = {
     "Cian Shields": {"nationality": "gb", "team": "Jenzer Motorsport", "wins": 0, "podiums": 0},
     "Nikita Bedrin": {"nationality": "it", "team": "PHM AIX Racing", "wins": 0, "podiums": 0},
     "Joshua Dufek": {"nationality": "ch", "team": "PHM AIX Racing", "wins": 0, "podiums": 0},
-
+    "Hiyu Yamakoshi": {"nationality": "Japonês", "team": "Trident", "wins": 0, "podiums": 0},
     "Noah Stromsted": {"nationality": "Dinamarquês", "team": "Campos Racing", "wins": 0, "podiums": 0},
     "Bruno Del Pino": {"nationality": "Espanhol", "team": "MP Motorsport", "wins": 0, "podiums": 0},
     "Maciej Gladysz": {"nationality": "Polonês", "team": "ART Grand Prix", "wins": 0, "podiums": 0},
@@ -86,6 +88,20 @@ DRIVER_DATA = {
     "Woohyun Shin": {"nationality": "Sul-Coreano", "team": "ART Grand Prix", "wins": 0, "podiums": 0},
     "Salim Hanna": {"nationality": "Colombiano", "team": "Van Amersfoort Racing", "wins": 0, "podiums": 0},
 }
+
+DRIVER_DATA_BY_SERIES = {
+    "f2": dict(DRIVER_DATA),
+    "f3": _F3_ONLY_DRIVER_DATA,
+}
+
+
+def get_driver_meta(series, name):
+    """Busca metadados do piloto isolados por categoria (f2/f3) sem colisões."""
+    norm_series = (series or "").lower()
+    series_map = DRIVER_DATA_BY_SERIES.get(norm_series)
+    if series_map and name in series_map:
+        return series_map[name]
+    return DRIVER_DATA.get(name, {})
 
 
 
@@ -148,7 +164,7 @@ def _scrape_series(series, category):
                         name = f"{first} {last}"
                         points = float(d.get("championshipPoints", 0))
                         races = _count_completed_rounds_from_points(d.get("points", []))
-                        meta = DRIVER_DATA.get(name, {})
+                        meta = get_driver_meta(series, name)
                         data.append({
                             "driver_id": f"scraped_{series}_{i}",
                             "driver_name": name,
@@ -195,7 +211,7 @@ def _scrape_series(series, category):
                                 )
                                 races = sum(1 for p in pairs if re.search(r'[0-9]', p))
 
-                        meta = DRIVER_DATA.get(name, {})
+                        meta = get_driver_meta(series, name)
 
                         data.append({
                             "driver_id": f"scraped_{series}_{i}",

@@ -33,7 +33,9 @@ export function resolveSeasonReset({
   includeAll?: boolean
 }): string | null {
   if (loading || seasons.length === 0) return null
-  if (includeAll && season === ALL_SEASONS_VALUE) return null
+  if (season === ALL_SEASONS_VALUE) {
+    return includeAll ? null : String(seasons[0])
+  }
   if (series !== "f1" && !seasons.includes(Number(season))) {
     return String(seasons[0])
   }

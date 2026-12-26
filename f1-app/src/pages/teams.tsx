@@ -2,7 +2,6 @@ import { useMemo, useEffect, useState } from "react"
 import { LayoutGrid, Table as TableIcon } from "lucide-react"
 import { useAppStore } from "@/store"
 import { SeasonSelector } from "@/components/season-selector"
-import { SeriesSelector } from "@/components/series-selector"
 import { TeamCollectibleCard } from "@/components/team-collectible-card"
 import { TeamInline } from "@/components/team-name"
 
@@ -14,7 +13,8 @@ import { PageHeader } from "@/components/page-header"
 import { Label } from "@/components/ui/label"
 import { Skeleton } from "@/components/ui/skeleton"
 import { useApi } from "@/hooks/use-api"
-import { useSeasons } from "@/hooks/use-seasons"
+import { useSeasonsState } from "@/hooks/use-seasons"
+import { resolveSeasonReset } from "@/lib/season-utils"
 import { api, fetchAll, type Team } from "@/lib/api"
 import { engineLogo, flagFromCountry, formatCountry, getTeamEngine, getTeamMetadata, getTeamStandingsOrder, teamLogo } from "@/lib/assets"
 import { formatNumber } from "@/lib/format"
@@ -110,20 +110,24 @@ const getColumns = (seasonParam?: number): TableColumn<Team>[] => [
 ]
 
 export function TeamsPage() {
-  const { series, setSeries, season, setSeason } = useAppStore()
+  const { series, season, setSeason } = useAppStore()
   const [viewMode, setViewMode] = useState<"cards" | "table">("cards")
 
-  const seasons = useSeasons(series)
+  const { seasons, loading: seasonsLoading } = useSeasonsState(series)
   const defaultSeason = String(seasons[0] ?? "")
 
-  // Clamp season when series changes to F2/F3
   useEffect(() => {
-    if (series !== "f1" && seasons.length > 0) {
-      if (!seasons.includes(Number(season))) {
-        setSeason(String(seasons[0]))
-      }
+    const nextSeason = resolveSeasonReset({
+      series,
+      season,
+      seasons,
+      loading: seasonsLoading,
+      includeAll: false,
+    })
+    if (nextSeason !== null) {
+      setSeason(nextSeason)
     }
-  }, [series, seasons, season, setSeason])
+  }, [series, seasons, seasonsLoading, season, setSeason])
 
   const seasonParam =
     (season === "all" ? undefined : Number(season || defaultSeason)) ||
@@ -154,11 +158,6 @@ export function TeamsPage() {
         title="Equipes"
       >
         <div className="flex flex-wrap items-center gap-3">
-          <SeriesSelector
-            value={series}
-            onChange={(s) => setSeries(s)}
-            size="sm"
-          />
           <div className="flex items-center gap-2">
             <Label htmlFor="season-filter" className="text-muted-foreground">
               Temporada

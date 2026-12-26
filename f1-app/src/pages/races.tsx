@@ -1,6 +1,5 @@
 import { useAppStore } from "@/store"
 import { SeasonSelector } from "@/components/season-selector"
-import { SeriesSelector } from "@/components/series-selector"
 import { useState, useMemo, useEffect } from "react"
 import { useNavigate } from "react-router-dom"
 import type { TableColumn } from "react-data-table-component"
@@ -154,7 +153,7 @@ function NextRaceHero({ season, series }: { season: number | undefined, series: 
 export function RacesPage() {
   const navigate = useNavigate()
   
-  const { series, setSeries, season, setSeason } = useAppStore()
+  const { series, season, setSeason } = useAppStore()
   
   const { seasons, loading: seasonsLoading } = useSeasonsState(series)
   const defaultSeason = String(seasons[0] ?? "")
@@ -251,11 +250,6 @@ export function RacesPage() {
         title="Calendário"
       >
         <div className="flex flex-wrap items-center gap-3">
-          <SeriesSelector
-            value={series}
-            onChange={(s) => setSeries(s)}
-            size="sm"
-          />
           <div className="flex items-center gap-2">
             <Label htmlFor="season-filter" className="text-muted-foreground">
               Temporada
