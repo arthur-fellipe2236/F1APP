@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useId, useRef, useState } from "react"
+import { useCallback, useEffect, useId, useLayoutEffect, useRef, useState } from "react"
 import {
   AlertCircle,
   BookOpen,
@@ -33,12 +33,15 @@ import {
   type SeasonNarrativesFile,
 } from "@/lib/historical-narratives"
 import {
+  computeHistoricalBubbleDesktopPosition,
   filterTeamsWithPositivePoints,
   findDriverStandingsForTeam,
   findTeamStandingForSeason,
+  getEffectiveViewportSize,
   getSeasonClassificationNote,
   getSeasonClassificationTitle,
   isPreConstructorsEra,
+  type HistoricalBubbleAnchorRect,
 } from "@/lib/historical-team-modal"
 import { createRequestGate } from "@/lib/request-gate"
 import { SERIES_NAMES, type SeriesCategory } from "@/lib/series"
@@ -98,12 +101,11 @@ export function EditorialHistoricalGallery({
   const [selectedTeam, setSelectedTeam] = useState<Team | null>(null)
   const [bubbleState, setBubbleState] = useState<{
     team: Team
-    anchorRect: { top: number; left: number; bottom: number; width: number; height: number } | null
+    anchorRect: HistoricalBubbleAnchorRect | null
   } | null>(null)
+  const [bubbleSize, setBubbleSize] = useState<{ width: number; height: number } | null>(null)
   const [viewportSize, setViewportSize] = useState<{ width: number; height: number }>(() =>
-    typeof window !== "undefined"
-      ? { width: window.innerWidth, height: window.innerHeight }
-      : { width: 1024, height: 768 },
+    getEffectiveViewportSize(),
   )
   const [seasonStandings, setSeasonStandings] = useState<{
     teams: TeamStanding[]
@@ -339,11 +341,26 @@ export function EditorialHistoricalGallery({
   useEffect(() => {
     if (typeof window === "undefined") return
     const handleResize = () => {
-      setViewportSize({ width: window.innerWidth, height: window.innerHeight })
+      setViewportSize(getEffectiveViewportSize())
     }
     window.addEventListener("resize", handleResize)
     return () => window.removeEventListener("resize", handleResize)
   }, [])
+
+  useLayoutEffect(() => {
+    if (!bubbleState || !bubbleRef.current) {
+      setBubbleSize(null)
+      return
+    }
+    const rect = bubbleRef.current.getBoundingClientRect()
+    const nextWidth = Math.round(rect.width)
+    const nextHeight = Math.round(rect.height)
+    setBubbleSize((prev) =>
+      prev && prev.width === nextWidth && prev.height === nextHeight
+        ? prev
+        : { width: nextWidth, height: nextHeight },
+    )
+  }, [bubbleState, viewportSize, standingsLoading, narrativeLoading, selectedSeason])
 
   useEffect(() => {
     if (!bubbleState) return
@@ -734,27 +751,24 @@ export function EditorialHistoricalGallery({
         const classificationNote = getSeasonClassificationNote(selectedSeason)
 
         const isDesktop = viewportSize.width >= 640 && bubbleState.anchorRect != null
-        const bubbleWidth = 360
-        const margin = 12
-        const desktopStyle =
+        const desktopLayout =
           isDesktop && bubbleState.anchorRect
-            ? (() => {
-                const rawLeft =
-                  bubbleState.anchorRect.left +
-                  bubbleState.anchorRect.width / 2 -
-                  bubbleWidth / 2
-                const left = Math.max(
-                  margin,
-                  Math.min(rawLeft, viewportSize.width - bubbleWidth - margin),
-                )
-                const preferBelow =
-                  bubbleState.anchorRect.bottom + 8 + 320 <= viewportSize.height - margin
-                const top = preferBelow
-                  ? bubbleState.anchorRect.bottom + 8
-                  : Math.max(margin, bubbleState.anchorRect.top - 328)
-                return { top: `${Math.round(top)}px`, left: `${Math.round(left)}px`, width: `${bubbleWidth}px` }
-              })()
-            : undefined
+            ? computeHistoricalBubbleDesktopPosition({
+                anchorRect: bubbleState.anchorRect,
+                viewportWidth: viewportSize.width,
+                viewportHeight: viewportSize.height,
+                measuredWidth: bubbleSize?.width,
+                measuredHeight: bubbleSize?.height,
+              })
+            : null
+        const desktopStyle = desktopLayout
+          ? {
+              top: `${desktopLayout.top}px`,
+              left: `${desktopLayout.left}px`,
+              width: `${desktopLayout.width}px`,
+              maxHeight: `${desktopLayout.maxHeight}px`,
+            }
+          : undefined
 
         return (
           <div
@@ -764,8 +778,8 @@ export function EditorialHistoricalGallery({
             aria-label={`Histórico de ${officialName} (${selectedSeason})`}
             style={desktopStyle}
             className={cn(
-              "fixed z-[60] rounded-xl border border-[var(--border-medium)] bg-[var(--bg-surface)] text-[var(--text-headline)] shadow-2xl p-3.5 space-y-3",
-              !isDesktop && "inset-x-3 bottom-20 max-h-[72dvh] overflow-y-auto",
+              "fixed z-[60] rounded-xl border border-[var(--border-medium)] bg-[var(--bg-surface)] text-[var(--text-headline)] shadow-2xl p-3.5 space-y-3 overflow-y-auto",
+              !isDesktop && "inset-x-3 bottom-20 max-h-[72dvh]",
             )}
           >
             <div className="flex items-start justify-between gap-2.5">

@@ -103,3 +103,90 @@ export function findDriverStandingsForTeam(
       return (b.points ?? 0) - (a.points ?? 0)
     })
 }
+
+export interface HistoricalBubbleAnchorRect {
+  top: number
+  left: number
+  bottom: number
+  width: number
+  height: number
+}
+
+export interface HistoricalBubbleDesktopLayout {
+  top: number
+  left: number
+  width: number
+  maxHeight: number
+}
+
+export function getEffectiveViewportSize(): { width: number; height: number } {
+  if (typeof window === "undefined") {
+    return { width: 1024, height: 768 }
+  }
+  const docEl = typeof document !== "undefined" ? document.documentElement : null
+  const width = docEl && docEl.clientWidth > 0 ? docEl.clientWidth : window.innerWidth
+  const height = docEl && docEl.clientHeight > 0 ? docEl.clientHeight : window.innerHeight
+  return { width, height }
+}
+
+/**
+ * Calcula o posicionamento desktop do popover histórico dentro da área útil
+ * da viewport (`clientWidth` × `clientHeight`), respeitando margem mínima de 12px.
+ */
+export function computeHistoricalBubbleDesktopPosition({
+  anchorRect,
+  viewportWidth,
+  viewportHeight,
+  measuredWidth,
+  measuredHeight,
+  margin = 12,
+  gap = 8,
+  preferredWidth = 360,
+  fallbackHeight = 320,
+}: {
+  anchorRect: HistoricalBubbleAnchorRect
+  viewportWidth: number
+  viewportHeight: number
+  measuredWidth?: number | null
+  measuredHeight?: number | null
+  margin?: number
+  gap?: number
+  preferredWidth?: number
+  fallbackHeight?: number
+}): HistoricalBubbleDesktopLayout {
+  const maxAvailableWidth = Math.max(0, viewportWidth - margin * 2)
+  const maxAvailableHeight = Math.max(0, viewportHeight - margin * 2)
+  const width = Math.min(preferredWidth, maxAvailableWidth)
+  const effectiveWidth =
+    measuredWidth != null && measuredWidth > 0 ? Math.min(measuredWidth, width) : width
+  const effectiveHeight =
+    measuredHeight != null && measuredHeight > 0
+      ? Math.min(measuredHeight, maxAvailableHeight)
+      : Math.min(fallbackHeight, maxAvailableHeight)
+
+  const rawLeft = anchorRect.left + anchorRect.width / 2 - effectiveWidth / 2
+  const maxLeft = Math.max(margin, viewportWidth - effectiveWidth - margin)
+  const left = Math.max(margin, Math.min(rawLeft, maxLeft))
+
+  const spaceBelow = viewportHeight - margin - (anchorRect.bottom + gap)
+  const spaceAbove = anchorRect.top - gap - margin
+  const fitsBelow = effectiveHeight <= spaceBelow
+  const fitsAbove = effectiveHeight <= spaceAbove
+
+  let rawTop: number
+  if (fitsBelow || (!fitsAbove && spaceBelow >= spaceAbove)) {
+    rawTop = anchorRect.bottom + gap
+  } else {
+    rawTop = anchorRect.top - gap - effectiveHeight
+  }
+
+  const maxTop = Math.max(margin, viewportHeight - effectiveHeight - margin)
+  const top = Math.max(margin, Math.min(rawTop, maxTop))
+
+  return {
+    top: Math.round(top),
+    left: Math.round(left),
+    width: Math.round(width),
+    maxHeight: Math.round(maxAvailableHeight),
+  }
+}
