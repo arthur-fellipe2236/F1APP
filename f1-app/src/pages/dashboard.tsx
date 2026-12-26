@@ -5,7 +5,6 @@ import type { TableColumn } from "react-data-table-component"
 import { Flag, Shield, Trophy, Clock, RefreshCw } from "lucide-react"
 import {
   buildRacesCardMetadata,
-  formatRunnerUpGap,
   isConfirmedOfficialChampion,
 } from "@/lib/home-cards"
 
@@ -363,41 +362,11 @@ function TeamBadge({ name, season }: { name: string; season?: number }) {
     )
   }
   
-  const is1950Historical = (season === 1950) || (logo.url && logo.url.includes("/teams/historical/1950_"))
-  if (is1950Historical) {
-    return (
-      <div className="relative shrink-0">
-        <span className="flex h-[54px] w-[115px] sm:h-[70px] sm:w-[150px] md:h-[76px] md:w-[160px] shrink-0 items-center justify-center p-1 bg-transparent border-0 shadow-none ring-0">
-          <img
-            src={logo.url}
-            alt=""
-            aria-hidden
-            loading="lazy"
-            onError={() => setBroken(true)}
-            className="h-full w-full object-contain filter-none"
-          />
-        </span>
-        <div className="absolute -bottom-1 -right-1 flex items-center justify-center rounded-full bg-blue-500 text-white font-extrabold text-[10px] md:text-xs px-1.5 py-0.5 shadow-md border-2 border-background ring-1 ring-blue-500/30">
-          1º
-        </div>
-      </div>
-    )
-  }
-
   const isWhiteMonoLogo = logo.url.includes("logowhite.svg") || logo.className?.includes("make-black")
-  const isLightBg = isWhiteMonoLogo && logo.color && !logo.className?.includes("filter-none") ? getBadgeLuminance(logo.color) >= 155 : false
-  const isDarkBg = logo.color ? getBadgeLuminance(logo.color) <= 40 : false
 
   return (
     <div className="relative shrink-0">
-      <span 
-        className={cn(
-          "flex h-16 w-20 sm:h-18 sm:w-24 md:h-20 md:w-28 shrink-0 items-center justify-center rounded-2xl p-2.5 shadow-md border border-border/50 transition-all",
-          isDarkBg && "ring-1 ring-white/20 dark:border-white/25",
-          !logo.color ? "bg-white text-zinc-900 border-border/70" : undefined
-        )}
-        style={logo.color ? { backgroundColor: logo.color } : undefined}
-      >
+      <span className="flex h-[54px] w-[115px] sm:h-[70px] sm:w-[150px] md:h-[76px] md:w-[160px] shrink-0 items-center justify-center p-1 bg-transparent border-0 shadow-none ring-0">
         <img
           src={logo.url}
           alt=""
@@ -405,8 +374,8 @@ function TeamBadge({ name, season }: { name: string; season?: number }) {
           loading="lazy"
           onError={() => setBroken(true)}
           className={cn(
-            "h-full w-full object-contain drop-shadow-xs",
-            isLightBg && "brightness-0",
+            "h-full w-full object-contain filter-none",
+            isWhiteMonoLogo && !logo.className?.includes("filter-none") && "brightness-0 dark:brightness-100",
             logo.className
           )}
         />
@@ -964,7 +933,6 @@ export function DashboardPage() {
               title="Líder do campeonato"
               icon={<Trophy className="size-3.5 text-[var(--theme-primary)]" />}
               loading={driverStandings.loading}
-              background={driverLogo}
               apexEdition={driverEdition.key}
               apexBezelGradient={driverEdition.bezelGradient}
               apexAccentColor={driverAccent}
@@ -976,16 +944,12 @@ export function DashboardPage() {
                 />
               ) : topDriver ? (
                 (() => {
-                  const gapLabel = formatRunnerUpGap(
-                    topDriver.points,
-                    driverStandingsData[1]?.points,
-                  )
                   const showChampionTag = isConfirmedOfficialChampion(
                     driverStandings.data?.official,
                   )
 
                   return (
-                    <div className="flex h-full flex-col justify-between gap-3">
+                    <div className="flex h-full flex-col justify-center">
                       <div className="flex items-center gap-3.5">
                         <div className="shrink-0">
                           <LeaderAvatar driver={topDriver} season={seasonParam} />
@@ -1009,21 +973,6 @@ export function DashboardPage() {
                           </div>
                         </div>
                       </div>
-
-                      <div
-                        style={{ borderLeftColor: driverAccent }}
-                        className="flex items-baseline justify-between gap-2 rounded-[5px] border border-slate-900/15 border-l-[3px] bg-gradient-to-b from-white to-[#eae3d4] px-3 py-2 shadow-xs dark:border-white/20 dark:from-[#232a38]/95 dark:to-[#0f131b]"
-                      >
-                        <span className="font-mono text-xl sm:text-2xl font-bold tabular-nums text-[var(--text-headline)]">
-                          {formatPoints(topDriver.points)}{" "}
-                          <span className="text-[11.5px] font-medium uppercase text-[var(--text-muted)]">pts</span>
-                        </span>
-                        {gapLabel ? (
-                          <span className="font-mono text-[11.5px] font-semibold tabular-nums text-[var(--text-muted)]">
-                            {gapLabel}
-                          </span>
-                        ) : null}
-                      </div>
                     </div>
                   )
                 })()
@@ -1046,7 +995,6 @@ export function DashboardPage() {
               title="Líder dos construtores"
               icon={<Shield className="size-3.5 text-[var(--text-muted)]" />}
               loading={teamStandings.loading}
-              background={constructorLogo}
               apexEdition={constructorEdition.key}
               apexBezelGradient={constructorEdition.bezelGradient}
               apexAccentColor={constructorAccent}
@@ -1064,76 +1012,41 @@ export function DashboardPage() {
                 }
 
                 if (topTeam) {
-                  const teamGapLabel = formatRunnerUpGap(
-                    topTeam.points,
-                    teamStandingsData[1]?.points,
-                  )
                   const showTeamChampionTag =
                     !isPre1958F1 &&
                     isConfirmedOfficialChampion(teamStandings.data?.official)
 
                   return (
-                    <div className="flex h-full flex-col justify-between gap-3">
-                      <div className="space-y-2">
-                        <div className="flex items-center gap-3.5">
-                          <div className="shrink-0">
-                            <TeamBadge name={topTeam.team_name} season={seasonParam} />
-                          </div>
-                          <div className="min-w-0 flex-1">
-                            <div className="flex flex-wrap items-center gap-1.5">
-                              <div
-                                title={displayTeamName(topTeam.team_name, seasonParam)}
-                                className="editorial-title-serif text-xl sm:text-2xl font-normal tracking-tight leading-tight break-words"
-                              >
-                                {displayTeamName(topTeam.team_name, seasonParam)}
-                              </div>
-                              {showTeamChampionTag ? (
-                                <span className="border border-amber-500/40 px-1.5 py-0.5 font-mono text-[10.5px] font-bold uppercase tracking-[0.06em] text-amber-700 dark:text-amber-300">
-                                  Campeã
-                                </span>
-                              ) : null}
+                    <div className="flex h-full flex-col justify-center gap-2.5">
+                      <div className="flex items-center gap-3.5">
+                        <div className="shrink-0">
+                          <TeamBadge name={topTeam.team_name} season={seasonParam} />
+                        </div>
+                        <div className="min-w-0 flex-1">
+                          <div className="flex flex-wrap items-center gap-1.5">
+                            <div
+                              title={displayTeamName(topTeam.team_name, seasonParam)}
+                              className="editorial-title-serif text-xl sm:text-2xl font-normal tracking-tight leading-tight break-words"
+                            >
+                              {displayTeamName(topTeam.team_name, seasonParam)}
                             </div>
+                            {showTeamChampionTag ? (
+                              <span className="border border-amber-500/40 px-1.5 py-0.5 font-mono text-[10.5px] font-bold uppercase tracking-[0.06em] text-amber-700 dark:text-amber-300">
+                                Campeã
+                              </span>
+                            ) : null}
                           </div>
                         </div>
-
-                        {isPre1958F1 ? (
-                          <p
-                            role="note"
-                            className="border-l-2 border-l-amber-500/60 bg-[var(--bg-surface-elevated)] px-2 py-1 text-[11.5px] leading-snug text-[var(--text-muted)]"
-                          >
-                            O Mundial de Construtores foi instituído oficialmente em 1958.
-                          </p>
-                        ) : null}
                       </div>
 
-                      <div
-                        style={{ borderLeftColor: constructorAccent }}
-                        className="flex items-baseline justify-between gap-2 rounded-[5px] border border-slate-900/15 border-l-[3px] bg-gradient-to-b from-white to-[#eae3d4] px-3 py-2 shadow-xs dark:border-white/20 dark:from-[#232a38]/95 dark:to-[#0f131b]"
-                      >
-                        <div className="flex items-baseline gap-4">
-                          <div>
-                            <div className="font-mono text-[10.5px] uppercase tracking-[0.06em] text-[var(--text-muted)]">
-                              Pontos
-                            </div>
-                            <div className="font-mono text-xl sm:text-2xl font-bold tabular-nums text-[var(--text-headline)]">
-                              {formatPoints(topTeam.points)}
-                            </div>
-                          </div>
-                          <div>
-                            <div className="font-mono text-[10.5px] uppercase tracking-[0.06em] text-[var(--text-muted)]">
-                              Vitórias
-                            </div>
-                            <div className="font-mono text-xl sm:text-2xl font-bold tabular-nums text-[var(--text-headline)]">
-                              {topTeam.wins}
-                            </div>
-                          </div>
-                        </div>
-                        {teamGapLabel ? (
-                          <span className="font-mono text-[11.5px] font-semibold tabular-nums text-[var(--text-muted)]">
-                            {teamGapLabel}
-                          </span>
-                        ) : null}
-                      </div>
+                      {isPre1958F1 ? (
+                        <p
+                          role="note"
+                          className="border-l-2 border-l-amber-500/60 bg-[var(--bg-surface-elevated)] px-2 py-1 text-[11.5px] leading-snug text-[var(--text-muted)]"
+                        >
+                          O Mundial de Construtores foi instituído oficialmente em 1958.
+                        </p>
+                      ) : null}
                     </div>
                   )
                 }
