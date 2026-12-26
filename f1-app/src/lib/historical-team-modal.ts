@@ -14,6 +14,31 @@ export function isPreConstructorsEra(season: number | null | undefined): boolean
   return typeof season === "number" && season >= 1950 && season <= 1957
 }
 
+export function getSeasonClassificationTitle(season: number | null | undefined): string {
+  return isPreConstructorsEra(season)
+    ? "Classificação Operacional F1APP"
+    : "Campeonato de Construtores"
+}
+
+export function getSeasonClassificationNote(season: number | null | undefined): string | null {
+  if (!isPreConstructorsEra(season)) return null
+  return "Classificação operacional apurada pelo F1APP a partir dos resultados das corridas — Mundial de Construtores instituído em 1958."
+}
+
+export function filterTeamsWithPositivePoints(
+  teams: Team[],
+  teamStandings: TeamStanding[] | null | undefined,
+  season: number,
+): Team[] {
+  if (!Array.isArray(teams) || teams.length === 0) return []
+  if (!Array.isArray(teamStandings) || teamStandings.length === 0) return []
+
+  return teams.filter((team) => {
+    const standing = findTeamStandingForSeason(team, teamStandings, season)
+    return standing != null && typeof standing.points === "number" && standing.points > 0
+  })
+}
+
 export function getHistoricalOfficialTeamName(
   teamName: string | null | undefined,
   season: number | null | undefined,
