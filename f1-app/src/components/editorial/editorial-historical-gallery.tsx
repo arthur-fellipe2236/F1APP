@@ -14,6 +14,7 @@ import {
   RefreshCw,
   Trophy,
   Users,
+  X,
 } from "lucide-react"
 
 import {
@@ -32,8 +33,11 @@ import {
   type SeasonNarrativesFile,
 } from "@/lib/historical-narratives"
 import {
+  filterTeamsWithPositivePoints,
   findDriverStandingsForTeam,
   findTeamStandingForSeason,
+  getSeasonClassificationNote,
+  getSeasonClassificationTitle,
   isPreConstructorsEra,
 } from "@/lib/historical-team-modal"
 import { createRequestGate } from "@/lib/request-gate"
@@ -92,6 +96,15 @@ export function EditorialHistoricalGallery({
   const [teams, setTeams] = useState<Team[]>([])
   const [brokenLogos, setBrokenLogos] = useState<Record<string, boolean>>({})
   const [selectedTeam, setSelectedTeam] = useState<Team | null>(null)
+  const [bubbleState, setBubbleState] = useState<{
+    team: Team
+    anchorRect: { top: number; left: number; bottom: number; width: number; height: number } | null
+  } | null>(null)
+  const [viewportSize, setViewportSize] = useState<{ width: number; height: number }>(() =>
+    typeof window !== "undefined"
+      ? { width: window.innerWidth, height: window.innerHeight }
+      : { width: 1024, height: 768 },
+  )
   const [seasonStandings, setSeasonStandings] = useState<{
     teams: TeamStanding[]
     drivers: DriverStanding[]
@@ -109,6 +122,8 @@ export function EditorialHistoricalGallery({
   const [teamsError, setTeamsError] = useState<string | null>(null)
 
   const toggleButtonRef = useRef<HTMLButtonElement | null>(null)
+  const bubbleRef = useRef<HTMLDivElement | null>(null)
+  const bubbleTriggerRef = useRef<HTMLButtonElement | null>(null)
   const teamsCacheRef = useRef<Map<number, Team[]>>(new Map())
   const standingsCacheRef = useRef<
     Map<number, { teams: TeamStanding[]; drivers: DriverStanding[] }>
@@ -129,10 +144,12 @@ export function EditorialHistoricalGallery({
   const seriesLabel = SERIES_NAMES[series] ?? series.toUpperCase()
 
   const loadTeamsForSeason = useCallback(async (seasonYear: number) => {
-    const cached = teamsCacheRef.current.get(seasonYear)
-    if (cached) {
+    const cachedTeams = teamsCacheRef.current.get(seasonYear)
+    const cachedStandings = standingsCacheRef.current.get(seasonYear)
+    if (cachedTeams && cachedStandings) {
       teamsGateRef.current.invalidate()
-      setTeams(cached)
+      setTeams(cachedTeams)
+      setSeasonStandings(cachedStandings)
       setTeamsError(null)
       setTeamsLoading(false)
       return
@@ -144,17 +161,31 @@ export function EditorialHistoricalGallery({
     setTeams([])
 
     try {
-      const response = await api.teams({
-        series: "f1",
-        season: seasonYear,
-        page: 1,
-        per_page: 50,
-      })
+      const [response, teamStandingsRes, driverStandingsRes] = await Promise.all([
+        api.teams({
+          series: "f1",
+          season: seasonYear,
+          page: 1,
+          per_page: 50,
+        }),
+        cachedStandings ? Promise.resolve(null) : api.teamStandings(seasonYear, "f1"),
+        cachedStandings ? Promise.resolve(null) : api.driverStandings(seasonYear, "f1"),
+      ])
       if (!teamsGateRef.current.isCurrent(token)) return
 
-      const list = Array.isArray(response.data) ? response.data : []
-      teamsCacheRef.current.set(seasonYear, list)
-      setTeams(list)
+      const standingsEntry = cachedStandings ?? {
+        teams: Array.isArray(teamStandingsRes?.data) ? teamStandingsRes.data : [],
+        drivers: Array.isArray(driverStandingsRes?.data) ? driverStandingsRes.data : [],
+      }
+      if (!cachedStandings) {
+        standingsCacheRef.current.set(seasonYear, standingsEntry)
+      }
+
+      const rawList = Array.isArray(response.data) ? response.data : []
+      const filteredList = filterTeamsWithPositivePoints(rawList, standingsEntry.teams, seasonYear)
+      teamsCacheRef.current.set(seasonYear, filteredList)
+      setSeasonStandings(standingsEntry)
+      setTeams(filteredList)
       setTeamsLoading(false)
     } catch (err: unknown) {
       if (!teamsGateRef.current.isCurrent(token)) return
@@ -305,8 +336,48 @@ export function EditorialHistoricalGallery({
     }
   }, [])
 
+  useEffect(() => {
+    if (typeof window === "undefined") return
+    const handleResize = () => {
+      setViewportSize({ width: window.innerWidth, height: window.innerHeight })
+    }
+    window.addEventListener("resize", handleResize)
+    return () => window.removeEventListener("resize", handleResize)
+  }, [])
+
+  useEffect(() => {
+    if (!bubbleState) return
+    const handleKeyDown = (event: KeyboardEvent) => {
+      if (event.key === "Escape") {
+        event.preventDefault()
+        event.stopPropagation()
+        setBubbleState(null)
+        bubbleTriggerRef.current?.focus()
+      }
+    }
+    const handlePointerDown = (event: PointerEvent) => {
+      const target = event.target as Node | null
+      if (!target) return
+      if (bubbleRef.current?.contains(target)) return
+      if (bubbleTriggerRef.current?.contains(target)) return
+      setBubbleState(null)
+    }
+    document.addEventListener("keydown", handleKeyDown, true)
+    document.addEventListener("pointerdown", handlePointerDown)
+    return () => {
+      document.removeEventListener("keydown", handleKeyDown, true)
+      document.removeEventListener("pointerdown", handlePointerDown)
+    }
+  }, [bubbleState])
+
   const handleToggle = () => {
-    setExpanded((prev) => !prev)
+    setExpanded((prev) => {
+      if (prev) {
+        setBubbleState(null)
+        setSelectedTeam(null)
+      }
+      return !prev
+    })
   }
 
   const handleSeasonChange = (event: React.ChangeEvent<HTMLSelectElement>) => {
@@ -314,6 +385,7 @@ export function EditorialHistoricalGallery({
     if (!Number.isFinite(nextSeason) || nextSeason <= 0) return
     standingsGateRef.current.invalidate()
     narrativeGateRef.current.invalidate()
+    setBubbleState(null)
     setSelectedTeam(null)
     setSeasonStandings(null)
     setSeasonNarratives(null)
@@ -325,9 +397,45 @@ export function EditorialHistoricalGallery({
     void loadTeamsForSeason(nextSeason)
   }
 
-  const handleSelectTeam = (team: Team) => {
+  const handleSelectTeam = (
+    team: Team,
+    triggerElement?: HTMLButtonElement | null,
+  ) => {
+    if (
+      bubbleState &&
+      bubbleState.team.id === team.id &&
+      bubbleState.team.name === team.name
+    ) {
+      setBubbleState(null)
+      return
+    }
+    bubbleTriggerRef.current = triggerElement ?? null
+    const rect = triggerElement ? triggerElement.getBoundingClientRect() : null
+    setBubbleState({
+      team,
+      anchorRect: rect
+        ? {
+            top: rect.top,
+            left: rect.left,
+            bottom: rect.bottom,
+            width: rect.width,
+            height: rect.height,
+          }
+        : null,
+    })
+    if (selectedSeason != null) {
+      void loadStandingsForSeason(selectedSeason)
+      void loadNarrativeForSeason(selectedSeason)
+    }
+  }
+
+  const handleOpenFullModal = (
+    team: Team,
+    tab: "historia" | "campanha" | "numeros" = "historia",
+  ) => {
+    setBubbleState(null)
     setSelectedTeam(team)
-    setActiveModalTab("historia")
+    setActiveModalTab(tab)
     if (selectedSeason != null) {
       void loadStandingsForSeason(selectedSeason)
       void loadNarrativeForSeason(selectedSeason)
@@ -343,6 +451,12 @@ export function EditorialHistoricalGallery({
 
   const handlePanelKeyDown = (event: React.KeyboardEvent<HTMLDivElement>) => {
     if (event.key === "Escape" && expanded) {
+      if (bubbleState) {
+        event.preventDefault()
+        setBubbleState(null)
+        bubbleTriggerRef.current?.focus()
+        return
+      }
       event.preventDefault()
       setExpanded(false)
       toggleButtonRef.current?.focus()
@@ -519,7 +633,8 @@ export function EditorialHistoricalGallery({
               </div>
             ) : selectedSeason && teams.length === 0 ? (
               <p className="text-xs text-[var(--text-muted)]">
-                Nenhuma equipe retornada pela API oficial para a temporada {selectedSeason}.
+                Nenhuma equipe com pontuação positiva (points &gt; 0) encontrada para a temporada{" "}
+                {selectedSeason}.
               </p>
             ) : (
               <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-3">
@@ -543,7 +658,14 @@ export function EditorialHistoricalGallery({
                     >
                       <button
                         type="button"
-                        onClick={() => handleSelectTeam(team)}
+                        onClick={(event) => handleSelectTeam(team, event.currentTarget)}
+                        aria-expanded={
+                          Boolean(
+                            bubbleState &&
+                              bubbleState.team.id === team.id &&
+                              bubbleState.team.name === team.name,
+                          )
+                        }
                         aria-label={`Ver histórico de ${teamName} na temporada ${seasonKey}`}
                         className="h-16 w-full rounded-md bg-black/25 border border-[var(--border-fine)] flex items-center justify-center p-2 overflow-hidden cursor-pointer hover:border-[var(--theme-primary)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--theme-primary)] transition-colors"
                       >
@@ -580,6 +702,194 @@ export function EditorialHistoricalGallery({
           </>
         )}
       </div>
+
+      {bubbleState && selectedSeason != null && (() => {
+        const bubbleTeam = bubbleState.team
+        const narrative = findNarrativeForTeam(
+          seasonNarratives,
+          bubbleTeam.name,
+          selectedSeason,
+        )
+        const identity = resolveHistoricalIdentity(
+          bubbleTeam,
+          selectedSeason,
+          narrative,
+        )
+        const officialName = identity.officialName
+        const registeredName = identity.registeredName
+        const bubbleLogoPath = resolveTeamLogoFromManifest(
+          manifest,
+          selectedSeason,
+          registeredName,
+        )
+        const bubbleBrokenKey = `${selectedSeason}:${registeredName}:${bubbleLogoPath ?? ""}`
+        const bubbleLogoBroken = Boolean(brokenLogos[bubbleBrokenKey])
+        const teamStanding = findTeamStandingForSeason(
+          bubbleTeam,
+          seasonStandings?.teams,
+          selectedSeason,
+        )
+        const preConstructors = isPreConstructorsEra(selectedSeason)
+        const classificationTitle = getSeasonClassificationTitle(selectedSeason)
+        const classificationNote = getSeasonClassificationNote(selectedSeason)
+
+        const isDesktop = viewportSize.width >= 640 && bubbleState.anchorRect != null
+        const bubbleWidth = 360
+        const margin = 12
+        const desktopStyle =
+          isDesktop && bubbleState.anchorRect
+            ? (() => {
+                const rawLeft =
+                  bubbleState.anchorRect.left +
+                  bubbleState.anchorRect.width / 2 -
+                  bubbleWidth / 2
+                const left = Math.max(
+                  margin,
+                  Math.min(rawLeft, viewportSize.width - bubbleWidth - margin),
+                )
+                const preferBelow =
+                  bubbleState.anchorRect.bottom + 8 + 320 <= viewportSize.height - margin
+                const top = preferBelow
+                  ? bubbleState.anchorRect.bottom + 8
+                  : Math.max(margin, bubbleState.anchorRect.top - 328)
+                return { top: `${Math.round(top)}px`, left: `${Math.round(left)}px`, width: `${bubbleWidth}px` }
+              })()
+            : undefined
+
+        return (
+          <div
+            ref={bubbleRef}
+            role="dialog"
+            aria-modal="false"
+            aria-label={`Histórico de ${officialName} (${selectedSeason})`}
+            style={desktopStyle}
+            className={cn(
+              "fixed z-[60] rounded-xl border border-[var(--border-medium)] bg-[var(--bg-surface)] text-[var(--text-headline)] shadow-2xl p-3.5 space-y-3",
+              !isDesktop && "inset-x-3 bottom-20 max-h-[72dvh] overflow-y-auto",
+            )}
+          >
+            <div className="flex items-start justify-between gap-2.5">
+              <div className="flex items-center gap-2.5 min-w-0">
+                <div className="h-10 w-12 shrink-0 rounded-md bg-black/30 border border-[var(--border-fine)] flex items-center justify-center p-1 overflow-hidden">
+                  {bubbleLogoPath && !bubbleLogoBroken ? (
+                    <img
+                      src={bubbleLogoPath}
+                      alt={`Logo ${officialName} (${selectedSeason})`}
+                      className="max-h-full max-w-full object-contain"
+                    />
+                  ) : (
+                    <ImageOff className="h-3.5 w-3.5 text-[var(--text-muted)]" aria-hidden="true" />
+                  )}
+                </div>
+                <div className="min-w-0">
+                  <div className="text-[10px] font-mono uppercase tracking-wider text-[var(--theme-primary)]">
+                    Temporada {selectedSeason}
+                  </div>
+                  <h4 className="text-sm font-bold leading-tight truncate">{officialName}</h4>
+                </div>
+              </div>
+              <button
+                type="button"
+                onClick={() => {
+                  setBubbleState(null)
+                  bubbleTriggerRef.current?.focus()
+                }}
+                aria-label="Fechar resumo histórico"
+                className="rounded-md p-1 text-[var(--text-muted)] hover:text-[var(--text-headline)] hover:bg-white/5 cursor-pointer"
+              >
+                <X className="h-4 w-4" aria-hidden="true" />
+              </button>
+            </div>
+
+            <div className="rounded-lg border border-[var(--border-fine)] bg-[var(--bg-surface-elevated)] p-2.5 space-y-1.5">
+              <div className="flex items-center justify-between gap-2 text-[10px] font-mono uppercase tracking-wider text-[var(--text-muted)]">
+                <span className="inline-flex items-center gap-1">
+                  <Trophy className="h-3 w-3 text-amber-400" aria-hidden="true" />
+                  <span>{classificationTitle}</span>
+                </span>
+                {preConstructors && (
+                  <span className="rounded border border-amber-500/30 bg-amber-500/10 px-1.5 py-0.5 text-[9px] text-amber-300">
+                    Pré-1958
+                  </span>
+                )}
+              </div>
+
+              {standingsLoading ? (
+                <div className="h-8 rounded bg-white/5 animate-pulse" />
+              ) : teamStanding ? (
+                <div className="grid grid-cols-4 gap-1.5 text-xs pt-0.5">
+                  <div>
+                    <span className="block text-[10px] text-[var(--text-muted)]">Pos.</span>
+                    <strong className="font-mono">
+                      {teamStanding.excluded
+                        ? teamStanding.position_text || "EXCL"
+                        : teamStanding.position != null
+                          ? `${teamStanding.position}º`
+                          : "-"}
+                    </strong>
+                  </div>
+                  <div>
+                    <span className="block text-[10px] text-[var(--text-muted)]">Pontos</span>
+                    <strong className="font-mono">{teamStanding.points}</strong>
+                  </div>
+                  <div>
+                    <span className="block text-[10px] text-[var(--text-muted)]">Vitórias</span>
+                    <strong className="font-mono">{teamStanding.wins}</strong>
+                  </div>
+                  <div>
+                    <span className="block text-[10px] text-[var(--text-muted)]">Pódios</span>
+                    <strong className="font-mono">{teamStanding.podiums}</strong>
+                  </div>
+                </div>
+              ) : (
+                <p className="text-[11px] text-[var(--text-muted)]">
+                  Classificação indisponível para {selectedSeason}.
+                </p>
+              )}
+
+              {classificationNote && (
+                <p className="text-[10px] leading-snug text-[var(--text-muted)]">
+                  {classificationNote}
+                </p>
+              )}
+            </div>
+
+            {narrativeLoading ? (
+              <div className="h-10 rounded bg-white/5 animate-pulse" />
+            ) : (
+              <p className="text-xs leading-relaxed text-[var(--text-body)] line-clamp-3">
+                {narrative?.sections?.context ||
+                  narrative?.headline ||
+                  `${officialName} integrou a temporada de ${selectedSeason} da Fórmula 1. Abra a ficha completa para consultar história, campanha e números.`}
+              </p>
+            )}
+
+            <div className="flex flex-wrap items-center gap-1.5 pt-1 border-t border-[var(--border-fine)]">
+              <button
+                type="button"
+                onClick={() => handleOpenFullModal(bubbleTeam, "historia")}
+                className="flex-1 rounded-md bg-[var(--theme-primary)] px-2.5 py-1.5 text-[11px] font-semibold text-white hover:opacity-90 transition-opacity cursor-pointer"
+              >
+                Abrir ficha completa
+              </button>
+              <button
+                type="button"
+                onClick={() => handleOpenFullModal(bubbleTeam, "campanha")}
+                className="rounded-md border border-[var(--border-medium)] px-2 py-1.5 text-[11px] font-medium hover:bg-white/5 cursor-pointer"
+              >
+                Campanha
+              </button>
+              <button
+                type="button"
+                onClick={() => handleOpenFullModal(bubbleTeam, "numeros")}
+                className="rounded-md border border-[var(--border-medium)] px-2 py-1.5 text-[11px] font-medium hover:bg-white/5 cursor-pointer"
+              >
+                Números
+              </button>
+            </div>
+          </div>
+        )
+      })()}
 
       <Dialog
         open={Boolean(selectedTeam && selectedSeason != null)}
@@ -902,14 +1212,18 @@ export function EditorialHistoricalGallery({
                           <div className="space-y-2">
                             <h4 className="text-xs font-mono font-bold uppercase tracking-wider text-[var(--text-muted)] flex items-center gap-1.5">
                               <Trophy className="h-3.5 w-3.5 text-amber-400" aria-hidden="true" />
-                              <span>Desempenho no Mundial de Construtores ({selectedSeason})</span>
+                              <span>
+                                {getSeasonClassificationTitle(selectedSeason)} ({selectedSeason})
+                              </span>
                             </h4>
 
-                            {preConstructors ? (
-                              <p className="rounded-lg border border-[var(--border-fine)] bg-[var(--bg-surface-elevated)] p-3 text-xs text-[var(--text-muted)]">
-                                Mundial de Construtores instituído em 1958.
+                            {preConstructors && (
+                              <p className="rounded-lg border border-amber-500/30 bg-amber-500/5 px-3 py-2 text-[11px] text-[var(--text-muted)]">
+                                {getSeasonClassificationNote(selectedSeason)}
                               </p>
-                            ) : teamStanding ? (
+                            )}
+
+                            {teamStanding ? (
                               <div className="rounded-lg border border-[var(--border-fine)] bg-[var(--bg-surface-elevated)] p-3 space-y-2">
                                 <div className="grid grid-cols-2 sm:grid-cols-5 gap-2 text-xs">
                                   <div>
@@ -945,7 +1259,9 @@ export function EditorialHistoricalGallery({
                               </div>
                             ) : (
                               <p className="rounded-lg border border-[var(--border-fine)] bg-[var(--bg-surface-elevated)] p-3 text-xs text-[var(--text-muted)]">
-                                Classificação de construtores indisponível para esta equipe na temporada {selectedSeason}.
+                                {preConstructors
+                                  ? "Classificação operacional indisponível para esta equipe na temporada (Mundial de Construtores instituído em 1958)."
+                                  : `Classificação de construtores indisponível para esta equipe na temporada ${selectedSeason}.`}
                               </p>
                             )}
                           </div>
