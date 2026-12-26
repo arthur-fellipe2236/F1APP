@@ -200,7 +200,7 @@ export function NewsCard({
         <button type="button" className="group block w-full text-left outline-none">
           <Card
             size="sm"
-            className="h-full overflow-hidden rounded-xl border border-border/50 bg-card/85 backdrop-blur-md transition-all duration-300 hover:border-red-600/40 hover:shadow-xl hover:shadow-red-950/10 flex flex-col justify-between"
+            className="apex-border-frame h-full overflow-hidden rounded-xl border border-border/50 bg-card/85 backdrop-blur-md transition-all duration-300 hover:border-red-600/40 hover:shadow-xl hover:shadow-red-950/10 flex flex-col justify-between"
           >
             <div className="relative aspect-[16/10] w-full overflow-hidden bg-muted/80">
               <CardImage

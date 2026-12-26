@@ -87,15 +87,22 @@ export function resolveTeamEdition(
 export function TeamBackgroundArtwork({
   edition,
   accentColor,
+  preserveAspectRatio = "xMidYMid meet",
+  className,
 }: {
   edition: TeamEditionKey
   accentColor: string
+  preserveAspectRatio?: string
+  className?: string
 }) {
+  const svgClassName = cn("pointer-events-none absolute inset-0 z-[1] size-full", className)
+
   if (edition === "mercedes") {
     return (
       <svg
-        className="pointer-events-none absolute inset-0 z-[1] size-full"
+        className={svgClassName}
         viewBox="0 0 300 420"
+        preserveAspectRatio={preserveAspectRatio}
         fill="none"
         aria-hidden="true"
       >
@@ -150,8 +157,9 @@ export function TeamBackgroundArtwork({
   if (edition === "redbull") {
     return (
       <svg
-        className="pointer-events-none absolute inset-0 z-[1] size-full"
+        className={svgClassName}
         viewBox="0 0 300 420"
+        preserveAspectRatio={preserveAspectRatio}
         fill="none"
         aria-hidden="true"
       >
@@ -196,8 +204,9 @@ export function TeamBackgroundArtwork({
   if (edition === "mclaren") {
     return (
       <svg
-        className="pointer-events-none absolute inset-0 z-[1] size-full"
+        className={svgClassName}
         viewBox="0 0 300 420"
+        preserveAspectRatio={preserveAspectRatio}
         fill="none"
         aria-hidden="true"
       >
@@ -231,8 +240,9 @@ export function TeamBackgroundArtwork({
   if (edition === "ferrari") {
     return (
       <svg
-        className="pointer-events-none absolute inset-0 z-[1] size-full"
+        className={svgClassName}
         viewBox="0 0 300 420"
+        preserveAspectRatio={preserveAspectRatio}
         fill="none"
         aria-hidden="true"
       >
@@ -275,8 +285,9 @@ export function TeamBackgroundArtwork({
   if (edition === "audi") {
     return (
       <svg
-        className="pointer-events-none absolute inset-0 z-[1] size-full"
+        className={svgClassName}
         viewBox="0 0 300 420"
+        preserveAspectRatio={preserveAspectRatio}
         fill="none"
         aria-hidden="true"
       >
@@ -301,8 +312,9 @@ export function TeamBackgroundArtwork({
   if (edition === "steel") {
     return (
       <svg
-        className="pointer-events-none absolute inset-0 z-[1] size-full"
+        className={svgClassName}
         viewBox="0 0 400 220"
+        preserveAspectRatio={preserveAspectRatio}
         fill="none"
         aria-hidden="true"
       >
@@ -323,8 +335,9 @@ export function TeamBackgroundArtwork({
   if (edition === "heritage") {
     return (
       <svg
-        className="pointer-events-none absolute inset-0 z-[1] size-full"
+        className={svgClassName}
         viewBox="0 0 400 320"
+        preserveAspectRatio={preserveAspectRatio}
         fill="none"
         aria-hidden="true"
       >
@@ -336,8 +349,9 @@ export function TeamBackgroundArtwork({
 
   return (
     <svg
-      className="pointer-events-none absolute inset-0 z-[1] size-full"
+      className={svgClassName}
       viewBox="0 0 300 420"
+      preserveAspectRatio={preserveAspectRatio}
       fill="none"
       aria-hidden="true"
     >
@@ -393,6 +407,8 @@ export interface ApexCardShellProps {
   bezelGradient: string
   accentColor?: string
   showArtwork?: boolean
+  artworkPreserveAspectRatio?: string
+  artworkClassName?: string
   dataEdition?: string
   className?: string
   innerClassName?: string
@@ -405,6 +421,8 @@ export function ApexCardShell({
   bezelGradient,
   accentColor = "var(--theme-primary)",
   showArtwork = true,
+  artworkPreserveAspectRatio = "xMidYMid meet",
+  artworkClassName,
   dataEdition,
   className,
   innerClassName,
@@ -447,7 +465,14 @@ export function ApexCardShell({
           innerClassName,
         )}
       >
-        {showArtwork ? <TeamBackgroundArtwork edition={edition} accentColor={accentColor} /> : null}
+        {showArtwork ? (
+          <TeamBackgroundArtwork
+            edition={edition}
+            accentColor={accentColor}
+            preserveAspectRatio={artworkPreserveAspectRatio}
+            className={artworkClassName}
+          />
+        ) : null}
 
         {/* Reflexo especular */}
         <span

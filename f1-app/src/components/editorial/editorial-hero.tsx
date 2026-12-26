@@ -127,7 +127,7 @@ export function EditorialHero({
     >
       <div className="editorial-hero-split">
         {/* Coluna Esquerda: Fotografia + Overlay + Manchete Serifada + CTAs */}
-        <article className="editorial-hero-lead">
+        <article className="editorial-hero-lead apex-border-frame">
           <div className="editorial-hero-photo" aria-hidden="true">
             <img
               src={photoSrc}
