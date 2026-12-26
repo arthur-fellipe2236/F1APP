@@ -352,6 +352,12 @@ export function EditorialHistoricalGallery({
       setBubbleSize(null)
       return
     }
+    const nextViewport = getEffectiveViewportSize()
+    setViewportSize((prev) =>
+      prev.width === nextViewport.width && prev.height === nextViewport.height
+        ? prev
+        : nextViewport,
+    )
     const rect = bubbleRef.current.getBoundingClientRect()
     const nextWidth = Math.round(rect.width)
     const nextHeight = Math.round(rect.height)
@@ -360,7 +366,7 @@ export function EditorialHistoricalGallery({
         ? prev
         : { width: nextWidth, height: nextHeight },
     )
-  }, [bubbleState, viewportSize, standingsLoading, narrativeLoading, selectedSeason])
+  }, [bubbleState, standingsLoading, narrativeLoading, selectedSeason])
 
   useEffect(() => {
     if (!bubbleState) return
