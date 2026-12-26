@@ -1,6 +1,5 @@
 import { useAppStore } from "@/store"
 import { SeasonSelector } from "@/components/season-selector"
-import { SeriesSelector } from "@/components/series-selector"
 import { useMemo, useState, useEffect } from "react"
 import type { TableColumn } from "react-data-table-component"
 import { LayoutGrid, Table as TableIcon } from "lucide-react"
@@ -21,7 +20,8 @@ import {
 } from "@/components/ui/select"
 import { Skeleton } from "@/components/ui/skeleton"
 import { useApi } from "@/hooks/use-api"
-import { useSeasons } from "@/hooks/use-seasons"
+import { useSeasonsState } from "@/hooks/use-seasons"
+import { resolveSeasonReset } from "@/lib/season-utils"
 import { api, type Driver, type DriverStanding } from "@/lib/api"
 import { flagFromNationality, formatNationality, getTeamStandingsOrder, teamLogo } from "@/lib/assets"
 
@@ -64,7 +64,7 @@ const F1_2026_TEAM_ORDER: Record<string, number> = {
 }
 
 export function DriversPage() {
-  const { series, setSeries, season, setSeason } = useAppStore()
+  const { series, season, setSeason } = useAppStore()
   const [teamId, setTeamId] = useState("all")
   const [viewMode, setViewMode] = useState<"cards" | "table">("cards")
 
@@ -73,17 +73,21 @@ export function DriversPage() {
     setTeamId("all")
   }, [series])
 
-  const seasons = useSeasons(series)
+  const { seasons, loading: seasonsLoading } = useSeasonsState(series)
   const defaultSeason = String(seasons[0] ?? "")
 
-  // Clamp season when series changes to F2/F3
   useEffect(() => {
-    if (series !== "f1" && seasons.length > 0) {
-      if (!seasons.includes(Number(season))) {
-        setSeason(String(seasons[0]))
-      }
+    const nextSeason = resolveSeasonReset({
+      series,
+      season,
+      seasons,
+      loading: seasonsLoading,
+      includeAll: false,
+    })
+    if (nextSeason !== null) {
+      setSeason(nextSeason)
     }
-  }, [series, seasons, season, setSeason])
+  }, [series, seasons, seasonsLoading, season, setSeason])
 
   const seasonParam =
     (season === "all" ? undefined : Number(season || defaultSeason)) ||
@@ -230,11 +234,6 @@ export function DriversPage() {
       
       <PageHeader title="Tabelas de Pilotos">
         <div className="flex flex-wrap items-center gap-3">
-          <SeriesSelector
-            value={series}
-            onChange={(s) => setSeries(s)}
-            size="sm"
-          />
           <div className="flex items-center gap-2">
             <Label htmlFor="season-filter" className="text-muted-foreground">
               Temporada

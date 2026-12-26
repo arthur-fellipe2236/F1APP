@@ -635,6 +635,9 @@ def list_seasons():
     if series:
         series = series.lower()
     if series in {"f2", "f3"}:
+        from ..f2_f3_roster import get_f2_f3_current_season
+
+        current_season = get_f2_f3_current_season(series)
         db_seasons = [
             row[0]
             for row in db.session.query(Race.season)
@@ -644,8 +647,10 @@ def list_seasons():
             .all()
         ]
         if db_seasons:
+            if current_season not in db_seasons:
+                return jsonify({"data": sorted([current_season, *db_seasons], reverse=True)})
             return jsonify({"data": db_seasons})
-        return jsonify({"data": [2026]})
+        return jsonify({"data": [current_season]})
 
     rows = (
         db.session.query(Race.season)

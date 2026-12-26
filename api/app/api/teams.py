@@ -21,23 +21,9 @@ bp = Blueprint("teams", __name__)
 ALLOWED_FIELDS = {"name", "base_city", "base_country", "engine_manufacturer", "founded_year"}
 
 
-def _get_f2_f3_teams(series):
-    if series == "f2":
-        from app.mock_data import F2_2026_TEAMS
-        raw_teams = F2_2026_TEAMS
-    elif series == "f3":
-        from app.mock_data import F3_2026_TEAMS
-        raw_teams = F3_2026_TEAMS
-    else:
-        return []
-
-    teams = []
-    for t in raw_teams:
-        item = dict(t)
-        item["series"] = series
-        item.setdefault("base_city", None)
-        teams.append(item)
-    return teams
+def _get_f2_f3_teams(series, season=None):
+    from app.f2_f3_roster import get_f2_f3_teams
+    return get_f2_f3_teams(series, season=season)
 
 
 @bp.get("/teams")
@@ -86,17 +72,7 @@ def list_teams():
 
     if series in ("f2", "f3"):
         page, per_page = pagination_args()
-        if season is not None and season != 2026:
-            return jsonify({
-                "data": [],
-                "meta": {
-                    "page": page,
-                    "per_page": per_page,
-                    "total": 0,
-                    "pages": 0,
-                }
-            })
-        items = _get_f2_f3_teams(series)
+        items = _get_f2_f3_teams(series, season=season)
         total = len(items)
         pages = (total + per_page - 1) // per_page if total > 0 else 0
         start = (page - 1) * per_page
