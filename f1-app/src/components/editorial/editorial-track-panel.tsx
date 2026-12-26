@@ -262,7 +262,7 @@ export function EditorialTrackPanel({
       <article
         aria-label={`Top 5 oficial de ${seriesName} — Temporada ${seasonLabel}`}
         className={cn(
-          "editorial-surface p-5 sm:p-6 min-h-[360px] lg:min-h-[430px] flex flex-col justify-between gap-4",
+          "editorial-surface apex-border-frame p-5 sm:p-6 min-h-[360px] lg:min-h-[430px] flex flex-col justify-between gap-4",
           className,
         )}
       >

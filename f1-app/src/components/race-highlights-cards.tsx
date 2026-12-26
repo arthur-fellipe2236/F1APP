@@ -34,7 +34,7 @@ function HighlightCardItem({ item }: { item: HighlightVideo }) {
   return (
     <Card
       size="sm"
-      className="group relative h-full overflow-hidden rounded-xl border border-border/50 bg-card/85 backdrop-blur-md hover:border-red-600/50 hover:shadow-xl hover:shadow-red-950/15 transition-all duration-300 flex flex-col justify-between"
+      className="apex-border-frame group relative h-full overflow-hidden rounded-xl border border-border/50 bg-card/85 backdrop-blur-md hover:border-red-600/50 hover:shadow-xl hover:shadow-red-950/15 transition-all duration-300 flex flex-col justify-between"
     >
       {/* Top red accent racing line on hover */}
       <div className="absolute top-0 inset-x-0 h-[2px] bg-gradient-to-r from-red-600/70 via-red-500 to-transparent z-20 opacity-0 group-hover:opacity-100 transition-opacity" />

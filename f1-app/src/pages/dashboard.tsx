@@ -366,7 +366,7 @@ function TeamBadge({ name, season }: { name: string; season?: number }) {
 
   return (
     <div className="relative shrink-0">
-      <span className="flex h-[54px] w-[115px] sm:h-[70px] sm:w-[150px] md:h-[76px] md:w-[160px] shrink-0 items-center justify-center p-1 bg-transparent border-0 shadow-none ring-0">
+      <span className="flex h-[68px] w-[132px] sm:h-[84px] sm:w-[168px] md:h-[96px] md:w-[188px] shrink-0 items-center justify-center p-0.5 bg-transparent border-0 shadow-none ring-0">
         <img
           src={logo.url}
           alt=""
@@ -452,6 +452,8 @@ function SummaryCard({
   apexEdition,
   apexBezelGradient,
   apexAccentColor,
+  apexArtworkPreserveAspectRatio,
+  apexArtworkClassName,
   className,
   style,
 }: {
@@ -463,6 +465,8 @@ function SummaryCard({
   apexEdition?: TeamEditionKey
   apexBezelGradient?: string
   apexAccentColor?: string
+  apexArtworkPreserveAspectRatio?: string
+  apexArtworkClassName?: string
   className?: string
   style?: CSSProperties
 }) {
@@ -471,7 +475,7 @@ function SummaryCard({
       style={apexEdition ? undefined : style}
       className={cn(
         "editorial-summary-card relative flex h-full flex-col overflow-hidden rounded-none",
-        apexEdition && "border-0 bg-transparent shadow-none",
+        apexEdition && "border-0 !bg-transparent shadow-none",
         className,
       )}
     >
@@ -511,6 +515,8 @@ function SummaryCard({
         edition={apexEdition}
         bezelGradient={apexBezelGradient}
         accentColor={apexAccentColor}
+        artworkPreserveAspectRatio={apexArtworkPreserveAspectRatio}
+        artworkClassName={apexArtworkClassName}
         className="h-full"
       >
         {cardContent}
@@ -936,6 +942,8 @@ export function DashboardPage() {
               apexEdition={driverEdition.key}
               apexBezelGradient={driverEdition.bezelGradient}
               apexAccentColor={driverAccent}
+              apexArtworkPreserveAspectRatio="xMidYMid slice"
+              apexArtworkClassName="opacity-55 dark:opacity-75"
             >
               {driverStandings.error ? (
                 <SummaryCardError
@@ -998,6 +1006,8 @@ export function DashboardPage() {
               apexEdition={constructorEdition.key}
               apexBezelGradient={constructorEdition.bezelGradient}
               apexAccentColor={constructorAccent}
+              apexArtworkPreserveAspectRatio="xMidYMid slice"
+              apexArtworkClassName="opacity-55 dark:opacity-75"
             >
               {(() => {
                 const isPre1958F1 = editorialSeries === "f1" && seasonParam != null && seasonParam < 1958
