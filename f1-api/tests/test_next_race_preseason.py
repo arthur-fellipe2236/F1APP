@@ -49,3 +49,37 @@ def test_standings_season_preserves_previous_year_on_year_turn():
     assert enriched is not None
     assert enriched["standings_season"] == 2026
     assert enriched["preseason"]["status"] == "confirmed"
+
+
+def test_standings_season_preserves_previous_year_in_march_before_opening():
+    payload = {
+        "source": "formula1.com+openf1",
+        "round": 1,
+        "weekend_start": "2027-03-12",
+        "race_start": "2027-03-14T15:00:00+00:00",
+    }
+    mar_before = datetime(2027, 3, 5, 12, 0, tzinfo=timezone.utc)
+    mar_opening = datetime(2027, 3, 12, 12, 0, tzinfo=timezone.utc)
+    assert resolve_standings_season(payload, mar_before) == 2026
+    assert resolve_standings_season(payload, mar_opening) == 2027
+
+
+def test_next_race_f2_f3_payload_avoids_hardcoded_2026_on_year_turn(monkeypatch):
+    from app.api import races as races_api
+
+    class FakeDateTime(datetime):
+        @classmethod
+        def now(cls, tz=None):
+            return datetime(2027, 1, 15, 12, 0, tzinfo=timezone.utc)
+
+    monkeypatch.setattr(races_api, "datetime", FakeDateTime)
+    monkeypatch.setattr(races_api, "check_series_state", lambda _series: None)
+
+    for series in ("f2", "f3"):
+        payload = races_api._next_race_f2_f3_payload(series)
+        assert payload is not None
+        assert payload["offseason"] is True
+        assert payload["season"] == 2026
+        assert payload["standings_season"] == 2026
+        assert payload["preseason"]["season"] == 2027
+        assert payload["preseason"]["status"] == "tbd"

@@ -58,7 +58,21 @@ def _meeting_to_race_dict(m, series):
 
 def _next_race_f2_f3_payload(series: str):
     now = datetime.now(timezone.utc)
-    meetings = get_series_meetings(series, 2026)
+    active_year = now.year
+    meetings = []
+    for yr in (now.year, now.year + 1):
+        candidate = get_series_meetings(series, yr)
+        if candidate:
+            meetings = candidate
+            active_year = yr
+            if any(_parse_dt(m["date_end"]) > now for m in candidate):
+                break
+    if not meetings:
+        candidate = get_series_meetings(series, now.year - 1)
+        if candidate:
+            meetings = candidate
+            active_year = now.year - 1
+
     upcoming_meeting = None
     for m in meetings:
         end_dt = _parse_dt(m["date_end"])
@@ -84,7 +98,8 @@ def _next_race_f2_f3_payload(series: str):
             })
 
         return attach_next_race_preseason({
-            "source": f"fia-formula{series[1:]}-2026",
+            "source": f"fia-formula{series[1:]}-{active_year}",
+            "season": upcoming_meeting.get("year", active_year),
             "round": upcoming_meeting.get("round", 0),
             "name": upcoming_meeting.get("meeting_name"),
             "country": upcoming_meeting.get("country_name"),
@@ -104,7 +119,7 @@ def _next_race_f2_f3_payload(series: str):
     return attach_next_race_preseason({
         "source": "auto",
         "offseason": True,
-        "season": 2026,
+        "season": active_year,
         "message": f"Temporada de Fórmula {series[1:].upper()} encerrada.",
     }, series, now)
 
@@ -114,7 +129,7 @@ def check_series_state(series):
         return {
             "source": "db-state",
             "offseason": True,
-            "season": getattr(state, "current_season", 2026),
+            "season": getattr(state, "current_season", datetime.now(timezone.utc).year),
             "message": getattr(state, "message", "Temporada encerrada.")
         }
     return None

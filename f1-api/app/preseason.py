@@ -84,7 +84,10 @@ def resolve_standings_season(payload: Dict[str, Any], now: datetime) -> int:
     if isinstance(weekend_start_raw, str) and len(weekend_start_raw) >= 10:
         try:
             ws = date.fromisoformat(weekend_start_raw[:10])
-            if event_year == now.year and now.month <= 2 and ws > now.date():
+            is_opening_or_preseason = (
+                payload.get("round") in (None, 0, 1) or bool(payload.get("is_testing"))
+            )
+            if event_year == now.year and is_opening_or_preseason and ws > now.date():
                 return event_year - 1
         except ValueError:
             pass
