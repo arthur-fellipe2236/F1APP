@@ -61,6 +61,7 @@ test("DriversPage preserva alternância Cartões/Tabela, filtros e grid responsi
   assert.match(driversPageSource, /Tabela/)
   assert.match(driversPageSource, /<DriverCollectibleCard/)
   assert.match(driversPageSource, /<VirtualDataTable/)
-  assert.match(driversPageSource, /<SeriesSelector/)
+  assert.match(driversPageSource, /useAppStore/)
+  assert.doesNotMatch(driversPageSource, /<SeriesSelector/)
   assert.match(driversPageSource, /<SeasonSelector/)
 })

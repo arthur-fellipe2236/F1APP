@@ -5,6 +5,11 @@ import path from "node:path"
 
 import { resolveSeasonReset, ALL_SEASONS_VALUE } from "../src/lib/season-utils"
 import { teamLogo } from "../src/lib/assets"
+import {
+  mergePersistedAppState,
+  normalizePersistedSeries,
+  useAppStore,
+} from "../src/store"
 
 test("resolveSeasonReset - transitions cleanly from season='all' to active season", () => {
   // F1: navigating from Calendar ('all') to Drivers/Teams (includeAll=false) resets to latest season
@@ -118,4 +123,43 @@ test("F2 & F3 Team Logos - all canonical teams resolve in assets.ts", () => {
     assert.ok(asset.url && asset.url.length > 0, `Equipe '${name}' deve possuir URL de logo`)
     assert.ok(asset.color && asset.color.startsWith("#"), `Equipe '${name}' deve possuir cor`)
   }
+})
+
+test("normalizePersistedSeries - accepts only f1, f2, f3 and falls back to f1", () => {
+  assert.equal(normalizePersistedSeries("f1"), "f1")
+  assert.equal(normalizePersistedSeries("f2"), "f2")
+  assert.equal(normalizePersistedSeries("f3"), "f3")
+
+  assert.equal(normalizePersistedSeries("F1"), "f1")
+  assert.equal(normalizePersistedSeries("F2"), "f1")
+  assert.equal(normalizePersistedSeries("F3"), "f1")
+  assert.equal(normalizePersistedSeries("indycar"), "f1")
+  assert.equal(normalizePersistedSeries(""), "f1")
+  assert.equal(normalizePersistedSeries(null), "f1")
+  assert.equal(normalizePersistedSeries(undefined), "f1")
+  assert.equal(normalizePersistedSeries(2), "f1")
+})
+
+test("useAppStore - normalizes setSeries and persist rehydration merge", () => {
+  const store = useAppStore.getState()
+  store.setSeries("f2")
+  assert.equal(useAppStore.getState().series, "f2")
+
+  store.setSeries("f3")
+  assert.equal(useAppStore.getState().series, "f3")
+
+  store.setSeries("INVALID")
+  assert.equal(useAppStore.getState().series, "f1")
+
+  store.setSeries("F2")
+  assert.equal(useAppStore.getState().series, "f1")
+
+  const currentState = useAppStore.getState()
+  assert.equal(mergePersistedAppState({ series: "f2" }, currentState).series, "f2")
+  assert.equal(mergePersistedAppState({ series: "f3" }, currentState).series, "f3")
+  assert.equal(mergePersistedAppState({ series: "F2" }, currentState).series, "f1")
+  assert.equal(mergePersistedAppState({ series: "unknown" }, currentState).series, "f1")
+  assert.equal(mergePersistedAppState({ series: null }, currentState).series, "f1")
+  assert.equal(mergePersistedAppState({}, currentState).series, "f1")
+  assert.equal(mergePersistedAppState(undefined, currentState).series, "f1")
 })
