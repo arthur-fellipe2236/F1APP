@@ -25,6 +25,13 @@ interface AppState {
   setToken: (token: string | null) => void
 }
 
+const VALID_SERIES = new Set(["f1", "f2", "f3"])
+
+export function normalizePersistedSeries(savedSeries: unknown): string {
+  if (typeof savedSeries !== "string") return "f1"
+  return VALID_SERIES.has(savedSeries) ? savedSeries : "f1"
+}
+
 export function normalizePersistedSeason(savedSeason: unknown): string {
   if (typeof savedSeason !== "string") return DEFAULT_PROJECT_SEASON
   const trimmed = savedSeason.trim()
@@ -37,11 +44,24 @@ export function normalizePersistedSeason(savedSeason: unknown): string {
   return DEFAULT_PROJECT_SEASON
 }
 
+export function mergePersistedAppState(
+  persistedState: unknown,
+  currentState: AppState
+): AppState {
+  const persisted = (persistedState ?? {}) as Partial<AppState>
+  return {
+    ...currentState,
+    ...persisted,
+    series: normalizePersistedSeries(persisted.series),
+    season: normalizePersistedSeason(persisted.season),
+  }
+}
+
 export const useAppStore = create<AppState>()(
   persist(
     (set) => ({
       series: "f1",
-      setSeries: (series) => set({ series }),
+      setSeries: (series) => set({ series: normalizePersistedSeries(series) }),
       season: DEFAULT_PROJECT_SEASON,
       setSeason: (season) => set({ season }),
       teamTheme: "default",
@@ -53,14 +73,7 @@ export const useAppStore = create<AppState>()(
     }),
     {
       name: "f1-app-storage",
-      merge: (persistedState, currentState) => {
-        const persisted = (persistedState ?? {}) as Partial<AppState>
-        return {
-          ...currentState,
-          ...persisted,
-          season: normalizePersistedSeason(persisted.season),
-        }
-      },
+      merge: mergePersistedAppState,
     }
   )
 )
