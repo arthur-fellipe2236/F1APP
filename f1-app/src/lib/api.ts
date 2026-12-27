@@ -407,7 +407,46 @@ export class ApiError extends Error {
 
 const BASE_URL = `${import.meta.env?.VITE_API_URL ?? ""}/api/v1`
 
-async function request<T>(path: string, init?: RequestInit): Promise<T> {
+const SHORT_GET_CACHE_TTL_MS = 1500
+const IN_FLIGHT_GET_REQUESTS = new Map<string, Promise<unknown>>()
+const SHORT_GET_CACHE = new Map<string, { expiresAt: number; value: unknown }>()
+
+function canonicalizeGetKey(path: string): string {
+  const qIndex = path.indexOf("?")
+  const pathname = qIndex >= 0 ? path.slice(0, qIndex) : path
+  const rawQuery = qIndex >= 0 ? path.slice(qIndex + 1) : ""
+  const params = new URLSearchParams(rawQuery)
+  if (pathname === "/races" && !params.has("page")) {
+    params.set("page", "1")
+  }
+  const sorted = [...params.entries()].sort(([aKey, aVal], [bKey, bVal]) =>
+    aKey === bKey ? aVal.localeCompare(bVal) : aKey.localeCompare(bKey),
+  )
+  if (sorted.length === 0) return pathname
+  const normalized = new URLSearchParams()
+  for (const [k, v] of sorted) {
+    normalized.append(k, v)
+  }
+  return `${pathname}?${normalized.toString()}`
+}
+
+function isShortCacheableGetPath(canonicalKey: string): boolean {
+  const qIndex = canonicalKey.indexOf("?")
+  const pathname = qIndex >= 0 ? canonicalKey.slice(0, qIndex) : canonicalKey
+  return (
+    pathname === "/seasons" ||
+    pathname === "/standings/drivers" ||
+    pathname === "/standings/teams" ||
+    pathname === "/races"
+  )
+}
+
+export function clearApiRequestCache(): void {
+  IN_FLIGHT_GET_REQUESTS.clear()
+  SHORT_GET_CACHE.clear()
+}
+
+async function fetchJson<T>(path: string, init?: RequestInit): Promise<T> {
   const res = await fetch(`${BASE_URL}${path}`, init)
   const body = (await res.json().catch(() => null)) as
     (T & { error?: string; details?: any }) | null
@@ -419,6 +458,52 @@ async function request<T>(path: string, init?: RequestInit): Promise<T> {
     )
   }
   return body as T
+}
+
+async function request<T>(path: string, init?: RequestInit): Promise<T> {
+  const method = init?.method ? init.method.toUpperCase() : "GET"
+  const isPlainGet = method === "GET" && !init?.signal && init?.cache !== "no-store"
+
+  if (!isPlainGet) {
+    if (method !== "GET") {
+      SHORT_GET_CACHE.clear()
+    }
+    return fetchJson<T>(path, init)
+  }
+
+  const key = canonicalizeGetKey(path)
+  const shortCacheable = isShortCacheableGetPath(key)
+  if (shortCacheable) {
+    const cached = SHORT_GET_CACHE.get(key)
+    if (cached && cached.expiresAt > Date.now()) {
+      return cached.value as T
+    }
+    if (cached) {
+      SHORT_GET_CACHE.delete(key)
+    }
+  }
+
+  const inFlight = IN_FLIGHT_GET_REQUESTS.get(key)
+  if (inFlight) {
+    return inFlight as Promise<T>
+  }
+
+  const promise = fetchJson<T>(path, init)
+    .then((data) => {
+      if (shortCacheable) {
+        SHORT_GET_CACHE.set(key, {
+          expiresAt: Date.now() + SHORT_GET_CACHE_TTL_MS,
+          value: data,
+        })
+      }
+      return data
+    })
+    .finally(() => {
+      IN_FLIGHT_GET_REQUESTS.delete(key)
+    })
+
+  IN_FLIGHT_GET_REQUESTS.set(key, promise)
+  return promise
 }
 
 function qs(params: Record<string, string | number | undefined>) {
