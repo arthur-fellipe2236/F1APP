@@ -221,7 +221,14 @@ export function resolveEditorialTrackPanelView(params: {
   })
   const activeRace = resolved.race ?? race
   const isTesting = Boolean(resolved.isTest || activeRace?.is_testing)
-  const seasonLabel = resolved.season ?? activeRace?.season ?? (Number(effectiveSeason) || 2026)
+  const top5Drivers = resolved.standings ?? selectTop5Drivers(driverStandings)
+  const top5Teams = resolved.teamStandings ?? selectTop5Teams(teamStandings)
+  const hasTop5Standings = top5Drivers.length > 0 || top5Teams.length > 0
+  const seasonLabel =
+    resolved.season ??
+    activeRace?.standings_season ??
+    activeRace?.season ??
+    (Number(effectiveSeason) || 2026)
   const isDateOnlyPreseason = isTesting && activeRace?.is_time_confirmed === false
   const preseasonPeriodText =
     isDateOnlyPreseason && activeRace?.weekend_start
@@ -230,7 +237,7 @@ export function resolveEditorialTrackPanelView(params: {
         : activeRace.weekend_start
       : ""
 
-  if (resolved.type === "top5") {
+  if (resolved.type === "top5" || (resolved.type === "race" && hasTop5Standings)) {
     return {
       mode: "top5",
       resolved,
@@ -239,8 +246,8 @@ export function resolveEditorialTrackPanelView(params: {
       isTesting: false,
       isDateOnlyPreseason: false,
       preseasonPeriodText: "",
-      top5Drivers: resolved.standings ?? [],
-      top5Teams: resolved.teamStandings ?? [],
+      top5Drivers,
+      top5Teams,
     }
   }
 

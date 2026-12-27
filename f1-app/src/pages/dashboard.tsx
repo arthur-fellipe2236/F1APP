@@ -818,16 +818,16 @@ export function DashboardPage() {
   const heroDriverStandingsFallback = useApi(
     () =>
       heroUsesSeparateSeason
-        ? api.driverStandings(heroStandingsSeason, series)
+        ? api.driverStandings(heroStandingsSeason, editorialSeries)
         : Promise.resolve(null),
-    [heroUsesSeparateSeason, heroStandingsSeason, series],
+    [heroUsesSeparateSeason, heroStandingsSeason, editorialSeries],
   )
   const heroTeamStandingsFallback = useApi(
     () =>
       heroUsesSeparateSeason
-        ? api.teamStandings(heroStandingsSeason, series)
+        ? api.teamStandings(heroStandingsSeason, editorialSeries)
         : Promise.resolve(null),
-    [heroUsesSeparateSeason, heroStandingsSeason, series],
+    [heroUsesSeparateSeason, heroStandingsSeason, editorialSeries],
   )
 
   const heroDriverStandings = heroUsesSeparateSeason

@@ -4,6 +4,7 @@ import assert from "node:assert/strict"
 import {
   selectTop5Drivers,
   resolveNextRaceCardState,
+  resolveEditorialTrackPanelView,
 } from "../src/lib/next-race-resolver"
 import type { NextRace, DriverStanding } from "../src/lib/api"
 
@@ -281,4 +282,134 @@ test("OP-MAPA-PROXIMA-CORRIDA [Cenário 8] F2 e F3 com status tbd não antecipam
   assert.equal(f2InRaceWindow.type, "race")
   assert.equal(f2InRaceWindow.isTest, false)
   assert.equal(f2InRaceWindow.race?.name, "Sakhir Formula 2 Round 2027")
+})
+
+test("OP-HOME-MAP.01 [Cenário 9] Durante a temporada, área grande do mapa exibe Top 5 de F1/F2/F3 e troca exatamente em switch_at_utc", () => {
+  const activeRaceF1: NextRace = {
+    source: "formula1.com+openf1",
+    round: 5,
+    name: "Saudi Arabian Grand Prix",
+    country: "Saudi Arabia",
+    location: "Jeddah",
+    circuit: "Jeddah Corniche Circuit",
+    weekend_start: "2026-04-17",
+    weekend_end: "2026-04-19",
+    race_start: "2026-04-19T17:00:00+00:00",
+    season: 2026,
+    standings_season: 2026,
+  }
+
+  const inSeasonView = resolveEditorialTrackPanelView({
+    race: activeRaceF1,
+    effectiveSeason: 2026,
+    driverStandings: MOCK_STANDINGS_2026,
+  })
+  assert.equal(inSeasonView.mode, "top5")
+  assert.equal(inSeasonView.seasonLabel, 2026)
+  assert.equal(inSeasonView.top5Drivers.length, 5)
+
+  // F2/F3 com datas independentes de pré-temporada vs F1
+  const f1Confirmed2027: NextRace = {
+    source: "formula1.com+openf1",
+    round: 1,
+    name: "Bahrain Grand Prix",
+    country: "Bahrain",
+    location: "Sakhir",
+    circuit: "Bahrain International Circuit",
+    weekend_start: "2027-03-12",
+    weekend_end: "2027-03-14",
+    race_start: "2027-03-14T15:00:00+00:00",
+    season: 2027,
+    standings_season: 2026,
+    preseason: {
+      season: 2027,
+      series: "f1",
+      status: "confirmed",
+      name: "Formula 1 Pre-Season Testing 2027",
+      start_date: "2027-02-24",
+      end_date: "2027-02-27",
+      start_utc: "2027-02-24T00:00:00+00:00",
+      end_utc: "2027-02-27T23:59:59+00:00",
+      switch_at_utc: "2027-02-17T00:00:00+00:00",
+      is_time_confirmed: false,
+      time_status: "date_only",
+      circuit: "Bahrain International Circuit",
+      location: "Sakhir",
+      country: "Bahrain",
+    },
+  }
+
+  const f3ConfirmedLater: NextRace = {
+    source: "fia-formula3-2027",
+    offseason: true,
+    season: 2026,
+    standings_season: 2026,
+    weekend_start: "",
+    weekend_end: "",
+    race_start: null,
+    preseason: {
+      season: 2027,
+      series: "f3",
+      status: "confirmed",
+      name: "FIA Formula 3 Pre-Season Testing 2027",
+      start_date: "2027-03-01",
+      end_date: "2027-03-03",
+      start_utc: "2027-03-01T00:00:00+00:00",
+      end_utc: "2027-03-03T23:59:59+00:00",
+      switch_at_utc: "2027-02-22T00:00:00+00:00",
+      is_time_confirmed: false,
+      time_status: "date_only",
+      circuit: "Circuit de Barcelona-Catalunya",
+      location: "Barcelona",
+      country: "Spain",
+    },
+  }
+
+  // Em 17/02/2027 00:00:00Z, F1 muda para pré-temporada, enquanto F3 segue no Top 5 de 2026
+  const atF1Switch = new Date("2027-02-17T00:00:00Z")
+  const f1PanelAtSwitch = resolveEditorialTrackPanelView({
+    race: f1Confirmed2027,
+    effectiveSeason: 2027,
+    driverStandings: MOCK_STANDINGS_2026,
+    referenceDate: atF1Switch,
+  })
+  assert.equal(f1PanelAtSwitch.mode, "test")
+  assert.equal(f1PanelAtSwitch.activeRace?.location, "Sakhir")
+
+  const f3PanelAtF1Switch = resolveEditorialTrackPanelView({
+    race: f3ConfirmedLater,
+    effectiveSeason: 2026,
+    driverStandings: MOCK_STANDINGS_2026,
+    referenceDate: atF1Switch,
+  })
+  assert.equal(f3PanelAtF1Switch.mode, "top5")
+  assert.equal(f3PanelAtF1Switch.seasonLabel, 2026)
+
+  // Em 22/02/2027 00:00:00Z, F3 muda independentemente para Barcelona
+  const f3PanelAtOwnSwitch = resolveEditorialTrackPanelView({
+    race: f3ConfirmedLater,
+    effectiveSeason: 2026,
+    driverStandings: MOCK_STANDINGS_2026,
+    referenceDate: new Date("2027-02-22T00:00:00Z"),
+  })
+  assert.equal(f3PanelAtOwnSwitch.mode, "test")
+  assert.equal(f3PanelAtOwnSwitch.activeRace?.location, "Barcelona")
+
+  // Fallback seguro quando standings estão vazios durante a temporada ou erro de API
+  const emptyStandingsInSeason = resolveEditorialTrackPanelView({
+    race: activeRaceF1,
+    effectiveSeason: 2026,
+    driverStandings: [],
+    teamStandings: [],
+  })
+  assert.equal(emptyStandingsInSeason.mode, "race")
+
+  const apiErrorFallback = resolveEditorialTrackPanelView({
+    race: null,
+    effectiveSeason: 2026,
+    driverStandings: [],
+    teamStandings: [],
+    error: "Network error",
+  })
+  assert.equal(apiErrorFallback.mode, "offseason")
 })

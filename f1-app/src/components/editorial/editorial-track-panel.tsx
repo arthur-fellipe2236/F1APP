@@ -88,7 +88,6 @@ export function EditorialTrackPanel({
     [race, effectiveSeason, driverStandings, teamStandings, error, referenceDate],
   )
   const {
-    resolved,
     activeRace,
     seasonLabel: seasonYear,
     isTesting,
@@ -100,7 +99,7 @@ export function EditorialTrackPanel({
   const [top5Tab, setTop5Tab] = useState<"drivers" | "teams">("drivers")
 
   const nextSession = useMemo(() => {
-    if (resolved.type === "top5" || !activeRace || (activeRace.offseason && !isTesting)) {
+    if (panelView.mode === "top5" || !activeRace || (activeRace.offseason && !isTesting)) {
       return { key: null as number | null, name: "Temporada em Preparação", date: null as string | null }
     }
     if (isTesting && activeRace.is_time_confirmed === false) {
@@ -134,7 +133,7 @@ export function EditorialTrackPanel({
       }
     }
     return { key: null as number | null, name: "Corrida", date: activeRace.race_start ?? null }
-  }, [resolved.type, activeRace, isTesting])
+  }, [panelView.mode, activeRace, isTesting])
 
   const [countdown, setCountdown] = useState<RemainingTime>(() =>
     calculateRemaining(nextSession.date),
@@ -252,11 +251,9 @@ export function EditorialTrackPanel({
     )
   }
 
-  if (resolved.type === "top5") {
-    const top5Drivers = resolved.standings ?? []
-    const top5Teams = resolved.teamStandings ?? []
+  if (panelView.mode === "top5") {
+    const { top5Drivers, top5Teams, seasonLabel } = panelView
     const showTeamsTab = top5Tab === "teams" && top5Teams.length > 0
-    const seasonLabel = resolved.season ?? seasonYear
 
     return (
       <article
