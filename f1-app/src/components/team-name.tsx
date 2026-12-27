@@ -66,7 +66,7 @@ function TeamLogoSlot({
     return (
       <span
         className={cn(
-          "flex h-10 w-10 shrink-0 items-center justify-center bg-transparent border-0 shadow-none ring-0 p-0",
+          "flex h-10 w-10 shrink-0 items-center justify-center bg-transparent border-0 shadow-none ring-0",
           hoverClass
         )}
       >
@@ -76,7 +76,7 @@ function TeamLogoSlot({
           aria-hidden
           loading="lazy"
           onError={() => setBroken(true)}
-          className="h-full w-full object-contain filter-none"
+          className={cn("h-full w-full object-contain filter-none", logo.className || "p-0.5")}
         />
       </span>
     )
