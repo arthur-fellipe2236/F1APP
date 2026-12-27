@@ -1731,12 +1731,6 @@ html.theme-active .editorial-drawer-shell {
   main table td {
     font-size: 0.9rem;
   }
-
-  #noticias h3,
-  #highlights-heading h3 {
-    font-size: 1rem;
-    line-height: 1.4;
-  }
 }
 
 @media (min-width: 1536px) {
@@ -1863,7 +1857,30 @@ html.dark .editorial-premium-scope .apex-border-frame {
   border-color: var(--theme-primary);
 }
 
-/* Escala tipográfica moderada da Home em desktop >= 1024px com zoom 100% (OP-HOME-DESKTOP) */
+/* Container principal com precedência explícita em desktop (OP-HOME-SCALE.01) */
+.editorial-main-container {
+  max-width: 72rem;
+}
+
+@media (min-width: 1024px) {
+  .editorial-main-container {
+    max-width: 1260px;
+  }
+}
+
+@media (min-width: 1440px) {
+  .editorial-main-container {
+    max-width: 1400px;
+  }
+}
+
+@media (min-width: 1920px) {
+  .editorial-main-container {
+    max-width: 1600px;
+  }
+}
+
+/* Escala tipográfica moderada da Home em desktop >= 1024px com zoom 100% (OP-HOME-DESKTOP / OP-HOME-SCALE.01) */
 @media (min-width: 1024px) {
   .editorial-premium-scope .editorial-hero-kicker,
   .editorial-premium-scope .editorial-hero-meta-chip,
@@ -1873,15 +1890,15 @@ html.dark .editorial-premium-scope .apex-border-frame {
   .editorial-premium-scope [class*="text-[9.5px]"],
   .editorial-premium-scope [class*="text-[10px]"],
   .editorial-premium-scope [class*="text-[10.5px]"] {
-    font-size: 0.71875rem;
-  }
-
-  .editorial-premium-scope [class*="text-[11px]"] {
     font-size: 0.75rem;
   }
 
+  .editorial-premium-scope [class*="text-[11px]"] {
+    font-size: 0.78125rem;
+  }
+
   .editorial-premium-scope .text-xs {
-    font-size: 0.8125rem;
+    font-size: 0.875rem;
     line-height: 1.5;
   }
 
@@ -1889,16 +1906,37 @@ html.dark .editorial-premium-scope .apex-border-frame {
     font-size: 0.9375rem;
   }
 
+  .editorial-premium-scope table th {
+    font-size: 0.75rem;
+  }
+
+  .editorial-premium-scope table td {
+    font-size: 0.875rem;
+  }
+
   .editorial-premium-scope #noticias h3,
   .editorial-premium-scope #highlights-heading h3,
   .editorial-premium-scope .editorial-summary-card .text-sm {
-    font-size: 0.9375rem;
+    font-size: 1rem;
     line-height: 1.4;
   }
 
   .editorial-premium-scope #noticias p,
   .editorial-premium-scope #highlights-heading p {
-    font-size: 0.8125rem;
+    font-size: 0.875rem;
     line-height: 1.5;
+  }
+}
+
+@media (min-width: 1280px) {
+  .editorial-premium-scope table td {
+    font-size: 0.9375rem;
+  }
+
+  .editorial-premium-scope #noticias h3,
+  .editorial-premium-scope #highlights-heading h3,
+  .editorial-premium-scope .editorial-summary-card .text-sm {
+    font-size: 1.03125rem;
+    line-height: 1.4;
   }
 }
