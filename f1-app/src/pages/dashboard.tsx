@@ -316,18 +316,11 @@ function LeaderAvatar({ driver, season }: { driver: DriverStanding; season?: num
   )
 }
 
-function getBadgeLuminance(hexColor: string): number {
-  if (!hexColor) return 0
-  const hex = hexColor.replace("#", "")
-  if (hex.length !== 6) return 0
-  const r = parseInt(hex.substr(0, 2), 16)
-  const g = parseInt(hex.substr(2, 2), 16)
-  const b = parseInt(hex.substr(4, 2), 16)
-  return (r * 299 + g * 587 + b * 114) / 1000
-}
-
 function TeamBadge({ name, season }: { name: string; season?: number }) {
   const [broken, setBroken] = useState(false)
+  useEffect(() => {
+    setBroken(false)
+  }, [name, season])
   const logo = teamLogo(name, season)
   
   if (!logo || broken || !logo.url) {
@@ -339,21 +332,18 @@ function TeamBadge({ name, season }: { name: string; season?: number }) {
     )
       .toUpperCase()
       .slice(0, 3)
-      
-    let bgColor = "var(--secondary)"
-    let textColor = "var(--secondary-foreground)"
-    if (logo?.color) {
-      bgColor = logo.color
-      textColor = getBadgeLuminance(logo.color) >= 140 ? "#000000" : "#ffffff"
-    }
-    
+
     return (
       <div className="relative shrink-0">
-        <span 
-          className="flex h-16 w-20 sm:h-18 sm:w-24 md:h-20 md:w-28 shrink-0 items-center justify-center rounded-2xl text-xl font-bold ring-2 ring-blue-500/30 shadow-md border border-border/50"
-          style={{ backgroundColor: bgColor, color: textColor }}
+        <span
+          aria-hidden="true"
+          data-team-badge-fallback="true"
+          className="flex h-[68px] w-[132px] sm:h-[84px] sm:w-[168px] md:h-[96px] md:w-[188px] shrink-0 items-center justify-center gap-2 rounded-xl border border-[var(--border-medium)] bg-[var(--bg-surface-elevated)]/70 px-3 text-[var(--text-muted)]"
         >
-          {initials}
+          <Shield className="size-5 shrink-0 opacity-75" />
+          <span className="font-mono text-base sm:text-lg font-bold tracking-wider">
+            {initials}
+          </span>
         </span>
         <div className="absolute -bottom-1 -right-1 flex items-center justify-center rounded-full bg-blue-500 text-white font-extrabold text-[10px] md:text-xs px-1.5 py-0.5 shadow-md border-2 border-background ring-1 ring-blue-500/30">
           1º
