@@ -1,0 +1,526 @@
+{
+  "season": 2021,
+  "updated_at": "2026-12-28",
+  "teams": {
+    "Mercedes": {
+      "team_key": "Mercedes",
+      "season": 2021,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Mercedes",
+        "base": "Brackley, Alemanha",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Mercedes conquista o Campeonato de Construtores de 2021 com 613.5 ponto(s) e 9 vitória(s).",
+      "sections": {
+        "context": "Temporada de 22 etapa(s) do Campeonato de Construtores da Fórmula 1 em 2021. Mercedes integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 2021 (22 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 2021 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 2021 destacaram-se Lewis Hamilton (387.5 pts, 8 vitória(s)), Valtteri Bottas (226 pts, 1 vitória(s)). No balanço oficial da equipe em 2021, somou 613.5 ponto(s), 9 vitória(s) e 28 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 2021",
+            "summary": "1º lugar com 613.5 ponto(s), 9 vitória(s) e 28 pódio(s) na temporada (22 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "Mercedes finalizou a temporada de 2021 na 1ª colocação do Campeonato de Construtores com 613.5 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (1º), pontos (613.5), vitórias (9) e pódios (28) em 2021 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "2021 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2021/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2021 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2021/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2021 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2021/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2021 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/2021-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Red Bull Racing": {
+      "team_key": "Red Bull Racing",
+      "season": 2021,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Red Bull Racing",
+        "base": "Milton Keynes, Reino Unido",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Red Bull Racing encerra o Campeonato de Construtores de 2021 na 2ª posição com 585.5 ponto(s).",
+      "sections": {
+        "context": "Temporada de 22 etapa(s) do Campeonato de Construtores da Fórmula 1 em 2021. Red Bull Racing integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 2021 (22 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 2021 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 2021 destacaram-se Max Verstappen (395.5 pts, 10 vitória(s)), Sergio Perez (190 pts, 1 vitória(s)). No balanço oficial da equipe em 2021, somou 585.5 ponto(s), 11 vitória(s) e 23 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 2021",
+            "summary": "2º lugar com 585.5 ponto(s), 11 vitória(s) e 23 pódio(s) na temporada (22 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "Red Bull Racing finalizou a temporada de 2021 na 2ª colocação do Campeonato de Construtores com 585.5 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (2º), pontos (585.5), vitórias (11) e pódios (23) em 2021 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "2021 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2021/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2021 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2021/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2021 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2021/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2021 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/2021-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Ferrari": {
+      "team_key": "Ferrari",
+      "season": 2021,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Ferrari",
+        "base": "Maranello, Itália",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Ferrari encerra o Campeonato de Construtores de 2021 na 3ª posição com 323.5 ponto(s).",
+      "sections": {
+        "context": "Temporada de 22 etapa(s) do Campeonato de Construtores da Fórmula 1 em 2021. Ferrari integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 2021 (22 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 2021 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 2021 destacaram-se Carlos Sainz (164.5 pts, 0 vitória(s)), Charles Leclerc (159 pts, 0 vitória(s)). No balanço oficial da equipe em 2021, somou 323.5 ponto(s), 0 vitória(s) e 5 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 2021",
+            "summary": "3º lugar com 323.5 ponto(s), 0 vitória(s) e 5 pódio(s) na temporada (22 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "Ferrari finalizou a temporada de 2021 na 3ª colocação do Campeonato de Construtores com 323.5 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (3º), pontos (323.5), vitórias (0) e pódios (5) em 2021 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "2021 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2021/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2021 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2021/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2021 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2021/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2021 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/2021-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "McLaren": {
+      "team_key": "McLaren",
+      "season": 2021,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "McLaren",
+        "base": "Woking, Reino Unido",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "McLaren encerra o Campeonato de Construtores de 2021 na 4ª posição com 275 ponto(s).",
+      "sections": {
+        "context": "Temporada de 22 etapa(s) do Campeonato de Construtores da Fórmula 1 em 2021. McLaren integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 2021 (22 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 2021 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 2021 destacaram-se Lando Norris (160 pts, 0 vitória(s)), Daniel Ricciardo (115 pts, 1 vitória(s)). No balanço oficial da equipe em 2021, somou 275 ponto(s), 1 vitória(s) e 5 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 2021",
+            "summary": "4º lugar com 275 ponto(s), 1 vitória(s) e 5 pódio(s) na temporada (22 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "McLaren finalizou a temporada de 2021 na 4ª colocação do Campeonato de Construtores com 275 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (4º), pontos (275), vitórias (1) e pódios (5) em 2021 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "2021 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2021/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2021 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2021/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2021 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2021/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2021 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/2021-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Alpine": {
+      "team_key": "Alpine",
+      "season": 2021,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Alpine",
+        "base": "Enstone, França",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Alpine encerra o Campeonato de Construtores de 2021 na 5ª posição com 155 ponto(s).",
+      "sections": {
+        "context": "Temporada de 22 etapa(s) do Campeonato de Construtores da Fórmula 1 em 2021. Alpine integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 2021 (22 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 2021 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 2021 destacaram-se Fernando Alonso (81 pts, 0 vitória(s)), Esteban Ocon (74 pts, 1 vitória(s)). No balanço oficial da equipe em 2021, somou 155 ponto(s), 1 vitória(s) e 2 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 2021",
+            "summary": "5º lugar com 155 ponto(s), 1 vitória(s) e 2 pódio(s) na temporada (22 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "Alpine finalizou a temporada de 2021 na 5ª colocação do Campeonato de Construtores com 155 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (5º), pontos (155), vitórias (1) e pódios (2) em 2021 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "2021 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2021/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2021 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2021/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2021 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2021/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2021 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/2021-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "AlphaTauri": {
+      "team_key": "AlphaTauri",
+      "season": 2021,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "AlphaTauri",
+        "base": "Faenza, Itália",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "AlphaTauri encerra o Campeonato de Construtores de 2021 na 6ª posição com 142 ponto(s).",
+      "sections": {
+        "context": "Temporada de 22 etapa(s) do Campeonato de Construtores da Fórmula 1 em 2021. AlphaTauri integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 2021 (22 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 2021 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 2021 destacaram-se Pierre Gasly (110 pts, 0 vitória(s)), Yuki Tsunoda (32 pts, 0 vitória(s)). No balanço oficial da equipe em 2021, somou 142 ponto(s), 0 vitória(s) e 1 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 2021",
+            "summary": "6º lugar com 142 ponto(s), 0 vitória(s) e 1 pódio(s) na temporada (22 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "AlphaTauri finalizou a temporada de 2021 na 6ª colocação do Campeonato de Construtores com 142 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (6º), pontos (142), vitórias (0) e pódios (1) em 2021 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "2021 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2021/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2021 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2021/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2021 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2021/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2021 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/2021-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Aston Martin": {
+      "team_key": "Aston Martin",
+      "season": 2021,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Aston Martin",
+        "base": "Silverstone, Reino Unido",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Aston Martin encerra o Campeonato de Construtores de 2021 na 7ª posição com 77 ponto(s).",
+      "sections": {
+        "context": "Temporada de 22 etapa(s) do Campeonato de Construtores da Fórmula 1 em 2021. Aston Martin integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 2021 (22 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 2021 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 2021 destacaram-se Sebastian Vettel (43 pts, 0 vitória(s)), Lance Stroll (34 pts, 0 vitória(s)). No balanço oficial da equipe em 2021, somou 77 ponto(s), 0 vitória(s) e 1 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 2021",
+            "summary": "7º lugar com 77 ponto(s), 0 vitória(s) e 1 pódio(s) na temporada (22 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "Aston Martin finalizou a temporada de 2021 na 7ª colocação do Campeonato de Construtores com 77 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (7º), pontos (77), vitórias (0) e pódios (1) em 2021 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "2021 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2021/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2021 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2021/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2021 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2021/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2021 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/2021-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Williams": {
+      "team_key": "Williams",
+      "season": 2021,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Williams",
+        "base": "Grove, Reino Unido",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Williams encerra o Campeonato de Construtores de 2021 na 8ª posição com 23 ponto(s).",
+      "sections": {
+        "context": "Temporada de 22 etapa(s) do Campeonato de Construtores da Fórmula 1 em 2021. Williams integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 2021 (22 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 2021 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 2021 destacaram-se George Russell (16 pts, 0 vitória(s)), Nicholas Latifi (7 pts, 0 vitória(s)). No balanço oficial da equipe em 2021, somou 23 ponto(s), 0 vitória(s) e 1 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 2021",
+            "summary": "8º lugar com 23 ponto(s), 0 vitória(s) e 1 pódio(s) na temporada (22 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "Williams finalizou a temporada de 2021 na 8ª colocação do Campeonato de Construtores com 23 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (8º), pontos (23), vitórias (0) e pódios (1) em 2021 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "2021 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2021/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2021 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2021/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2021 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2021/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2021 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/2021-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Alfa Romeo": {
+      "team_key": "Alfa Romeo",
+      "season": 2021,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Alfa Romeo",
+        "base": "Hinwil, Suíça",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Alfa Romeo encerra o Campeonato de Construtores de 2021 na 9ª posição com 13 ponto(s).",
+      "sections": {
+        "context": "Temporada de 22 etapa(s) do Campeonato de Construtores da Fórmula 1 em 2021. Alfa Romeo integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 2021 (22 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 2021 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 2021 destacaram-se Kimi Räikkönen (10 pts, 0 vitória(s)), Antonio Giovinazzi (3 pts, 0 vitória(s)), Robert Kubica (0 pts, 0 vitória(s)). No balanço oficial da equipe em 2021, somou 13 ponto(s), 0 vitória(s) e 0 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 2021",
+            "summary": "9º lugar com 13 ponto(s), 0 vitória(s) e 0 pódio(s) na temporada (22 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "Alfa Romeo finalizou a temporada de 2021 na 9ª colocação do Campeonato de Construtores com 13 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (9º), pontos (13), vitórias (0) e pódios (0) em 2021 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "2021 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2021/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2021 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2021/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2021 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2021/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2021 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/2021-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Haas": {
+      "team_key": "Haas",
+      "season": 2021,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Haas",
+        "base": "Kannapolis, Estados Unidos",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Haas encerra o Campeonato de Construtores de 2021 na 10ª posição com 0 ponto(s).",
+      "sections": {
+        "context": "Temporada de 22 etapa(s) do Campeonato de Construtores da Fórmula 1 em 2021. Haas integrou a classificação oficial de construtores da temporada sem pontuar na classificação oficial (0 ponto(s)).",
+        "preparation": "A equipe disputou a temporada de 2021 (22 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 2021 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 2021 destacaram-se Mick Schumacher (0 pts, 0 vitória(s)), Nikita Mazepin (0 pts, 0 vitória(s)). No balanço oficial da equipe em 2021, somou 0 ponto(s), 0 vitória(s) e 0 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 2021",
+            "summary": "10º lugar com 0 ponto(s), 0 vitória(s) e 0 pódio(s) na temporada (22 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "Haas finalizou a temporada de 2021 na 10ª colocação do Campeonato de Construtores com 0 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (10º), pontos (0), vitórias (0) e pódios (0) em 2021 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "2021 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2021/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2021 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2021/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2021 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2021/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2021 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/2021-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    }
+  }
+}
