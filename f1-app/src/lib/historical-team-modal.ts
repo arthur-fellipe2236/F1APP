@@ -25,6 +25,11 @@ export function getSeasonClassificationNote(season: number | null | undefined): 
   return "Classificação operacional apurada pelo F1APP a partir dos resultados das corridas — Mundial de Construtores instituído em 1958."
 }
 
+/**
+ * Filtra as equipes que possuem registro na classificação da temporada
+ * (incluindo equipes classificadas com 0 pontos e excluindo construtores
+ * fora da classificação, como inscritos exclusivos de Indianápolis).
+ */
 export function filterTeamsWithPositivePoints(
   teams: Team[],
   teamStandings: TeamStanding[] | null | undefined,
@@ -33,10 +38,7 @@ export function filterTeamsWithPositivePoints(
   if (!Array.isArray(teams) || teams.length === 0) return []
   if (!Array.isArray(teamStandings) || teamStandings.length === 0) return []
 
-  return teams.filter((team) => {
-    const standing = findTeamStandingForSeason(team, teamStandings, season)
-    return standing != null && typeof standing.points === "number" && standing.points > 0
-  })
+  return teams.filter((team) => findTeamStandingForSeason(team, teamStandings, season) != null)
 }
 
 export function getHistoricalOfficialTeamName(
