@@ -10,7 +10,6 @@ import {
   getTeamMetadata,
   teamLogo,
 } from "@/lib/assets"
-import { formatNumber } from "@/lib/format"
 import { cn } from "@/lib/utils"
 
 interface TeamCollectibleCardProps {
@@ -67,7 +66,7 @@ export function TeamCollectibleCard({
   const engineName = getTeamEngine(team.name, season, team.engine_manufacturer)
   const engineSvg = engineLogo(engineName)
   const founded = meta?.founded || team.founded_year
-  const foundedText = founded ? formatNumber(founded) : "—"
+  const foundedText = founded ? String(founded) : "—"
 
   const isHistoricalTransparent = Boolean(
     logo?.url && (season === 1950 || logo.url.includes("/teams/historical/")),

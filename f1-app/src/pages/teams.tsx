@@ -17,7 +17,6 @@ import { useSeasonsState } from "@/hooks/use-seasons"
 import { resolveSeasonReset } from "@/lib/season-utils"
 import { api, fetchAll, type Team } from "@/lib/api"
 import { engineLogo, flagFromCountry, formatCountry, getTeamEngine, getTeamMetadata, getTeamStandingsOrder, teamLogo } from "@/lib/assets"
-import { formatNumber } from "@/lib/format"
 
 const getColumns = (seasonParam?: number): TableColumn<Team>[] => [
   {
@@ -104,7 +103,7 @@ const getColumns = (seasonParam?: number): TableColumn<Team>[] => [
     format: (row) => {
       const meta = getTeamMetadata(row.name, seasonParam)
       const year = meta?.founded || row.founded_year
-      return year ? formatNumber(year) : "—"
+      return year ? String(year) : "—"
     },
   },
 ]
