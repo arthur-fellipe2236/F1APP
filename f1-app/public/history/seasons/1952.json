@@ -57,6 +57,18 @@
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/1952-f1-world-championship/",
           "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "Ferrari — Team History & Info",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/teams/ferrari/",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "Alberto Ascari — Hall of Fame",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/drivers/hall-of-fame/Alberto_Ascari.html",
+          "accessed_at": "2026-12-28"
         }
       ]
     },

@@ -111,6 +111,12 @@
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/1954-f1-world-championship/",
           "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "Ferrari — Team History & Info",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/teams/ferrari/",
+          "accessed_at": "2026-12-28"
         }
       ]
     },
@@ -163,6 +169,12 @@
           "title": "1954 F1 World Championship",
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/1954-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "Maserati — Team History & Info",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/teams/maserati/",
           "accessed_at": "2026-12-28"
         }
       ]

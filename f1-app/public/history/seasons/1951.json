@@ -10,8 +10,7 @@
         "official_name": "Scuderia Ferrari",
         "base": "Maranello, Itália",
         "chassis": "Ferrari 375",
-        "engine": "Ferrari 4.5L V12 aspirado",
-        "founded": "1929 (Scuderia Ferrari)"
+        "engine": "Ferrari 4.5L V12 aspirado"
       },
       "headline": "Primeira vitória da Scuderia Ferrari no Mundial em Silverstone e liderança na Classificação Operacional F1APP de 1951 com 46 pontos.",
       "sections": {
@@ -57,6 +56,12 @@
           "title": "1951 F1 World Championship",
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/1951-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "Ferrari — Team History & Info",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/teams/ferrari/",
           "accessed_at": "2026-12-28"
         }
       ]
@@ -120,6 +125,18 @@
           "title": "1951 F1 World Championship",
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/1951-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "Alfa Romeo — Team History & Info",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/teams/alfa-romeo/",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "Juan Manuel Fangio — Hall of Fame",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/drivers/hall-of-fame/Juan_Manuel_Fangio.html",
           "accessed_at": "2026-12-28"
         }
       ]

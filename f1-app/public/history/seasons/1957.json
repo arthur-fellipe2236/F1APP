@@ -57,6 +57,18 @@
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/1957-f1-world-championship/",
           "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "Maserati — Team History & Info",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/teams/maserati/",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "Juan Manuel Fangio — Hall of Fame",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/drivers/hall-of-fame/Juan_Manuel_Fangio.html",
+          "accessed_at": "2026-12-28"
         }
       ]
     },
@@ -68,8 +80,7 @@
         "official_name": "Vandervell Products Ltd.",
         "base": "Acton, Londres, Reino Unido",
         "chassis": "Vanwall VW5",
-        "engine": "Vanwall 2.5L 4-cilindros em linha",
-        "team_principal": "Tony Vandervell"
+        "engine": "Vanwall 2.5L 4-cilindros em linha"
       },
       "headline": "Primeira vitória de um carro britânico no Mundial (Aintree) e 4 triunfos da Vanwall em 1957.",
       "sections": {
@@ -115,6 +126,12 @@
           "title": "1957 F1 World Championship",
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/1957-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "Vanwall — Team History & Info",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/teams/vanwall/",
           "accessed_at": "2026-12-28"
         }
       ]
@@ -168,6 +185,12 @@
           "title": "1957 F1 World Championship",
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/1957-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "Ferrari — Team History & Info",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/teams/ferrari/",
           "accessed_at": "2026-12-28"
         }
       ]

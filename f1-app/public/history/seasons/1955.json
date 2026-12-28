@@ -10,8 +10,7 @@
         "official_name": "Daimler-Benz AG (Mercedes-Benz)",
         "base": "Stuttgart, Alemanha",
         "chassis": "Mercedes-Benz W196",
-        "engine": "Mercedes-Benz M196 2.5L 8-cilindros em linha",
-        "team_principal": "Alfred Neubauer"
+        "engine": "Mercedes-Benz M196 2.5L 8-cilindros em linha"
       },
       "headline": "Hegemonia das Flechas de Prata em 1955: 5 vitórias em 6 GPs e tricampeonato mundial de Juan Manuel Fangio.",
       "sections": {
@@ -57,6 +56,24 @@
           "title": "1955 F1 World Championship",
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/1955-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "Mercedes — Team History & Info",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/teams/mercedes/",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "Juan Manuel Fangio: 1954 World Champion",
+          "publisher": "Mercedes-AMG PETRONAS Formula One Team",
+          "url": "https://www.mercedesamgf1.com/stories/juan-manuel-fangio-1954-world-champion",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "Juan Manuel Fangio — Hall of Fame",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/drivers/hall-of-fame/Juan_Manuel_Fangio.html",
           "accessed_at": "2026-12-28"
         }
       ]
@@ -105,6 +122,12 @@
           "title": "1955 F1 World Championship",
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/1955-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "Ferrari — Team History & Info",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/teams/ferrari/",
           "accessed_at": "2026-12-28"
         }
       ]
@@ -159,6 +182,12 @@
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/1955-f1-world-championship/",
           "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "Maserati — Team History & Info",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/teams/maserati/",
+          "accessed_at": "2026-12-28"
         }
       ]
     },
@@ -206,6 +235,12 @@
           "title": "1955 F1 World Championship",
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/1955-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "Lancia — Team History & Info",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/teams/lancia/",
           "accessed_at": "2026-12-28"
         }
       ]
