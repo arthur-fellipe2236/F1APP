@@ -1,0 +1,682 @@
+{
+  "season": 1982,
+  "updated_at": "2026-12-28",
+  "teams": {
+    "Ferrari": {
+      "team_key": "Ferrari",
+      "season": 1982,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Scuderia Ferrari",
+        "base": "Maranello, Itália",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Scuderia Ferrari conquista o Campeonato de Construtores de 1982 com 74 ponto(s) e 3 vitória(s).",
+      "sections": {
+        "context": "Temporada de 16 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1982. Scuderia Ferrari integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 1982 (16 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1982 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1982 destacaram-se Didier Pironi (39 pts, 2 vitória(s)), Patrick Tambay (25 pts, 1 vitória(s)), Gilles Villeneuve (6 pts, 0 vitória(s)), Mario Andretti (4 pts, 0 vitória(s)). No balanço oficial da equipe em 1982, somou 74 ponto(s), 3 vitória(s) e 11 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 1982",
+            "summary": "1º lugar com 74 ponto(s), 3 vitória(s) e 11 pódio(s) na temporada (16 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "Scuderia Ferrari finalizou a temporada de 1982 na 1ª colocação do Campeonato de Construtores com 74 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (1º), pontos (74), vitórias (3) e pódios (11) em 1982 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1982 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1982/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1982 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1982/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1982 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1982/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1982 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1982-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "McLaren": {
+      "team_key": "McLaren",
+      "season": 1982,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "McLaren International",
+        "base": "Woking, Reino Unido",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "McLaren International encerra o Campeonato de Construtores de 1982 na 2ª posição com 69 ponto(s).",
+      "sections": {
+        "context": "Temporada de 16 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1982. McLaren International integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 1982 (16 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1982 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1982 destacaram-se John Watson (39 pts, 2 vitória(s)), Niki Lauda (30 pts, 2 vitória(s)). No balanço oficial da equipe em 1982, somou 69 ponto(s), 4 vitória(s) e 8 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 1982",
+            "summary": "2º lugar com 69 ponto(s), 4 vitória(s) e 8 pódio(s) na temporada (16 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "McLaren International finalizou a temporada de 1982 na 2ª colocação do Campeonato de Construtores com 69 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (2º), pontos (69), vitórias (4) e pódios (8) em 1982 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1982 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1982/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1982 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1982/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1982 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1982/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1982 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1982-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Renault": {
+      "team_key": "Renault",
+      "season": 1982,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Equipe Renault Elf",
+        "base": "Viry-Châtillon, França",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Equipe Renault Elf encerra o Campeonato de Construtores de 1982 na 3ª posição com 62 ponto(s).",
+      "sections": {
+        "context": "Temporada de 16 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1982. Equipe Renault Elf integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 1982 (16 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1982 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1982 destacaram-se Alain Prost (34 pts, 2 vitória(s)), René Arnoux (28 pts, 2 vitória(s)). No balanço oficial da equipe em 1982, somou 62 ponto(s), 4 vitória(s) e 8 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 1982",
+            "summary": "3º lugar com 62 ponto(s), 4 vitória(s) e 8 pódio(s) na temporada (16 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "Equipe Renault Elf finalizou a temporada de 1982 na 3ª colocação do Campeonato de Construtores com 62 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (3º), pontos (62), vitórias (4) e pódios (8) em 1982 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1982 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1982/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1982 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1982/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1982 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1982/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1982 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1982-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Williams": {
+      "team_key": "Williams",
+      "season": 1982,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Williams Grand Prix Engineering",
+        "base": "Didcot, Reino Unido",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Williams Grand Prix Engineering encerra o Campeonato de Construtores de 1982 na 4ª posição com 58 ponto(s).",
+      "sections": {
+        "context": "Temporada de 16 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1982. Williams Grand Prix Engineering integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 1982 (16 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1982 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1982 destacaram-se Keke Rosberg (44 pts, 1 vitória(s)), Derek Daly (8 pts, 0 vitória(s)), Carlos Reutemann (6 pts, 0 vitória(s)). No balanço oficial da equipe em 1982, somou 58 ponto(s), 1 vitória(s) e 7 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 1982",
+            "summary": "4º lugar com 58 ponto(s), 1 vitória(s) e 7 pódio(s) na temporada (16 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "Williams Grand Prix Engineering finalizou a temporada de 1982 na 4ª colocação do Campeonato de Construtores com 58 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (4º), pontos (58), vitórias (1) e pódios (7) em 1982 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1982 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1982/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1982 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1982/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1982 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1982/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1982 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1982-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Brabham": {
+      "team_key": "Brabham",
+      "season": 1982,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Motor Racing Developments (Brabham)",
+        "base": "Chessington, Reino Unido",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Motor Racing Developments (Brabham) encerra o Campeonato de Construtores de 1982 na 5ª posição com 41 ponto(s).",
+      "sections": {
+        "context": "Temporada de 16 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1982. Motor Racing Developments (Brabham) integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 1982 (16 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1982 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1982 destacaram-se Riccardo Patrese (21 pts, 1 vitória(s)), Nelson Piquet (20 pts, 1 vitória(s)). No balanço oficial da equipe em 1982, somou 41 ponto(s), 2 vitória(s) e 5 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 1982",
+            "summary": "5º lugar com 41 ponto(s), 2 vitória(s) e 5 pódio(s) na temporada (16 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "Motor Racing Developments (Brabham) finalizou a temporada de 1982 na 5ª colocação do Campeonato de Construtores com 41 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (5º), pontos (41), vitórias (2) e pódios (5) em 1982 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1982 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1982/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1982 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1982/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1982 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1982/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1982 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1982-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Lotus": {
+      "team_key": "Lotus",
+      "season": 1982,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Team Lotus",
+        "base": "Hethel, Reino Unido",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Team Lotus encerra o Campeonato de Construtores de 1982 na 6ª posição com 30 ponto(s).",
+      "sections": {
+        "context": "Temporada de 16 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1982. Team Lotus integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 1982 (16 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1982 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1982 destacaram-se Elio de Angelis (23 pts, 1 vitória(s)), Nigel Mansell (7 pts, 0 vitória(s)), Geoff Lees (0 pts, 0 vitória(s)). No balanço oficial da equipe em 1982, somou 30 ponto(s), 1 vitória(s) e 2 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 1982",
+            "summary": "6º lugar com 30 ponto(s), 1 vitória(s) e 2 pódio(s) na temporada (16 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "Team Lotus finalizou a temporada de 1982 na 6ª colocação do Campeonato de Construtores com 30 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (6º), pontos (30), vitórias (1) e pódios (2) em 1982 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1982 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1982/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1982 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1982/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1982 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1982/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1982 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1982-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Tyrrell": {
+      "team_key": "Tyrrell",
+      "season": 1982,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Tyrrell Racing Organisation",
+        "base": "Ockham, Reino Unido",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Tyrrell Racing Organisation encerra o Campeonato de Construtores de 1982 na 7ª posição com 25 ponto(s).",
+      "sections": {
+        "context": "Temporada de 16 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1982. Tyrrell Racing Organisation integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 1982 (16 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1982 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1982 destacaram-se Michele Alboreto (25 pts, 1 vitória(s)), Brian Henton (0 pts, 0 vitória(s)), Slim Borgudd (0 pts, 0 vitória(s)). No balanço oficial da equipe em 1982, somou 25 ponto(s), 1 vitória(s) e 2 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 1982",
+            "summary": "7º lugar com 25 ponto(s), 1 vitória(s) e 2 pódio(s) na temporada (16 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "Tyrrell Racing Organisation finalizou a temporada de 1982 na 7ª colocação do Campeonato de Construtores com 25 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (7º), pontos (25), vitórias (1) e pódios (2) em 1982 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1982 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1982/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1982 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1982/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1982 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1982/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1982 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1982-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Ligier": {
+      "team_key": "Ligier",
+      "season": 1982,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Equipe Ligier",
+        "base": "Vichy, França",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Equipe Ligier encerra o Campeonato de Construtores de 1982 na 8ª posição com 20 ponto(s).",
+      "sections": {
+        "context": "Temporada de 16 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1982. Equipe Ligier integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 1982 (16 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1982 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1982 destacaram-se Eddie Cheever (15 pts, 0 vitória(s)), Jacques Laffite (5 pts, 0 vitória(s)). No balanço oficial da equipe em 1982, somou 20 ponto(s), 0 vitória(s) e 4 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 1982",
+            "summary": "8º lugar com 20 ponto(s), 0 vitória(s) e 4 pódio(s) na temporada (16 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "Equipe Ligier finalizou a temporada de 1982 na 8ª colocação do Campeonato de Construtores com 20 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (8º), pontos (20), vitórias (0) e pódios (4) em 1982 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1982 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1982/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1982 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1982/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1982 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1982/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1982 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1982-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Alfa Romeo": {
+      "team_key": "Alfa Romeo",
+      "season": 1982,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Autodelta / Euroracing (Alfa Romeo)",
+        "base": "Settimo Milanese, Itália",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Autodelta / Euroracing (Alfa Romeo) encerra o Campeonato de Construtores de 1982 na 9ª posição com 7 ponto(s).",
+      "sections": {
+        "context": "Temporada de 16 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1982. Autodelta / Euroracing (Alfa Romeo) integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 1982 (16 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1982 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1982 destacaram-se Andrea de Cesaris (5 pts, 0 vitória(s)), Bruno Giacomelli (2 pts, 0 vitória(s)). No balanço oficial da equipe em 1982, somou 7 ponto(s), 0 vitória(s) e 1 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 1982",
+            "summary": "9º lugar com 7 ponto(s), 0 vitória(s) e 1 pódio(s) na temporada (16 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "Autodelta / Euroracing (Alfa Romeo) finalizou a temporada de 1982 na 9ª colocação do Campeonato de Construtores com 7 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (9º), pontos (7), vitórias (0) e pódios (1) em 1982 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1982 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1982/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1982 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1982/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1982 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1982/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1982 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1982-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Arrows": {
+      "team_key": "Arrows",
+      "season": 1982,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Arrows Grand Prix International",
+        "base": "Milton Keynes, Reino Unido",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Arrows Grand Prix International encerra o Campeonato de Construtores de 1982 na 10ª posição com 5 ponto(s).",
+      "sections": {
+        "context": "Temporada de 16 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1982. Arrows Grand Prix International integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 1982 (16 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1982 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1982 destacaram-se Marc Surer (3 pts, 0 vitória(s)), Mauro Baldi (2 pts, 0 vitória(s)). No balanço oficial da equipe em 1982, somou 5 ponto(s), 0 vitória(s) e 0 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 1982",
+            "summary": "10º lugar com 5 ponto(s), 0 vitória(s) e 0 pódio(s) na temporada (16 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "Arrows Grand Prix International finalizou a temporada de 1982 na 10ª colocação do Campeonato de Construtores com 5 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (10º), pontos (5), vitórias (0) e pódios (0) em 1982 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1982 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1982/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1982 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1982/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1982 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1982/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1982 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1982-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "ATS": {
+      "team_key": "ATS",
+      "season": 1982,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "ATS Racing Team",
+        "base": "Bad Dürkheim, Alemanha",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "ATS Racing Team encerra o Campeonato de Construtores de 1982 na 11ª posição com 4 ponto(s).",
+      "sections": {
+        "context": "Temporada de 16 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1982. ATS Racing Team integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 1982 (16 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1982 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1982 destacaram-se Manfred Winkelhock (2 pts, 0 vitória(s)), Eliseo Salazar (2 pts, 0 vitória(s)). No balanço oficial da equipe em 1982, somou 4 ponto(s), 0 vitória(s) e 0 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 1982",
+            "summary": "11º lugar com 4 ponto(s), 0 vitória(s) e 0 pódio(s) na temporada (16 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "ATS Racing Team finalizou a temporada de 1982 na 11ª colocação do Campeonato de Construtores com 4 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (11º), pontos (4), vitórias (0) e pódios (0) em 1982 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1982 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1982/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1982 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1982/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1982 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1982/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1982 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1982-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Osella": {
+      "team_key": "Osella",
+      "season": 1982,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Osella Squadra Corse",
+        "base": "Volpiano, Itália",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Osella Squadra Corse encerra o Campeonato de Construtores de 1982 na 12ª posição com 3 ponto(s).",
+      "sections": {
+        "context": "Temporada de 16 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1982. Osella Squadra Corse integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 1982 (16 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1982 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1982 destacaram-se Jean-Pierre Jarier (3 pts, 0 vitória(s)), Riccardo Paletti (0 pts, 0 vitória(s)). No balanço oficial da equipe em 1982, somou 3 ponto(s), 0 vitória(s) e 0 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 1982",
+            "summary": "12º lugar com 3 ponto(s), 0 vitória(s) e 0 pódio(s) na temporada (16 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "Osella Squadra Corse finalizou a temporada de 1982 na 12ª colocação do Campeonato de Construtores com 3 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (12º), pontos (3), vitórias (0) e pódios (0) em 1982 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1982 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1982/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1982 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1982/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1982 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1982/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1982 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1982-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Fittipaldi": {
+      "team_key": "Fittipaldi",
+      "season": 1982,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Fittipaldi Automotive",
+        "base": "Reading, Reino Unido",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Fittipaldi Automotive encerra o Campeonato de Construtores de 1982 na 13ª posição com 1 ponto(s).",
+      "sections": {
+        "context": "Temporada de 16 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1982. Fittipaldi Automotive integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 1982 (16 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1982 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1982 destacaram-se Chico Serra (1 pts, 0 vitória(s)). No balanço oficial da equipe em 1982, somou 1 ponto(s), 0 vitória(s) e 0 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 1982",
+            "summary": "13º lugar com 1 ponto(s), 0 vitória(s) e 0 pódio(s) na temporada (16 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "Fittipaldi Automotive finalizou a temporada de 1982 na 13ª colocação do Campeonato de Construtores com 1 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (13º), pontos (1), vitórias (0) e pódios (0) em 1982 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1982 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1982/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1982 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1982/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1982 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1982/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1982 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1982-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    }
+  }
+}

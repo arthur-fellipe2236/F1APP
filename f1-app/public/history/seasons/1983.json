@@ -1,0 +1,578 @@
+{
+  "season": 1983,
+  "updated_at": "2026-12-28",
+  "teams": {
+    "Ferrari": {
+      "team_key": "Ferrari",
+      "season": 1983,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Scuderia Ferrari",
+        "base": "Maranello, Itália",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Scuderia Ferrari conquista o Campeonato de Construtores de 1983 com 89 ponto(s) e 4 vitória(s).",
+      "sections": {
+        "context": "Temporada de 15 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1983. Scuderia Ferrari integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 1983 (15 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1983 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1983 destacaram-se René Arnoux (49 pts, 3 vitória(s)), Patrick Tambay (40 pts, 1 vitória(s)). No balanço oficial da equipe em 1983, somou 89 ponto(s), 4 vitória(s) e 12 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 1983",
+            "summary": "1º lugar com 89 ponto(s), 4 vitória(s) e 12 pódio(s) na temporada (15 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "Scuderia Ferrari finalizou a temporada de 1983 na 1ª colocação do Campeonato de Construtores com 89 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (1º), pontos (89), vitórias (4) e pódios (12) em 1983 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1983 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1983/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1983 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1983/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1983 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1983/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1983 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1983-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Renault": {
+      "team_key": "Renault",
+      "season": 1983,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Equipe Renault Elf",
+        "base": "Viry-Châtillon, França",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Equipe Renault Elf encerra o Campeonato de Construtores de 1983 na 2ª posição com 79 ponto(s).",
+      "sections": {
+        "context": "Temporada de 15 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1983. Equipe Renault Elf integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 1983 (15 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1983 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1983 destacaram-se Alain Prost (57 pts, 4 vitória(s)), Eddie Cheever (22 pts, 0 vitória(s)). No balanço oficial da equipe em 1983, somou 79 ponto(s), 4 vitória(s) e 11 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 1983",
+            "summary": "2º lugar com 79 ponto(s), 4 vitória(s) e 11 pódio(s) na temporada (15 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "Equipe Renault Elf finalizou a temporada de 1983 na 2ª colocação do Campeonato de Construtores com 79 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (2º), pontos (79), vitórias (4) e pódios (11) em 1983 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1983 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1983/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1983 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1983/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1983 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1983/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1983 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1983-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Brabham": {
+      "team_key": "Brabham",
+      "season": 1983,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Motor Racing Developments (Brabham)",
+        "base": "Chessington, Reino Unido",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Motor Racing Developments (Brabham) encerra o Campeonato de Construtores de 1983 na 3ª posição com 72 ponto(s).",
+      "sections": {
+        "context": "Temporada de 15 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1983. Motor Racing Developments (Brabham) integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 1983 (15 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1983 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1983 destacaram-se Nelson Piquet (59 pts, 3 vitória(s)), Riccardo Patrese (13 pts, 1 vitória(s)). No balanço oficial da equipe em 1983, somou 72 ponto(s), 4 vitória(s) e 10 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 1983",
+            "summary": "3º lugar com 72 ponto(s), 4 vitória(s) e 10 pódio(s) na temporada (15 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "Motor Racing Developments (Brabham) finalizou a temporada de 1983 na 3ª colocação do Campeonato de Construtores com 72 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (3º), pontos (72), vitórias (4) e pódios (10) em 1983 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1983 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1983/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1983 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1983/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1983 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1983/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1983 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1983-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Williams": {
+      "team_key": "Williams",
+      "season": 1983,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Williams Grand Prix Engineering",
+        "base": "Didcot, Reino Unido",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Williams Grand Prix Engineering encerra o Campeonato de Construtores de 1983 na 4ª posição com 38 ponto(s).",
+      "sections": {
+        "context": "Temporada de 15 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1983. Williams Grand Prix Engineering integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 1983 (15 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1983 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1983 destacaram-se Keke Rosberg (27 pts, 1 vitória(s)), Jacques Laffite (11 pts, 0 vitória(s)), Jonathan Palmer (0 pts, 0 vitória(s)). No balanço oficial da equipe em 1983, somou 38 ponto(s), 1 vitória(s) e 3 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 1983",
+            "summary": "4º lugar com 38 ponto(s), 1 vitória(s) e 3 pódio(s) na temporada (15 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "Williams Grand Prix Engineering finalizou a temporada de 1983 na 4ª colocação do Campeonato de Construtores com 38 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (4º), pontos (38), vitórias (1) e pódios (3) em 1983 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1983 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1983/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1983 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1983/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1983 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1983/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1983 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1983-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "McLaren": {
+      "team_key": "McLaren",
+      "season": 1983,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "McLaren International",
+        "base": "Woking, Reino Unido",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "McLaren International encerra o Campeonato de Construtores de 1983 na 5ª posição com 34 ponto(s).",
+      "sections": {
+        "context": "Temporada de 15 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1983. McLaren International integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 1983 (15 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1983 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1983 destacaram-se John Watson (22 pts, 1 vitória(s)), Niki Lauda (12 pts, 0 vitória(s)). No balanço oficial da equipe em 1983, somou 34 ponto(s), 1 vitória(s) e 5 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 1983",
+            "summary": "5º lugar com 34 ponto(s), 1 vitória(s) e 5 pódio(s) na temporada (15 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "McLaren International finalizou a temporada de 1983 na 5ª colocação do Campeonato de Construtores com 34 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (5º), pontos (34), vitórias (1) e pódios (5) em 1983 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1983 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1983/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1983 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1983/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1983 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1983/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1983 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1983-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Alfa Romeo": {
+      "team_key": "Alfa Romeo",
+      "season": 1983,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Autodelta / Euroracing (Alfa Romeo)",
+        "base": "Settimo Milanese, Itália",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Autodelta / Euroracing (Alfa Romeo) encerra o Campeonato de Construtores de 1983 na 6ª posição com 18 ponto(s).",
+      "sections": {
+        "context": "Temporada de 15 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1983. Autodelta / Euroracing (Alfa Romeo) integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 1983 (15 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1983 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1983 destacaram-se Andrea de Cesaris (15 pts, 0 vitória(s)), Mauro Baldi (3 pts, 0 vitória(s)). No balanço oficial da equipe em 1983, somou 18 ponto(s), 0 vitória(s) e 2 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 1983",
+            "summary": "6º lugar com 18 ponto(s), 0 vitória(s) e 2 pódio(s) na temporada (15 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "Autodelta / Euroracing (Alfa Romeo) finalizou a temporada de 1983 na 6ª colocação do Campeonato de Construtores com 18 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (6º), pontos (18), vitórias (0) e pódios (2) em 1983 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1983 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1983/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1983 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1983/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1983 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1983/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1983 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1983-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Tyrrell": {
+      "team_key": "Tyrrell",
+      "season": 1983,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Tyrrell Racing Organisation",
+        "base": "Ockham, Reino Unido",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Tyrrell Racing Organisation encerra o Campeonato de Construtores de 1983 na 7ª posição com 12 ponto(s).",
+      "sections": {
+        "context": "Temporada de 15 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1983. Tyrrell Racing Organisation integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 1983 (15 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1983 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1983 destacaram-se Michele Alboreto (10 pts, 1 vitória(s)), Danny Sullivan (2 pts, 0 vitória(s)). No balanço oficial da equipe em 1983, somou 12 ponto(s), 1 vitória(s) e 1 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 1983",
+            "summary": "7º lugar com 12 ponto(s), 1 vitória(s) e 1 pódio(s) na temporada (15 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "Tyrrell Racing Organisation finalizou a temporada de 1983 na 7ª colocação do Campeonato de Construtores com 12 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (7º), pontos (12), vitórias (1) e pódios (1) em 1983 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1983 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1983/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1983 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1983/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1983 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1983/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1983 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1983-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Lotus": {
+      "team_key": "Lotus",
+      "season": 1983,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Team Lotus",
+        "base": "Hethel, Reino Unido",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Team Lotus encerra o Campeonato de Construtores de 1983 na 8ª posição com 12 ponto(s).",
+      "sections": {
+        "context": "Temporada de 15 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1983. Team Lotus integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 1983 (15 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1983 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1983 destacaram-se Nigel Mansell (10 pts, 0 vitória(s)), Elio de Angelis (2 pts, 0 vitória(s)). No balanço oficial da equipe em 1983, somou 12 ponto(s), 0 vitória(s) e 1 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 1983",
+            "summary": "8º lugar com 12 ponto(s), 0 vitória(s) e 1 pódio(s) na temporada (15 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "Team Lotus finalizou a temporada de 1983 na 8ª colocação do Campeonato de Construtores com 12 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (8º), pontos (12), vitórias (0) e pódios (1) em 1983 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1983 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1983/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1983 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1983/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1983 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1983/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1983 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1983-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Toleman": {
+      "team_key": "Toleman",
+      "season": 1983,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Toleman Group Motorsport",
+        "base": "Witney, Reino Unido",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Toleman Group Motorsport encerra o Campeonato de Construtores de 1983 na 9ª posição com 10 ponto(s).",
+      "sections": {
+        "context": "Temporada de 15 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1983. Toleman Group Motorsport integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 1983 (15 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1983 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1983 destacaram-se Derek Warwick (9 pts, 0 vitória(s)), Bruno Giacomelli (1 pts, 0 vitória(s)). No balanço oficial da equipe em 1983, somou 10 ponto(s), 0 vitória(s) e 0 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 1983",
+            "summary": "9º lugar com 10 ponto(s), 0 vitória(s) e 0 pódio(s) na temporada (15 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "Toleman Group Motorsport finalizou a temporada de 1983 na 9ª colocação do Campeonato de Construtores com 10 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (9º), pontos (10), vitórias (0) e pódios (0) em 1983 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1983 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1983/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1983 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1983/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1983 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1983/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1983 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1983-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Arrows": {
+      "team_key": "Arrows",
+      "season": 1983,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Arrows Grand Prix International",
+        "base": "Milton Keynes, Reino Unido",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Arrows Grand Prix International encerra o Campeonato de Construtores de 1983 na 10ª posição com 4 ponto(s).",
+      "sections": {
+        "context": "Temporada de 15 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1983. Arrows Grand Prix International integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 1983 (15 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1983 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1983 destacaram-se Marc Surer (4 pts, 0 vitória(s)), Thierry Boutsen (0 pts, 0 vitória(s)), Chico Serra (0 pts, 0 vitória(s)), Alan Jones (0 pts, 0 vitória(s)). No balanço oficial da equipe em 1983, somou 4 ponto(s), 0 vitória(s) e 0 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 1983",
+            "summary": "10º lugar com 4 ponto(s), 0 vitória(s) e 0 pódio(s) na temporada (15 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "Arrows Grand Prix International finalizou a temporada de 1983 na 10ª colocação do Campeonato de Construtores com 4 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (10º), pontos (4), vitórias (0) e pódios (0) em 1983 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1983 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1983/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1983 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1983/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1983 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1983/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1983 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1983-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Theodore": {
+      "team_key": "Theodore",
+      "season": 1983,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Theodore Racing",
+        "base": "Hong Kong / Reino Unido",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Theodore Racing encerra o Campeonato de Construtores de 1983 na 11ª posição com 1 ponto(s).",
+      "sections": {
+        "context": "Temporada de 15 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1983. Theodore Racing integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 1983 (15 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1983 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1983 destacaram-se Johnny Cecotto (1 pts, 0 vitória(s)), Roberto Guerrero (0 pts, 0 vitória(s)). No balanço oficial da equipe em 1983, somou 1 ponto(s), 0 vitória(s) e 0 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 1983",
+            "summary": "11º lugar com 1 ponto(s), 0 vitória(s) e 0 pódio(s) na temporada (15 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "Theodore Racing finalizou a temporada de 1983 na 11ª colocação do Campeonato de Construtores com 1 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (11º), pontos (1), vitórias (0) e pódios (0) em 1983 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1983 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1983/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1983 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1983/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1983 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1983/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1983 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1983-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    }
+  }
+}
