@@ -20,24 +20,40 @@ function test(name: string, fn: () => void) {
 }
 
 const TEAMS: Team[] = [
-  { id: 1, name: "Alfa Romeo" },
+  { id: 13, name: "Alfa Romeo" },
   { id: 2, name: "Ferrari" },
-  { id: 3, name: "Team Zero" },
-  { id: 4, name: "Team Sem Classificação" },
+  { id: 169, name: "Talbot-Lago" },
+  { id: 123, name: "Maserati" },
+  { id: 155, name: "Simca" },
+  { id: 167, name: "ERA" },
+  { id: 168, name: "Alta" },
+  { id: 100, name: "Cooper" },
+  { id: 178, name: "Milano" },
+  { id: 130, name: "Kurtis Kraft" },
+  { id: 165, name: "Deidt" },
+  { id: 999, name: "Team Sem Classificação" },
 ]
 
 const STANDINGS_1950: TeamStanding[] = [
-  { position: 1, team_id: 1, team_name: "Alfa Romeo", points: 89, wins: 6, podiums: 11, races: 6 },
-  { position: 2, team_id: 2, team_name: "Ferrari", points: 24, wins: 0, podiums: 3, races: 5 },
-  { position: 3, team_id: 3, team_name: "Team Zero", points: 0, wins: 0, podiums: 0, races: 2 },
+  { position: 1, team_id: 13, team_name: "Alfa Romeo", points: 48, wins: 6, podiums: 12, races: 6 },
+  { position: 2, team_id: 2, team_name: "Ferrari", points: 15, wins: 0, podiums: 4, races: 5 },
+  { position: 3, team_id: 169, team_name: "Talbot-Lago", points: 15, wins: 0, podiums: 2, races: 6 },
+  { position: 4, team_id: 123, team_name: "Maserati", points: 7, wins: 0, podiums: 1, races: 7 },
+  { position: 5, team_id: 155, team_name: "Simca", points: 3, wins: 0, podiums: 0, races: 3 },
+  { position: 6, team_id: 167, team_name: "ERA", points: 0, wins: 0, podiums: 0, races: 3 },
+  { position: 7, team_id: 168, team_name: "Alta", points: 0, wins: 0, podiums: 0, races: 2 },
+  { position: 8, team_id: 100, team_name: "Cooper", points: 0, wins: 0, podiums: 0, races: 1 },
+  { position: 9, team_id: 178, team_name: "Milano", points: 0, wins: 0, podiums: 0, races: 1 },
 ]
 
-test("filterTeamsWithPositivePoints exibe somente equipes com points > 0", () => {
+test("filterTeamsWithPositivePoints exibe as 9 equipes classificadas de 1950 (incluindo 0 pontos) e exclui fora da classificação", () => {
   const filtered = filterTeamsWithPositivePoints(TEAMS, STANDINGS_1950, 1950)
+  assert.equal(filtered.length, 9)
   assert.deepEqual(
     filtered.map((t) => t.name),
-    ["Alfa Romeo", "Ferrari"],
+    ["Alfa Romeo", "Ferrari", "Talbot-Lago", "Maserati", "Simca", "ERA", "Alta", "Cooper", "Milano"],
   )
+  assert.ok(!filtered.some((t) => t.name === "Kurtis Kraft" || t.name === "Deidt" || t.name === "Team Sem Classificação"))
   assert.deepEqual(filterTeamsWithPositivePoints(TEAMS, [], 1950), [])
 })
 
