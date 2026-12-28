@@ -99,7 +99,7 @@ test("filterTeamsWithPositivePoints exige points > 0 em 1952-2026 e exclui 0, nu
   ]
   assert.deepEqual(
     filterTeamsWithPositivePoints(teams2026, standings2026, 2026).map((t) => t.name),
-    ["McLaren"],
+    ["McLaren", "Cadillac"],
   )
   assert.deepEqual(filterTeamsWithPositivePoints(teams2026, [], 2026), [])
   assert.deepEqual(filterTeamsWithPositivePoints(teams2026, undefined, 2026), [])
@@ -231,7 +231,7 @@ test("Contrato OP-ACERVO.03: bolha flutuante integrada à ficha de três abas, E
     path.resolve(__dirname, "../src/components/editorial/editorial-historical-gallery.tsx"),
     "utf8",
   )
-  assert.match(src, /filterTeamsWithPositivePoints/)
+  assert.match(src, /filterTeamsWithSeasonStandings/)
   assert.match(src, /getSeasonClassificationTitle/)
   assert.match(src, /standingsCacheRef/)
   assert.match(src, /pointerdown/)
