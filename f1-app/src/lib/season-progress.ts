@@ -259,3 +259,51 @@ export function seasonProgressPollInterval(state: {
   }
   return false
 }
+
+/**
+ * Retorna o líder real da classificação oficial (índice 0 antes de qualquer
+ * reordenação de favorito na UI) e aplica separadamente a reordenação por favorito.
+ */
+export function partitionStandingsWithFavorite<T>(
+  officialRows: readonly T[],
+  isFavorite: (row: T) => boolean,
+): { leader: T | undefined; displayRows: T[] } {
+  const leader = officialRows[0]
+  if (officialRows.length === 0) {
+    return { leader, displayRows: [] }
+  }
+  const favIndex = officialRows.findIndex(isFavorite)
+  if (favIndex <= 0) {
+    return { leader, displayRows: [...officialRows] }
+  }
+  const displayRows = [...officialRows]
+  const [fav] = displayRows.splice(favIndex, 1)
+  return { leader, displayRows: [fav, ...displayRows] }
+}
+
+/**
+ * Garante que o card "Corridas disputadas" só oculta erro de `/api/v1/races`
+ * quando houver total oficial válido e consistente (`totalRaces > 0` e
+ * `totalRaces >= completedRaces`), evitando exibir `N/0 GPs`.
+ */
+export function shouldShowRacesCardError(state: {
+  racesError: boolean
+  driverStandingsError: boolean
+  teamStandingsError: boolean
+  racesLoading: boolean
+  completedRaces: number
+  totalRaces: number
+}): boolean {
+  const hasValidProgress =
+    state.totalRaces > 0 && state.totalRaces >= state.completedRaces
+  if (state.racesError && state.driverStandingsError && state.teamStandingsError) {
+    return true
+  }
+  if (state.racesError && !hasValidProgress) {
+    return true
+  }
+  if (!state.racesLoading && state.totalRaces <= 0 && state.completedRaces > 0) {
+    return true
+  }
+  return false
+}
