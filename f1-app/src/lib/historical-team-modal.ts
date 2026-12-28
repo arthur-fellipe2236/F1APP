@@ -26,9 +26,10 @@ export function getSeasonClassificationNote(season: number | null | undefined): 
 }
 
 /**
- * Filtra as equipes que possuem registro na classificação da temporada
- * (incluindo equipes classificadas com 0 pontos e excluindo construtores
- * fora da classificação, como inscritos exclusivos de Indianápolis).
+ * Filtra as equipes elegíveis para a galeria histórica:
+ * - Em 1950: preserva as 9 equipes registradas na classificação operacional.
+ * - De 1951 a 2026 (incluindo 1952-2026): exige registro em teamStandings com points > 0,
+ *   excluindo points = 0, null/indefinidos e construtores fora da classificação (ex.: Indianápolis).
  */
 export function filterTeamsWithPositivePoints(
   teams: Team[],
@@ -38,7 +39,12 @@ export function filterTeamsWithPositivePoints(
   if (!Array.isArray(teams) || teams.length === 0) return []
   if (!Array.isArray(teamStandings) || teamStandings.length === 0) return []
 
-  return teams.filter((team) => findTeamStandingForSeason(team, teamStandings, season) != null)
+  return teams.filter((team) => {
+    const standing = findTeamStandingForSeason(team, teamStandings, season)
+    if (standing == null) return false
+    if (season === 1950) return true
+    return typeof standing.points === "number" && Number.isFinite(standing.points) && standing.points > 0
+  })
 }
 
 export function getHistoricalOfficialTeamName(
