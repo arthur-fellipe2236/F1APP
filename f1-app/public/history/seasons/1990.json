@@ -1,0 +1,526 @@
+{
+  "season": 1990,
+  "updated_at": "2026-12-28",
+  "teams": {
+    "McLaren": {
+      "team_key": "McLaren",
+      "season": 1990,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "McLaren International",
+        "base": "Woking, Reino Unido",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "McLaren International conquista o Campeonato de Construtores de 1990 com 121 ponto(s) e 6 vitória(s).",
+      "sections": {
+        "context": "Temporada de 16 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1990. McLaren International integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 1990 (16 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1990 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1990 destacaram-se Ayrton Senna (78 pts, 6 vitória(s)), Gerhard Berger (43 pts, 0 vitória(s)). No balanço oficial da equipe em 1990, somou 121 ponto(s), 6 vitória(s) e 18 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 1990",
+            "summary": "1º lugar com 121 ponto(s), 6 vitória(s) e 18 pódio(s) na temporada (16 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "McLaren International finalizou a temporada de 1990 na 1ª colocação do Campeonato de Construtores com 121 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (1º), pontos (121), vitórias (6) e pódios (18) em 1990 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1990 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1990/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1990 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1990/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1990 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1990/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1990 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1990-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Ferrari": {
+      "team_key": "Ferrari",
+      "season": 1990,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Scuderia Ferrari",
+        "base": "Maranello, Itália",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Scuderia Ferrari encerra o Campeonato de Construtores de 1990 na 2ª posição com 110 ponto(s).",
+      "sections": {
+        "context": "Temporada de 16 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1990. Scuderia Ferrari integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 1990 (16 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1990 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1990 destacaram-se Alain Prost (71 pts, 5 vitória(s)), Nigel Mansell (37 pts, 1 vitória(s)). No balanço oficial da equipe em 1990, somou 110 ponto(s), 6 vitória(s) e 14 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 1990",
+            "summary": "2º lugar com 110 ponto(s), 6 vitória(s) e 14 pódio(s) na temporada (16 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "Scuderia Ferrari finalizou a temporada de 1990 na 2ª colocação do Campeonato de Construtores com 110 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (2º), pontos (110), vitórias (6) e pódios (14) em 1990 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1990 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1990/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1990 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1990/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1990 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1990/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1990 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1990-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Benetton": {
+      "team_key": "Benetton",
+      "season": 1990,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Benetton Formula",
+        "base": "Witney / Enstone, Reino Unido",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Benetton Formula encerra o Campeonato de Construtores de 1990 na 3ª posição com 71 ponto(s).",
+      "sections": {
+        "context": "Temporada de 16 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1990. Benetton Formula integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 1990 (16 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1990 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1990 destacaram-se Nelson Piquet (43 pts, 2 vitória(s)), Alessandro Nannini (21 pts, 0 vitória(s)), Roberto Moreno (6 pts, 0 vitória(s)). No balanço oficial da equipe em 1990, somou 71 ponto(s), 2 vitória(s) e 8 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 1990",
+            "summary": "3º lugar com 71 ponto(s), 2 vitória(s) e 8 pódio(s) na temporada (16 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "Benetton Formula finalizou a temporada de 1990 na 3ª colocação do Campeonato de Construtores com 71 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (3º), pontos (71), vitórias (2) e pódios (8) em 1990 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1990 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1990/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1990 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1990/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1990 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1990/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1990 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1990-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Williams": {
+      "team_key": "Williams",
+      "season": 1990,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Williams Grand Prix Engineering",
+        "base": "Didcot, Reino Unido",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Williams Grand Prix Engineering encerra o Campeonato de Construtores de 1990 na 4ª posição com 57 ponto(s).",
+      "sections": {
+        "context": "Temporada de 16 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1990. Williams Grand Prix Engineering integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 1990 (16 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1990 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1990 destacaram-se Thierry Boutsen (34 pts, 1 vitória(s)), Riccardo Patrese (23 pts, 1 vitória(s)). No balanço oficial da equipe em 1990, somou 57 ponto(s), 2 vitória(s) e 4 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 1990",
+            "summary": "4º lugar com 57 ponto(s), 2 vitória(s) e 4 pódio(s) na temporada (16 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "Williams Grand Prix Engineering finalizou a temporada de 1990 na 4ª colocação do Campeonato de Construtores com 57 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (4º), pontos (57), vitórias (2) e pódios (4) em 1990 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1990 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1990/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1990 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1990/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1990 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1990/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1990 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1990-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Tyrrell": {
+      "team_key": "Tyrrell",
+      "season": 1990,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Tyrrell Racing Organisation",
+        "base": "Ockham, Reino Unido",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Tyrrell Racing Organisation encerra o Campeonato de Construtores de 1990 na 5ª posição com 16 ponto(s).",
+      "sections": {
+        "context": "Temporada de 16 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1990. Tyrrell Racing Organisation integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 1990 (16 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1990 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1990 destacaram-se Jean Alesi (13 pts, 0 vitória(s)), Satoru Nakajima (3 pts, 0 vitória(s)). No balanço oficial da equipe em 1990, somou 16 ponto(s), 0 vitória(s) e 2 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 1990",
+            "summary": "5º lugar com 16 ponto(s), 0 vitória(s) e 2 pódio(s) na temporada (16 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "Tyrrell Racing Organisation finalizou a temporada de 1990 na 5ª colocação do Campeonato de Construtores com 16 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (5º), pontos (16), vitórias (0) e pódios (2) em 1990 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1990 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1990/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1990 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1990/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1990 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1990/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1990 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1990-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Larrousse": {
+      "team_key": "Larrousse",
+      "season": 1990,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Larrousse & Calmels / Larrousse F1",
+        "base": "Antony / Signes, França",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Larrousse & Calmels / Larrousse F1 encerra o Campeonato de Construtores de 1990 na 6ª posição com 11 ponto(s).",
+      "sections": {
+        "context": "Temporada de 16 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1990. Larrousse & Calmels / Larrousse F1 integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 1990 (16 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1990 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1990 destacaram-se Aguri Suzuki (6 pts, 0 vitória(s)), Éric Bernard (5 pts, 0 vitória(s)). No balanço oficial da equipe em 1990, somou 11 ponto(s), 0 vitória(s) e 1 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 1990",
+            "summary": "6º lugar com 11 ponto(s), 0 vitória(s) e 1 pódio(s) na temporada (16 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "Larrousse & Calmels / Larrousse F1 finalizou a temporada de 1990 na 6ª colocação do Campeonato de Construtores com 11 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (6º), pontos (11), vitórias (0) e pódios (1) em 1990 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1990 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1990/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1990 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1990/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1990 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1990/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1990 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1990-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Leyton House": {
+      "team_key": "Leyton House",
+      "season": 1990,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Leyton House Racing",
+        "base": "Bicester, Reino Unido",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Leyton House Racing encerra o Campeonato de Construtores de 1990 na 7ª posição com 7 ponto(s).",
+      "sections": {
+        "context": "Temporada de 16 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1990. Leyton House Racing integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 1990 (16 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1990 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1990 destacaram-se Ivan Capelli (6 pts, 0 vitória(s)), Maurício Gugelmin (1 pts, 0 vitória(s)). No balanço oficial da equipe em 1990, somou 7 ponto(s), 0 vitória(s) e 1 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 1990",
+            "summary": "7º lugar com 7 ponto(s), 0 vitória(s) e 1 pódio(s) na temporada (16 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "Leyton House Racing finalizou a temporada de 1990 na 7ª colocação do Campeonato de Construtores com 7 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (7º), pontos (7), vitórias (0) e pódios (1) em 1990 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1990 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1990/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1990 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1990/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1990 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1990/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1990 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1990-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Lotus": {
+      "team_key": "Lotus",
+      "season": 1990,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Team Lotus",
+        "base": "Hethel, Reino Unido",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Team Lotus encerra o Campeonato de Construtores de 1990 na 8ª posição com 3 ponto(s).",
+      "sections": {
+        "context": "Temporada de 16 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1990. Team Lotus integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 1990 (16 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1990 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1990 destacaram-se Derek Warwick (3 pts, 0 vitória(s)), Martin Donnelly (0 pts, 0 vitória(s)), Johnny Herbert (0 pts, 0 vitória(s)). No balanço oficial da equipe em 1990, somou 3 ponto(s), 0 vitória(s) e 0 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 1990",
+            "summary": "8º lugar com 3 ponto(s), 0 vitória(s) e 0 pódio(s) na temporada (16 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "Team Lotus finalizou a temporada de 1990 na 8ª colocação do Campeonato de Construtores com 3 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (8º), pontos (3), vitórias (0) e pódios (0) em 1990 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1990 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1990/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1990 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1990/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1990 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1990/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1990 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1990-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Arrows": {
+      "team_key": "Arrows",
+      "season": 1990,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Arrows Grand Prix International",
+        "base": "Milton Keynes, Reino Unido",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Arrows Grand Prix International encerra o Campeonato de Construtores de 1990 na 9ª posição com 2 ponto(s).",
+      "sections": {
+        "context": "Temporada de 16 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1990. Arrows Grand Prix International integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 1990 (16 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1990 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1990 destacaram-se Alex Caffi (2 pts, 0 vitória(s)), Michele Alboreto (0 pts, 0 vitória(s)), Bernd Schneider (0 pts, 0 vitória(s)). No balanço oficial da equipe em 1990, somou 2 ponto(s), 0 vitória(s) e 0 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 1990",
+            "summary": "9º lugar com 2 ponto(s), 0 vitória(s) e 0 pódio(s) na temporada (16 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "Arrows Grand Prix International finalizou a temporada de 1990 na 9ª colocação do Campeonato de Construtores com 2 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (9º), pontos (2), vitórias (0) e pódios (0) em 1990 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1990 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1990/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1990 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1990/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1990 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1990/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1990 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1990-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Brabham": {
+      "team_key": "Brabham",
+      "season": 1990,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Motor Racing Developments (Brabham)",
+        "base": "Chessington, Reino Unido",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Motor Racing Developments (Brabham) encerra o Campeonato de Construtores de 1990 na 10ª posição com 2 ponto(s).",
+      "sections": {
+        "context": "Temporada de 16 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1990. Motor Racing Developments (Brabham) integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 1990 (16 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1990 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1990 destacaram-se Stefano Modena (2 pts, 0 vitória(s)), David Brabham (0 pts, 0 vitória(s)). No balanço oficial da equipe em 1990, somou 2 ponto(s), 0 vitória(s) e 0 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 1990",
+            "summary": "10º lugar com 2 ponto(s), 0 vitória(s) e 0 pódio(s) na temporada (16 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "Motor Racing Developments (Brabham) finalizou a temporada de 1990 na 10ª colocação do Campeonato de Construtores com 2 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (10º), pontos (2), vitórias (0) e pódios (0) em 1990 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1990 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1990/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1990 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1990/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1990 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1990/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1990 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1990-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    }
+  }
+}
