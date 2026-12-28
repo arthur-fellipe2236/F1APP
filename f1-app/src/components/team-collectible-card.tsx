@@ -135,16 +135,31 @@ export function TeamCollectibleCard({
             {teamInitials(fullName)}
           </div>
         ) : isHistoricalTransparent ? (
-          <div className="relative z-10 flex h-20 w-full max-w-[160px] items-center justify-center bg-transparent border-0 shadow-none ring-0 p-0">
-            <img
-              src={logo.url}
-              alt={fullName}
-              loading="lazy"
-              referrerPolicy="no-referrer"
-              onError={() => setLogoBroken(true)}
-              className="max-h-full max-w-full object-contain filter-none drop-shadow-[0_2px_6px_rgba(0,0,0,0.22)]"
-            />
-          </div>
+          (() => {
+            const isSizedMercedes =
+              logo.url === "/teams/historical/2020_2025_mercedes.png" ||
+              logo.url === "/teams/historical/2026_mercedes.png"
+            return (
+              <div
+                className={cn(
+                  "relative z-10 flex w-full max-w-[160px] items-center justify-center bg-transparent border-0 shadow-none ring-0 p-0",
+                  isSizedMercedes ? "h-24" : "h-20",
+                )}
+              >
+                <img
+                  src={logo.url}
+                  alt={fullName}
+                  loading="lazy"
+                  referrerPolicy="no-referrer"
+                  onError={() => setLogoBroken(true)}
+                  className={cn(
+                    "max-h-full max-w-full object-contain filter-none drop-shadow-[0_2px_6px_rgba(0,0,0,0.22)]",
+                    isSizedMercedes && logo.className,
+                  )}
+                />
+              </div>
+            )
+          })()
         ) : (
           <div
             className={cn(
