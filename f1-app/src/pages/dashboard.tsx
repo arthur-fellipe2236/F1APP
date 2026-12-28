@@ -42,8 +42,10 @@ import { mediaUrl } from "@/lib/media"
 import { onSeasonDataUpdated } from "@/lib/request-gate"
 import {
   computeSeasonProgress,
+  partitionStandingsWithFavorite,
   resolveEffectiveSeason,
   seasonProgressPollInterval,
+  shouldShowRacesCardError,
 } from "@/lib/season-progress"
 import { type SeriesCategory } from "@/lib/series"
 import { cn } from "@/lib/utils"
@@ -697,33 +699,33 @@ export function DashboardPage() {
   const isF32026 = series === "f3" && seasonParam === 2026
   const isF12021 = series === "f1" && seasonParam === 2021
 
-  // Cópias: a lista de favoritos é reordenada abaixo e não pode mutar os dados em cache.
-  let driverStandingsData = isF12021 ? ([...F1_2021_DRIVERS] as any[]) : [...(driverStandings.data?.data ?? [])]
   const { user } = useAppStore()
-  
-  if (user?.favorite_driver_id && driverStandingsData.length > 0) {
-    const favIndex = driverStandingsData.findIndex(d => d.driver_id === user.favorite_driver_id)
-    if (favIndex > -1) {
-      const fav = driverStandingsData.splice(favIndex, 1)[0]
-      driverStandingsData = [fav, ...driverStandingsData]
-    }
-  }
-  let teamStandingsData = isF12021 ? ([...F1_2021_TEAMS] as any[]) : [...(teamStandings.data?.data ?? [])]
-  if (user?.favorite_team_id && teamStandingsData.length > 0) {
-    const favIndex = teamStandingsData.findIndex(t => t.team_id === user.favorite_team_id)
-    if (favIndex > -1) {
-      const fav = teamStandingsData.splice(favIndex, 1)[0]
-      teamStandingsData = [fav, ...teamStandingsData]
-    }
-  }
 
-  const topDriver = useMemo(
-    () => driverStandingsData[0],
-    [driverStandingsData],
+  const officialDriverStandingsData = useMemo(
+    () => (isF12021 ? ([...F1_2021_DRIVERS] as any[]) : (driverStandings.data?.data ?? [])),
+    [isF12021, driverStandings.data?.data],
   )
-  const topTeam = useMemo(
-    () => teamStandingsData[0],
-    [teamStandingsData],
+  const officialTeamStandingsData = useMemo(
+    () => (isF12021 ? ([...F1_2021_TEAMS] as any[]) : (teamStandings.data?.data ?? [])),
+    [isF12021, teamStandings.data?.data],
+  )
+
+  // Separa os líderes reais (classificação oficial) da lista exibida com favorito no topo.
+  const { leader: topDriver, displayRows: driverStandingsData } = useMemo(
+    () =>
+      partitionStandingsWithFavorite(
+        officialDriverStandingsData,
+        (d) => Boolean(user?.favorite_driver_id && d.driver_id === user.favorite_driver_id),
+      ),
+    [officialDriverStandingsData, user?.favorite_driver_id],
+  )
+  const { leader: topTeam, displayRows: teamStandingsData } = useMemo(
+    () =>
+      partitionStandingsWithFavorite(
+        officialTeamStandingsData,
+        (t) => Boolean(user?.favorite_team_id && t.team_id === user.favorite_team_id),
+      ),
+    [officialTeamStandingsData, user?.favorite_team_id],
   )
 
   const seasonProgress = useMemo(
@@ -732,10 +734,10 @@ export function DashboardPage() {
         series,
         season: seasonParam,
         driverStandings: driverStandings.data
-          ? { ...driverStandings.data, data: driverStandingsData }
+          ? { ...driverStandings.data, data: officialDriverStandingsData }
           : undefined,
         teamStandings: teamStandings.data
-          ? { ...teamStandings.data, data: teamStandingsData }
+          ? { ...teamStandings.data, data: officialTeamStandingsData }
           : undefined,
         racesMeta: races.data?.meta,
       }),
@@ -743,9 +745,9 @@ export function DashboardPage() {
       series,
       seasonParam,
       driverStandings.data,
-      driverStandingsData,
+      officialDriverStandingsData,
       teamStandings.data,
-      teamStandingsData,
+      officialTeamStandingsData,
       races.data?.meta,
     ],
   )
@@ -1077,13 +1079,14 @@ export function DashboardPage() {
           }
         >
           {(() => {
-            const hasValidRacesProgress =
-              totalRaces > 0 ||
-              completedRaces > 0 ||
-              (races.data?.meta?.completed_races != null && races.data.meta.completed_races > 0)
-            const showRacesError =
-              (races.error && driverStandings.error && teamStandings.error) ||
-              (races.error && !hasValidRacesProgress)
+            const showRacesError = shouldShowRacesCardError({
+              racesError: Boolean(races.error),
+              driverStandingsError: Boolean(driverStandings.error),
+              teamStandingsError: Boolean(teamStandings.error),
+              racesLoading: Boolean(races.loading),
+              completedRaces,
+              totalRaces,
+            })
 
             if (showRacesError) {
               return (
