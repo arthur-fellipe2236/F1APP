@@ -1,0 +1,474 @@
+{
+  "season": 1998,
+  "updated_at": "2026-12-28",
+  "teams": {
+    "McLaren": {
+      "team_key": "McLaren",
+      "season": 1998,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "McLaren",
+        "base": "Woking, Reino Unido",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "McLaren conquista o Campeonato de Construtores de 1998 com 156 ponto(s) e 9 vitória(s).",
+      "sections": {
+        "context": "Temporada de 16 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1998. McLaren integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 1998 (16 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1998 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1998 destacaram-se Mika Häkkinen (100 pts, 8 vitória(s)), David Coulthard (56 pts, 1 vitória(s)). No balanço oficial da equipe em 1998, somou 156 ponto(s), 9 vitória(s) e 20 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 1998",
+            "summary": "1º lugar com 156 ponto(s), 9 vitória(s) e 20 pódio(s) na temporada (16 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "McLaren finalizou a temporada de 1998 na 1ª colocação do Campeonato de Construtores com 156 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (1º), pontos (156), vitórias (9) e pódios (20) em 1998 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1998 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1998/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1998 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1998/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1998 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1998/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1998 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1998-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Ferrari": {
+      "team_key": "Ferrari",
+      "season": 1998,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Ferrari",
+        "base": "Maranello, Itália",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Ferrari encerra o Campeonato de Construtores de 1998 na 2ª posição com 133 ponto(s).",
+      "sections": {
+        "context": "Temporada de 16 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1998. Ferrari integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 1998 (16 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1998 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1998 destacaram-se Michael Schumacher (86 pts, 6 vitória(s)), Eddie Irvine (47 pts, 0 vitória(s)). No balanço oficial da equipe em 1998, somou 133 ponto(s), 6 vitória(s) e 19 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 1998",
+            "summary": "2º lugar com 133 ponto(s), 6 vitória(s) e 19 pódio(s) na temporada (16 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "Ferrari finalizou a temporada de 1998 na 2ª colocação do Campeonato de Construtores com 133 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (2º), pontos (133), vitórias (6) e pódios (19) em 1998 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1998 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1998/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1998 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1998/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1998 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1998/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1998 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1998-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Williams": {
+      "team_key": "Williams",
+      "season": 1998,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Williams",
+        "base": "Grove, Reino Unido",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Williams encerra o Campeonato de Construtores de 1998 na 3ª posição com 38 ponto(s).",
+      "sections": {
+        "context": "Temporada de 16 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1998. Williams integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 1998 (16 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1998 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1998 destacaram-se Jacques Villeneuve (21 pts, 0 vitória(s)), Heinz-Harald Frentzen (17 pts, 0 vitória(s)). No balanço oficial da equipe em 1998, somou 38 ponto(s), 0 vitória(s) e 3 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 1998",
+            "summary": "3º lugar com 38 ponto(s), 0 vitória(s) e 3 pódio(s) na temporada (16 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "Williams finalizou a temporada de 1998 na 3ª colocação do Campeonato de Construtores com 38 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (3º), pontos (38), vitórias (0) e pódios (3) em 1998 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1998 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1998/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1998 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1998/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1998 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1998/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1998 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1998-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Jordan": {
+      "team_key": "Jordan",
+      "season": 1998,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Jordan",
+        "base": "Silverstone, Irlanda",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Jordan encerra o Campeonato de Construtores de 1998 na 4ª posição com 34 ponto(s).",
+      "sections": {
+        "context": "Temporada de 16 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1998. Jordan integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 1998 (16 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1998 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1998 destacaram-se Damon Hill (20 pts, 1 vitória(s)), Ralf Schumacher (14 pts, 0 vitória(s)). No balanço oficial da equipe em 1998, somou 34 ponto(s), 1 vitória(s) e 3 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 1998",
+            "summary": "4º lugar com 34 ponto(s), 1 vitória(s) e 3 pódio(s) na temporada (16 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "Jordan finalizou a temporada de 1998 na 4ª colocação do Campeonato de Construtores com 34 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (4º), pontos (34), vitórias (1) e pódios (3) em 1998 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1998 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1998/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1998 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1998/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1998 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1998/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1998 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1998-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Benetton": {
+      "team_key": "Benetton",
+      "season": 1998,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Benetton",
+        "base": "Enstone, Reino Unido",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Benetton encerra o Campeonato de Construtores de 1998 na 5ª posição com 33 ponto(s).",
+      "sections": {
+        "context": "Temporada de 16 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1998. Benetton integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 1998 (16 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1998 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1998 destacaram-se Alexander Wurz (17 pts, 0 vitória(s)), Giancarlo Fisichella (16 pts, 0 vitória(s)). No balanço oficial da equipe em 1998, somou 33 ponto(s), 0 vitória(s) e 2 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 1998",
+            "summary": "5º lugar com 33 ponto(s), 0 vitória(s) e 2 pódio(s) na temporada (16 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "Benetton finalizou a temporada de 1998 na 5ª colocação do Campeonato de Construtores com 33 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (5º), pontos (33), vitórias (0) e pódios (2) em 1998 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1998 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1998/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1998 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1998/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1998 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1998/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1998 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1998-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Sauber": {
+      "team_key": "Sauber",
+      "season": 1998,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Sauber",
+        "base": "Hinwil, Suíça",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Sauber encerra o Campeonato de Construtores de 1998 na 6ª posição com 10 ponto(s).",
+      "sections": {
+        "context": "Temporada de 16 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1998. Sauber integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 1998 (16 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1998 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1998 destacaram-se Jean Alesi (9 pts, 0 vitória(s)), Johnny Herbert (1 pts, 0 vitória(s)). No balanço oficial da equipe em 1998, somou 10 ponto(s), 0 vitória(s) e 1 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 1998",
+            "summary": "6º lugar com 10 ponto(s), 0 vitória(s) e 1 pódio(s) na temporada (16 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "Sauber finalizou a temporada de 1998 na 6ª colocação do Campeonato de Construtores com 10 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (6º), pontos (10), vitórias (0) e pódios (1) em 1998 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1998 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1998/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1998 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1998/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1998 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1998/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1998 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1998-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Arrows": {
+      "team_key": "Arrows",
+      "season": 1998,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Arrows",
+        "base": "Milton Keynes, Reino Unido",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Arrows encerra o Campeonato de Construtores de 1998 na 7ª posição com 6 ponto(s).",
+      "sections": {
+        "context": "Temporada de 16 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1998. Arrows integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 1998 (16 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1998 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1998 destacaram-se Mika Salo (3 pts, 0 vitória(s)), Pedro Diniz (3 pts, 0 vitória(s)). No balanço oficial da equipe em 1998, somou 6 ponto(s), 0 vitória(s) e 0 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 1998",
+            "summary": "7º lugar com 6 ponto(s), 0 vitória(s) e 0 pódio(s) na temporada (16 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "Arrows finalizou a temporada de 1998 na 7ª colocação do Campeonato de Construtores com 6 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (7º), pontos (6), vitórias (0) e pódios (0) em 1998 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1998 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1998/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1998 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1998/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1998 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1998/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1998 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1998-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Stewart": {
+      "team_key": "Stewart",
+      "season": 1998,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Stewart",
+        "base": "Milton Keynes, Reino Unido",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Stewart encerra o Campeonato de Construtores de 1998 na 8ª posição com 5 ponto(s).",
+      "sections": {
+        "context": "Temporada de 16 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1998. Stewart integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 1998 (16 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1998 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1998 destacaram-se Rubens Barrichello (4 pts, 0 vitória(s)), Jan Magnussen (1 pts, 0 vitória(s)), Jos Verstappen (0 pts, 0 vitória(s)). No balanço oficial da equipe em 1998, somou 5 ponto(s), 0 vitória(s) e 0 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 1998",
+            "summary": "8º lugar com 5 ponto(s), 0 vitória(s) e 0 pódio(s) na temporada (16 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "Stewart finalizou a temporada de 1998 na 8ª colocação do Campeonato de Construtores com 5 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (8º), pontos (5), vitórias (0) e pódios (0) em 1998 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1998 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1998/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1998 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1998/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1998 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1998/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1998 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1998-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Prost": {
+      "team_key": "Prost",
+      "season": 1998,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Prost",
+        "base": "Guyancourt, França",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Prost encerra o Campeonato de Construtores de 1998 na 9ª posição com 1 ponto(s).",
+      "sections": {
+        "context": "Temporada de 16 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1998. Prost integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 1998 (16 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1998 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1998 destacaram-se Jarno Trulli (1 pts, 0 vitória(s)), Olivier Panis (0 pts, 0 vitória(s)). No balanço oficial da equipe em 1998, somou 1 ponto(s), 0 vitória(s) e 0 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 1998",
+            "summary": "9º lugar com 1 ponto(s), 0 vitória(s) e 0 pódio(s) na temporada (16 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "Prost finalizou a temporada de 1998 na 9ª colocação do Campeonato de Construtores com 1 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (9º), pontos (1), vitórias (0) e pódios (0) em 1998 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1998 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1998/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1998 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1998/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1998 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1998/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1998 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1998-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    }
+  }
+}
