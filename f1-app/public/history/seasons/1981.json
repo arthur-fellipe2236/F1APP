@@ -1,0 +1,682 @@
+{
+  "season": 1981,
+  "updated_at": "2026-12-28",
+  "teams": {
+    "Williams": {
+      "team_key": "Williams",
+      "season": 1981,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Williams Grand Prix Engineering",
+        "base": "Didcot, Reino Unido",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Williams Grand Prix Engineering conquista o Campeonato de Construtores de 1981 com 95 ponto(s) e 4 vitória(s).",
+      "sections": {
+        "context": "Temporada de 15 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1981. Williams Grand Prix Engineering integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 1981 (15 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1981 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1981 destacaram-se Carlos Reutemann (49 pts, 2 vitória(s)), Alan Jones (46 pts, 2 vitória(s)). No balanço oficial da equipe em 1981, somou 95 ponto(s), 4 vitória(s) e 13 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 1981",
+            "summary": "1º lugar com 95 ponto(s), 4 vitória(s) e 13 pódio(s) na temporada (15 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "Williams Grand Prix Engineering finalizou a temporada de 1981 na 1ª colocação do Campeonato de Construtores com 95 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (1º), pontos (95), vitórias (4) e pódios (13) em 1981 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1981 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1981/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1981 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1981/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1981 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1981/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1981 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1981-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Brabham": {
+      "team_key": "Brabham",
+      "season": 1981,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Motor Racing Developments (Brabham)",
+        "base": "Chessington, Reino Unido",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Motor Racing Developments (Brabham) encerra o Campeonato de Construtores de 1981 na 2ª posição com 61 ponto(s).",
+      "sections": {
+        "context": "Temporada de 15 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1981. Motor Racing Developments (Brabham) integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 1981 (15 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1981 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1981 destacaram-se Nelson Piquet (50 pts, 3 vitória(s)), Hector Rebaque (11 pts, 0 vitória(s)). No balanço oficial da equipe em 1981, somou 61 ponto(s), 3 vitória(s) e 7 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 1981",
+            "summary": "2º lugar com 61 ponto(s), 3 vitória(s) e 7 pódio(s) na temporada (15 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "Motor Racing Developments (Brabham) finalizou a temporada de 1981 na 2ª colocação do Campeonato de Construtores com 61 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (2º), pontos (61), vitórias (3) e pódios (7) em 1981 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1981 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1981/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1981 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1981/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1981 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1981/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1981 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1981-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Renault": {
+      "team_key": "Renault",
+      "season": 1981,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Equipe Renault Elf",
+        "base": "Viry-Châtillon, França",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Equipe Renault Elf encerra o Campeonato de Construtores de 1981 na 3ª posição com 54 ponto(s).",
+      "sections": {
+        "context": "Temporada de 15 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1981. Equipe Renault Elf integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 1981 (15 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1981 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1981 destacaram-se Alain Prost (43 pts, 3 vitória(s)), René Arnoux (11 pts, 0 vitória(s)). No balanço oficial da equipe em 1981, somou 54 ponto(s), 3 vitória(s) e 7 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 1981",
+            "summary": "3º lugar com 54 ponto(s), 3 vitória(s) e 7 pódio(s) na temporada (15 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "Equipe Renault Elf finalizou a temporada de 1981 na 3ª colocação do Campeonato de Construtores com 54 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (3º), pontos (54), vitórias (3) e pódios (7) em 1981 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1981 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1981/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1981 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1981/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1981 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1981/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1981 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1981-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Ligier": {
+      "team_key": "Ligier",
+      "season": 1981,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Equipe Ligier",
+        "base": "Vichy, França",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Equipe Ligier encerra o Campeonato de Construtores de 1981 na 4ª posição com 44 ponto(s).",
+      "sections": {
+        "context": "Temporada de 15 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1981. Equipe Ligier integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 1981 (15 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1981 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1981 destacaram-se Jacques Laffite (44 pts, 2 vitória(s)), Patrick Tambay (1 pts, 0 vitória(s)), Jean-Pierre Jabouille (0 pts, 0 vitória(s)). No balanço oficial da equipe em 1981, somou 44 ponto(s), 2 vitória(s) e 7 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 1981",
+            "summary": "4º lugar com 44 ponto(s), 2 vitória(s) e 7 pódio(s) na temporada (15 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "Equipe Ligier finalizou a temporada de 1981 na 4ª colocação do Campeonato de Construtores com 44 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (4º), pontos (44), vitórias (2) e pódios (7) em 1981 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1981 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1981/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1981 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1981/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1981 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1981/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1981 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1981-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Ferrari": {
+      "team_key": "Ferrari",
+      "season": 1981,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Scuderia Ferrari",
+        "base": "Maranello, Itália",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Scuderia Ferrari encerra o Campeonato de Construtores de 1981 na 5ª posição com 34 ponto(s).",
+      "sections": {
+        "context": "Temporada de 15 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1981. Scuderia Ferrari integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 1981 (15 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1981 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1981 destacaram-se Gilles Villeneuve (25 pts, 2 vitória(s)), Didier Pironi (9 pts, 0 vitória(s)). No balanço oficial da equipe em 1981, somou 34 ponto(s), 2 vitória(s) e 3 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 1981",
+            "summary": "5º lugar com 34 ponto(s), 2 vitória(s) e 3 pódio(s) na temporada (15 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "Scuderia Ferrari finalizou a temporada de 1981 na 5ª colocação do Campeonato de Construtores com 34 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (5º), pontos (34), vitórias (2) e pódios (3) em 1981 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1981 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1981/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1981 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1981/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1981 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1981/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1981 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1981-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "McLaren": {
+      "team_key": "McLaren",
+      "season": 1981,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "McLaren Racing",
+        "base": "Colnbrook / Woking, Reino Unido",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "McLaren Racing encerra o Campeonato de Construtores de 1981 na 6ª posição com 28 ponto(s).",
+      "sections": {
+        "context": "Temporada de 15 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1981. McLaren Racing integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 1981 (15 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1981 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1981 destacaram-se John Watson (27 pts, 1 vitória(s)), Andrea de Cesaris (1 pts, 0 vitória(s)). No balanço oficial da equipe em 1981, somou 28 ponto(s), 1 vitória(s) e 4 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 1981",
+            "summary": "6º lugar com 28 ponto(s), 1 vitória(s) e 4 pódio(s) na temporada (15 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "McLaren Racing finalizou a temporada de 1981 na 6ª colocação do Campeonato de Construtores com 28 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (6º), pontos (28), vitórias (1) e pódios (4) em 1981 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1981 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1981/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1981 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1981/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1981 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1981/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1981 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1981-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Lotus": {
+      "team_key": "Lotus",
+      "season": 1981,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Team Lotus",
+        "base": "Hethel, Reino Unido",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Team Lotus encerra o Campeonato de Construtores de 1981 na 7ª posição com 22 ponto(s).",
+      "sections": {
+        "context": "Temporada de 15 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1981. Team Lotus integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 1981 (15 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1981 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1981 destacaram-se Elio de Angelis (14 pts, 0 vitória(s)), Nigel Mansell (8 pts, 0 vitória(s)). No balanço oficial da equipe em 1981, somou 22 ponto(s), 0 vitória(s) e 1 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 1981",
+            "summary": "7º lugar com 22 ponto(s), 0 vitória(s) e 1 pódio(s) na temporada (15 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "Team Lotus finalizou a temporada de 1981 na 7ª colocação do Campeonato de Construtores com 22 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (7º), pontos (22), vitórias (0) e pódios (1) em 1981 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1981 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1981/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1981 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1981/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1981 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1981/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1981 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1981-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Arrows": {
+      "team_key": "Arrows",
+      "season": 1981,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Arrows Grand Prix International",
+        "base": "Milton Keynes, Reino Unido",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Arrows Grand Prix International encerra o Campeonato de Construtores de 1981 na 8ª posição com 10 ponto(s).",
+      "sections": {
+        "context": "Temporada de 15 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1981. Arrows Grand Prix International integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 1981 (15 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1981 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1981 destacaram-se Riccardo Patrese (10 pts, 0 vitória(s)), Siegfried Stohr (0 pts, 0 vitória(s)). No balanço oficial da equipe em 1981, somou 10 ponto(s), 0 vitória(s) e 2 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 1981",
+            "summary": "8º lugar com 10 ponto(s), 0 vitória(s) e 2 pódio(s) na temporada (15 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "Arrows Grand Prix International finalizou a temporada de 1981 na 8ª colocação do Campeonato de Construtores com 10 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (8º), pontos (10), vitórias (0) e pódios (2) em 1981 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1981 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1981/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1981 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1981/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1981 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1981/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1981 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1981-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Alfa Romeo": {
+      "team_key": "Alfa Romeo",
+      "season": 1981,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Autodelta (Alfa Romeo)",
+        "base": "Settimo Milanese, Itália",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Autodelta (Alfa Romeo) encerra o Campeonato de Construtores de 1981 na 9ª posição com 10 ponto(s).",
+      "sections": {
+        "context": "Temporada de 15 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1981. Autodelta (Alfa Romeo) integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 1981 (15 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1981 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1981 destacaram-se Bruno Giacomelli (7 pts, 0 vitória(s)), Mario Andretti (3 pts, 0 vitória(s)). No balanço oficial da equipe em 1981, somou 10 ponto(s), 0 vitória(s) e 1 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 1981",
+            "summary": "9º lugar com 10 ponto(s), 0 vitória(s) e 1 pódio(s) na temporada (15 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "Autodelta (Alfa Romeo) finalizou a temporada de 1981 na 9ª colocação do Campeonato de Construtores com 10 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (9º), pontos (10), vitórias (0) e pódios (1) em 1981 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1981 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1981/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1981 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1981/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1981 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1981/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1981 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1981-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Tyrrell": {
+      "team_key": "Tyrrell",
+      "season": 1981,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Tyrrell Racing Organisation",
+        "base": "Ockham, Reino Unido",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Tyrrell Racing Organisation encerra o Campeonato de Construtores de 1981 na 10ª posição com 10 ponto(s).",
+      "sections": {
+        "context": "Temporada de 15 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1981. Tyrrell Racing Organisation integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 1981 (15 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1981 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1981 destacaram-se Eddie Cheever (10 pts, 0 vitória(s)), Michele Alboreto (0 pts, 0 vitória(s)), Ricardo Zunino (0 pts, 0 vitória(s)). No balanço oficial da equipe em 1981, somou 10 ponto(s), 0 vitória(s) e 0 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 1981",
+            "summary": "10º lugar com 10 ponto(s), 0 vitória(s) e 0 pódio(s) na temporada (15 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "Tyrrell Racing Organisation finalizou a temporada de 1981 na 10ª colocação do Campeonato de Construtores com 10 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (10º), pontos (10), vitórias (0) e pódios (0) em 1981 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1981 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1981/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1981 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1981/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1981 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1981/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1981 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1981-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Ensign": {
+      "team_key": "Ensign",
+      "season": 1981,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Team Ensign",
+        "base": "Walsall, Reino Unido",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Team Ensign encerra o Campeonato de Construtores de 1981 na 11ª posição com 5 ponto(s).",
+      "sections": {
+        "context": "Temporada de 15 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1981. Team Ensign integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 1981 (15 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1981 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1981 destacaram-se Eliseo Salazar (1 pts, 0 vitória(s)), Ricardo Londoño (0 pts, 0 vitória(s)). No balanço oficial da equipe em 1981, somou 5 ponto(s), 0 vitória(s) e 0 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 1981",
+            "summary": "11º lugar com 5 ponto(s), 0 vitória(s) e 0 pódio(s) na temporada (15 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "Team Ensign finalizou a temporada de 1981 na 11ª colocação do Campeonato de Construtores com 5 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (11º), pontos (5), vitórias (0) e pódios (0) em 1981 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1981 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1981/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1981 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1981/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1981 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1981/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1981 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1981-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Theodore": {
+      "team_key": "Theodore",
+      "season": 1981,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Theodore Racing",
+        "base": "Hong Kong / Reino Unido",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Theodore Racing encerra o Campeonato de Construtores de 1981 na 12ª posição com 1 ponto(s).",
+      "sections": {
+        "context": "Temporada de 15 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1981. Theodore Racing integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 1981 (15 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1981 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1981 destacaram-se Marc Surer (4 pts, 0 vitória(s)). No balanço oficial da equipe em 1981, somou 1 ponto(s), 0 vitória(s) e 0 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 1981",
+            "summary": "12º lugar com 1 ponto(s), 0 vitória(s) e 0 pódio(s) na temporada (15 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "Theodore Racing finalizou a temporada de 1981 na 12ª colocação do Campeonato de Construtores com 1 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (12º), pontos (1), vitórias (0) e pódios (0) em 1981 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1981 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1981/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1981 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1981/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1981 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1981/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1981 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1981-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "ATS": {
+      "team_key": "ATS",
+      "season": 1981,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "ATS Racing Team",
+        "base": "Bad Dürkheim, Alemanha",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "ATS Racing Team encerra o Campeonato de Construtores de 1981 na 13ª posição com 1 ponto(s).",
+      "sections": {
+        "context": "Temporada de 15 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1981. ATS Racing Team integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 1981 (15 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1981 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1981 destacaram-se Slim Borgudd (1 pts, 0 vitória(s)), Jan Lammers (0 pts, 0 vitória(s)). No balanço oficial da equipe em 1981, somou 1 ponto(s), 0 vitória(s) e 0 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 1981",
+            "summary": "13º lugar com 1 ponto(s), 0 vitória(s) e 0 pódio(s) na temporada (15 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "ATS Racing Team finalizou a temporada de 1981 na 13ª colocação do Campeonato de Construtores com 1 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (13º), pontos (1), vitórias (0) e pódios (0) em 1981 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1981 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1981/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1981 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1981/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1981 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1981/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1981 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1981-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    }
+  }
+}

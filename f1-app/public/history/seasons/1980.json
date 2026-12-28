@@ -1,0 +1,578 @@
+{
+  "season": 1980,
+  "updated_at": "2026-12-28",
+  "teams": {
+    "Williams": {
+      "team_key": "Williams",
+      "season": 1980,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Williams Grand Prix Engineering",
+        "base": "Didcot, Reino Unido",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Williams Grand Prix Engineering conquista o Campeonato de Construtores de 1980 com 120 ponto(s) e 6 vitória(s).",
+      "sections": {
+        "context": "Temporada de 14 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1980. Williams Grand Prix Engineering integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 1980 (14 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1980 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1980 destacaram-se Alan Jones (67 pts, 5 vitória(s)), Carlos Reutemann (42 pts, 1 vitória(s)), Rupert Keegan (0 pts, 0 vitória(s)). No balanço oficial da equipe em 1980, somou 120 ponto(s), 6 vitória(s) e 18 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 1980",
+            "summary": "1º lugar com 120 ponto(s), 6 vitória(s) e 18 pódio(s) na temporada (14 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "Williams Grand Prix Engineering finalizou a temporada de 1980 na 1ª colocação do Campeonato de Construtores com 120 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (1º), pontos (120), vitórias (6) e pódios (18) em 1980 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1980 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1980/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1980 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1980/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1980 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1980/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1980 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1980-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Ligier": {
+      "team_key": "Ligier",
+      "season": 1980,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Equipe Ligier",
+        "base": "Vichy, França",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Equipe Ligier encerra o Campeonato de Construtores de 1980 na 2ª posição com 66 ponto(s).",
+      "sections": {
+        "context": "Temporada de 14 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1980. Equipe Ligier integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 1980 (14 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1980 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1980 destacaram-se Jacques Laffite (34 pts, 1 vitória(s)), Didier Pironi (32 pts, 1 vitória(s)). No balanço oficial da equipe em 1980, somou 66 ponto(s), 2 vitória(s) e 10 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 1980",
+            "summary": "2º lugar com 66 ponto(s), 2 vitória(s) e 10 pódio(s) na temporada (14 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "Equipe Ligier finalizou a temporada de 1980 na 2ª colocação do Campeonato de Construtores com 66 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (2º), pontos (66), vitórias (2) e pódios (10) em 1980 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1980 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1980/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1980 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1980/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1980 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1980/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1980 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1980-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Brabham": {
+      "team_key": "Brabham",
+      "season": 1980,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Motor Racing Developments (Brabham)",
+        "base": "Chessington, Reino Unido",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Motor Racing Developments (Brabham) encerra o Campeonato de Construtores de 1980 na 3ª posição com 55 ponto(s).",
+      "sections": {
+        "context": "Temporada de 14 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1980. Motor Racing Developments (Brabham) integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 1980 (14 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1980 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1980 destacaram-se Nelson Piquet (54 pts, 3 vitória(s)), Hector Rebaque (1 pts, 0 vitória(s)), Ricardo Zunino (0 pts, 0 vitória(s)). No balanço oficial da equipe em 1980, somou 55 ponto(s), 3 vitória(s) e 6 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 1980",
+            "summary": "3º lugar com 55 ponto(s), 3 vitória(s) e 6 pódio(s) na temporada (14 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "Motor Racing Developments (Brabham) finalizou a temporada de 1980 na 3ª colocação do Campeonato de Construtores com 55 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (3º), pontos (55), vitórias (3) e pódios (6) em 1980 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1980 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1980/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1980 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1980/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1980 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1980/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1980 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1980-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Renault": {
+      "team_key": "Renault",
+      "season": 1980,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Equipe Renault Elf",
+        "base": "Viry-Châtillon, França",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Equipe Renault Elf encerra o Campeonato de Construtores de 1980 na 4ª posição com 38 ponto(s).",
+      "sections": {
+        "context": "Temporada de 14 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1980. Equipe Renault Elf integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 1980 (14 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1980 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1980 destacaram-se René Arnoux (29 pts, 2 vitória(s)), Jean-Pierre Jabouille (9 pts, 1 vitória(s)). No balanço oficial da equipe em 1980, somou 38 ponto(s), 3 vitória(s) e 4 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 1980",
+            "summary": "4º lugar com 38 ponto(s), 3 vitória(s) e 4 pódio(s) na temporada (14 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "Equipe Renault Elf finalizou a temporada de 1980 na 4ª colocação do Campeonato de Construtores com 38 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (4º), pontos (38), vitórias (3) e pódios (4) em 1980 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1980 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1980/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1980 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1980/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1980 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1980/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1980 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1980-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Lotus": {
+      "team_key": "Lotus",
+      "season": 1980,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Team Lotus",
+        "base": "Hethel, Reino Unido",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Team Lotus encerra o Campeonato de Construtores de 1980 na 5ª posição com 14 ponto(s).",
+      "sections": {
+        "context": "Temporada de 14 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1980. Team Lotus integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 1980 (14 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1980 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1980 destacaram-se Elio de Angelis (13 pts, 0 vitória(s)), Mario Andretti (1 pts, 0 vitória(s)), Nigel Mansell (0 pts, 0 vitória(s)). No balanço oficial da equipe em 1980, somou 14 ponto(s), 0 vitória(s) e 1 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 1980",
+            "summary": "5º lugar com 14 ponto(s), 0 vitória(s) e 1 pódio(s) na temporada (14 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "Team Lotus finalizou a temporada de 1980 na 5ª colocação do Campeonato de Construtores com 14 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (5º), pontos (14), vitórias (0) e pódios (1) em 1980 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1980 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1980/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1980 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1980/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1980 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1980/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1980 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1980-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Tyrrell": {
+      "team_key": "Tyrrell",
+      "season": 1980,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Tyrrell Racing Organisation",
+        "base": "Ockham, Reino Unido",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Tyrrell Racing Organisation encerra o Campeonato de Construtores de 1980 na 6ª posição com 12 ponto(s).",
+      "sections": {
+        "context": "Temporada de 14 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1980. Tyrrell Racing Organisation integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 1980 (14 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1980 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1980 destacaram-se Derek Daly (6 pts, 0 vitória(s)), Jean-Pierre Jarier (6 pts, 0 vitória(s)), Mike Thackwell (0 pts, 0 vitória(s)). No balanço oficial da equipe em 1980, somou 12 ponto(s), 0 vitória(s) e 0 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 1980",
+            "summary": "6º lugar com 12 ponto(s), 0 vitória(s) e 0 pódio(s) na temporada (14 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "Tyrrell Racing Organisation finalizou a temporada de 1980 na 6ª colocação do Campeonato de Construtores com 12 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (6º), pontos (12), vitórias (0) e pódios (0) em 1980 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1980 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1980/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1980 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1980/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1980 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1980/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1980 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1980-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Arrows": {
+      "team_key": "Arrows",
+      "season": 1980,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Arrows Grand Prix International",
+        "base": "Milton Keynes, Reino Unido",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Arrows Grand Prix International encerra o Campeonato de Construtores de 1980 na 7ª posição com 11 ponto(s).",
+      "sections": {
+        "context": "Temporada de 14 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1980. Arrows Grand Prix International integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 1980 (14 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1980 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1980 destacaram-se Riccardo Patrese (7 pts, 0 vitória(s)), Jochen Mass (4 pts, 0 vitória(s)). No balanço oficial da equipe em 1980, somou 11 ponto(s), 0 vitória(s) e 1 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 1980",
+            "summary": "7º lugar com 11 ponto(s), 0 vitória(s) e 1 pódio(s) na temporada (14 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "Arrows Grand Prix International finalizou a temporada de 1980 na 7ª colocação do Campeonato de Construtores com 11 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (7º), pontos (11), vitórias (0) e pódios (1) em 1980 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1980 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1980/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1980 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1980/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1980 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1980/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1980 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1980-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Fittipaldi": {
+      "team_key": "Fittipaldi",
+      "season": 1980,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Fittipaldi Automotive",
+        "base": "São Paulo, Brasil / Reading, Reino Unido",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Fittipaldi Automotive encerra o Campeonato de Construtores de 1980 na 8ª posição com 11 ponto(s).",
+      "sections": {
+        "context": "Temporada de 14 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1980. Fittipaldi Automotive integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 1980 (14 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1980 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1980 destacaram-se Keke Rosberg (6 pts, 0 vitória(s)), Emerson Fittipaldi (5 pts, 0 vitória(s)). No balanço oficial da equipe em 1980, somou 11 ponto(s), 0 vitória(s) e 2 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 1980",
+            "summary": "8º lugar com 11 ponto(s), 0 vitória(s) e 2 pódio(s) na temporada (14 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "Fittipaldi Automotive finalizou a temporada de 1980 na 8ª colocação do Campeonato de Construtores com 11 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (8º), pontos (11), vitórias (0) e pódios (2) em 1980 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1980 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1980/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1980 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1980/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1980 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1980/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1980 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1980-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "McLaren": {
+      "team_key": "McLaren",
+      "season": 1980,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "McLaren Racing",
+        "base": "Colnbrook / Woking, Reino Unido",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "McLaren Racing encerra o Campeonato de Construtores de 1980 na 9ª posição com 11 ponto(s).",
+      "sections": {
+        "context": "Temporada de 14 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1980. McLaren Racing integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 1980 (14 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1980 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1980 destacaram-se John Watson (6 pts, 0 vitória(s)), Alain Prost (5 pts, 0 vitória(s)). No balanço oficial da equipe em 1980, somou 11 ponto(s), 0 vitória(s) e 0 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 1980",
+            "summary": "9º lugar com 11 ponto(s), 0 vitória(s) e 0 pódio(s) na temporada (14 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "McLaren Racing finalizou a temporada de 1980 na 9ª colocação do Campeonato de Construtores com 11 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (9º), pontos (11), vitórias (0) e pódios (0) em 1980 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1980 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1980/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1980 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1980/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1980 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1980/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1980 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1980-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Ferrari": {
+      "team_key": "Ferrari",
+      "season": 1980,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Scuderia Ferrari",
+        "base": "Maranello, Itália",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Scuderia Ferrari encerra o Campeonato de Construtores de 1980 na 10ª posição com 8 ponto(s).",
+      "sections": {
+        "context": "Temporada de 14 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1980. Scuderia Ferrari integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 1980 (14 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1980 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1980 destacaram-se Gilles Villeneuve (6 pts, 0 vitória(s)), Jody Scheckter (2 pts, 0 vitória(s)). No balanço oficial da equipe em 1980, somou 8 ponto(s), 0 vitória(s) e 0 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 1980",
+            "summary": "10º lugar com 8 ponto(s), 0 vitória(s) e 0 pódio(s) na temporada (14 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "Scuderia Ferrari finalizou a temporada de 1980 na 10ª colocação do Campeonato de Construtores com 8 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (10º), pontos (8), vitórias (0) e pódios (0) em 1980 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1980 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1980/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1980 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1980/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1980 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1980/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1980 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1980-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Alfa Romeo": {
+      "team_key": "Alfa Romeo",
+      "season": 1980,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Autodelta (Alfa Romeo)",
+        "base": "Settimo Milanese, Itália",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Autodelta (Alfa Romeo) encerra o Campeonato de Construtores de 1980 na 11ª posição com 4 ponto(s).",
+      "sections": {
+        "context": "Temporada de 14 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1980. Autodelta (Alfa Romeo) integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 1980 (14 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1980 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1980 destacaram-se Bruno Giacomelli (4 pts, 0 vitória(s)), Patrick Depailler (0 pts, 0 vitória(s)), Vittorio Brambilla (0 pts, 0 vitória(s)), Andrea de Cesaris (0 pts, 0 vitória(s)). No balanço oficial da equipe em 1980, somou 4 ponto(s), 0 vitória(s) e 0 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 1980",
+            "summary": "11º lugar com 4 ponto(s), 0 vitória(s) e 0 pódio(s) na temporada (14 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "Autodelta (Alfa Romeo) finalizou a temporada de 1980 na 11ª colocação do Campeonato de Construtores com 4 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (11º), pontos (4), vitórias (0) e pódios (0) em 1980 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1980 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1980/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1980 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1980/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1980 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1980/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1980 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1980-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    }
+  }
+}
