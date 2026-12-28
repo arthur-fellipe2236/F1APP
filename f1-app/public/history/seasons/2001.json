@@ -1,0 +1,526 @@
+{
+  "season": 2001,
+  "updated_at": "2026-12-28",
+  "teams": {
+    "Ferrari": {
+      "team_key": "Ferrari",
+      "season": 2001,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Ferrari",
+        "base": "Maranello, Itália",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Ferrari conquista o Campeonato de Construtores de 2001 com 179 ponto(s) e 9 vitória(s).",
+      "sections": {
+        "context": "Temporada de 17 etapa(s) do Campeonato de Construtores da Fórmula 1 em 2001. Ferrari integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 2001 (17 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 2001 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 2001 destacaram-se Michael Schumacher (123 pts, 9 vitória(s)), Rubens Barrichello (56 pts, 0 vitória(s)). No balanço oficial da equipe em 2001, somou 179 ponto(s), 9 vitória(s) e 24 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 2001",
+            "summary": "1º lugar com 179 ponto(s), 9 vitória(s) e 24 pódio(s) na temporada (17 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "Ferrari finalizou a temporada de 2001 na 1ª colocação do Campeonato de Construtores com 179 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (1º), pontos (179), vitórias (9) e pódios (24) em 2001 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "2001 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2001/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2001 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2001/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2001 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2001/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2001 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/2001-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "McLaren": {
+      "team_key": "McLaren",
+      "season": 2001,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "McLaren",
+        "base": "Woking, Reino Unido",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "McLaren encerra o Campeonato de Construtores de 2001 na 2ª posição com 102 ponto(s).",
+      "sections": {
+        "context": "Temporada de 17 etapa(s) do Campeonato de Construtores da Fórmula 1 em 2001. McLaren integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 2001 (17 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 2001 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 2001 destacaram-se David Coulthard (65 pts, 2 vitória(s)), Mika Häkkinen (37 pts, 2 vitória(s)). No balanço oficial da equipe em 2001, somou 102 ponto(s), 4 vitória(s) e 13 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 2001",
+            "summary": "2º lugar com 102 ponto(s), 4 vitória(s) e 13 pódio(s) na temporada (17 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "McLaren finalizou a temporada de 2001 na 2ª colocação do Campeonato de Construtores com 102 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (2º), pontos (102), vitórias (4) e pódios (13) em 2001 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "2001 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2001/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2001 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2001/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2001 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2001/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2001 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/2001-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Williams": {
+      "team_key": "Williams",
+      "season": 2001,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Williams",
+        "base": "Grove, Reino Unido",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Williams encerra o Campeonato de Construtores de 2001 na 3ª posição com 80 ponto(s).",
+      "sections": {
+        "context": "Temporada de 17 etapa(s) do Campeonato de Construtores da Fórmula 1 em 2001. Williams integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 2001 (17 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 2001 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 2001 destacaram-se Ralf Schumacher (49 pts, 3 vitória(s)), Juan Pablo Montoya (31 pts, 1 vitória(s)). No balanço oficial da equipe em 2001, somou 80 ponto(s), 4 vitória(s) e 9 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 2001",
+            "summary": "3º lugar com 80 ponto(s), 4 vitória(s) e 9 pódio(s) na temporada (17 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "Williams finalizou a temporada de 2001 na 3ª colocação do Campeonato de Construtores com 80 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (3º), pontos (80), vitórias (4) e pódios (9) em 2001 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "2001 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2001/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2001 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2001/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2001 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2001/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2001 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/2001-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Sauber": {
+      "team_key": "Sauber",
+      "season": 2001,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Sauber",
+        "base": "Hinwil, Suíça",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Sauber encerra o Campeonato de Construtores de 2001 na 4ª posição com 21 ponto(s).",
+      "sections": {
+        "context": "Temporada de 17 etapa(s) do Campeonato de Construtores da Fórmula 1 em 2001. Sauber integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 2001 (17 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 2001 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 2001 destacaram-se Nick Heidfeld (12 pts, 0 vitória(s)), Kimi Räikkönen (9 pts, 0 vitória(s)). No balanço oficial da equipe em 2001, somou 21 ponto(s), 0 vitória(s) e 1 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 2001",
+            "summary": "4º lugar com 21 ponto(s), 0 vitória(s) e 1 pódio(s) na temporada (17 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "Sauber finalizou a temporada de 2001 na 4ª colocação do Campeonato de Construtores com 21 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (4º), pontos (21), vitórias (0) e pódios (1) em 2001 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "2001 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2001/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2001 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2001/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2001 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2001/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2001 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/2001-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Jordan": {
+      "team_key": "Jordan",
+      "season": 2001,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Jordan",
+        "base": "Silverstone, Irlanda",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Jordan encerra o Campeonato de Construtores de 2001 na 5ª posição com 19 ponto(s).",
+      "sections": {
+        "context": "Temporada de 17 etapa(s) do Campeonato de Construtores da Fórmula 1 em 2001. Jordan integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 2001 (17 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 2001 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 2001 destacaram-se Jarno Trulli (12 pts, 0 vitória(s)), Jean Alesi (5 pts, 0 vitória(s)), Ricardo Zonta (0 pts, 0 vitória(s)). No balanço oficial da equipe em 2001, somou 19 ponto(s), 0 vitória(s) e 0 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 2001",
+            "summary": "5º lugar com 19 ponto(s), 0 vitória(s) e 0 pódio(s) na temporada (17 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "Jordan finalizou a temporada de 2001 na 5ª colocação do Campeonato de Construtores com 19 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (5º), pontos (19), vitórias (0) e pódios (0) em 2001 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "2001 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2001/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2001 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2001/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2001 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2001/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2001 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/2001-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "BAR": {
+      "team_key": "BAR",
+      "season": 2001,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "BAR",
+        "base": "Brackley, Reino Unido",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "BAR encerra o Campeonato de Construtores de 2001 na 6ª posição com 17 ponto(s).",
+      "sections": {
+        "context": "Temporada de 17 etapa(s) do Campeonato de Construtores da Fórmula 1 em 2001. BAR integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 2001 (17 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 2001 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 2001 destacaram-se Jacques Villeneuve (12 pts, 0 vitória(s)), Olivier Panis (5 pts, 0 vitória(s)). No balanço oficial da equipe em 2001, somou 17 ponto(s), 0 vitória(s) e 2 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 2001",
+            "summary": "6º lugar com 17 ponto(s), 0 vitória(s) e 2 pódio(s) na temporada (17 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "BAR finalizou a temporada de 2001 na 6ª colocação do Campeonato de Construtores com 17 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (6º), pontos (17), vitórias (0) e pódios (2) em 2001 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "2001 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2001/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2001 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2001/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2001 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2001/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2001 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/2001-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Benetton": {
+      "team_key": "Benetton",
+      "season": 2001,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Benetton",
+        "base": "Enstone, Reino Unido",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Benetton encerra o Campeonato de Construtores de 2001 na 7ª posição com 10 ponto(s).",
+      "sections": {
+        "context": "Temporada de 17 etapa(s) do Campeonato de Construtores da Fórmula 1 em 2001. Benetton integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 2001 (17 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 2001 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 2001 destacaram-se Giancarlo Fisichella (8 pts, 0 vitória(s)), Jenson Button (2 pts, 0 vitória(s)). No balanço oficial da equipe em 2001, somou 10 ponto(s), 0 vitória(s) e 1 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 2001",
+            "summary": "7º lugar com 10 ponto(s), 0 vitória(s) e 1 pódio(s) na temporada (17 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "Benetton finalizou a temporada de 2001 na 7ª colocação do Campeonato de Construtores com 10 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (7º), pontos (10), vitórias (0) e pódios (1) em 2001 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "2001 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2001/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2001 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2001/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2001 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2001/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2001 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/2001-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Jaguar": {
+      "team_key": "Jaguar",
+      "season": 2001,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Jaguar",
+        "base": "Milton Keynes, Reino Unido",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Jaguar encerra o Campeonato de Construtores de 2001 na 8ª posição com 9 ponto(s).",
+      "sections": {
+        "context": "Temporada de 17 etapa(s) do Campeonato de Construtores da Fórmula 1 em 2001. Jaguar integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 2001 (17 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 2001 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 2001 destacaram-se Eddie Irvine (6 pts, 0 vitória(s)), Pedro de la Rosa (3 pts, 0 vitória(s)). No balanço oficial da equipe em 2001, somou 9 ponto(s), 0 vitória(s) e 1 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 2001",
+            "summary": "8º lugar com 9 ponto(s), 0 vitória(s) e 1 pódio(s) na temporada (17 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "Jaguar finalizou a temporada de 2001 na 8ª colocação do Campeonato de Construtores com 9 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (8º), pontos (9), vitórias (0) e pódios (1) em 2001 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "2001 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2001/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2001 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2001/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2001 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2001/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2001 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/2001-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Prost": {
+      "team_key": "Prost",
+      "season": 2001,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Prost",
+        "base": "Guyancourt, França",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Prost encerra o Campeonato de Construtores de 2001 na 9ª posição com 4 ponto(s).",
+      "sections": {
+        "context": "Temporada de 17 etapa(s) do Campeonato de Construtores da Fórmula 1 em 2001. Prost integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 2001 (17 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 2001 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 2001 destacaram-se Heinz-Harald Frentzen (6 pts, 0 vitória(s)), Luciano Burti (0 pts, 0 vitória(s)), Gastón Mazzacane (0 pts, 0 vitória(s)), Tomáš Enge (0 pts, 0 vitória(s)). No balanço oficial da equipe em 2001, somou 4 ponto(s), 0 vitória(s) e 0 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 2001",
+            "summary": "9º lugar com 4 ponto(s), 0 vitória(s) e 0 pódio(s) na temporada (17 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "Prost finalizou a temporada de 2001 na 9ª colocação do Campeonato de Construtores com 4 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (9º), pontos (4), vitórias (0) e pódios (0) em 2001 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "2001 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2001/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2001 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2001/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2001 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2001/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2001 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/2001-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Arrows": {
+      "team_key": "Arrows",
+      "season": 2001,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Arrows",
+        "base": "Milton Keynes, Reino Unido",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Arrows encerra o Campeonato de Construtores de 2001 na 10ª posição com 1 ponto(s).",
+      "sections": {
+        "context": "Temporada de 17 etapa(s) do Campeonato de Construtores da Fórmula 1 em 2001. Arrows integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 2001 (17 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 2001 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 2001 destacaram-se Jos Verstappen (1 pts, 0 vitória(s)), Enrique Bernoldi (0 pts, 0 vitória(s)). No balanço oficial da equipe em 2001, somou 1 ponto(s), 0 vitória(s) e 0 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 2001",
+            "summary": "10º lugar com 1 ponto(s), 0 vitória(s) e 0 pódio(s) na temporada (17 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "Arrows finalizou a temporada de 2001 na 10ª colocação do Campeonato de Construtores com 1 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (10º), pontos (1), vitórias (0) e pódios (0) em 2001 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "2001 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2001/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2001 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2001/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2001 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2001/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2001 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/2001-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    }
+  }
+}

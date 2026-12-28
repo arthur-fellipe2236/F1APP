@@ -52,7 +52,12 @@
     1997,
     1998,
     1999,
+    2000,
+    2001,
+    2002,
+    2003,
     2004,
+    2005,
     2009
   ],
   "entries": {
@@ -1000,9 +1005,367 @@
         "source_count": 4
       }
     },
-    "2004": [
-      "Ferrari"
-    ],
+    "2000": {
+      "Ferrari": {
+        "status": "partial",
+        "headline": "Ferrari conquista o Campeonato de Construtores de 2000 com 170 ponto(s) e 10 vitória(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "McLaren": {
+        "status": "partial",
+        "headline": "McLaren encerra o Campeonato de Construtores de 2000 na 2ª posição com 162 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "Williams": {
+        "status": "partial",
+        "headline": "Williams encerra o Campeonato de Construtores de 2000 na 3ª posição com 36 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "Benetton": {
+        "status": "partial",
+        "headline": "Benetton encerra o Campeonato de Construtores de 2000 na 4ª posição com 20 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "BAR": {
+        "status": "partial",
+        "headline": "BAR encerra o Campeonato de Construtores de 2000 na 5ª posição com 20 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "Jordan": {
+        "status": "partial",
+        "headline": "Jordan encerra o Campeonato de Construtores de 2000 na 6ª posição com 17 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "Arrows": {
+        "status": "partial",
+        "headline": "Arrows encerra o Campeonato de Construtores de 2000 na 7ª posição com 7 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "Sauber": {
+        "status": "partial",
+        "headline": "Sauber encerra o Campeonato de Construtores de 2000 na 8ª posição com 6 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "Jaguar": {
+        "status": "partial",
+        "headline": "Jaguar encerra o Campeonato de Construtores de 2000 na 9ª posição com 4 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      }
+    },
+    "2001": {
+      "Ferrari": {
+        "status": "partial",
+        "headline": "Ferrari conquista o Campeonato de Construtores de 2001 com 179 ponto(s) e 9 vitória(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "McLaren": {
+        "status": "partial",
+        "headline": "McLaren encerra o Campeonato de Construtores de 2001 na 2ª posição com 102 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "Williams": {
+        "status": "partial",
+        "headline": "Williams encerra o Campeonato de Construtores de 2001 na 3ª posição com 80 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "Sauber": {
+        "status": "partial",
+        "headline": "Sauber encerra o Campeonato de Construtores de 2001 na 4ª posição com 21 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "Jordan": {
+        "status": "partial",
+        "headline": "Jordan encerra o Campeonato de Construtores de 2001 na 5ª posição com 19 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "BAR": {
+        "status": "partial",
+        "headline": "BAR encerra o Campeonato de Construtores de 2001 na 6ª posição com 17 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "Benetton": {
+        "status": "partial",
+        "headline": "Benetton encerra o Campeonato de Construtores de 2001 na 7ª posição com 10 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "Jaguar": {
+        "status": "partial",
+        "headline": "Jaguar encerra o Campeonato de Construtores de 2001 na 8ª posição com 9 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "Prost": {
+        "status": "partial",
+        "headline": "Prost encerra o Campeonato de Construtores de 2001 na 9ª posição com 4 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "Arrows": {
+        "status": "partial",
+        "headline": "Arrows encerra o Campeonato de Construtores de 2001 na 10ª posição com 1 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      }
+    },
+    "2002": {
+      "Ferrari": {
+        "status": "partial",
+        "headline": "Ferrari conquista o Campeonato de Construtores de 2002 com 221 ponto(s) e 15 vitória(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "Williams": {
+        "status": "partial",
+        "headline": "Williams encerra o Campeonato de Construtores de 2002 na 2ª posição com 92 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "McLaren": {
+        "status": "partial",
+        "headline": "McLaren encerra o Campeonato de Construtores de 2002 na 3ª posição com 65 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "Renault": {
+        "status": "partial",
+        "headline": "Renault encerra o Campeonato de Construtores de 2002 na 4ª posição com 23 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "Sauber": {
+        "status": "partial",
+        "headline": "Sauber encerra o Campeonato de Construtores de 2002 na 5ª posição com 11 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "Jordan": {
+        "status": "partial",
+        "headline": "Jordan encerra o Campeonato de Construtores de 2002 na 6ª posição com 9 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "Jaguar": {
+        "status": "partial",
+        "headline": "Jaguar encerra o Campeonato de Construtores de 2002 na 7ª posição com 8 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "BAR": {
+        "status": "partial",
+        "headline": "BAR encerra o Campeonato de Construtores de 2002 na 8ª posição com 7 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "Minardi": {
+        "status": "partial",
+        "headline": "Minardi encerra o Campeonato de Construtores de 2002 na 9ª posição com 2 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "Toyota": {
+        "status": "partial",
+        "headline": "Toyota encerra o Campeonato de Construtores de 2002 na 10ª posição com 2 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "Arrows": {
+        "status": "partial",
+        "headline": "Arrows encerra o Campeonato de Construtores de 2002 na 11ª posição com 2 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      }
+    },
+    "2003": {
+      "Ferrari": {
+        "status": "partial",
+        "headline": "Ferrari conquista o Campeonato de Construtores de 2003 com 158 ponto(s) e 8 vitória(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "Williams": {
+        "status": "partial",
+        "headline": "Williams encerra o Campeonato de Construtores de 2003 na 2ª posição com 144 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "McLaren": {
+        "status": "partial",
+        "headline": "McLaren encerra o Campeonato de Construtores de 2003 na 3ª posição com 142 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "Renault": {
+        "status": "partial",
+        "headline": "Renault encerra o Campeonato de Construtores de 2003 na 4ª posição com 88 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "BAR": {
+        "status": "partial",
+        "headline": "BAR encerra o Campeonato de Construtores de 2003 na 5ª posição com 26 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "Sauber": {
+        "status": "partial",
+        "headline": "Sauber encerra o Campeonato de Construtores de 2003 na 6ª posição com 19 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "Jaguar": {
+        "status": "partial",
+        "headline": "Jaguar encerra o Campeonato de Construtores de 2003 na 7ª posição com 18 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "Toyota": {
+        "status": "partial",
+        "headline": "Toyota encerra o Campeonato de Construtores de 2003 na 8ª posição com 16 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "Jordan": {
+        "status": "partial",
+        "headline": "Jordan encerra o Campeonato de Construtores de 2003 na 9ª posição com 13 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      }
+    },
+    "2004": {
+      "0": "Ferrari",
+      "BAR": {
+        "status": "partial",
+        "headline": "BAR encerra o Campeonato de Construtores de 2004 na 2ª posição com 119 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "Renault": {
+        "status": "partial",
+        "headline": "Renault encerra o Campeonato de Construtores de 2004 na 3ª posição com 105 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "Williams": {
+        "status": "partial",
+        "headline": "Williams encerra o Campeonato de Construtores de 2004 na 4ª posição com 88 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "McLaren": {
+        "status": "partial",
+        "headline": "McLaren encerra o Campeonato de Construtores de 2004 na 5ª posição com 69 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "Sauber": {
+        "status": "partial",
+        "headline": "Sauber encerra o Campeonato de Construtores de 2004 na 6ª posição com 34 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "Jaguar": {
+        "status": "partial",
+        "headline": "Jaguar encerra o Campeonato de Construtores de 2004 na 7ª posição com 10 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "Toyota": {
+        "status": "partial",
+        "headline": "Toyota encerra o Campeonato de Construtores de 2004 na 8ª posição com 9 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "Jordan": {
+        "status": "partial",
+        "headline": "Jordan encerra o Campeonato de Construtores de 2004 na 9ª posição com 5 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "Minardi": {
+        "status": "partial",
+        "headline": "Minardi encerra o Campeonato de Construtores de 2004 na 10ª posição com 1 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      }
+    },
+    "2005": {
+      "Renault": {
+        "status": "partial",
+        "headline": "Renault conquista o Campeonato de Construtores de 2005 com 191 ponto(s) e 8 vitória(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "McLaren": {
+        "status": "partial",
+        "headline": "McLaren encerra o Campeonato de Construtores de 2005 na 2ª posição com 182 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "Ferrari": {
+        "status": "partial",
+        "headline": "Ferrari encerra o Campeonato de Construtores de 2005 na 3ª posição com 100 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "Toyota": {
+        "status": "partial",
+        "headline": "Toyota encerra o Campeonato de Construtores de 2005 na 4ª posição com 88 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "Williams": {
+        "status": "partial",
+        "headline": "Williams encerra o Campeonato de Construtores de 2005 na 5ª posição com 66 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "BAR": {
+        "status": "partial",
+        "headline": "BAR encerra o Campeonato de Construtores de 2005 na 6ª posição com 38 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "Red Bull Racing": {
+        "status": "partial",
+        "headline": "Red Bull Racing encerra o Campeonato de Construtores de 2005 na 7ª posição com 34 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "Sauber": {
+        "status": "partial",
+        "headline": "Sauber encerra o Campeonato de Construtores de 2005 na 8ª posição com 20 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "Jordan": {
+        "status": "partial",
+        "headline": "Jordan encerra o Campeonato de Construtores de 2005 na 9ª posição com 12 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "Minardi": {
+        "status": "partial",
+        "headline": "Minardi encerra o Campeonato de Construtores de 2005 na 10ª posição com 7 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      }
+    },
     "2009": [
       "Brawn"
     ]
