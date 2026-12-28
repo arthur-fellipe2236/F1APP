@@ -5,18 +5,18 @@
     "Mercedes": {
       "team_key": "Mercedes",
       "season": 1955,
-      "status": "published",
+      "status": "partial",
       "identity_override": {
         "official_name": "Daimler-Benz AG (Mercedes-Benz)",
         "base": "Stuttgart, Alemanha",
         "chassis": "Mercedes-Benz W196",
-        "engine": "Mercedes-Benz M196 2.5L 8-cilindros em linha"
+        "engine": "Aguardando ficha técnica primária acessível"
       },
       "headline": "Hegemonia das Flechas de Prata em 1955: 5 vitórias em 6 GPs e tricampeonato mundial de Juan Manuel Fangio.",
       "sections": {
         "context": "Em sua temporada completa com o W196, a Daimler-Benz dominou o campeonato de 1955 sob comando de Alfred Neubauer, em ano marcado pelo cancelamento de várias etapas após a tragédia de Le Mans.",
         "preparation": "Além de Fangio, Karl Kling e Hans Herrmann, a Mercedes contratou Stirling Moss e contou com Piero Taruffi em provas selecionadas.",
-        "technical": "O W196 evoluiu em versões carenada e de rodas descobertas, mantendo o motor M196 de 8 cilindros em linha com comando desmodrômico e injeção direta.",
+        "technical": "A equipe oficial da Mercedes-Benz competiu em 1955 com o modelo W196 nas etapas disputadas do campeonato. Especificações de código de motor, comando de válvulas, injeção de combustível e variações de carroceria aguardam vinculação a ficha técnica primária acessível.",
         "drivers_and_episodes": "Fangio venceu na Argentina, Bélgica, Holanda e Itália para chegar ao tricampeonato com 40 pontos. Stirling Moss conquistou sua primeira vitória na F1 no GP da Grã-Bretanha (Aintree), liderando um 1-2-3-4 histórico da Mercedes (23 pontos, vice-campeão).",
         "campaign_highlights": [
           {
@@ -37,7 +37,7 @@
         ],
         "legacy": "A Mercedes liderou a Classificação Operacional F1APP de 1955 com 40 pontos, 5 vitórias e 10 pódios em 6 etapas, encerrando seu programa oficial de Grandes Prêmios ao fim do ano."
       },
-      "editorial_notes": "Em 1955 o campeonato oficial premiava apenas pilotos (Mundial de Construtores instituído em 1958). Fotografias aguardam licença.",
+      "editorial_notes": "Reclassificada para partial: resultados, vitórias de Fangio e Moss e classificação de 1955 são comprovados pelas fontes citadas; código do motor (M196), comando desmodrômico, injeção direta e chefia de equipe (Alfred Neubauer) aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
       "photos": [],
       "sources": [
         {
@@ -81,18 +81,18 @@
     "Ferrari": {
       "team_key": "Ferrari",
       "season": 1955,
-      "status": "published",
+      "status": "partial",
       "identity_override": {
         "official_name": "Scuderia Ferrari",
         "base": "Maranello, Itália",
-        "chassis": "Ferrari 625 / 555 Supersqualo",
-        "engine": "Ferrari 2.5L 4-cilindros em linha"
+        "chassis": "Ferrari 625 / 555",
+        "engine": "Aguardando ficha técnica primária acessível"
       },
       "headline": "Vitória estratégica em Mônaco com Maurice Trintignant e 20 pontos na Classificação Operacional F1APP.",
       "sections": {
         "context": "Superada em ritmo puro pela Mercedes-Benz em 1955, a Scuderia Ferrari aproveitou a resistência mecânica para conquistar a etapa de Mônaco.",
         "preparation": "Maurice Trintignant, Nino Farina e Eugenio Castellotti (após a incorporação dos carros Lancia) lideraram a campanha de Maranello.",
-        "technical": "Os modelos 625 e 555 Supersqualo mantiveram a base 4-cilindros de 2,5 litros antes da transição técnica para o projeto D50 herdado da Lancia.",
+        "technical": "A Scuderia Ferrari alinhou os modelos 625 e 555 ao longo da temporada de 1955. Especificações detalhadas de motorização e detalhes da transição para o projeto D50 aguardam vinculação a ficha técnica primária acessível.",
         "drivers_and_episodes": "No GP de Mônaco, após os abandonos de Mercedes e Lancia, Maurice Trintignant venceu de forma consistente (10 pontos no ano), enquanto Castellotti somou 12 pontos e Farina 9.",
         "campaign_highlights": [
           {
@@ -103,7 +103,7 @@
         ],
         "legacy": "A Ferrari fechou 1955 com 20 pontos, 1 vitória e 7 pódios em 6 provas na Classificação Operacional F1APP."
       },
-      "editorial_notes": "Em 1955 o campeonato oficial premiava apenas pilotos. Fotografias aguardam licença.",
+      "editorial_notes": "Reclassificada para partial: resultados de prova, vitória de Maurice Trintignant em Mônaco e pódios são comprovados pelas fontes citadas; especificações técnicas dos modelos 625/555 (motor 2.5L 4-cilindros) aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
       "photos": [],
       "sources": [
         {
@@ -135,18 +135,18 @@
     "Maserati": {
       "team_key": "Maserati",
       "season": 1955,
-      "status": "published",
+      "status": "partial",
       "identity_override": {
         "official_name": "Officine Alfieri Maserati",
         "base": "Modena, Itália",
         "chassis": "Maserati 250F",
-        "engine": "Maserati 2.5L 6-cilindros em linha"
+        "engine": "Aguardando ficha técnica primária acessível"
       },
       "headline": "Três pódios e 14 pontos para o Maserati 250F em 1955, na 3ª posição da Classificação Operacional F1APP.",
       "sections": {
         "context": "Diante do domínio da Mercedes-Benz em 1955, a Maserati manteve o 250F competitivo na briga por pódios e pontos constantes.",
         "preparation": "Jean Behra, Roberto Mieres, Luigi Musso e Cesare Perdisa integraram o elenco principal da casa de Modena.",
-        "technical": "O 250F recebeu evoluções contínuas no motor 6-cilindros de 2,5 litros e no conjunto de suspensão.",
+        "technical": "A Maserati manteve o modelo 250F em atividade nas seis etapas europeias de 1955. Detalhes de evolução de motorização e conjunto de suspensão aguardam vinculação a ficha técnica primária acessível.",
         "drivers_and_episodes": "Perdisa (com Behra) foi 3º em Mônaco, Musso alcançou o 3º lugar na Holanda e Behra/Mieres mantiveram presença regular na zona de pontos.",
         "campaign_highlights": [
           {
@@ -162,7 +162,7 @@
         ],
         "legacy": "Com 14 pontos e 3 pódios em 6 etapas, a Maserati garantiu o 3º posto operacional de 1955 e se preparou para disputar o título em 1956."
       },
-      "editorial_notes": "Em 1955 o campeonato oficial premiava apenas pilotos. Fotografias aguardam licença.",
+      "editorial_notes": "Reclassificada para partial: resultados de prova e pódios em 1955 são comprovados pelas fontes citadas; especificações técnicas do Maserati 250F (motor 2.5L 6-cilindros e suspensão) aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
       "photos": [],
       "sources": [
         {
@@ -194,18 +194,18 @@
     "Lancia": {
       "team_key": "Lancia",
       "season": 1955,
-      "status": "published",
+      "status": "partial",
       "identity_override": {
         "official_name": "Scuderia Lancia",
         "base": "Turim, Itália",
         "chassis": "Lancia D50",
-        "engine": "Lancia 2.5L V8 aspirado"
+        "engine": "Aguardando ficha técnica primária acessível"
       },
       "headline": "Brilho e tragédia do inovador Lancia D50 em 1955 antes da transferência do projeto para a Ferrari.",
       "sections": {
         "context": "A Scuderia Lancia trouxe à Fórmula 1 de 1955 o vanguardista D50, projeto interrompido pela morte de Alberto Ascari e pela decisão da fabricante de encerrar sua equipe oficial.",
         "preparation": "Alberto Ascari, Luigi Villoresi e Eugenio Castellotti defenderam a equipe de Turim na primeira metade da temporada.",
-        "technical": "Projetado por Vittorio Jano, o D50 utilizava motor V8 de 2,5 litros como elemento estrutural do chassi e tanques laterais entre os eixos.",
+        "technical": "A Scuderia Lancia competiu no início de 1955 com o modelo D50 antes de encerrar suas atividades oficiais. Autoria do projeto, arquitetura de motor e soluções estruturais de chassi e tanques aguardam vinculação a ficha técnica primária acessível.",
         "drivers_and_episodes": "Em Mônaco, Ascari disputava a vitória antes de cair no porto, e Castellotti terminou em 2º lugar. Dias depois, Ascari faleceu em acidente de testes em Monza, levando a Lancia a ceder os carros e o projeto à Ferrari.",
         "campaign_highlights": [
           {
@@ -216,7 +216,7 @@
         ],
         "legacy": "Com 6 pontos e 1 pódio em 3 etapas, a Lancia encerrou sua participação oficial, mas o D50 se tornaria a base campeã da Ferrari em 1956."
       },
-      "editorial_notes": "Em 1955 o campeonato oficial premiava apenas pilotos. Fotografias aguardam licença.",
+      "editorial_notes": "Reclassificada para partial: participação da Lancia com o D50 e pódio em Mônaco são comprovados pelas fontes citadas; projetista (Vittorio Jano), especificações do motor (2.5L V8 estrutural) e tanques laterais aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
       "photos": [],
       "sources": [
         {

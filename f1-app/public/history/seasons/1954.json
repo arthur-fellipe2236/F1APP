@@ -64,18 +64,18 @@
     "Ferrari": {
       "team_key": "Ferrari",
       "season": 1954,
-      "status": "published",
+      "status": "partial",
       "identity_override": {
         "official_name": "Scuderia Ferrari",
         "base": "Maranello, Itália",
-        "chassis": "Ferrari 625 / 553 Squalo",
-        "engine": "Ferrari 2.5L 4-cilindros em linha aspirado"
+        "chassis": "Ferrari 625 / 553",
+        "engine": "Aguardando ficha técnica primária acessível"
       },
       "headline": "Regularidade com o modelo 625 rende duas vitórias e o 1º lugar na Classificação Operacional F1APP de 1954.",
       "sections": {
         "context": "Na estreia do regulamento de motores aspirados de 2,5 litros em 1954, a Ferrari enfrentou a chegada da Mercedes-Benz e a competitividade da Maserati na Classificação Operacional F1APP.",
         "preparation": "José Froilán González retornou a Maranello para liderar o time ao lado de Mike Hawthorn, Maurice Trintignant e Nino Farina.",
-        "technical": "Enquanto o 553 Squalo apresentava dificuldades de acerto, o confiável Ferrari 625 com motor 4-cilindros de 2,5 litros foi a principal arma da equipe.",
+        "technical": "Na transição regulamentar de 1954, a Ferrari utilizou os modelos 625 e 553 nas etapas europeias. Especificações de cilindrada, arquitetura de motor e comparativo de acerto entre os dois chassis aguardam vinculação a ficha técnica primária acessível.",
         "drivers_and_episodes": "González venceu em Silverstone (25,14 pontos, vice-campeão) e Hawthorn venceu na Espanha (24,64 pontos, 3º lugar), garantindo regularidade com 14 pódios.",
         "campaign_highlights": [
           {
@@ -91,7 +91,7 @@
         ],
         "legacy": "Com 48 pontos, 2 vitórias e 14 pódios nas 8 etapas europeias, a Ferrari liderou a Classificação Operacional F1APP de 1954."
       },
-      "editorial_notes": "Em 1954 o campeonato oficial premiava apenas pilotos (Mundial de Construtores instituído em 1958). Fotografias aguardam licença.",
+      "editorial_notes": "Reclassificada para partial: resultados, vitórias de González e Hawthorn e pódios são comprovados pelas fontes citadas; especificações técnicas dos modelos 625/553 (motor 2.5L 4-cilindros e comportamento de chassi) aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
       "photos": [],
       "sources": [
         {
@@ -123,18 +123,18 @@
     "Maserati": {
       "team_key": "Maserati",
       "season": 1954,
-      "status": "published",
+      "status": "partial",
       "identity_override": {
         "official_name": "Officine Alfieri Maserati",
         "base": "Modena, Itália",
         "chassis": "Maserati 250F",
-        "engine": "Maserati 2.5L 6-cilindros em linha aspirado"
+        "engine": "Aguardando ficha técnica primária acessível"
       },
       "headline": "Estreia do icônico Maserati 250F com duas vitórias de Fangio no início de 1954 e 34 pontos operacionais.",
       "sections": {
         "context": "Para o regulamento de 2,5 litros de 1954, a Maserati estreou o 250F, um dos monopostos mais longevos e celebrados da história da Fórmula 1.",
         "preparation": "Juan Manuel Fangio iniciou o campeonato pela Maserati enquanto aguardava a estreia da Mercedes-Benz, sendo sucedido por Onofre Marimón, Luigi Musso, Roberto Mieres e Stirling Moss (em inscrições privadas/oficiais).",
-        "technical": "O Maserati 250F combinava chassi tubular equilibrado a um motor 6-cilindros em linha de 2,5 litros aspirado.",
+        "technical": "Na temporada de 1954, a Maserati estreou o modelo 250F nas provas do Campeonato Mundial. Especificações de chassi tubular e motorização aguardam vinculação a ficha técnica primária acessível.",
         "drivers_and_episodes": "Fangio venceu na Argentina e na Bélgica pelo time de Modena antes de transferir-se para a Mercedes. Musso (2º na Espanha), Marimón (3º na Grã-Bretanha) e Moss somaram novos pontos para a marca.",
         "campaign_highlights": [
           {
@@ -150,7 +150,7 @@
         ],
         "legacy": "A Maserati encerrou 1954 com 34 pontos, 2 vitórias e 5 pódios na 3ª posição da Classificação Operacional F1APP."
       },
-      "editorial_notes": "Em 1954 o campeonato oficial premiava apenas pilotos. Fotografias aguardam licença.",
+      "editorial_notes": "Reclassificada para partial: a utilização do Maserati 250F e as vitórias iniciais de Fangio são comprovadas pelas fontes citadas; especificações técnicas detalhadas do chassi e do motor (2.5L 6-cilindros) aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
       "photos": [],
       "sources": [
         {

@@ -5,18 +5,18 @@
     "Ferrari": {
       "team_key": "Ferrari",
       "season": 1952,
-      "status": "published",
+      "status": "partial",
       "identity_override": {
         "official_name": "Scuderia Ferrari",
         "base": "Maranello, Itália",
         "chassis": "Ferrari 500",
-        "engine": "Ferrari 2.0L 4-cilindros em linha aspirado"
+        "engine": "Aguardando ficha técnica primária acessível"
       },
       "headline": "Domínio absoluto com o Ferrari 500 sob regulamento de Fórmula 2: 7 vitórias em 7 etapas europeias e título de Alberto Ascari.",
       "sections": {
         "context": "Com a retirada da Alfa Romeo e a escassez de carros de F1 de 4,5L/1,5L, o Mundial de Pilotos de 1952 foi disputado sob regulamento técnico de Fórmula 2 (2,0 litros aspirados). A Ferrari apresentou o projeto mais competitivo do grid na Classificação Operacional F1APP.",
         "preparation": "A Scuderia estruturou o programa com Alberto Ascari, Nino Farina, Piero Taruffi e Luigi Villoresi, além de entradas apoiadas como a de Rudi Fischer.",
-        "technical": "Projetado por Aurelio Lampredi, o Ferrari 500 utilizava motor 4-cilindros em linha de 2,0 litros leve, equilibrado e altamente confiável.",
+        "technical": "Sob o regulamento de Fórmula 2 adotado no Mundial de 1952, a Scuderia Ferrari competiu com o modelo Ferrari 500. Detalhes de projeto, autoria técnica e especificações de motorização aguardam vinculação a ficha técnica primária acessível.",
         "drivers_and_episodes": "Piero Taruffi venceu a abertura na Suíça; na sequência, Ascari venceu seis etapas consecutivas (Bélgica, França, Grã-Bretanha, Alemanha, Holanda e Itália) para conquistar seu primeiro título mundial com pontuação máxima de 36 pontos, seguido por Farina (24) e Taruffi (22).",
         "campaign_highlights": [
           {
@@ -37,7 +37,7 @@
         ],
         "legacy": "Na Classificação Operacional F1APP de 1952, a Ferrari liderou com 56 pontos, 7 vitórias e 17 pódios em 8 provas registradas."
       },
-      "editorial_notes": "Em 1952 o campeonato oficial premiava apenas pilotos (Mundial de Construtores instituído em 1958). Fotografias aguardam verificação de licença.",
+      "editorial_notes": "Reclassificada para partial: a utilização do Ferrari 500 e a campanha de Alberto Ascari são comprovadas pelas fontes citadas; autoria do projeto (projetista) e especificações detalhadas do motor (2.0L 4-cilindros) aguardam documentação técnica primária acessível. Em 1952 o campeonato oficial premiava apenas pilotos. Fotografias aguardam licença.",
       "photos": [],
       "sources": [
         {
