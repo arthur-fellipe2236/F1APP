@@ -34,7 +34,7 @@ import {
 } from "@/lib/historical-narratives"
 import {
   computeHistoricalBubbleDesktopPosition,
-  filterTeamsWithPositivePoints,
+  filterTeamsWithSeasonStandings,
   findDriverStandingsForTeam,
   findTeamStandingForSeason,
   getEffectiveViewportSize,
@@ -187,7 +187,7 @@ export function EditorialHistoricalGallery({
 
       const rawList = Array.isArray(response.data) ? response.data : []
       const mergedList = mergeTeamsWithStandings(rawList, standingsEntry.teams)
-      const filteredList = filterTeamsWithPositivePoints(mergedList, standingsEntry.teams, seasonYear)
+      const filteredList = filterTeamsWithSeasonStandings(mergedList, standingsEntry.teams, seasonYear)
       teamsCacheRef.current.set(seasonYear, filteredList)
       setSeasonStandings(standingsEntry)
       setTeams(filteredList)

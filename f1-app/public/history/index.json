@@ -58,6 +58,9 @@
     2003,
     2004,
     2005,
+    2006,
+    2007,
+    2008,
     2009
   ],
   "entries": {
@@ -1364,6 +1367,216 @@
         "headline": "Minardi encerra o Campeonato de Construtores de 2005 na 10ª posição com 7 ponto(s).",
         "photo_count": 0,
         "source_count": 4
+      }
+    },
+    "2006": {
+      "Renault": {
+        "status": "partial",
+        "headline": "Renault conquista o Campeonato de Construtores de 2006 com 206 pontos e 8 vitórias.",
+        "photo_count": 0,
+        "source_count": 2
+      },
+      "Ferrari": {
+        "status": "partial",
+        "headline": "Ferrari encerra o Campeonato de Construtores de 2006 na 2ª posição com 201 ponto(s).",
+        "photo_count": 0,
+        "source_count": 2
+      },
+      "McLaren": {
+        "status": "partial",
+        "headline": "McLaren encerra o Campeonato de Construtores de 2006 na 3ª posição com 110 ponto(s).",
+        "photo_count": 0,
+        "source_count": 2
+      },
+      "Honda": {
+        "status": "partial",
+        "headline": "Honda encerra o Campeonato de Construtores de 2006 na 4ª posição com 86 ponto(s).",
+        "photo_count": 0,
+        "source_count": 2
+      },
+      "BMW Sauber": {
+        "status": "partial",
+        "headline": "BMW Sauber encerra o Campeonato de Construtores de 2006 na 5ª posição com 36 ponto(s).",
+        "photo_count": 0,
+        "source_count": 2
+      },
+      "Toyota": {
+        "status": "partial",
+        "headline": "Toyota encerra o Campeonato de Construtores de 2006 na 6ª posição com 35 ponto(s).",
+        "photo_count": 0,
+        "source_count": 2
+      },
+      "Red Bull Racing": {
+        "status": "partial",
+        "headline": "Red Bull Racing encerra o Campeonato de Construtores de 2006 na 7ª posição com 16 ponto(s).",
+        "photo_count": 0,
+        "source_count": 2
+      },
+      "Williams": {
+        "status": "partial",
+        "headline": "Williams encerra o Campeonato de Construtores de 2006 na 8ª posição com 11 ponto(s).",
+        "photo_count": 0,
+        "source_count": 2
+      },
+      "Toro Rosso": {
+        "status": "partial",
+        "headline": "Toro Rosso encerra o Campeonato de Construtores de 2006 na 9ª posição com 1 ponto(s).",
+        "photo_count": 0,
+        "source_count": 2
+      },
+      "MF1": {
+        "status": "partial",
+        "headline": "MF1 encerra o Campeonato de Construtores de 2006 na 10ª posição com 0 ponto(s).",
+        "photo_count": 0,
+        "source_count": 2
+      },
+      "Super Aguri": {
+        "status": "partial",
+        "headline": "Super Aguri encerra o Campeonato de Construtores de 2006 na 11ª posição com 0 ponto(s).",
+        "photo_count": 0,
+        "source_count": 2
+      },
+      "Spyker MF1": {
+        "status": "partial",
+        "headline": "Spyker MF1 encerra o Campeonato de Construtores de 2006 na 12ª posição com 0 ponto(s).",
+        "photo_count": 0,
+        "source_count": 2
+      }
+    },
+    "2007": {
+      "Ferrari": {
+        "status": "partial",
+        "headline": "Ferrari conquista o Campeonato de Construtores de 2007 com 204 pontos e 9 vitórias.",
+        "photo_count": 0,
+        "source_count": 2
+      },
+      "BMW Sauber": {
+        "status": "partial",
+        "headline": "BMW Sauber encerra o Campeonato de Construtores de 2007 na 2ª posição com 101 ponto(s).",
+        "photo_count": 0,
+        "source_count": 2
+      },
+      "Renault": {
+        "status": "partial",
+        "headline": "Renault encerra o Campeonato de Construtores de 2007 na 3ª posição com 51 ponto(s).",
+        "photo_count": 0,
+        "source_count": 2
+      },
+      "Williams": {
+        "status": "partial",
+        "headline": "Williams encerra o Campeonato de Construtores de 2007 na 4ª posição com 33 ponto(s).",
+        "photo_count": 0,
+        "source_count": 2
+      },
+      "Red Bull Racing": {
+        "status": "partial",
+        "headline": "Red Bull Racing encerra o Campeonato de Construtores de 2007 na 5ª posição com 24 ponto(s).",
+        "photo_count": 0,
+        "source_count": 2
+      },
+      "Toyota": {
+        "status": "partial",
+        "headline": "Toyota encerra o Campeonato de Construtores de 2007 na 6ª posição com 13 ponto(s).",
+        "photo_count": 0,
+        "source_count": 2
+      },
+      "Toro Rosso": {
+        "status": "partial",
+        "headline": "Toro Rosso encerra o Campeonato de Construtores de 2007 na 7ª posição com 8 ponto(s).",
+        "photo_count": 0,
+        "source_count": 2
+      },
+      "Honda": {
+        "status": "partial",
+        "headline": "Honda encerra o Campeonato de Construtores de 2007 na 8ª posição com 6 ponto(s).",
+        "photo_count": 0,
+        "source_count": 2
+      },
+      "Super Aguri": {
+        "status": "partial",
+        "headline": "Super Aguri encerra o Campeonato de Construtores de 2007 na 9ª posição com 4 ponto(s).",
+        "photo_count": 0,
+        "source_count": 2
+      },
+      "Spyker": {
+        "status": "partial",
+        "headline": "Spyker encerra o Campeonato de Construtores de 2007 na 10ª posição com 1 ponto(s).",
+        "photo_count": 0,
+        "source_count": 2
+      },
+      "McLaren": {
+        "status": "partial",
+        "headline": "McLaren foi excluída do Campeonato de Construtores de 2007 por decisão da FIA.",
+        "photo_count": 0,
+        "source_count": 2
+      }
+    },
+    "2008": {
+      "Ferrari": {
+        "status": "partial",
+        "headline": "Ferrari conquista o Campeonato de Construtores de 2008 com 172 pontos e 8 vitórias.",
+        "photo_count": 0,
+        "source_count": 2
+      },
+      "McLaren": {
+        "status": "partial",
+        "headline": "McLaren encerra o Campeonato de Construtores de 2008 na 2ª posição com 151 ponto(s).",
+        "photo_count": 0,
+        "source_count": 2
+      },
+      "BMW Sauber": {
+        "status": "partial",
+        "headline": "BMW Sauber encerra o Campeonato de Construtores de 2008 na 3ª posição com 135 ponto(s).",
+        "photo_count": 0,
+        "source_count": 2
+      },
+      "Renault": {
+        "status": "partial",
+        "headline": "Renault encerra o Campeonato de Construtores de 2008 na 4ª posição com 80 ponto(s).",
+        "photo_count": 0,
+        "source_count": 2
+      },
+      "Toyota": {
+        "status": "partial",
+        "headline": "Toyota encerra o Campeonato de Construtores de 2008 na 5ª posição com 56 ponto(s).",
+        "photo_count": 0,
+        "source_count": 2
+      },
+      "Toro Rosso": {
+        "status": "partial",
+        "headline": "Toro Rosso encerra o Campeonato de Construtores de 2008 na 6ª posição com 39 ponto(s).",
+        "photo_count": 0,
+        "source_count": 2
+      },
+      "Red Bull Racing": {
+        "status": "partial",
+        "headline": "Red Bull Racing encerra o Campeonato de Construtores de 2008 na 7ª posição com 29 ponto(s).",
+        "photo_count": 0,
+        "source_count": 2
+      },
+      "Williams": {
+        "status": "partial",
+        "headline": "Williams encerra o Campeonato de Construtores de 2008 na 8ª posição com 26 ponto(s).",
+        "photo_count": 0,
+        "source_count": 2
+      },
+      "Honda": {
+        "status": "partial",
+        "headline": "Honda encerra o Campeonato de Construtores de 2008 na 9ª posição com 14 ponto(s).",
+        "photo_count": 0,
+        "source_count": 2
+      },
+      "Force India": {
+        "status": "partial",
+        "headline": "Force India encerra o Campeonato de Construtores de 2008 na 10ª posição com 0 ponto(s).",
+        "photo_count": 0,
+        "source_count": 2
+      },
+      "Super Aguri": {
+        "status": "partial",
+        "headline": "Super Aguri encerra o Campeonato de Construtores de 2008 na 11ª posição com 0 ponto(s).",
+        "photo_count": 0,
+        "source_count": 2
       }
     },
     "2009": [

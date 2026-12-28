@@ -3,8 +3,10 @@ import fs from "node:fs"
 import path from "node:path"
 import type { DriverStanding, Team, TeamStanding } from "../src/lib/api"
 import {
+  filterTeamsWithSeasonStandings,
   findDriverStandingsForTeam,
   findTeamStandingForSeason,
+  mergeTeamsWithStandings,
   getHistoricalOfficialTeamName,
   isPreConstructorsEra,
 } from "../src/lib/historical-team-modal"
@@ -69,6 +71,23 @@ test("Correspondência de classificação de construtores por team_id e nome ofi
     2026,
   )
   assert.equal(missing, null)
+})
+
+test("Elegibilidade histórica inclui toda equipe da classificação, mesmo com zero pontos", () => {
+  const standings: TeamStanding[] = [
+    { position: 10, team_id: 34, team_name: "MF1", points: 0, wins: 0, podiums: 0, races: 14 },
+    { position: 11, team_id: 31, team_name: "Super Aguri", points: 0, wins: 0, podiums: 0, races: 18 },
+    { position: 12, team_id: 8, team_name: "McLaren", points: 0, wins: 8, podiums: 24, races: 17 },
+  ]
+  const baseTeams: Team[] = [
+    { id: 34, name: "MF1", base_city: null, base_country: null, engine_manufacturer: null, founded_year: null },
+    { id: 999, name: "Equipe fora da classificação", base_city: null, base_country: null, engine_manufacturer: null, founded_year: null },
+  ]
+  const merged = mergeTeamsWithStandings(baseTeams, standings)
+  const eligible = filterTeamsWithSeasonStandings(merged, standings, 2007)
+
+  assert.deepEqual(eligible.map((team) => team.name).sort(), ["MF1", "McLaren", "Super Aguri"])
+  assert.ok(eligible.every((team) => team.name !== "Equipe fora da classificação"))
 })
 
 test("Filtro de pilotos por equipe na temporada e tratamento de lista vazia", () => {
