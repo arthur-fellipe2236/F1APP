@@ -125,6 +125,36 @@ test("Auditoria 1951: 4 equipes com pontuação positiva e 7 com zero pontos na 
   )
 })
 
+test("Sublote 1958-1963: inclui todas as equipes em teamStandings (incluindo 0 pontos), sem fallback nem duplicatas", () => {
+  const teams1958: Team[] = [
+    { id: 135, name: "Vanwall" },
+    { id: 2, name: "Ferrari" },
+    { id: 100, name: "Cooper" },
+    { id: 81, name: "BRM" },
+    { id: 123, name: "Maserati" },
+    { id: 101, name: "Lotus" },
+    { id: 110, name: "Porsche" },
+    { id: 142, name: "Connaught" },
+    { id: 999, name: "Sem Classificação" },
+  ]
+  const standings1958: TeamStanding[] = [
+    { position: 1, team_id: 135, team_name: "Vanwall", points: 48, wins: 6, podiums: 9, races: 9 },
+    { position: 2, team_id: 2, team_name: "Ferrari", points: 40, wins: 2, podiums: 14, races: 10 },
+    { position: 3, team_id: 100, team_name: "Cooper", points: 31, wins: 2, podiums: 5, races: 10 },
+    { position: 4, team_id: 81, team_name: "BRM", points: 18, wins: 0, podiums: 2, races: 9 },
+    { position: 5, team_id: 123, team_name: "Maserati", points: 6, wins: 0, podiums: 0, races: 10 },
+    { position: 6, team_id: 101, team_name: "Lotus", points: 3, wins: 0, podiums: 0, races: 9 },
+    { position: 7, team_id: 110, team_name: "Porsche", points: 0, wins: 0, podiums: 0, races: 2 },
+    { position: 8, team_id: 142, team_name: "Connaught", points: 0, wins: 0, podiums: 0, races: 3 },
+  ]
+  const filtered = filterTeamsWithPositivePoints(teams1958, standings1958, 1958)
+  const names = filtered.map((t) => t.name)
+  assert.deepEqual(names, ["Vanwall", "Ferrari", "Cooper", "BRM", "Maserati", "Lotus", "Porsche", "Connaught"])
+  assert.equal(new Set(names).size, names.length)
+  assert.ok(!names.includes("Sem Classificação"))
+  assert.deepEqual(filterTeamsWithPositivePoints(teams1958, [], 1958), [])
+  assert.deepEqual(filterTeamsWithPositivePoints(teams1958, null, 1963), [])
+})
 test("Regras históricas: 1950-1957 = Classificação Operacional F1APP; 1958+ = Campeonato de Construtores", () => {
   assert.equal(getSeasonClassificationTitle(1950), "Classificação Operacional F1APP")
   assert.equal(getSeasonClassificationTitle(1957), "Classificação Operacional F1APP")

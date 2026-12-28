@@ -84,27 +84,51 @@
       "Cooper",
       "BRM",
       "Maserati",
-      "Lotus"
+      "Lotus",
+      "Porsche",
+      "Connaught"
     ],
     "1959": [
       "Cooper",
       "Ferrari",
       "BRM",
-      "Lotus"
+      "Lotus",
+      "Aston Martin",
+      "Kurtis Kraft",
+      "Porsche",
+      "Maserati",
+      "Cooper-OSCA",
+      "Tec-Mec",
+      "Connaught",
+      "JBW",
+      "Vanwall"
     ],
     "1960": [
       "Cooper",
       "Lotus",
       "Ferrari",
       "BRM",
-      "Porsche"
+      "Porsche",
+      "Scarab",
+      "Behra-Porsche",
+      "JBW",
+      "Aston Martin",
+      "Maserati",
+      "Vanwall"
     ],
     "1961": [
       "Ferrari",
       "Lotus",
       "Porsche",
       "Cooper",
-      "BRM"
+      "BRM",
+      "Gilby",
+      "Ferguson",
+      "De Tomaso-Alfa Romeo",
+      "De Tomaso-Osca",
+      "JBW",
+      "Emeryson",
+      "MBM"
     ],
     "1962": [
       "BRM",
@@ -113,7 +137,12 @@
       "Lola",
       "Porsche",
       "Ferrari",
-      "Brabham"
+      "Brabham",
+      "Emeryson",
+      "LDS",
+      "ENB",
+      "Gilby",
+      "De Tomaso-Alfa Romeo"
     ],
     "1963": [
       "Lotus",
@@ -122,7 +151,15 @@
       "Ferrari",
       "Cooper",
       "BRP",
-      "Porsche"
+      "Porsche",
+      "Lola",
+      "Stebro",
+      "Scirocco",
+      "ATS",
+      "LDS",
+      "Alfa Romeo",
+      "Gilby",
+      "De Tomaso"
     ],
     "2004": [
       "Ferrari"
