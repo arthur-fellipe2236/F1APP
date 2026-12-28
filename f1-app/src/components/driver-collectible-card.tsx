@@ -55,7 +55,10 @@ export function DriverCollectibleCard({
   const isWiki = Boolean(resolvedPhoto && resolvedPhoto.includes("wikimedia"))
   const isTall2026Cutout = Boolean(
     resolvedPhoto &&
-      (resolvedPhoto.includes("/common/f1/2026/") || driver.name.toLowerCase().includes("antonelli")),
+      (resolvedPhoto.includes("/common/f1/2026/") ||
+        resolvedPhoto.includes("/common/f2/") ||
+        resolvedPhoto.includes("/common/f3/") ||
+        driver.name.toLowerCase().includes("antonelli")),
   )
   const monogram = getDriverMonogram(driver.name, fiaCode)
   const edition = resolveTeamEdition(driver.name, resolvedTeamName, seriesLabel, accentColor)
