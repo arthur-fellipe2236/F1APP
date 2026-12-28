@@ -1,12 +1,16 @@
 import test from "node:test"
 import assert from "node:assert/strict"
+import fs from "node:fs"
+import path from "node:path"
 import {
   getTeamMetadata,
   getTeamEngine,
   formatTeamHeadquarters,
   displayTeamName,
+  teamLogo,
   HISTORICAL_TEAM_METADATA,
 } from "../src/lib/assets"
+import { mapNameToTeamId } from "../src/lib/team-resolver"
 
 test("OP-08.08H — Suíte de Testes de Metadados Históricos de Equipes (Temporada 1950 e Regressões)", async (t) => {
   // =========================================================================
@@ -582,5 +586,71 @@ test("OP-08.08H — Suíte de Testes de Metadados Históricos de Equipes (Tempor
     assert.equal(displayTeamName("Parnelli", 1975), "Parnelli")
     assert.equal(displayTeamName("De Tomaso", 1970), "De Tomaso")
     assert.equal(displayTeamName("Rebaque", 1979), "Rebaque")
+  })
+
+  await t.test("3.10 OP-F1-TEAM-NAMES.01: Correções P0/P1, preservação de IDs/logos e consistência na UI", () => {
+    // P0: Sauber / BMW Sauber (2006-2009) e Alfa Romeo (2019-2023)
+    for (const yr of [2006, 2007, 2008, 2009, 2010]) {
+      assert.equal(displayTeamName("Sauber", yr), "BMW Sauber F1 Team")
+    }
+    assert.equal(displayTeamName("Sauber", 2019), "Alfa Romeo Racing")
+    assert.equal(displayTeamName("Sauber", 2020), "Alfa Romeo Racing ORLEN")
+    assert.equal(displayTeamName("Sauber", 2021), "Alfa Romeo Racing ORLEN")
+    assert.equal(displayTeamName("Sauber", 2022), "Alfa Romeo F1 Team ORLEN")
+    assert.equal(displayTeamName("Sauber", 2023), "Alfa Romeo F1 Team Stake")
+    assert.equal(displayTeamName("Sauber", 2024), "Stake F1 Team Kick Sauber")
+    assert.equal(displayTeamName("Sauber"), "Kick Sauber F1 Team")
+
+    // P1: Williams 1994-1997 e 2014-2018
+    for (const yr of [1994, 1995, 1996, 1997]) {
+      assert.equal(displayTeamName("Williams", yr), "Rothmans Williams Renault")
+    }
+    for (const yr of [2014, 2015, 2016, 2017, 2018]) {
+      assert.equal(displayTeamName("Williams", yr), "Williams Martini Racing")
+    }
+    assert.equal(displayTeamName("Williams"), "Williams Racing")
+
+    // P1: Aston Martin 2023 (com Cognizant) vs 2024+
+    assert.equal(displayTeamName("Aston Martin", 2023), "Aston Martin Aramco Cognizant F1 Team")
+    assert.equal(displayTeamName("Aston Martin", 2024), "Aston Martin Aramco F1 Team")
+    assert.equal(displayTeamName("Aston Martin"), "Aston Martin Aramco F1 Team")
+
+    // P1: Force India 2008-2011, 2012-2018 e pós-aquisição em 2018
+    assert.equal(displayTeamName("Force India", 2010), "Force India F1 Team")
+    assert.equal(displayTeamName("Force India", 2012), "Sahara Force India F1 Team")
+    assert.equal(displayTeamName("Force India", 2018), "Sahara Force India F1 Team")
+    assert.equal(displayTeamName("Racing Point Force India", 2018), "Racing Point Force India F1 Team")
+    assert.equal(displayTeamName("Force India"), "Force India F1 Team")
+
+    // Preservação de IDs internos e resolução de logos
+    assert.equal(mapNameToTeamId("Sauber", 2008), "SAUBER")
+    assert.equal(mapNameToTeamId("BMW Sauber", 2008), "BMW_SAUBER")
+    assert.equal(mapNameToTeamId("Williams", 1996), "WILLIAMS")
+    assert.equal(mapNameToTeamId("Aston Martin", 2023), "ASTON_MARTIN_MODERN")
+    assert.equal(mapNameToTeamId("Force India", 2016), "FORCE_INDIA")
+    assert.equal(teamLogo("Williams", 1996)?.url, "/teams/williams_classic.svg")
+    assert.equal(teamLogo("Aston Martin", 2023)?.url, "/teams/astonmartin.svg")
+    assert.equal(teamLogo("Force India", 2016)?.url, "/teams/forceindia.svg")
+
+    // Componentes da UI utilizam displayTeamName
+    const trackPanelSrc = fs.readFileSync(
+      path.resolve(process.cwd(), "src/components/editorial/editorial-track-panel.tsx"),
+      "utf8",
+    )
+    assert.match(trackPanelSrc, /displayTeamName\(team\.team_name, seasonLabel\)/)
+    assert.match(trackPanelSrc, /displayTeamName\(driver\.team_name, seasonLabel\)/)
+
+    const gallerySrc = fs.readFileSync(
+      path.resolve(process.cwd(), "src/components/editorial/editorial-historical-gallery.tsx"),
+      "utf8",
+    )
+    assert.match(gallerySrc, /displayTeamName\(teamName, displaySeason\)/)
+    assert.match(gallerySrc, /resolveTeamLogoFromManifest\(manifest, seasonKey, teamName\)/)
+
+    const driversPageSrc = fs.readFileSync(
+      path.resolve(process.cwd(), "src/pages/drivers.tsx"),
+      "utf8",
+    )
+    assert.match(driversPageSrc, /displayTeamName\(team\.name, seasonParam\)/)
   })
 })

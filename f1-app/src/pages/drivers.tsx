@@ -22,6 +22,7 @@ import { Skeleton } from "@/components/ui/skeleton"
 import { useApi } from "@/hooks/use-api"
 import { useSeasonsState } from "@/hooks/use-seasons"
 import { resolveSeasonReset } from "@/lib/season-utils"
+import { displayTeamName } from "@/lib/assets"
 import { api, type Driver, type DriverStanding } from "@/lib/api"
 import { flagFromNationality, formatNationality, getTeamStandingsOrder, teamLogo } from "@/lib/assets"
 
@@ -265,7 +266,7 @@ export function DriversPage() {
                 <SelectItem value="all">Todas as equipes</SelectItem>
                 {(teams.data?.data ?? []).map((team) => (
                   <SelectItem key={team.id} value={String(team.id)}>
-                    {team.name}
+                    {displayTeamName(team.name, seasonParam)}
                   </SelectItem>
                 ))}
               </SelectContent>

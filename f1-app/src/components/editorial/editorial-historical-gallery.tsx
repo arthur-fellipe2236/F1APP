@@ -46,6 +46,7 @@ import {
 import { createRequestGate } from "@/lib/request-gate"
 import { SERIES_NAMES, type SeriesCategory } from "@/lib/series"
 import { cn } from "@/lib/utils"
+import { displayTeamName } from "@/lib/assets"
 
 export interface SeasonLogosManifest {
   source?: string
@@ -667,6 +668,11 @@ export function EditorialHistoricalGallery({
                       ? team.name.trim()
                       : "Equipe sem nome"
                   const seasonKey = selectedSeason ?? ""
+                  const displaySeason = Number(seasonKey)
+                  const officialTeamName =
+                    Number.isFinite(displaySeason) && displaySeason > 0
+                      ? displayTeamName(teamName, displaySeason)
+                      : teamName
                   const logoPath = resolveTeamLogoFromManifest(manifest, seasonKey, teamName)
                   const brokenKey = `${seasonKey}:${teamName}:${logoPath ?? ""}`
                   const isBroken = Boolean(brokenLogos[brokenKey])
@@ -695,7 +701,7 @@ export function EditorialHistoricalGallery({
                         {logoPath && !isBroken ? (
                           <img
                             src={logoPath}
-                            alt={`Logo ${teamName} (${seasonKey})`}
+                            alt={`Logo ${officialTeamName} (${seasonKey})`}
                             loading="lazy"
                             decoding="async"
                             onError={() => markLogoBroken(brokenKey)}
@@ -710,7 +716,7 @@ export function EditorialHistoricalGallery({
                       </button>
 
                       <h4 className="text-xs font-bold leading-snug text-[var(--text-headline)]">
-                        {teamName}
+                        {officialTeamName}
                       </h4>
                       {metaText && (
                         <p className="text-[11px] leading-snug text-[var(--text-muted)]">
