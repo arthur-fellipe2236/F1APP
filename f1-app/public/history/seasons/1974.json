@@ -1,0 +1,630 @@
+{
+  "season": 1974,
+  "updated_at": "2026-12-28",
+  "teams": {
+    "McLaren": {
+      "team_key": "McLaren",
+      "season": 1974,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Bruce McLaren Motor Racing",
+        "base": "Colnbrook, Reino Unido",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Bruce McLaren Motor Racing conquista o Campeonato de Construtores de 1974 com 73 ponto(s) e 4 vitória(s).",
+      "sections": {
+        "context": "Temporada de 15 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1974. Bruce McLaren Motor Racing integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 1974 (15 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1974 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1974 destacaram-se Emerson Fittipaldi (55 pts, 3 vitória(s)), Denny Hulme (20 pts, 1 vitória(s)), Mike Hailwood (12 pts, 0 vitória(s)), David Hobbs (0 pts, 0 vitória(s)). No balanço oficial da equipe em 1974, somou 73 ponto(s), 4 vitória(s) e 10 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 1974",
+            "summary": "1º lugar com 73 ponto(s), 4 vitória(s) e 10 pódio(s) na temporada (15 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "Bruce McLaren Motor Racing finalizou a temporada de 1974 na 1ª colocação do Campeonato de Construtores com 73 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (1º), pontos (73), vitórias (4) e pódios (10) em 1974 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1974 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1974/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1974 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1974/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1974 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1974/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1974 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1974-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Ferrari": {
+      "team_key": "Ferrari",
+      "season": 1974,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Scuderia Ferrari",
+        "base": "Maranello, Itália",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Scuderia Ferrari encerra o Campeonato de Construtores de 1974 na 2ª posição com 65 ponto(s).",
+      "sections": {
+        "context": "Temporada de 15 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1974. Scuderia Ferrari integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 1974 (15 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1974 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1974 destacaram-se Clay Regazzoni (52 pts, 1 vitória(s)), Niki Lauda (38 pts, 2 vitória(s)). No balanço oficial da equipe em 1974, somou 65 ponto(s), 3 vitória(s) e 12 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 1974",
+            "summary": "2º lugar com 65 ponto(s), 3 vitória(s) e 12 pódio(s) na temporada (15 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "Scuderia Ferrari finalizou a temporada de 1974 na 2ª colocação do Campeonato de Construtores com 65 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (2º), pontos (65), vitórias (3) e pódios (12) em 1974 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1974 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1974/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1974 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1974/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1974 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1974/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1974 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1974-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Tyrrell": {
+      "team_key": "Tyrrell",
+      "season": 1974,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Tyrrell Racing Organisation",
+        "base": "Ockham, Reino Unido",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Tyrrell Racing Organisation encerra o Campeonato de Construtores de 1974 na 3ª posição com 52 ponto(s).",
+      "sections": {
+        "context": "Temporada de 15 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1974. Tyrrell Racing Organisation integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 1974 (15 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1974 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1974 destacaram-se Jody Scheckter (45 pts, 2 vitória(s)), Patrick Depailler (14 pts, 0 vitória(s)), Eddie Keizan (0 pts, 0 vitória(s)). No balanço oficial da equipe em 1974, somou 52 ponto(s), 2 vitória(s) e 7 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 1974",
+            "summary": "3º lugar com 52 ponto(s), 2 vitória(s) e 7 pódio(s) na temporada (15 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "Tyrrell Racing Organisation finalizou a temporada de 1974 na 3ª colocação do Campeonato de Construtores com 52 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (3º), pontos (52), vitórias (2) e pódios (7) em 1974 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1974 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1974/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1974 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1974/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1974 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1974/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1974 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1974-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Lotus": {
+      "team_key": "Lotus",
+      "season": 1974,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Team Lotus",
+        "base": "Hethel, Reino Unido",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Team Lotus encerra o Campeonato de Construtores de 1974 na 4ª posição com 42 ponto(s).",
+      "sections": {
+        "context": "Temporada de 15 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1974. Team Lotus integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 1974 (15 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1974 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1974 destacaram-se Ronnie Peterson (35 pts, 3 vitória(s)), Jacky Ickx (12 pts, 0 vitória(s)), Tim Schenken (0 pts, 0 vitória(s)), Ian Scheckter (0 pts, 0 vitória(s)). No balanço oficial da equipe em 1974, somou 42 ponto(s), 3 vitória(s) e 6 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 1974",
+            "summary": "4º lugar com 42 ponto(s), 3 vitória(s) e 6 pódio(s) na temporada (15 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "Team Lotus finalizou a temporada de 1974 na 4ª colocação do Campeonato de Construtores com 42 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (4º), pontos (42), vitórias (3) e pódios (6) em 1974 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1974 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1974/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1974 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1974/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1974 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1974/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1974 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1974-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Brabham": {
+      "team_key": "Brabham",
+      "season": 1974,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Motor Racing Developments (Brabham)",
+        "base": "Chessington, Reino Unido",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Motor Racing Developments (Brabham) encerra o Campeonato de Construtores de 1974 na 5ª posição com 35 ponto(s).",
+      "sections": {
+        "context": "Temporada de 15 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1974. Motor Racing Developments (Brabham) integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 1974 (15 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1974 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1974 destacaram-se Carlos Reutemann (32 pts, 3 vitória(s)), Carlos Pace (11 pts, 0 vitória(s)), John Watson (6 pts, 0 vitória(s)), Rikky von Opel (0 pts, 0 vitória(s)). No balanço oficial da equipe em 1974, somou 35 ponto(s), 3 vitória(s) e 5 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 1974",
+            "summary": "5º lugar com 35 ponto(s), 3 vitória(s) e 5 pódio(s) na temporada (15 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "Motor Racing Developments (Brabham) finalizou a temporada de 1974 na 5ª colocação do Campeonato de Construtores com 35 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (5º), pontos (35), vitórias (3) e pódios (5) em 1974 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1974 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1974/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1974 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1974/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1974 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1974/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1974 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1974-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Hesketh": {
+      "team_key": "Hesketh",
+      "season": 1974,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Hesketh Racing",
+        "base": "Easton Neston, Reino Unido",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Hesketh Racing encerra o Campeonato de Construtores de 1974 na 6ª posição com 15 ponto(s).",
+      "sections": {
+        "context": "Temporada de 15 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1974. Hesketh Racing integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 1974 (15 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1974 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1974 destacaram-se James Hunt (15 pts, 0 vitória(s)). No balanço oficial da equipe em 1974, somou 15 ponto(s), 0 vitória(s) e 3 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 1974",
+            "summary": "6º lugar com 15 ponto(s), 0 vitória(s) e 3 pódio(s) na temporada (15 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "Hesketh Racing finalizou a temporada de 1974 na 6ª colocação do Campeonato de Construtores com 15 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (6º), pontos (15), vitórias (0) e pódios (3) em 1974 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1974 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1974/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1974 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1974/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1974 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1974/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1974 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1974-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "BRM": {
+      "team_key": "BRM",
+      "season": 1974,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "British Racing Motors",
+        "base": "Bourne, Reino Unido",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "British Racing Motors encerra o Campeonato de Construtores de 1974 na 7ª posição com 10 ponto(s).",
+      "sections": {
+        "context": "Temporada de 15 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1974. British Racing Motors integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 1974 (15 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1974 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1974 destacaram-se Jean-Pierre Beltoise (10 pts, 0 vitória(s)), Henri Pescarolo (0 pts, 0 vitória(s)), Chris Amon (0 pts, 0 vitória(s)), François Migault (0 pts, 0 vitória(s)). No balanço oficial da equipe em 1974, somou 10 ponto(s), 0 vitória(s) e 1 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 1974",
+            "summary": "7º lugar com 10 ponto(s), 0 vitória(s) e 1 pódio(s) na temporada (15 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "British Racing Motors finalizou a temporada de 1974 na 7ª colocação do Campeonato de Construtores com 10 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (7º), pontos (10), vitórias (0) e pódios (1) em 1974 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1974 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1974/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1974 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1974/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1974 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1974/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1974 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1974-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Shadow": {
+      "team_key": "Shadow",
+      "season": 1974,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Shadow Racing Cars",
+        "base": "Northampton, Reino Unido",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Shadow Racing Cars encerra o Campeonato de Construtores de 1974 na 8ª posição com 7 ponto(s).",
+      "sections": {
+        "context": "Temporada de 15 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1974. Shadow Racing Cars integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 1974 (15 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1974 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1974 destacaram-se Jean-Pierre Jarier (6 pts, 0 vitória(s)), Tom Pryce (1 pts, 0 vitória(s)), Brian Redman (0 pts, 0 vitória(s)), Peter Revson (0 pts, 0 vitória(s)). No balanço oficial da equipe em 1974, somou 7 ponto(s), 0 vitória(s) e 1 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 1974",
+            "summary": "8º lugar com 7 ponto(s), 0 vitória(s) e 1 pódio(s) na temporada (15 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "Shadow Racing Cars finalizou a temporada de 1974 na 8ª colocação do Campeonato de Construtores com 7 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (8º), pontos (7), vitórias (0) e pódios (1) em 1974 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1974 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1974/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1974 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1974/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1974 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1974/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1974 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1974-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "March": {
+      "team_key": "March",
+      "season": 1974,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "March Engineering",
+        "base": "Bicester, Reino Unido",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "March Engineering encerra o Campeonato de Construtores de 1974 na 9ª posição com 6 ponto(s).",
+      "sections": {
+        "context": "Temporada de 15 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1974. March Engineering integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 1974 (15 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1974 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1974 destacaram-se Hans-Joachim Stuck (5 pts, 0 vitória(s)), Vittorio Brambilla (1 pts, 0 vitória(s)), Howden Ganley (0 pts, 0 vitória(s)), Reine Wisell (0 pts, 0 vitória(s)). No balanço oficial da equipe em 1974, somou 6 ponto(s), 0 vitória(s) e 0 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 1974",
+            "summary": "9º lugar com 6 ponto(s), 0 vitória(s) e 0 pódio(s) na temporada (15 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "March Engineering finalizou a temporada de 1974 na 9ª colocação do Campeonato de Construtores com 6 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (9º), pontos (6), vitórias (0) e pódios (0) em 1974 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1974 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1974/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1974 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1974/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1974 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1974/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1974 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1974-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Iso Marlboro": {
+      "team_key": "Iso Marlboro",
+      "season": 1974,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Frank Williams Racing Cars (Iso Marlboro)",
+        "base": "Reading, Reino Unido",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Frank Williams Racing Cars (Iso Marlboro) encerra o Campeonato de Construtores de 1974 na 10ª posição com 4 ponto(s).",
+      "sections": {
+        "context": "Temporada de 15 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1974. Frank Williams Racing Cars (Iso Marlboro) integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 1974 (15 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1974 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1974 destacaram-se Arturo Merzario (4 pts, 0 vitória(s)), Tom Belsø (0 pts, 0 vitória(s)), Gijs van Lennep (0 pts, 0 vitória(s)), Jacques Laffite (0 pts, 0 vitória(s)). No balanço oficial da equipe em 1974, somou 4 ponto(s), 0 vitória(s) e 0 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 1974",
+            "summary": "10º lugar com 4 ponto(s), 0 vitória(s) e 0 pódio(s) na temporada (15 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "Frank Williams Racing Cars (Iso Marlboro) finalizou a temporada de 1974 na 10ª colocação do Campeonato de Construtores com 4 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (10º), pontos (4), vitórias (0) e pódios (0) em 1974 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1974 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1974/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1974 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1974/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1974 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1974/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1974 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1974-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Surtees": {
+      "team_key": "Surtees",
+      "season": 1974,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Team Surtees",
+        "base": "Edenbridge, Reino Unido",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Team Surtees encerra o Campeonato de Construtores de 1974 na 11ª posição com 3 ponto(s).",
+      "sections": {
+        "context": "Temporada de 15 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1974. Team Surtees integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 1974 (15 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1974 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1974 destacaram-se Dieter Quester (0 pts, 0 vitória(s)), Helmuth Koinigg (0 pts, 0 vitória(s)), Derek Bell (0 pts, 0 vitória(s)), José Dolhem (0 pts, 0 vitória(s)). No balanço oficial da equipe em 1974, somou 3 ponto(s), 0 vitória(s) e 0 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 1974",
+            "summary": "11º lugar com 3 ponto(s), 0 vitória(s) e 0 pódio(s) na temporada (15 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "Team Surtees finalizou a temporada de 1974 na 11ª colocação do Campeonato de Construtores com 3 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (11º), pontos (3), vitórias (0) e pódios (0) em 1974 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1974 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1974/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1974 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1974/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1974 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1974/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1974 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1974-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Lola": {
+      "team_key": "Lola",
+      "season": 1974,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Lola Cars",
+        "base": "Huntingdon, Reino Unido",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Lola Cars encerra o Campeonato de Construtores de 1974 na 12ª posição com 1 ponto(s).",
+      "sections": {
+        "context": "Temporada de 15 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1974. Lola Cars integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 1974 (15 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1974 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1974 destacaram-se Graham Hill (1 pts, 0 vitória(s)), Guy Edwards (0 pts, 0 vitória(s)), Rolf Stommelen (0 pts, 0 vitória(s)), Peter Gethin (0 pts, 0 vitória(s)). No balanço oficial da equipe em 1974, somou 1 ponto(s), 0 vitória(s) e 0 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 1974",
+            "summary": "12º lugar com 1 ponto(s), 0 vitória(s) e 0 pódio(s) na temporada (15 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "Lola Cars finalizou a temporada de 1974 na 12ª colocação do Campeonato de Construtores com 1 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (12º), pontos (1), vitórias (0) e pódios (0) em 1974 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1974 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1974/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1974 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1974/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1974 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1974/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1974 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1974-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    }
+  }
+}

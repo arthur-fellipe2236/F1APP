@@ -1,0 +1,474 @@
+{
+  "season": 1971,
+  "updated_at": "2026-12-28",
+  "teams": {
+    "Tyrrell": {
+      "team_key": "Tyrrell",
+      "season": 1971,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Tyrrell Racing Organisation",
+        "base": "Ockham, Reino Unido",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Tyrrell Racing Organisation conquista o Campeonato de Construtores de 1971 com 73 ponto(s) e 7 vitória(s).",
+      "sections": {
+        "context": "Temporada de 11 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1971. Tyrrell Racing Organisation integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 1971 (11 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1971 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1971 destacaram-se Jackie Stewart (62 pts, 6 vitória(s)), François Cevert (26 pts, 1 vitória(s)), Peter Revson (0 pts, 0 vitória(s)). No balanço oficial da equipe em 1971, somou 73 ponto(s), 7 vitória(s) e 11 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 1971",
+            "summary": "1º lugar com 73 ponto(s), 7 vitória(s) e 11 pódio(s) na temporada (11 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "Tyrrell Racing Organisation finalizou a temporada de 1971 na 1ª colocação do Campeonato de Construtores com 73 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (1º), pontos (73), vitórias (7) e pódios (11) em 1971 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1971 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1971/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1971 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1971/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1971 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1971/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1971 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1971-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "BRM": {
+      "team_key": "BRM",
+      "season": 1971,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "British Racing Motors",
+        "base": "Bourne, Reino Unido",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "British Racing Motors encerra o Campeonato de Construtores de 1971 na 2ª posição com 36 ponto(s).",
+      "sections": {
+        "context": "Temporada de 11 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1971. British Racing Motors integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 1971 (11 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1971 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1971 destacaram-se Jo Siffert (19 pts, 1 vitória(s)), Peter Gethin (9 pts, 1 vitória(s)), Pedro Rodríguez (9 pts, 0 vitória(s)), Howden Ganley (5 pts, 0 vitória(s)). No balanço oficial da equipe em 1971, somou 36 ponto(s), 2 vitória(s) e 4 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 1971",
+            "summary": "2º lugar com 36 ponto(s), 2 vitória(s) e 4 pódio(s) na temporada (11 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "British Racing Motors finalizou a temporada de 1971 na 2ª colocação do Campeonato de Construtores com 36 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (2º), pontos (36), vitórias (2) e pódios (4) em 1971 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1971 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1971/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1971 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1971/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1971 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1971/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1971 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1971-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Ferrari": {
+      "team_key": "Ferrari",
+      "season": 1971,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Scuderia Ferrari",
+        "base": "Maranello, Itália",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Scuderia Ferrari encerra o Campeonato de Construtores de 1971 na 3ª posição com 33 ponto(s).",
+      "sections": {
+        "context": "Temporada de 11 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1971. Scuderia Ferrari integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 1971 (11 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1971 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1971 destacaram-se Jacky Ickx (19 pts, 1 vitória(s)), Clay Regazzoni (13 pts, 0 vitória(s)), Mario Andretti (12 pts, 1 vitória(s)). No balanço oficial da equipe em 1971, somou 33 ponto(s), 2 vitória(s) e 7 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 1971",
+            "summary": "3º lugar com 33 ponto(s), 2 vitória(s) e 7 pódio(s) na temporada (11 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "Scuderia Ferrari finalizou a temporada de 1971 na 3ª colocação do Campeonato de Construtores com 33 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (3º), pontos (33), vitórias (2) e pódios (7) em 1971 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1971 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1971/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1971 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1971/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1971 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1971/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1971 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1971-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "March": {
+      "team_key": "March",
+      "season": 1971,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "March Engineering",
+        "base": "Bicester, Reino Unido",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "March Engineering encerra o Campeonato de Construtores de 1971 na 4ª posição com 33 ponto(s).",
+      "sections": {
+        "context": "Temporada de 11 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1971. March Engineering integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 1971 (11 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1971 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1971 destacaram-se Ronnie Peterson (33 pts, 0 vitória(s)), Henri Pescarolo (4 pts, 0 vitória(s)), Nanni Galli (0 pts, 0 vitória(s)), Andrea de Adamich (0 pts, 0 vitória(s)). No balanço oficial da equipe em 1971, somou 33 ponto(s), 0 vitória(s) e 5 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 1971",
+            "summary": "4º lugar com 33 ponto(s), 0 vitória(s) e 5 pódio(s) na temporada (11 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "March Engineering finalizou a temporada de 1971 na 4ª colocação do Campeonato de Construtores com 33 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (4º), pontos (33), vitórias (0) e pódios (5) em 1971 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1971 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1971/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1971 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1971/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1971 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1971/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1971 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1971-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Lotus": {
+      "team_key": "Lotus",
+      "season": 1971,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Team Lotus",
+        "base": "Hethel, Reino Unido",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Team Lotus encerra o Campeonato de Construtores de 1971 na 5ª posição com 21 ponto(s).",
+      "sections": {
+        "context": "Temporada de 11 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1971. Team Lotus integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 1971 (11 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1971 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1971 destacaram-se Emerson Fittipaldi (16 pts, 0 vitória(s)), Reine Wisell (9 pts, 0 vitória(s)), Pete Lovely (0 pts, 0 vitória(s)), Dave Charlton (0 pts, 0 vitória(s)). No balanço oficial da equipe em 1971, somou 21 ponto(s), 0 vitória(s) e 3 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 1971",
+            "summary": "5º lugar com 21 ponto(s), 0 vitória(s) e 3 pódio(s) na temporada (11 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "Team Lotus finalizou a temporada de 1971 na 5ª colocação do Campeonato de Construtores com 21 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (5º), pontos (21), vitórias (0) e pódios (3) em 1971 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1971 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1971/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1971 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1971/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1971 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1971/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1971 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1971-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "McLaren": {
+      "team_key": "McLaren",
+      "season": 1971,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Bruce McLaren Motor Racing",
+        "base": "Colnbrook, Reino Unido",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Bruce McLaren Motor Racing encerra o Campeonato de Construtores de 1971 na 6ª posição com 10 ponto(s).",
+      "sections": {
+        "context": "Temporada de 11 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1971. Bruce McLaren Motor Racing integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 1971 (11 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1971 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1971 destacaram-se Denny Hulme (9 pts, 0 vitória(s)), Mark Donohue (4 pts, 0 vitória(s)), Jackie Oliver (0 pts, 0 vitória(s)), Jo Bonnier (0 pts, 0 vitória(s)). No balanço oficial da equipe em 1971, somou 10 ponto(s), 0 vitória(s) e 1 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 1971",
+            "summary": "6º lugar com 10 ponto(s), 0 vitória(s) e 1 pódio(s) na temporada (11 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "Bruce McLaren Motor Racing finalizou a temporada de 1971 na 6ª colocação do Campeonato de Construtores com 10 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (6º), pontos (10), vitórias (0) e pódios (1) em 1971 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1971 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1971/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1971 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1971/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1971 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1971/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1971 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1971-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Matra": {
+      "team_key": "Matra",
+      "season": 1971,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Equipe Matra Sports",
+        "base": "Vélizy-Villacoublay, França",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Equipe Matra Sports encerra o Campeonato de Construtores de 1971 na 7ª posição com 9 ponto(s).",
+      "sections": {
+        "context": "Temporada de 11 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1971. Equipe Matra Sports integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 1971 (11 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1971 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1971 destacaram-se Chris Amon (9 pts, 0 vitória(s)), Jean-Pierre Beltoise (1 pts, 0 vitória(s)). No balanço oficial da equipe em 1971, somou 9 ponto(s), 0 vitória(s) e 1 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 1971",
+            "summary": "7º lugar com 9 ponto(s), 0 vitória(s) e 1 pódio(s) na temporada (11 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "Equipe Matra Sports finalizou a temporada de 1971 na 7ª colocação do Campeonato de Construtores com 9 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (7º), pontos (9), vitórias (0) e pódios (1) em 1971 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1971 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1971/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1971 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1971/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1971 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1971/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1971 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1971-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Surtees": {
+      "team_key": "Surtees",
+      "season": 1971,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Team Surtees",
+        "base": "Edenbridge, Reino Unido",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Team Surtees encerra o Campeonato de Construtores de 1971 na 8ª posição com 8 ponto(s).",
+      "sections": {
+        "context": "Temporada de 11 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1971. Team Surtees integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 1971 (11 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1971 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1971 destacaram-se Mike Hailwood (3 pts, 0 vitória(s)), John Surtees (3 pts, 0 vitória(s)), Rolf Stommelen (3 pts, 0 vitória(s)), Brian Redman (0 pts, 0 vitória(s)). No balanço oficial da equipe em 1971, somou 8 ponto(s), 0 vitória(s) e 0 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 1971",
+            "summary": "8º lugar com 8 ponto(s), 0 vitória(s) e 0 pódio(s) na temporada (11 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "Team Surtees finalizou a temporada de 1971 na 8ª colocação do Campeonato de Construtores com 8 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (8º), pontos (8), vitórias (0) e pódios (0) em 1971 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1971 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1971/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1971 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1971/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1971 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1971/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1971 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1971-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Brabham": {
+      "team_key": "Brabham",
+      "season": 1971,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Motor Racing Developments (Brabham)",
+        "base": "Chessington, Reino Unido",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Motor Racing Developments (Brabham) encerra o Campeonato de Construtores de 1971 na 9ª posição com 5 ponto(s).",
+      "sections": {
+        "context": "Temporada de 11 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1971. Motor Racing Developments (Brabham) integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 1971 (11 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1971 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1971 destacaram-se Tim Schenken (5 pts, 0 vitória(s)), Graham Hill (2 pts, 0 vitória(s)), Jackie Pretorius (0 pts, 0 vitória(s)), Chris Craft (0 pts, 0 vitória(s)). No balanço oficial da equipe em 1971, somou 5 ponto(s), 0 vitória(s) e 1 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 1971",
+            "summary": "9º lugar com 5 ponto(s), 0 vitória(s) e 1 pódio(s) na temporada (11 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "Motor Racing Developments (Brabham) finalizou a temporada de 1971 na 9ª colocação do Campeonato de Construtores com 5 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (9º), pontos (5), vitórias (0) e pódios (1) em 1971 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1971 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1971/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1971 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1971/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1971 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1971/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1971 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1971-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    }
+  }
+}

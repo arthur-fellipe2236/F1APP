@@ -22,6 +22,12 @@
     1967,
     1968,
     1969,
+    1970,
+    1971,
+    1972,
+    1973,
+    1974,
+    1975,
     2004,
     2009
   ],
@@ -278,6 +284,80 @@
       "Cooper",
       "BRM-Ford",
       "Eagle"
+    ],
+    "1970": [
+      "Lotus",
+      "Ferrari",
+      "March",
+      "Brabham",
+      "McLaren",
+      "BRM",
+      "Matra",
+      "Surtees"
+    ],
+    "1971": [
+      "Tyrrell",
+      "BRM",
+      "Ferrari",
+      "March",
+      "Lotus",
+      "McLaren",
+      "Matra",
+      "Surtees",
+      "Brabham"
+    ],
+    "1972": [
+      "Lotus",
+      "Tyrrell",
+      "McLaren",
+      "Ferrari",
+      "Surtees",
+      "March",
+      "BRM",
+      "Matra",
+      "Brabham"
+    ],
+    "1973": [
+      "Lotus",
+      "Tyrrell",
+      "McLaren",
+      "Brabham",
+      "March",
+      "Ferrari",
+      "BRM",
+      "Shadow",
+      "Surtees",
+      "Iso Marlboro",
+      "Tecno"
+    ],
+    "1974": [
+      "McLaren",
+      "Ferrari",
+      "Tyrrell",
+      "Lotus",
+      "Brabham",
+      "Hesketh",
+      "BRM",
+      "Shadow",
+      "March",
+      "Iso Marlboro",
+      "Surtees",
+      "Lola"
+    ],
+    "1975": [
+      "Ferrari",
+      "Brabham",
+      "McLaren",
+      "Hesketh",
+      "Tyrrell",
+      "Shadow",
+      "Lotus",
+      "March",
+      "Williams",
+      "Parnelli",
+      "Hill",
+      "Penske",
+      "Ensign"
     ],
     "2004": [
       "Ferrari"
