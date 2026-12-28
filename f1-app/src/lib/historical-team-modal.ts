@@ -26,6 +26,42 @@ export function getSeasonClassificationNote(season: number | null | undefined): 
 }
 
 /**
+ * Mescla equipes retornadas pela API com todas as equipes presentes em teamStandings.
+ * Preserva equipes com zero pontos e equipes excluídas que continuam na classificação.
+ */
+export function mergeTeamsWithStandings(
+  teams: Team[],
+  teamStandings: TeamStanding[] | null | undefined,
+): Team[] {
+  const baseTeams = Array.isArray(teams) ? [...teams] : []
+  if (!Array.isArray(teamStandings) || teamStandings.length === 0) return baseTeams
+
+  const seenIds = new Set(baseTeams.map((team) => team.id))
+  const seenNames = new Set(baseTeams.map((team) => normalizeKey(team.name)).filter(Boolean))
+
+  for (const standing of teamStandings) {
+    const rawId = standing.team_id
+    const name = (standing.team_name ?? "").trim()
+    const key = normalizeKey(name)
+    if (!name) continue
+    if ((typeof rawId === "number" && seenIds.has(rawId)) || (key && seenNames.has(key))) continue
+
+    const id = typeof rawId === "number" ? rawId : -(baseTeams.length + 1)
+    seenIds.add(id)
+    if (key) seenNames.add(key)
+    baseTeams.push({
+      id,
+      name,
+      base_country: null,
+      engine_manufacturer: null,
+      founded_year: null,
+    })
+  }
+
+  return baseTeams
+}
+
+/**
  * Mantém toda equipe presente na classificação oficial da temporada.
  * A elegibilidade não depende da pontuação: inclui equipes com zero pontos
  * e equipes excluídas do campeonato que continuam listadas em teamStandings.
