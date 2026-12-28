@@ -67,7 +67,13 @@
     2012,
     2013,
     2014,
-    2015
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021
   ],
   "entries": {
     "1950": [
@@ -2004,6 +2010,384 @@
       "Manor Marussia": {
         "status": "partial",
         "headline": "Manor Marussia encerra o Campeonato de Construtores de 2015 na 10ª posição com 0 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      }
+    },
+    "2016": {
+      "Mercedes": {
+        "status": "partial",
+        "headline": "Mercedes conquista o Campeonato de Construtores de 2016 com 765 ponto(s) e 19 vitória(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "Red Bull Racing": {
+        "status": "partial",
+        "headline": "Red Bull Racing encerra o Campeonato de Construtores de 2016 na 2ª posição com 468 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "Ferrari": {
+        "status": "partial",
+        "headline": "Ferrari encerra o Campeonato de Construtores de 2016 na 3ª posição com 398 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "Force India": {
+        "status": "partial",
+        "headline": "Force India encerra o Campeonato de Construtores de 2016 na 4ª posição com 173 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "Williams": {
+        "status": "partial",
+        "headline": "Williams encerra o Campeonato de Construtores de 2016 na 5ª posição com 138 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "McLaren": {
+        "status": "partial",
+        "headline": "McLaren encerra o Campeonato de Construtores de 2016 na 6ª posição com 76 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "Toro Rosso": {
+        "status": "partial",
+        "headline": "Toro Rosso encerra o Campeonato de Construtores de 2016 na 7ª posição com 63 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "Haas": {
+        "status": "partial",
+        "headline": "Haas encerra o Campeonato de Construtores de 2016 na 8ª posição com 29 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "Renault": {
+        "status": "partial",
+        "headline": "Renault encerra o Campeonato de Construtores de 2016 na 9ª posição com 8 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "Sauber": {
+        "status": "partial",
+        "headline": "Sauber encerra o Campeonato de Construtores de 2016 na 10ª posição com 2 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "Manor Marussia": {
+        "status": "partial",
+        "headline": "Manor Marussia encerra o Campeonato de Construtores de 2016 na 11ª posição com 1 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      }
+    },
+    "2017": {
+      "Mercedes": {
+        "status": "partial",
+        "headline": "Mercedes conquista o Campeonato de Construtores de 2017 com 668 ponto(s) e 12 vitória(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "Ferrari": {
+        "status": "partial",
+        "headline": "Ferrari encerra o Campeonato de Construtores de 2017 na 2ª posição com 522 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "Red Bull Racing": {
+        "status": "partial",
+        "headline": "Red Bull Racing encerra o Campeonato de Construtores de 2017 na 3ª posição com 368 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "Force India": {
+        "status": "partial",
+        "headline": "Force India encerra o Campeonato de Construtores de 2017 na 4ª posição com 187 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "Williams": {
+        "status": "partial",
+        "headline": "Williams encerra o Campeonato de Construtores de 2017 na 5ª posição com 83 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "Renault": {
+        "status": "partial",
+        "headline": "Renault encerra o Campeonato de Construtores de 2017 na 6ª posição com 57 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "Toro Rosso": {
+        "status": "partial",
+        "headline": "Toro Rosso encerra o Campeonato de Construtores de 2017 na 7ª posição com 53 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "Haas": {
+        "status": "partial",
+        "headline": "Haas encerra o Campeonato de Construtores de 2017 na 8ª posição com 47 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "McLaren": {
+        "status": "partial",
+        "headline": "McLaren encerra o Campeonato de Construtores de 2017 na 9ª posição com 30 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "Sauber": {
+        "status": "partial",
+        "headline": "Sauber encerra o Campeonato de Construtores de 2017 na 10ª posição com 5 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      }
+    },
+    "2018": {
+      "Mercedes": {
+        "status": "partial",
+        "headline": "Mercedes conquista o Campeonato de Construtores de 2018 com 655 ponto(s) e 11 vitória(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "Ferrari": {
+        "status": "partial",
+        "headline": "Ferrari encerra o Campeonato de Construtores de 2018 na 2ª posição com 571 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "Red Bull Racing": {
+        "status": "partial",
+        "headline": "Red Bull Racing encerra o Campeonato de Construtores de 2018 na 3ª posição com 419 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "Renault": {
+        "status": "partial",
+        "headline": "Renault encerra o Campeonato de Construtores de 2018 na 4ª posição com 122 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "Force India": {
+        "status": "partial",
+        "headline": "Force India encerra o Campeonato de Construtores de 2018 na 5ª posição com 111 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "Haas": {
+        "status": "partial",
+        "headline": "Haas encerra o Campeonato de Construtores de 2018 na 6ª posição com 93 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "McLaren": {
+        "status": "partial",
+        "headline": "McLaren encerra o Campeonato de Construtores de 2018 na 7ª posição com 62 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "Sauber": {
+        "status": "partial",
+        "headline": "Sauber encerra o Campeonato de Construtores de 2018 na 8ª posição com 48 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "Toro Rosso": {
+        "status": "partial",
+        "headline": "Toro Rosso encerra o Campeonato de Construtores de 2018 na 9ª posição com 33 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "Williams": {
+        "status": "partial",
+        "headline": "Williams encerra o Campeonato de Construtores de 2018 na 10ª posição com 7 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      }
+    },
+    "2019": {
+      "Mercedes": {
+        "status": "partial",
+        "headline": "Mercedes conquista o Campeonato de Construtores de 2019 com 739 ponto(s) e 15 vitória(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "Ferrari": {
+        "status": "partial",
+        "headline": "Ferrari encerra o Campeonato de Construtores de 2019 na 2ª posição com 504 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "Red Bull Racing": {
+        "status": "partial",
+        "headline": "Red Bull Racing encerra o Campeonato de Construtores de 2019 na 3ª posição com 417 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "McLaren": {
+        "status": "partial",
+        "headline": "McLaren encerra o Campeonato de Construtores de 2019 na 4ª posição com 145 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "Renault": {
+        "status": "partial",
+        "headline": "Renault encerra o Campeonato de Construtores de 2019 na 5ª posição com 91 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "Toro Rosso": {
+        "status": "partial",
+        "headline": "Toro Rosso encerra o Campeonato de Construtores de 2019 na 6ª posição com 85 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "Racing Point": {
+        "status": "partial",
+        "headline": "Racing Point encerra o Campeonato de Construtores de 2019 na 7ª posição com 73 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "Alfa Romeo": {
+        "status": "partial",
+        "headline": "Alfa Romeo encerra o Campeonato de Construtores de 2019 na 8ª posição com 57 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "Haas": {
+        "status": "partial",
+        "headline": "Haas encerra o Campeonato de Construtores de 2019 na 9ª posição com 28 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "Williams": {
+        "status": "partial",
+        "headline": "Williams encerra o Campeonato de Construtores de 2019 na 10ª posição com 1 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      }
+    },
+    "2020": {
+      "Mercedes": {
+        "status": "partial",
+        "headline": "Mercedes conquista o Campeonato de Construtores de 2020 com 573 ponto(s) e 13 vitória(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "Red Bull Racing": {
+        "status": "partial",
+        "headline": "Red Bull Racing encerra o Campeonato de Construtores de 2020 na 2ª posição com 319 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "Racing Point": {
+        "status": "partial",
+        "headline": "Racing Point encerra o Campeonato de Construtores de 2020 na 3ª posição com 210 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "McLaren": {
+        "status": "partial",
+        "headline": "McLaren encerra o Campeonato de Construtores de 2020 na 4ª posição com 202 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "Renault": {
+        "status": "partial",
+        "headline": "Renault encerra o Campeonato de Construtores de 2020 na 5ª posição com 181 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "Ferrari": {
+        "status": "partial",
+        "headline": "Ferrari encerra o Campeonato de Construtores de 2020 na 6ª posição com 131 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "AlphaTauri": {
+        "status": "partial",
+        "headline": "AlphaTauri encerra o Campeonato de Construtores de 2020 na 7ª posição com 107 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "Alfa Romeo": {
+        "status": "partial",
+        "headline": "Alfa Romeo encerra o Campeonato de Construtores de 2020 na 8ª posição com 8 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "Haas": {
+        "status": "partial",
+        "headline": "Haas encerra o Campeonato de Construtores de 2020 na 9ª posição com 3 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "Williams": {
+        "status": "partial",
+        "headline": "Williams encerra o Campeonato de Construtores de 2020 na 10ª posição com 0 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      }
+    },
+    "2021": {
+      "Mercedes": {
+        "status": "partial",
+        "headline": "Mercedes conquista o Campeonato de Construtores de 2021 com 613.5 ponto(s) e 9 vitória(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "Red Bull Racing": {
+        "status": "partial",
+        "headline": "Red Bull Racing encerra o Campeonato de Construtores de 2021 na 2ª posição com 585.5 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "Ferrari": {
+        "status": "partial",
+        "headline": "Ferrari encerra o Campeonato de Construtores de 2021 na 3ª posição com 323.5 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "McLaren": {
+        "status": "partial",
+        "headline": "McLaren encerra o Campeonato de Construtores de 2021 na 4ª posição com 275 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "Alpine": {
+        "status": "partial",
+        "headline": "Alpine encerra o Campeonato de Construtores de 2021 na 5ª posição com 155 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "AlphaTauri": {
+        "status": "partial",
+        "headline": "AlphaTauri encerra o Campeonato de Construtores de 2021 na 6ª posição com 142 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "Aston Martin": {
+        "status": "partial",
+        "headline": "Aston Martin encerra o Campeonato de Construtores de 2021 na 7ª posição com 77 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "Williams": {
+        "status": "partial",
+        "headline": "Williams encerra o Campeonato de Construtores de 2021 na 8ª posição com 23 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "Alfa Romeo": {
+        "status": "partial",
+        "headline": "Alfa Romeo encerra o Campeonato de Construtores de 2021 na 9ª posição com 13 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "Haas": {
+        "status": "partial",
+        "headline": "Haas encerra o Campeonato de Construtores de 2021 na 10ª posição com 0 ponto(s).",
         "photo_count": 0,
         "source_count": 4
       }

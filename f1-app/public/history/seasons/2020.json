@@ -1,0 +1,526 @@
+{
+  "season": 2020,
+  "updated_at": "2026-12-28",
+  "teams": {
+    "Mercedes": {
+      "team_key": "Mercedes",
+      "season": 2020,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Mercedes",
+        "base": "Brackley, Alemanha",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Mercedes conquista o Campeonato de Construtores de 2020 com 573 ponto(s) e 13 vitória(s).",
+      "sections": {
+        "context": "Temporada de 17 etapa(s) do Campeonato de Construtores da Fórmula 1 em 2020. Mercedes integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 2020 (17 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 2020 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 2020 destacaram-se Lewis Hamilton (347 pts, 11 vitória(s)), Valtteri Bottas (223 pts, 2 vitória(s)). No balanço oficial da equipe em 2020, somou 573 ponto(s), 13 vitória(s) e 25 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 2020",
+            "summary": "1º lugar com 573 ponto(s), 13 vitória(s) e 25 pódio(s) na temporada (17 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "Mercedes finalizou a temporada de 2020 na 1ª colocação do Campeonato de Construtores com 573 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (1º), pontos (573), vitórias (13) e pódios (25) em 2020 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "2020 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2020/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2020 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2020/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2020 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2020/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2020 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/2020-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Red Bull Racing": {
+      "team_key": "Red Bull Racing",
+      "season": 2020,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Red Bull Racing",
+        "base": "Milton Keynes, Reino Unido",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Red Bull Racing encerra o Campeonato de Construtores de 2020 na 2ª posição com 319 ponto(s).",
+      "sections": {
+        "context": "Temporada de 17 etapa(s) do Campeonato de Construtores da Fórmula 1 em 2020. Red Bull Racing integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 2020 (17 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 2020 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 2020 destacaram-se Max Verstappen (214 pts, 2 vitória(s)), Alexander Albon (105 pts, 0 vitória(s)). No balanço oficial da equipe em 2020, somou 319 ponto(s), 2 vitória(s) e 13 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 2020",
+            "summary": "2º lugar com 319 ponto(s), 2 vitória(s) e 13 pódio(s) na temporada (17 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "Red Bull Racing finalizou a temporada de 2020 na 2ª colocação do Campeonato de Construtores com 319 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (2º), pontos (319), vitórias (2) e pódios (13) em 2020 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "2020 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2020/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2020 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2020/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2020 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2020/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2020 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/2020-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Racing Point": {
+      "team_key": "Racing Point",
+      "season": 2020,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Racing Point",
+        "base": "Silverstone, Reino Unido",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Racing Point encerra o Campeonato de Construtores de 2020 na 3ª posição com 210 ponto(s).",
+      "sections": {
+        "context": "Temporada de 17 etapa(s) do Campeonato de Construtores da Fórmula 1 em 2020. Racing Point integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 2020 (17 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 2020 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 2020 destacaram-se Sergio Perez (125 pts, 1 vitória(s)), Lance Stroll (75 pts, 0 vitória(s)), Nico Hulkenberg (10 pts, 0 vitória(s)). No balanço oficial da equipe em 2020, somou 210 ponto(s), 1 vitória(s) e 4 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 2020",
+            "summary": "3º lugar com 210 ponto(s), 1 vitória(s) e 4 pódio(s) na temporada (17 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "Racing Point finalizou a temporada de 2020 na 3ª colocação do Campeonato de Construtores com 210 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (3º), pontos (210), vitórias (1) e pódios (4) em 2020 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "2020 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2020/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2020 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2020/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2020 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2020/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2020 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/2020-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "McLaren": {
+      "team_key": "McLaren",
+      "season": 2020,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "McLaren",
+        "base": "Woking, Reino Unido",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "McLaren encerra o Campeonato de Construtores de 2020 na 4ª posição com 202 ponto(s).",
+      "sections": {
+        "context": "Temporada de 17 etapa(s) do Campeonato de Construtores da Fórmula 1 em 2020. McLaren integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 2020 (17 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 2020 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 2020 destacaram-se Carlos Sainz (105 pts, 0 vitória(s)), Lando Norris (97 pts, 0 vitória(s)). No balanço oficial da equipe em 2020, somou 202 ponto(s), 0 vitória(s) e 2 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 2020",
+            "summary": "4º lugar com 202 ponto(s), 0 vitória(s) e 2 pódio(s) na temporada (17 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "McLaren finalizou a temporada de 2020 na 4ª colocação do Campeonato de Construtores com 202 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (4º), pontos (202), vitórias (0) e pódios (2) em 2020 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "2020 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2020/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2020 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2020/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2020 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2020/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2020 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/2020-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Renault": {
+      "team_key": "Renault",
+      "season": 2020,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Renault",
+        "base": "Enstone, França",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Renault encerra o Campeonato de Construtores de 2020 na 5ª posição com 181 ponto(s).",
+      "sections": {
+        "context": "Temporada de 17 etapa(s) do Campeonato de Construtores da Fórmula 1 em 2020. Renault integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 2020 (17 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 2020 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 2020 destacaram-se Daniel Ricciardo (119 pts, 0 vitória(s)), Esteban Ocon (62 pts, 0 vitória(s)). No balanço oficial da equipe em 2020, somou 181 ponto(s), 0 vitória(s) e 3 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 2020",
+            "summary": "5º lugar com 181 ponto(s), 0 vitória(s) e 3 pódio(s) na temporada (17 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "Renault finalizou a temporada de 2020 na 5ª colocação do Campeonato de Construtores com 181 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (5º), pontos (181), vitórias (0) e pódios (3) em 2020 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "2020 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2020/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2020 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2020/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2020 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2020/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2020 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/2020-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Ferrari": {
+      "team_key": "Ferrari",
+      "season": 2020,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Ferrari",
+        "base": "Maranello, Itália",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Ferrari encerra o Campeonato de Construtores de 2020 na 6ª posição com 131 ponto(s).",
+      "sections": {
+        "context": "Temporada de 17 etapa(s) do Campeonato de Construtores da Fórmula 1 em 2020. Ferrari integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 2020 (17 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 2020 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 2020 destacaram-se Charles Leclerc (98 pts, 0 vitória(s)), Sebastian Vettel (33 pts, 0 vitória(s)). No balanço oficial da equipe em 2020, somou 131 ponto(s), 0 vitória(s) e 3 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 2020",
+            "summary": "6º lugar com 131 ponto(s), 0 vitória(s) e 3 pódio(s) na temporada (17 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "Ferrari finalizou a temporada de 2020 na 6ª colocação do Campeonato de Construtores com 131 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (6º), pontos (131), vitórias (0) e pódios (3) em 2020 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "2020 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2020/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2020 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2020/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2020 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2020/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2020 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/2020-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "AlphaTauri": {
+      "team_key": "AlphaTauri",
+      "season": 2020,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "AlphaTauri",
+        "base": "Faenza, Itália",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "AlphaTauri encerra o Campeonato de Construtores de 2020 na 7ª posição com 107 ponto(s).",
+      "sections": {
+        "context": "Temporada de 17 etapa(s) do Campeonato de Construtores da Fórmula 1 em 2020. AlphaTauri integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 2020 (17 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 2020 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 2020 destacaram-se Pierre Gasly (75 pts, 1 vitória(s)), Daniil Kvyat (32 pts, 0 vitória(s)). No balanço oficial da equipe em 2020, somou 107 ponto(s), 1 vitória(s) e 1 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 2020",
+            "summary": "7º lugar com 107 ponto(s), 1 vitória(s) e 1 pódio(s) na temporada (17 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "AlphaTauri finalizou a temporada de 2020 na 7ª colocação do Campeonato de Construtores com 107 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (7º), pontos (107), vitórias (1) e pódios (1) em 2020 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "2020 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2020/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2020 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2020/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2020 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2020/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2020 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/2020-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Alfa Romeo": {
+      "team_key": "Alfa Romeo",
+      "season": 2020,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Alfa Romeo",
+        "base": "Hinwil, Suíça",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Alfa Romeo encerra o Campeonato de Construtores de 2020 na 8ª posição com 8 ponto(s).",
+      "sections": {
+        "context": "Temporada de 17 etapa(s) do Campeonato de Construtores da Fórmula 1 em 2020. Alfa Romeo integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 2020 (17 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 2020 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 2020 destacaram-se Kimi Räikkönen (4 pts, 0 vitória(s)), Antonio Giovinazzi (4 pts, 0 vitória(s)). No balanço oficial da equipe em 2020, somou 8 ponto(s), 0 vitória(s) e 0 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 2020",
+            "summary": "8º lugar com 8 ponto(s), 0 vitória(s) e 0 pódio(s) na temporada (17 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "Alfa Romeo finalizou a temporada de 2020 na 8ª colocação do Campeonato de Construtores com 8 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (8º), pontos (8), vitórias (0) e pódios (0) em 2020 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "2020 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2020/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2020 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2020/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2020 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2020/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2020 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/2020-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Haas": {
+      "team_key": "Haas",
+      "season": 2020,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Haas",
+        "base": "Kannapolis, Estados Unidos",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Haas encerra o Campeonato de Construtores de 2020 na 9ª posição com 3 ponto(s).",
+      "sections": {
+        "context": "Temporada de 17 etapa(s) do Campeonato de Construtores da Fórmula 1 em 2020. Haas integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 2020 (17 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 2020 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 2020 destacaram-se Romain Grosjean (2 pts, 0 vitória(s)), Kevin Magnussen (1 pts, 0 vitória(s)), Pietro Fittipaldi (0 pts, 0 vitória(s)). No balanço oficial da equipe em 2020, somou 3 ponto(s), 0 vitória(s) e 0 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 2020",
+            "summary": "9º lugar com 3 ponto(s), 0 vitória(s) e 0 pódio(s) na temporada (17 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "Haas finalizou a temporada de 2020 na 9ª colocação do Campeonato de Construtores com 3 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (9º), pontos (3), vitórias (0) e pódios (0) em 2020 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "2020 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2020/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2020 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2020/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2020 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2020/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2020 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/2020-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Williams": {
+      "team_key": "Williams",
+      "season": 2020,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Williams",
+        "base": "Grove, Reino Unido",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Williams encerra o Campeonato de Construtores de 2020 na 10ª posição com 0 ponto(s).",
+      "sections": {
+        "context": "Temporada de 17 etapa(s) do Campeonato de Construtores da Fórmula 1 em 2020. Williams integrou a classificação oficial de construtores da temporada sem pontuar na classificação oficial (0 ponto(s)).",
+        "preparation": "A equipe disputou a temporada de 2020 (17 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 2020 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 2020 destacaram-se George Russell (3 pts, 0 vitória(s)), Nicholas Latifi (0 pts, 0 vitória(s)), Jack Aitken (0 pts, 0 vitória(s)). No balanço oficial da equipe em 2020, somou 0 ponto(s), 0 vitória(s) e 0 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 2020",
+            "summary": "10º lugar com 0 ponto(s), 0 vitória(s) e 0 pódio(s) na temporada (17 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "Williams finalizou a temporada de 2020 na 10ª colocação do Campeonato de Construtores com 0 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (10º), pontos (0), vitórias (0) e pódios (0) em 2020 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "2020 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2020/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2020 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2020/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2020 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2020/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2020 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/2020-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    }
+  }
+}

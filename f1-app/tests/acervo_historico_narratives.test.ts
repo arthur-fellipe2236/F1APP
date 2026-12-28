@@ -23,7 +23,7 @@ async function runTests() {
   )
   const index = validateNarrativesIndex(rawIndex)
   assert.ok(index, "index.json must validate")
-  assert.deepEqual(index.available_seasons, Array.from({ length: 66 }, (_, index) => 1950 + index))
+  assert.deepEqual(index.available_seasons, Array.from({ length: 72 }, (_, index) => 1950 + index))
 
   for (const season of index.available_seasons) {
     const rawSeason = JSON.parse(
@@ -208,10 +208,10 @@ async function runTests() {
     "cached 1954 should not refetch",
   )
 
-  const unindexed = await store.loadSeason(2016)
+  const unindexed = await store.loadSeason(2022)
   assert.equal(unindexed, null)
   assert.equal(
-    calls.filter((c) => c === "/history/seasons/2016.json").length,
+    calls.filter((c) => c === "/history/seasons/2022.json").length,
     0,
     "unindexed season should not trigger season JSON fetch",
   )

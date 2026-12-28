@@ -1,0 +1,526 @@
+{
+  "season": 2019,
+  "updated_at": "2026-12-28",
+  "teams": {
+    "Mercedes": {
+      "team_key": "Mercedes",
+      "season": 2019,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Mercedes",
+        "base": "Brackley, Alemanha",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Mercedes conquista o Campeonato de Construtores de 2019 com 739 ponto(s) e 15 vitória(s).",
+      "sections": {
+        "context": "Temporada de 21 etapa(s) do Campeonato de Construtores da Fórmula 1 em 2019. Mercedes integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 2019 (21 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 2019 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 2019 destacaram-se Lewis Hamilton (413 pts, 11 vitória(s)), Valtteri Bottas (326 pts, 4 vitória(s)). No balanço oficial da equipe em 2019, somou 739 ponto(s), 15 vitória(s) e 32 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 2019",
+            "summary": "1º lugar com 739 ponto(s), 15 vitória(s) e 32 pódio(s) na temporada (21 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "Mercedes finalizou a temporada de 2019 na 1ª colocação do Campeonato de Construtores com 739 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (1º), pontos (739), vitórias (15) e pódios (32) em 2019 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "2019 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2019/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2019 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2019/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2019 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2019/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2019 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/2019-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Ferrari": {
+      "team_key": "Ferrari",
+      "season": 2019,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Ferrari",
+        "base": "Maranello, Itália",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Ferrari encerra o Campeonato de Construtores de 2019 na 2ª posição com 504 ponto(s).",
+      "sections": {
+        "context": "Temporada de 21 etapa(s) do Campeonato de Construtores da Fórmula 1 em 2019. Ferrari integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 2019 (21 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 2019 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 2019 destacaram-se Charles Leclerc (264 pts, 2 vitória(s)), Sebastian Vettel (240 pts, 1 vitória(s)). No balanço oficial da equipe em 2019, somou 504 ponto(s), 3 vitória(s) e 19 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 2019",
+            "summary": "2º lugar com 504 ponto(s), 3 vitória(s) e 19 pódio(s) na temporada (21 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "Ferrari finalizou a temporada de 2019 na 2ª colocação do Campeonato de Construtores com 504 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (2º), pontos (504), vitórias (3) e pódios (19) em 2019 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "2019 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2019/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2019 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2019/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2019 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2019/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2019 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/2019-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Red Bull Racing": {
+      "team_key": "Red Bull Racing",
+      "season": 2019,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Red Bull Racing",
+        "base": "Milton Keynes, Reino Unido",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Red Bull Racing encerra o Campeonato de Construtores de 2019 na 3ª posição com 417 ponto(s).",
+      "sections": {
+        "context": "Temporada de 21 etapa(s) do Campeonato de Construtores da Fórmula 1 em 2019. Red Bull Racing integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 2019 (21 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 2019 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 2019 destacaram-se Max Verstappen (278 pts, 3 vitória(s)), Alexander Albon (92 pts, 0 vitória(s)). No balanço oficial da equipe em 2019, somou 417 ponto(s), 3 vitória(s) e 9 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 2019",
+            "summary": "3º lugar com 417 ponto(s), 3 vitória(s) e 9 pódio(s) na temporada (21 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "Red Bull Racing finalizou a temporada de 2019 na 3ª colocação do Campeonato de Construtores com 417 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (3º), pontos (417), vitórias (3) e pódios (9) em 2019 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "2019 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2019/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2019 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2019/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2019 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2019/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2019 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/2019-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "McLaren": {
+      "team_key": "McLaren",
+      "season": 2019,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "McLaren",
+        "base": "Woking, Reino Unido",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "McLaren encerra o Campeonato de Construtores de 2019 na 4ª posição com 145 ponto(s).",
+      "sections": {
+        "context": "Temporada de 21 etapa(s) do Campeonato de Construtores da Fórmula 1 em 2019. McLaren integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 2019 (21 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 2019 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 2019 destacaram-se Carlos Sainz (96 pts, 0 vitória(s)), Lando Norris (49 pts, 0 vitória(s)). No balanço oficial da equipe em 2019, somou 145 ponto(s), 0 vitória(s) e 1 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 2019",
+            "summary": "4º lugar com 145 ponto(s), 0 vitória(s) e 1 pódio(s) na temporada (21 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "McLaren finalizou a temporada de 2019 na 4ª colocação do Campeonato de Construtores com 145 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (4º), pontos (145), vitórias (0) e pódios (1) em 2019 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "2019 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2019/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2019 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2019/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2019 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2019/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2019 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/2019-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Renault": {
+      "team_key": "Renault",
+      "season": 2019,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Renault",
+        "base": "Enstone, França",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Renault encerra o Campeonato de Construtores de 2019 na 5ª posição com 91 ponto(s).",
+      "sections": {
+        "context": "Temporada de 21 etapa(s) do Campeonato de Construtores da Fórmula 1 em 2019. Renault integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 2019 (21 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 2019 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 2019 destacaram-se Daniel Ricciardo (54 pts, 0 vitória(s)), Nico Hulkenberg (37 pts, 0 vitória(s)). No balanço oficial da equipe em 2019, somou 91 ponto(s), 0 vitória(s) e 0 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 2019",
+            "summary": "5º lugar com 91 ponto(s), 0 vitória(s) e 0 pódio(s) na temporada (21 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "Renault finalizou a temporada de 2019 na 5ª colocação do Campeonato de Construtores com 91 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (5º), pontos (91), vitórias (0) e pódios (0) em 2019 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "2019 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2019/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2019 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2019/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2019 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2019/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2019 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/2019-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Toro Rosso": {
+      "team_key": "Toro Rosso",
+      "season": 2019,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Toro Rosso",
+        "base": "Faenza, Itália",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Toro Rosso encerra o Campeonato de Construtores de 2019 na 6ª posição com 85 ponto(s).",
+      "sections": {
+        "context": "Temporada de 21 etapa(s) do Campeonato de Construtores da Fórmula 1 em 2019. Toro Rosso integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 2019 (21 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 2019 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 2019 destacaram-se Pierre Gasly (95 pts, 0 vitória(s)), Daniil Kvyat (37 pts, 0 vitória(s)). No balanço oficial da equipe em 2019, somou 85 ponto(s), 0 vitória(s) e 2 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 2019",
+            "summary": "6º lugar com 85 ponto(s), 0 vitória(s) e 2 pódio(s) na temporada (21 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "Toro Rosso finalizou a temporada de 2019 na 6ª colocação do Campeonato de Construtores com 85 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (6º), pontos (85), vitórias (0) e pódios (2) em 2019 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "2019 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2019/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2019 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2019/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2019 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2019/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2019 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/2019-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Racing Point": {
+      "team_key": "Racing Point",
+      "season": 2019,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Racing Point",
+        "base": "Silverstone, Reino Unido",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Racing Point encerra o Campeonato de Construtores de 2019 na 7ª posição com 73 ponto(s).",
+      "sections": {
+        "context": "Temporada de 21 etapa(s) do Campeonato de Construtores da Fórmula 1 em 2019. Racing Point integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 2019 (21 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 2019 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 2019 destacaram-se Sergio Perez (52 pts, 0 vitória(s)), Lance Stroll (21 pts, 0 vitória(s)). No balanço oficial da equipe em 2019, somou 73 ponto(s), 0 vitória(s) e 0 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 2019",
+            "summary": "7º lugar com 73 ponto(s), 0 vitória(s) e 0 pódio(s) na temporada (21 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "Racing Point finalizou a temporada de 2019 na 7ª colocação do Campeonato de Construtores com 73 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (7º), pontos (73), vitórias (0) e pódios (0) em 2019 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "2019 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2019/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2019 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2019/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2019 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2019/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2019 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/2019-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Alfa Romeo": {
+      "team_key": "Alfa Romeo",
+      "season": 2019,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Alfa Romeo",
+        "base": "Hinwil, Suíça",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Alfa Romeo encerra o Campeonato de Construtores de 2019 na 8ª posição com 57 ponto(s).",
+      "sections": {
+        "context": "Temporada de 21 etapa(s) do Campeonato de Construtores da Fórmula 1 em 2019. Alfa Romeo integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 2019 (21 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 2019 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 2019 destacaram-se Kimi Räikkönen (43 pts, 0 vitória(s)), Antonio Giovinazzi (14 pts, 0 vitória(s)). No balanço oficial da equipe em 2019, somou 57 ponto(s), 0 vitória(s) e 0 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 2019",
+            "summary": "8º lugar com 57 ponto(s), 0 vitória(s) e 0 pódio(s) na temporada (21 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "Alfa Romeo finalizou a temporada de 2019 na 8ª colocação do Campeonato de Construtores com 57 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (8º), pontos (57), vitórias (0) e pódios (0) em 2019 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "2019 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2019/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2019 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2019/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2019 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2019/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2019 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/2019-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Haas": {
+      "team_key": "Haas",
+      "season": 2019,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Haas",
+        "base": "Kannapolis, Estados Unidos",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Haas encerra o Campeonato de Construtores de 2019 na 9ª posição com 28 ponto(s).",
+      "sections": {
+        "context": "Temporada de 21 etapa(s) do Campeonato de Construtores da Fórmula 1 em 2019. Haas integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 2019 (21 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 2019 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 2019 destacaram-se Kevin Magnussen (20 pts, 0 vitória(s)), Romain Grosjean (8 pts, 0 vitória(s)). No balanço oficial da equipe em 2019, somou 28 ponto(s), 0 vitória(s) e 0 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 2019",
+            "summary": "9º lugar com 28 ponto(s), 0 vitória(s) e 0 pódio(s) na temporada (21 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "Haas finalizou a temporada de 2019 na 9ª colocação do Campeonato de Construtores com 28 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (9º), pontos (28), vitórias (0) e pódios (0) em 2019 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "2019 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2019/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2019 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2019/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2019 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2019/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2019 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/2019-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Williams": {
+      "team_key": "Williams",
+      "season": 2019,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Williams",
+        "base": "Grove, Reino Unido",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Williams encerra o Campeonato de Construtores de 2019 na 10ª posição com 1 ponto(s).",
+      "sections": {
+        "context": "Temporada de 21 etapa(s) do Campeonato de Construtores da Fórmula 1 em 2019. Williams integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 2019 (21 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 2019 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 2019 destacaram-se Robert Kubica (1 pts, 0 vitória(s)), George Russell (0 pts, 0 vitória(s)). No balanço oficial da equipe em 2019, somou 1 ponto(s), 0 vitória(s) e 0 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 2019",
+            "summary": "10º lugar com 1 ponto(s), 0 vitória(s) e 0 pódio(s) na temporada (21 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "Williams finalizou a temporada de 2019 na 10ª colocação do Campeonato de Construtores com 1 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (10º), pontos (1), vitórias (0) e pódios (0) em 2019 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "2019 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2019/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2019 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2019/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2019 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2019/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2019 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/2019-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    }
+  }
+}

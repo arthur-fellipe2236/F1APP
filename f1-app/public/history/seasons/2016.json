@@ -1,0 +1,578 @@
+{
+  "season": 2016,
+  "updated_at": "2026-12-28",
+  "teams": {
+    "Mercedes": {
+      "team_key": "Mercedes",
+      "season": 2016,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Mercedes",
+        "base": "Brackley, Alemanha",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Mercedes conquista o Campeonato de Construtores de 2016 com 765 ponto(s) e 19 vitória(s).",
+      "sections": {
+        "context": "Temporada de 21 etapa(s) do Campeonato de Construtores da Fórmula 1 em 2016. Mercedes integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 2016 (21 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 2016 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 2016 destacaram-se Nico Rosberg (385 pts, 9 vitória(s)), Lewis Hamilton (380 pts, 10 vitória(s)). No balanço oficial da equipe em 2016, somou 765 ponto(s), 19 vitória(s) e 33 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 2016",
+            "summary": "1º lugar com 765 ponto(s), 19 vitória(s) e 33 pódio(s) na temporada (21 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "Mercedes finalizou a temporada de 2016 na 1ª colocação do Campeonato de Construtores com 765 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (1º), pontos (765), vitórias (19) e pódios (33) em 2016 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "2016 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2016/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2016 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2016/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2016 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2016/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2016 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/2016-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Red Bull Racing": {
+      "team_key": "Red Bull Racing",
+      "season": 2016,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Red Bull Racing",
+        "base": "Milton Keynes, Reino Unido",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Red Bull Racing encerra o Campeonato de Construtores de 2016 na 2ª posição com 468 ponto(s).",
+      "sections": {
+        "context": "Temporada de 21 etapa(s) do Campeonato de Construtores da Fórmula 1 em 2016. Red Bull Racing integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 2016 (21 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 2016 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 2016 destacaram-se Daniel Ricciardo (256 pts, 1 vitória(s)), Max Verstappen (204 pts, 1 vitória(s)). No balanço oficial da equipe em 2016, somou 468 ponto(s), 2 vitória(s) e 16 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 2016",
+            "summary": "2º lugar com 468 ponto(s), 2 vitória(s) e 16 pódio(s) na temporada (21 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "Red Bull Racing finalizou a temporada de 2016 na 2ª colocação do Campeonato de Construtores com 468 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (2º), pontos (468), vitórias (2) e pódios (16) em 2016 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "2016 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2016/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2016 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2016/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2016 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2016/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2016 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/2016-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Ferrari": {
+      "team_key": "Ferrari",
+      "season": 2016,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Ferrari",
+        "base": "Maranello, Itália",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Ferrari encerra o Campeonato de Construtores de 2016 na 3ª posição com 398 ponto(s).",
+      "sections": {
+        "context": "Temporada de 21 etapa(s) do Campeonato de Construtores da Fórmula 1 em 2016. Ferrari integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 2016 (21 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 2016 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 2016 destacaram-se Sebastian Vettel (212 pts, 0 vitória(s)), Kimi Räikkönen (186 pts, 0 vitória(s)). No balanço oficial da equipe em 2016, somou 398 ponto(s), 0 vitória(s) e 11 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 2016",
+            "summary": "3º lugar com 398 ponto(s), 0 vitória(s) e 11 pódio(s) na temporada (21 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "Ferrari finalizou a temporada de 2016 na 3ª colocação do Campeonato de Construtores com 398 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (3º), pontos (398), vitórias (0) e pódios (11) em 2016 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "2016 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2016/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2016 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2016/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2016 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2016/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2016 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/2016-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Force India": {
+      "team_key": "Force India",
+      "season": 2016,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Force India",
+        "base": "Silverstone, Reino Unido",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Force India encerra o Campeonato de Construtores de 2016 na 4ª posição com 173 ponto(s).",
+      "sections": {
+        "context": "Temporada de 21 etapa(s) do Campeonato de Construtores da Fórmula 1 em 2016. Force India integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 2016 (21 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 2016 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 2016 destacaram-se Sergio Perez (101 pts, 0 vitória(s)), Nico Hulkenberg (72 pts, 0 vitória(s)). No balanço oficial da equipe em 2016, somou 173 ponto(s), 0 vitória(s) e 2 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 2016",
+            "summary": "4º lugar com 173 ponto(s), 0 vitória(s) e 2 pódio(s) na temporada (21 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "Force India finalizou a temporada de 2016 na 4ª colocação do Campeonato de Construtores com 173 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (4º), pontos (173), vitórias (0) e pódios (2) em 2016 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "2016 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2016/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2016 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2016/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2016 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2016/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2016 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/2016-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Williams": {
+      "team_key": "Williams",
+      "season": 2016,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Williams",
+        "base": "Grove, Reino Unido",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Williams encerra o Campeonato de Construtores de 2016 na 5ª posição com 138 ponto(s).",
+      "sections": {
+        "context": "Temporada de 21 etapa(s) do Campeonato de Construtores da Fórmula 1 em 2016. Williams integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 2016 (21 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 2016 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 2016 destacaram-se Valtteri Bottas (85 pts, 0 vitória(s)), Felipe Massa (53 pts, 0 vitória(s)). No balanço oficial da equipe em 2016, somou 138 ponto(s), 0 vitória(s) e 1 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 2016",
+            "summary": "5º lugar com 138 ponto(s), 0 vitória(s) e 1 pódio(s) na temporada (21 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "Williams finalizou a temporada de 2016 na 5ª colocação do Campeonato de Construtores com 138 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (5º), pontos (138), vitórias (0) e pódios (1) em 2016 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "2016 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2016/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2016 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2016/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2016 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2016/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2016 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/2016-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "McLaren": {
+      "team_key": "McLaren",
+      "season": 2016,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "McLaren",
+        "base": "Woking, Reino Unido",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "McLaren encerra o Campeonato de Construtores de 2016 na 6ª posição com 76 ponto(s).",
+      "sections": {
+        "context": "Temporada de 21 etapa(s) do Campeonato de Construtores da Fórmula 1 em 2016. McLaren integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 2016 (21 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 2016 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 2016 destacaram-se Fernando Alonso (54 pts, 0 vitória(s)), Jenson Button (21 pts, 0 vitória(s)), Stoffel Vandoorne (1 pts, 0 vitória(s)). No balanço oficial da equipe em 2016, somou 76 ponto(s), 0 vitória(s) e 0 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 2016",
+            "summary": "6º lugar com 76 ponto(s), 0 vitória(s) e 0 pódio(s) na temporada (21 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "McLaren finalizou a temporada de 2016 na 6ª colocação do Campeonato de Construtores com 76 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (6º), pontos (76), vitórias (0) e pódios (0) em 2016 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "2016 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2016/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2016 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2016/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2016 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2016/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2016 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/2016-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Toro Rosso": {
+      "team_key": "Toro Rosso",
+      "season": 2016,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Toro Rosso",
+        "base": "Faenza, Itália",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Toro Rosso encerra o Campeonato de Construtores de 2016 na 7ª posição com 63 ponto(s).",
+      "sections": {
+        "context": "Temporada de 21 etapa(s) do Campeonato de Construtores da Fórmula 1 em 2016. Toro Rosso integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 2016 (21 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 2016 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 2016 destacaram-se Carlos Sainz (46 pts, 0 vitória(s)), Daniil Kvyat (25 pts, 0 vitória(s)). No balanço oficial da equipe em 2016, somou 63 ponto(s), 0 vitória(s) e 0 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 2016",
+            "summary": "7º lugar com 63 ponto(s), 0 vitória(s) e 0 pódio(s) na temporada (21 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "Toro Rosso finalizou a temporada de 2016 na 7ª colocação do Campeonato de Construtores com 63 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (7º), pontos (63), vitórias (0) e pódios (0) em 2016 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "2016 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2016/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2016 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2016/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2016 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2016/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2016 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/2016-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Haas": {
+      "team_key": "Haas",
+      "season": 2016,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Haas",
+        "base": "Kannapolis, Estados Unidos",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Haas encerra o Campeonato de Construtores de 2016 na 8ª posição com 29 ponto(s).",
+      "sections": {
+        "context": "Temporada de 21 etapa(s) do Campeonato de Construtores da Fórmula 1 em 2016. Haas integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 2016 (21 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 2016 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 2016 destacaram-se Romain Grosjean (29 pts, 0 vitória(s)), Esteban Gutiérrez (0 pts, 0 vitória(s)). No balanço oficial da equipe em 2016, somou 29 ponto(s), 0 vitória(s) e 0 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 2016",
+            "summary": "8º lugar com 29 ponto(s), 0 vitória(s) e 0 pódio(s) na temporada (21 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "Haas finalizou a temporada de 2016 na 8ª colocação do Campeonato de Construtores com 29 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (8º), pontos (29), vitórias (0) e pódios (0) em 2016 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "2016 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2016/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2016 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2016/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2016 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2016/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2016 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/2016-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Renault": {
+      "team_key": "Renault",
+      "season": 2016,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Renault",
+        "base": "Enstone, França",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Renault encerra o Campeonato de Construtores de 2016 na 9ª posição com 8 ponto(s).",
+      "sections": {
+        "context": "Temporada de 21 etapa(s) do Campeonato de Construtores da Fórmula 1 em 2016. Renault integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 2016 (21 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 2016 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 2016 destacaram-se Kevin Magnussen (7 pts, 0 vitória(s)), Jolyon Palmer (1 pts, 0 vitória(s)). No balanço oficial da equipe em 2016, somou 8 ponto(s), 0 vitória(s) e 0 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 2016",
+            "summary": "9º lugar com 8 ponto(s), 0 vitória(s) e 0 pódio(s) na temporada (21 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "Renault finalizou a temporada de 2016 na 9ª colocação do Campeonato de Construtores com 8 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (9º), pontos (8), vitórias (0) e pódios (0) em 2016 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "2016 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2016/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2016 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2016/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2016 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2016/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2016 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/2016-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Sauber": {
+      "team_key": "Sauber",
+      "season": 2016,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Sauber",
+        "base": "Hinwil, Suíça",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Sauber encerra o Campeonato de Construtores de 2016 na 10ª posição com 2 ponto(s).",
+      "sections": {
+        "context": "Temporada de 21 etapa(s) do Campeonato de Construtores da Fórmula 1 em 2016. Sauber integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 2016 (21 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 2016 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 2016 destacaram-se Felipe Nasr (2 pts, 0 vitória(s)), Marcus Ericsson (0 pts, 0 vitória(s)). No balanço oficial da equipe em 2016, somou 2 ponto(s), 0 vitória(s) e 0 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 2016",
+            "summary": "10º lugar com 2 ponto(s), 0 vitória(s) e 0 pódio(s) na temporada (21 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "Sauber finalizou a temporada de 2016 na 10ª colocação do Campeonato de Construtores com 2 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (10º), pontos (2), vitórias (0) e pódios (0) em 2016 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "2016 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2016/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2016 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2016/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2016 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2016/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2016 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/2016-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Manor Marussia": {
+      "team_key": "Manor Marussia",
+      "season": 2016,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Manor Marussia",
+        "base": "Banbury, Reino Unido",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Manor Marussia encerra o Campeonato de Construtores de 2016 na 11ª posição com 1 ponto(s).",
+      "sections": {
+        "context": "Temporada de 21 etapa(s) do Campeonato de Construtores da Fórmula 1 em 2016. Manor Marussia integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 2016 (21 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 2016 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 2016 destacaram-se Pascal Wehrlein (1 pts, 0 vitória(s)), Esteban Ocon (0 pts, 0 vitória(s)), Brendon Hartley (0 pts, 0 vitória(s)). No balanço oficial da equipe em 2016, somou 1 ponto(s), 0 vitória(s) e 0 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 2016",
+            "summary": "11º lugar com 1 ponto(s), 0 vitória(s) e 0 pódio(s) na temporada (21 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "Manor Marussia finalizou a temporada de 2016 na 11ª colocação do Campeonato de Construtores com 1 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (11º), pontos (1), vitórias (0) e pódios (0) em 2016 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "2016 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2016/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2016 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2016/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2016 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2016/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2016 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/2016-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    }
+  }
+}
