@@ -2,6 +2,7 @@ import { useEffect, useMemo, useState } from "react"
 import { AlertCircle, CalendarClock, RefreshCw, Trophy } from "lucide-react"
 
 import { resolveCatalogedCircuitTrack } from "@/lib/circuit-tracks"
+import { displayTeamName } from "@/lib/assets"
 import {
   type DriverStanding,
   type LiveSessionEntry,
@@ -337,7 +338,7 @@ export function EditorialTrackPanel({
                     </span>
                     <div className="min-w-0">
                       <div className="text-sm font-semibold text-[var(--text-headline)] truncate">
-                        {team.team_name}
+                        {displayTeamName(team.team_name, seasonLabel)}
                       </div>
                       <div className="text-[11px] text-[var(--text-muted)] truncate">
                         {team.wins} {team.wins === 1 ? "vitória" : "vitórias"} • {team.podiums} pódios
@@ -370,7 +371,7 @@ export function EditorialTrackPanel({
                         {driver.driver_name}
                       </div>
                       <div className="text-[11px] text-[var(--text-muted)] truncate">
-                        {driver.team_name || seriesName}
+                        {driver.team_name ? displayTeamName(driver.team_name, seasonLabel) : seriesName}
                       </div>
                     </div>
                   </div>

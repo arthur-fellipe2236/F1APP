@@ -3961,7 +3961,13 @@ export function displayTeamName(name: string | null, season?: number): string {
     return "Renault F1 Team"
   }
 
-  if (normalized === "force india") return "Force India F1 Team"
+  if (normalized === "racing point force india" || normalized === "racing point force india f1 team") {
+    return "Racing Point Force India F1 Team"
+  }
+  if (normalized === "force india" || normalized === "sahara force india" || normalized === "force india f1 team" || normalized === "sahara force india f1 team") {
+    if (season && season >= 2012 && season <= 2018) return "Sahara Force India F1 Team"
+    return "Force India F1 Team"
+  }
   if (normalized === "racing point" || normalized === "racing point f1 team") {
     if (season === 2019) return "SportPesa Racing Point F1 Team"
     if (season === 2020) return "BWT Racing Point F1 Team"
@@ -3970,17 +3976,21 @@ export function displayTeamName(name: string | null, season?: number): string {
   if (normalized === "aston martin" || normalized === "aston martin aramco" || normalized === "aston martin f1 team") {
     if (season && season >= 1959 && season <= 1960) return "Aston Martin"
     if (season === 2021) return "Aston Martin Cognizant F1 Team"
-    if (season === 2022) return "Aston Martin Aramco Cognizant F1 Team"
-    if (season && season >= 2023) return "Aston Martin Aramco F1 Team"
+    if (season === 2022 || season === 2023) return "Aston Martin Aramco Cognizant F1 Team"
+    if (season && season >= 2024) return "Aston Martin Aramco F1 Team"
     return "Aston Martin Aramco F1 Team"
   }
   if (normalized === "sauber" || normalized === "kick sauber" || normalized === "stake f1 team") {
     if (season === 2024 || season === 2025) return "Stake F1 Team Kick Sauber"
     if (season === 1993) return "Team Sauber Formula 1"
     if (season && season >= 1994 && season <= 2005) return "Sauber"
-    if (season === 2010) return "BMW Sauber F1 Team"
+    if (season && season >= 2006 && season <= 2010) return "BMW Sauber F1 Team"
     if (season && season >= 2011 && season <= 2017) return "Sauber F1 Team"
     if (season === 2018) return "Alfa Romeo Sauber F1 Team"
+    if (season === 2019) return "Alfa Romeo Racing"
+    if (season === 2020 || season === 2021) return "Alfa Romeo Racing ORLEN"
+    if (season === 2022) return "Alfa Romeo F1 Team ORLEN"
+    if (season === 2023) return "Alfa Romeo F1 Team Stake"
     return "Kick Sauber F1 Team"
   }
   if (normalized === "audi" || normalized === "audi revolut f1 team") {
@@ -4155,13 +4165,13 @@ export function displayTeamName(name: string | null, season?: number): string {
   if (normalized === "williams" || normalized === "williams racing") {
     if (season && season >= 1975 && season <= 1976) return "Frank Williams Racing Cars"
     if (season && season >= 1977 && season <= 1993) return "Williams Grand Prix Engineering"
-    if (season && season >= 1994 && season <= 1997) return "Williams Rothmans"
+    if (season && season >= 1994 && season <= 1997) return "Rothmans Williams Renault"
     if (season && season >= 1998 && season <= 1999) return "Winfield Williams"
     if (season && season >= 2000 && season <= 2005) return "BMW WilliamsF1 Team"
     if (season === 2006) return "WilliamsF1 Team"
     if (season && season >= 2007 && season <= 2011) return "AT&T Williams"
     if (season && season >= 2012 && season <= 2013) return "Williams F1 Team"
-    if (season && season >= 2014 && season <= 2018) return "Martini Williams Racing"
+    if (season && season >= 2014 && season <= 2018) return "Williams Martini Racing"
     if (season === 2019) return "ROKiT Williams Racing"
     if (season && season >= 2020 && season <= 2024) return "Williams Racing"
     if (season && season >= 2025) return "Atlassian Williams F1 Team"
