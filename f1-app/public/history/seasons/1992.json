@@ -1,0 +1,682 @@
+{
+  "season": 1992,
+  "updated_at": "2026-12-28",
+  "teams": {
+    "Williams": {
+      "team_key": "Williams",
+      "season": 1992,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Williams Grand Prix Engineering",
+        "base": "Didcot, Reino Unido",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Williams Grand Prix Engineering conquista o Campeonato de Construtores de 1992 com 164 ponto(s) e 10 vitória(s).",
+      "sections": {
+        "context": "Temporada de 16 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1992. Williams Grand Prix Engineering integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 1992 (16 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1992 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1992 destacaram-se Nigel Mansell (108 pts, 9 vitória(s)), Riccardo Patrese (56 pts, 1 vitória(s)). No balanço oficial da equipe em 1992, somou 164 ponto(s), 10 vitória(s) e 21 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 1992",
+            "summary": "1º lugar com 164 ponto(s), 10 vitória(s) e 21 pódio(s) na temporada (16 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "Williams Grand Prix Engineering finalizou a temporada de 1992 na 1ª colocação do Campeonato de Construtores com 164 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (1º), pontos (164), vitórias (10) e pódios (21) em 1992 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1992 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1992/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1992 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1992/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1992 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1992/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1992 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1992-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "McLaren": {
+      "team_key": "McLaren",
+      "season": 1992,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "McLaren International",
+        "base": "Woking, Reino Unido",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "McLaren International encerra o Campeonato de Construtores de 1992 na 2ª posição com 99 ponto(s).",
+      "sections": {
+        "context": "Temporada de 16 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1992. McLaren International integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 1992 (16 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1992 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1992 destacaram-se Ayrton Senna (50 pts, 3 vitória(s)), Gerhard Berger (49 pts, 2 vitória(s)). No balanço oficial da equipe em 1992, somou 99 ponto(s), 5 vitória(s) e 12 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 1992",
+            "summary": "2º lugar com 99 ponto(s), 5 vitória(s) e 12 pódio(s) na temporada (16 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "McLaren International finalizou a temporada de 1992 na 2ª colocação do Campeonato de Construtores com 99 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (2º), pontos (99), vitórias (5) e pódios (12) em 1992 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1992 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1992/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1992 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1992/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1992 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1992/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1992 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1992-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Benetton": {
+      "team_key": "Benetton",
+      "season": 1992,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Benetton Formula",
+        "base": "Witney / Enstone, Reino Unido",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Benetton Formula encerra o Campeonato de Construtores de 1992 na 3ª posição com 91 ponto(s).",
+      "sections": {
+        "context": "Temporada de 16 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1992. Benetton Formula integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 1992 (16 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1992 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1992 destacaram-se Michael Schumacher (53 pts, 1 vitória(s)), Martin Brundle (38 pts, 0 vitória(s)). No balanço oficial da equipe em 1992, somou 91 ponto(s), 1 vitória(s) e 13 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 1992",
+            "summary": "3º lugar com 91 ponto(s), 1 vitória(s) e 13 pódio(s) na temporada (16 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "Benetton Formula finalizou a temporada de 1992 na 3ª colocação do Campeonato de Construtores com 91 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (3º), pontos (91), vitórias (1) e pódios (13) em 1992 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1992 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1992/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1992 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1992/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1992 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1992/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1992 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1992-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Ferrari": {
+      "team_key": "Ferrari",
+      "season": 1992,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Scuderia Ferrari",
+        "base": "Maranello, Itália",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Scuderia Ferrari encerra o Campeonato de Construtores de 1992 na 4ª posição com 21 ponto(s).",
+      "sections": {
+        "context": "Temporada de 16 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1992. Scuderia Ferrari integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 1992 (16 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1992 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1992 destacaram-se Jean Alesi (18 pts, 0 vitória(s)), Ivan Capelli (3 pts, 0 vitória(s)), Nicola Larini (0 pts, 0 vitória(s)). No balanço oficial da equipe em 1992, somou 21 ponto(s), 0 vitória(s) e 2 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 1992",
+            "summary": "4º lugar com 21 ponto(s), 0 vitória(s) e 2 pódio(s) na temporada (16 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "Scuderia Ferrari finalizou a temporada de 1992 na 4ª colocação do Campeonato de Construtores com 21 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (4º), pontos (21), vitórias (0) e pódios (2) em 1992 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1992 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1992/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1992 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1992/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1992 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1992/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1992 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1992-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Lotus": {
+      "team_key": "Lotus",
+      "season": 1992,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Team Lotus",
+        "base": "Hethel, Reino Unido",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Team Lotus encerra o Campeonato de Construtores de 1992 na 5ª posição com 13 ponto(s).",
+      "sections": {
+        "context": "Temporada de 16 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1992. Team Lotus integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 1992 (16 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1992 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1992 destacaram-se Mika Häkkinen (11 pts, 0 vitória(s)), Johnny Herbert (2 pts, 0 vitória(s)). No balanço oficial da equipe em 1992, somou 13 ponto(s), 0 vitória(s) e 0 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 1992",
+            "summary": "5º lugar com 13 ponto(s), 0 vitória(s) e 0 pódio(s) na temporada (16 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "Team Lotus finalizou a temporada de 1992 na 5ª colocação do Campeonato de Construtores com 13 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (5º), pontos (13), vitórias (0) e pódios (0) em 1992 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1992 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1992/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1992 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1992/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1992 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1992/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1992 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1992-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Tyrrell": {
+      "team_key": "Tyrrell",
+      "season": 1992,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Tyrrell Racing Organisation",
+        "base": "Ockham, Reino Unido",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Tyrrell Racing Organisation encerra o Campeonato de Construtores de 1992 na 6ª posição com 8 ponto(s).",
+      "sections": {
+        "context": "Temporada de 16 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1992. Tyrrell Racing Organisation integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 1992 (16 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1992 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1992 destacaram-se Andrea de Cesaris (8 pts, 0 vitória(s)), Olivier Grouillard (0 pts, 0 vitória(s)). No balanço oficial da equipe em 1992, somou 8 ponto(s), 0 vitória(s) e 0 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 1992",
+            "summary": "6º lugar com 8 ponto(s), 0 vitória(s) e 0 pódio(s) na temporada (16 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "Tyrrell Racing Organisation finalizou a temporada de 1992 na 6ª colocação do Campeonato de Construtores com 8 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (6º), pontos (8), vitórias (0) e pódios (0) em 1992 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1992 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1992/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1992 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1992/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1992 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1992/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1992 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1992-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Footwork": {
+      "team_key": "Footwork",
+      "season": 1992,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Footwork Arrows",
+        "base": "Milton Keynes, Reino Unido",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Footwork Arrows encerra o Campeonato de Construtores de 1992 na 7ª posição com 6 ponto(s).",
+      "sections": {
+        "context": "Temporada de 16 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1992. Footwork Arrows integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 1992 (16 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1992 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1992 destacaram-se Michele Alboreto (6 pts, 0 vitória(s)), Aguri Suzuki (0 pts, 0 vitória(s)). No balanço oficial da equipe em 1992, somou 6 ponto(s), 0 vitória(s) e 0 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 1992",
+            "summary": "7º lugar com 6 ponto(s), 0 vitória(s) e 0 pódio(s) na temporada (16 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "Footwork Arrows finalizou a temporada de 1992 na 7ª colocação do Campeonato de Construtores com 6 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (7º), pontos (6), vitórias (0) e pódios (0) em 1992 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1992 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1992/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1992 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1992/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1992 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1992/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1992 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1992-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Ligier": {
+      "team_key": "Ligier",
+      "season": 1992,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Equipe Ligier",
+        "base": "Vichy / Magny-Cours, França",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Equipe Ligier encerra o Campeonato de Construtores de 1992 na 8ª posição com 6 ponto(s).",
+      "sections": {
+        "context": "Temporada de 16 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1992. Equipe Ligier integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 1992 (16 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1992 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1992 destacaram-se Érik Comas (4 pts, 0 vitória(s)), Thierry Boutsen (2 pts, 0 vitória(s)). No balanço oficial da equipe em 1992, somou 6 ponto(s), 0 vitória(s) e 0 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 1992",
+            "summary": "8º lugar com 6 ponto(s), 0 vitória(s) e 0 pódio(s) na temporada (16 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "Equipe Ligier finalizou a temporada de 1992 na 8ª colocação do Campeonato de Construtores com 6 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (8º), pontos (6), vitórias (0) e pódios (0) em 1992 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1992 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1992/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1992 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1992/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1992 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1992/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1992 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1992-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "March": {
+      "team_key": "March",
+      "season": 1992,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "March Engineering",
+        "base": "Bicester, Reino Unido",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "March Engineering encerra o Campeonato de Construtores de 1992 na 9ª posição com 3 ponto(s).",
+      "sections": {
+        "context": "Temporada de 16 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1992. March Engineering integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 1992 (16 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1992 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1992 destacaram-se Karl Wendlinger (3 pts, 0 vitória(s)), Paul Belmondo (0 pts, 0 vitória(s)), Emanuele Naspetti (0 pts, 0 vitória(s)), Jan Lammers (0 pts, 0 vitória(s)). No balanço oficial da equipe em 1992, somou 3 ponto(s), 0 vitória(s) e 0 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 1992",
+            "summary": "9º lugar com 3 ponto(s), 0 vitória(s) e 0 pódio(s) na temporada (16 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "March Engineering finalizou a temporada de 1992 na 9ª colocação do Campeonato de Construtores com 3 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (9º), pontos (3), vitórias (0) e pódios (0) em 1992 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1992 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1992/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1992 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1992/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1992 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1992/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1992 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1992-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Dallara": {
+      "team_key": "Dallara",
+      "season": 1992,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "BMS Scuderia Italia (Dallara)",
+        "base": "Brescia, Itália",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "BMS Scuderia Italia (Dallara) encerra o Campeonato de Construtores de 1992 na 10ª posição com 2 ponto(s).",
+      "sections": {
+        "context": "Temporada de 16 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1992. BMS Scuderia Italia (Dallara) integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 1992 (16 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1992 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1992 destacaram-se Pierluigi Martini (2 pts, 0 vitória(s)), Jyrki Järvilehto (0 pts, 0 vitória(s)). No balanço oficial da equipe em 1992, somou 2 ponto(s), 0 vitória(s) e 0 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 1992",
+            "summary": "10º lugar com 2 ponto(s), 0 vitória(s) e 0 pódio(s) na temporada (16 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "BMS Scuderia Italia (Dallara) finalizou a temporada de 1992 na 10ª colocação do Campeonato de Construtores com 2 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (10º), pontos (2), vitórias (0) e pódios (0) em 1992 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1992 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1992/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1992 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1992/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1992 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1992/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1992 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1992-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Jordan": {
+      "team_key": "Jordan",
+      "season": 1992,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Jordan Grand Prix",
+        "base": "Silverstone, Reino Unido",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Jordan Grand Prix encerra o Campeonato de Construtores de 1992 na 11ª posição com 1 ponto(s).",
+      "sections": {
+        "context": "Temporada de 16 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1992. Jordan Grand Prix integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 1992 (16 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1992 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1992 destacaram-se Stefano Modena (1 pts, 0 vitória(s)), Maurício Gugelmin (0 pts, 0 vitória(s)). No balanço oficial da equipe em 1992, somou 1 ponto(s), 0 vitória(s) e 0 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 1992",
+            "summary": "11º lugar com 1 ponto(s), 0 vitória(s) e 0 pódio(s) na temporada (16 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "Jordan Grand Prix finalizou a temporada de 1992 na 11ª colocação do Campeonato de Construtores com 1 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (11º), pontos (1), vitórias (0) e pódios (0) em 1992 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1992 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1992/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1992 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1992/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1992 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1992/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1992 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1992-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Minardi": {
+      "team_key": "Minardi",
+      "season": 1992,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Minardi Team",
+        "base": "Faenza, Itália",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Minardi Team encerra o Campeonato de Construtores de 1992 na 12ª posição com 1 ponto(s).",
+      "sections": {
+        "context": "Temporada de 16 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1992. Minardi Team integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 1992 (16 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1992 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1992 destacaram-se Christian Fittipaldi (1 pts, 0 vitória(s)), Gianni Morbidelli (0 pts, 0 vitória(s)), Alessandro Zanardi (0 pts, 0 vitória(s)). No balanço oficial da equipe em 1992, somou 1 ponto(s), 0 vitória(s) e 0 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 1992",
+            "summary": "12º lugar com 1 ponto(s), 0 vitória(s) e 0 pódio(s) na temporada (16 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "Minardi Team finalizou a temporada de 1992 na 12ª colocação do Campeonato de Construtores com 1 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (12º), pontos (1), vitórias (0) e pódios (0) em 1992 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1992 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1992/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1992 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1992/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1992 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1992/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1992 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1992-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Larrousse": {
+      "team_key": "Larrousse",
+      "season": 1992,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Larrousse & Calmels / Larrousse F1",
+        "base": "Antony / Signes, França",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Larrousse & Calmels / Larrousse F1 encerra o Campeonato de Construtores de 1992 na 13ª posição com 1 ponto(s).",
+      "sections": {
+        "context": "Temporada de 16 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1992. Larrousse & Calmels / Larrousse F1 integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 1992 (16 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1992 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1992 destacaram-se Bertrand Gachot (1 pts, 0 vitória(s)), Ukyo Katayama (0 pts, 0 vitória(s)). No balanço oficial da equipe em 1992, somou 1 ponto(s), 0 vitória(s) e 0 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 1992",
+            "summary": "13º lugar com 1 ponto(s), 0 vitória(s) e 0 pódio(s) na temporada (16 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "Larrousse & Calmels / Larrousse F1 finalizou a temporada de 1992 na 13ª colocação do Campeonato de Construtores com 1 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (13º), pontos (1), vitórias (0) e pódios (0) em 1992 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1992 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1992/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1992 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1992/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1992 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1992/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1992 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1992-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    }
+  }
+}
