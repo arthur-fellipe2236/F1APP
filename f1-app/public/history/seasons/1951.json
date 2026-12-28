@@ -1,0 +1,241 @@
+{
+  "season": 1951,
+  "updated_at": "2026-12-28",
+  "teams": {
+    "Ferrari": {
+      "team_key": "Ferrari",
+      "season": 1951,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Scuderia Ferrari",
+        "base": "Maranello, Itália",
+        "chassis": "Ferrari 375",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Primeira vitória da Scuderia Ferrari no Mundial em Silverstone e liderança na Classificação Operacional F1APP de 1951 com 46 pontos.",
+      "sections": {
+        "context": "Em 1951, a Scuderia Ferrari consolidou o projeto aspirado de 4,5 litros como principal adversário das Alfa Romeo 159 superalimentadas. Como o Mundial de Construtores só foi instituído em 1958, a temporada integra a Classificação Operacional F1APP.",
+        "preparation": "A equipe de Maranello alinhou Alberto Ascari, José Froilán González, Luigi Villoresi e Piero Taruffi ao longo das etapas europeias do calendário.",
+        "technical": "A campanha de 1951 empregou o monoposto Ferrari 375 em configuração aspirada nas provas europeias do calendário. Especificações detalhadas de motorização, consumo e projetistas aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "José Froilán González conquistou a primeira vitória da Ferrari no Mundial no GP da Grã-Bretanha (Silverstone). Alberto Ascari venceu na Alemanha (Nürburgring) e na Itália (Monza), encerrando como vice-campeão de pilotos com 25 pontos (González foi 3º com 24, Villoresi 5º com 15 e Taruffi 6º com 10).",
+        "campaign_highlights": [
+          {
+            "round": 5,
+            "gp": "GP da Grã-Bretanha (Silverstone)",
+            "summary": "Vitória histórica de José Froilán González, a primeira da Scuderia Ferrari no Campeonato Mundial."
+          },
+          {
+            "round": 6,
+            "gp": "GP da Alemanha (Nürburgring)",
+            "summary": "Alberto Ascari venceu pela Ferrari e reduziu a diferença na disputa pelo título."
+          },
+          {
+            "round": 7,
+            "gp": "GP da Itália (Monza)",
+            "summary": "Ascari venceu em casa diante de González em 2º, consolidando a dobradinha italiana."
+          }
+        ],
+        "legacy": "Na Classificação Operacional F1APP de 1951, a Ferrari somou 46 pontos, 3 vitórias e 13 pódios em 7 etapas disputadas, encerrando a hegemonia inicial da Alfa Romeo."
+      },
+      "editorial_notes": "Reclassificada para partial: resultados de prova, pontuação e pilotos são comprovados pelas fontes oficiais citadas; especificações detalhadas de motor (4.5L V12), consumo e projetistas aguardam documentação técnica primária acessível. Em 1951 o campeonato oficial premiava apenas pilotos (Mundial de Construtores instituído em 1958). Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1951 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1951/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1951 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1951/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1951 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1951-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "Ferrari — Team History & Info",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/teams/ferrari/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Alfa Romeo": {
+      "team_key": "Alfa Romeo",
+      "season": 1951,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Alfa Corse (SpA Alfa Romeo)",
+        "base": "Portello, Milão, Itália",
+        "chassis": "Alfa Romeo 159",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Última temporada oficial da Alfa Romeo na década de 1950 coroada com o primeiro título mundial de Juan Manuel Fangio.",
+      "sections": {
+        "context": "Atual campeã de pilotos em 1950, a Alfa Romeo enfrentou em 1951 a evolução dos Ferrari 375 aspirados durante a era pré-Construtores (Classificação Operacional F1APP).",
+        "preparation": "A equipe manteve Juan Manuel Fangio e Nino Farina como referências, com participações de Luigi Fagioli, Felice Bonetto e Consalvo Sanesi.",
+        "technical": "A equipe alinhou o modelo Alfa Romeo 159 na temporada de 1951. Especificações detalhadas de cilindrada, superalimentação e consumo em corrida aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Fangio venceu na Suíça, na França (em carro compartilhado com Fagioli) e na etapa decisiva da Espanha (Pedralbes), garantindo seu primeiro título mundial com 31 pontos. Farina venceu na Bélgica (19 pontos) e Bonetto somou 7 pontos.",
+        "campaign_highlights": [
+          {
+            "round": 1,
+            "gp": "GP da Suíça (Bremgarten)",
+            "summary": "Vitória de Juan Manuel Fangio na abertura da temporada."
+          },
+          {
+            "round": 3,
+            "gp": "GP da Bélgica (Spa-Francorchamps)",
+            "summary": "Triunfo de Nino Farina pela Alfa Romeo."
+          },
+          {
+            "round": 4,
+            "gp": "GP da França (Reims-Gueux)",
+            "summary": "Vitória compartilhada por Fangio e Luigi Fagioli na prova mais longa do campeonato."
+          },
+          {
+            "round": 8,
+            "gp": "GP da Espanha (Pedralbes)",
+            "summary": "Vitória de Fangio que selou o título mundial de pilotos de 1951."
+          }
+        ],
+        "legacy": "A Alfa Romeo encerrou 1951 com 44 pontos, 5 vitórias e 11 pódios na Classificação Operacional F1APP, retirando-se da equipe oficial de fábrica após a conquista de Fangio."
+      },
+      "editorial_notes": "Reclassificada para partial: resultados de corrida e título de Juan Manuel Fangio são comprovados pelas fontes citadas; especificações técnicas do Alfa Romeo 159 (motor 1.5L 8-cilindros com compressor e consumo) aguardam documentação técnica primária acessível. Em 1951 o campeonato oficial premiava apenas pilotos. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1951 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1951/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1951 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1951/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1951 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1951-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "Alfa Romeo — Team History & Info",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/teams/alfa-romeo/",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "Juan Manuel Fangio — Hall of Fame",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/drivers/hall-of-fame/Juan_Manuel_Fangio.html",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Talbot-Lago": {
+      "team_key": "Talbot-Lago",
+      "season": 1951,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Automobiles Talbot-Darracq",
+        "base": "Suresnes, França",
+        "chassis": "Talbot-Lago T26C",
+        "engine": "Talbot 4.5L 6-cilindros em linha aspirado"
+      },
+      "headline": "Presença francesa consistente nas sete etapas europeias de 1951, somando 3 pontos na Classificação Operacional F1APP.",
+      "sections": {
+        "context": "Em meio ao duelo entre Alfa Romeo e Ferrari em 1951, os Talbot-Lago T26C seguiram como principal representação privada e francesa nas provas europeias da Classificação Operacional F1APP.",
+        "preparation": "Diversos inscritos independentes e a estrutura de Louis Rosier mantiveram os carros azuis alinhados em todas as etapas fora de Indianápolis.",
+        "technical": "O Talbot-Lago T26C utilizava motor 6-cilindros em linha de 4,5 litros aspirado, privilegiando autonomia e robustez mecânica diante dos carros de fábrica mais potentes.",
+        "drivers_and_episodes": "Louis Rosier alcançou os melhores resultados da marca na temporada, incluindo o 4º lugar no GP da Bélgica em Spa-Francorchamps, garantindo 3 pontos para a Talbot-Lago.",
+        "campaign_highlights": [
+          {
+            "round": 3,
+            "gp": "GP da Bélgica (Spa-Francorchamps)",
+            "summary": "4º lugar de Louis Rosier garantiu os 3 pontos da marca na temporada."
+          }
+        ],
+        "legacy": "Com 3 pontos em 7 etapas disputadas, a Talbot-Lago fechou o ciclo de 1951 na 3ª posição da Classificação Operacional F1APP antes da transição regulamentar de 1952."
+      },
+      "editorial_notes": "Detalhes individuais de inscrições privadas de T26C-DA/GS e chefia de equipe aguardam verificação documental adicional. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1951 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1951/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1951 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1951/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1951 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1951-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "BRM": {
+      "team_key": "BRM",
+      "season": 1951,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "British Racing Motors",
+        "base": "Bourne, Lincolnshire, Reino Unido",
+        "chassis": "BRM Type 15",
+        "engine": "BRM 1.5L V16 com compressor"
+      },
+      "headline": "Estreia da BRM no Campeonato Mundial com o complexo V16 superalimentado e 2 pontos em Silverstone.",
+      "sections": {
+        "context": "Criada para representar a engenharia britânica nos Grandes Prêmios, a BRM estreou no Campeonato Mundial em 1951 em duas aparições registradas na Classificação Operacional F1APP.",
+        "preparation": "Após atrasos no desenvolvimento do projeto Type 15, a equipe concentrou esforços na participação no GP da Grã-Bretanha e na tentativa de alinhar em Monza.",
+        "technical": "O BRM Type 15 ficou célebre pelo motor V16 de 1,5 litro com compressor centrífugo, de altíssima rotação e complexidade mecânica elevada.",
+        "drivers_and_episodes": "No GP da Grã-Bretanha em Silverstone, Reg Parnell levou o BRM ao 5º lugar (2 pontos operacionais pela equipe) e Peter Walker terminou em 7º; em Monza, problemas mecânicos impediram a largada.",
+        "campaign_highlights": [
+          {
+            "round": 5,
+            "gp": "GP da Grã-Bretanha (Silverstone)",
+            "summary": "5º lugar de Reg Parnell na estreia da marca no Mundial, rendendo 2 pontos."
+          }
+        ],
+        "legacy": "A campanha de 1951 marcou o batismo mundialista da BRM na 4ª posição da Classificação Operacional F1APP, abrindo caminho para sua evolução ao longo da década."
+      },
+      "editorial_notes": "Reg Parnell somou 5 pontos no Mundial de Pilotos de 1951 combinando o 5º lugar pela BRM em Silverstone (2 pts) e o 4º lugar pela Ferrari na França (3 pts). Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1951 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1951/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1951 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1951/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1951 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1951-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    }
+  }
+}

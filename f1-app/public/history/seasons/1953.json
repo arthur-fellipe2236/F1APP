@@ -1,0 +1,199 @@
+{
+  "season": 1953,
+  "updated_at": "2026-12-28",
+  "teams": {
+    "Ferrari": {
+      "team_key": "Ferrari",
+      "season": 1953,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Scuderia Ferrari",
+        "base": "Maranello, Itália",
+        "chassis": "Ferrari 500 / 553",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Bicampeonato mundial de Alberto Ascari e domínio da Scuderia Ferrari com 7 vitórias em 8 etapas europeias.",
+      "sections": {
+        "context": "Mantendo o regulamento de Fórmula 2 em 1953, a Scuderia Ferrari estendeu a supremacia do modelo 500 na Classificação Operacional F1APP.",
+        "preparation": "Alberto Ascari, Nino Farina, Luigi Villoresi e o jovem britânico Mike Hawthorn formaram o quarteto oficial da equipe.",
+        "technical": "A equipe manteve o Ferrari 500 como base da campanha de 1953 sob regulamento de Fórmula 2, com participação adicional do modelo 553. Especificações detalhadas de motor e evolução técnica entre os chassis aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Ascari venceu cinco corridas (Argentina, Holanda, Bélgica, Grã-Bretanha e Suíça) para conquistar o bicampeonato com 34,5 pontos. Mike Hawthorn venceu na França após duelo histórico contra Fangio, e Farina venceu na Alemanha.",
+        "campaign_highlights": [
+          {
+            "round": 1,
+            "gp": "GP da Argentina (Buenos Aires)",
+            "summary": "Vitória de Alberto Ascari na abertura sul-americana do campeonato."
+          },
+          {
+            "round": 5,
+            "gp": "GP da França (Reims-Gueux)",
+            "summary": "Primeira vitória de Mike Hawthorn na F1 em duelo roda a roda com Juan Manuel Fangio."
+          },
+          {
+            "round": 7,
+            "gp": "GP da Alemanha (Nürburgring)",
+            "summary": "Triunfo de Nino Farina pela Ferrari."
+          },
+          {
+            "round": 8,
+            "gp": "GP da Suíça (Bremgarten)",
+            "summary": "Vitória de Ascari que garantiu o bicampeonato mundial de pilotos."
+          }
+        ],
+        "legacy": "Na Classificação Operacional F1APP de 1953, a Ferrari fechou em 1º lugar com 62 pontos, 7 vitórias e 16 pódios em 8 provas."
+      },
+      "editorial_notes": "Reclassificada para partial: resultados, vitórias e bicampeonato de Alberto Ascari são comprovados pelas fontes citadas; especificações técnicas do Ferrari 500/553 (motor 2.0L 4-cilindros e cronograma de desenvolvimento) aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1953 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1953/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1953 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1953/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1953 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1953-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "Ferrari — Team History & Info",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/teams/ferrari/",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "Alberto Ascari — Hall of Fame",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/drivers/hall-of-fame/Alberto_Ascari.html",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Maserati": {
+      "team_key": "Maserati",
+      "season": 1953,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Officine Alfieri Maserati",
+        "base": "Modena, Itália",
+        "chassis": "Maserati A6GCM",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Retorno de Juan Manuel Fangio, vitória em Monza e 38 pontos na Classificação Operacional F1APP.",
+      "sections": {
+        "context": "Em 1953, a Maserati consolidou o A6GCM como único rival capaz de quebrar a série invicta da Ferrari na era de Fórmula 2.",
+        "preparation": "Recuperado do acidente de 1952, Juan Manuel Fangio assumiu a liderança técnica ao lado de José Froilán González, Felice Bonetto e Onofre Marimón.",
+        "technical": "A Maserati competiu em 1953 com o monoposto A6GCM nas provas europeias do calendário. Detalhes de revisão aerodinâmica e especificações de motorização aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Fangio somou quatro pódios e conquistou a vitória da Maserati no encerramento em Monza (28 pontos, vice-campeão). González obteve três pódios (13,5 pontos), Bonetto 6,5 pontos e Marimón 4 pontos.",
+        "campaign_highlights": [
+          {
+            "round": 5,
+            "gp": "GP da França (Reims-Gueux)",
+            "summary": "2º lugar de Fangio e 3º de González em batalha épica contra a Ferrari."
+          },
+          {
+            "round": 9,
+            "gp": "GP da Itália (Monza)",
+            "summary": "Vitória de Juan Manuel Fangio na última curva, interrompendo a sequência da Ferrari."
+          }
+        ],
+        "legacy": "Com 38 pontos, 1 vitória e 9 pódios, a Maserati encerrou 1953 na 2ª posição da Classificação Operacional F1APP."
+      },
+      "editorial_notes": "Reclassificada para partial: resultados de prova, pódios e vitória de Fangio em Monza são comprovados pelas fontes citadas; especificações de chassi/motor do A6GCM (2.0L 6-cilindros e revisões aerodinâmicas) aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1953 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1953/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1953 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1953/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1953 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1953-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "Maserati — Team History & Info",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/teams/maserati/",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "Juan Manuel Fangio — Hall of Fame",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/drivers/hall-of-fame/Juan_Manuel_Fangio.html",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Gordini": {
+      "team_key": "Gordini",
+      "season": 1953,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Equipe Gordini",
+        "base": "Paris, França",
+        "chassis": "Gordini Type 16",
+        "engine": "Gordini 2.0L 6-cilindros em linha"
+      },
+      "headline": "Presença francesa nas oito etapas europeias de 1953 com 4 pontos de Maurice Trintignant.",
+      "sections": {
+        "context": "Diante da superioridade financeira e técnica de Ferrari e Maserati em 1953, a Gordini manteve participação constante no campeonato.",
+        "preparation": "Maurice Trintignant, Jean Behra, Robert Manzon e Harry Schell defenderam a equipe ao longo das provas europeias.",
+        "technical": "O Gordini Type 16 continuou com o 6-cilindros de 2,0 litros, sofrendo com quebras mecânicas frente ao ritmo das equipes italianas.",
+        "drivers_and_episodes": "Maurice Trintignant somou 4 pontos (5º lugares na Bélgica e na Itália), garantindo o 3º lugar da equipe na Classificação Operacional F1APP.",
+        "campaign_highlights": [
+          {
+            "round": 4,
+            "gp": "GP da Bélgica (Spa-Francorchamps)",
+            "summary": "5º lugar de Maurice Trintignant rendeu pontos valiosos à Gordini."
+          },
+          {
+            "round": 9,
+            "gp": "GP da Itália (Monza)",
+            "summary": "Novo 5º lugar de Trintignant encerrou a temporada pontuadora da equipe."
+          }
+        ],
+        "legacy": "Com 4 pontos em 8 etapas, a Gordini manteve a bandeira francesa entre as três equipes pontuadoras de 1953."
+      },
+      "editorial_notes": "Detalhes de chefia técnica e alterações internas de chassi em 1953 aguardam vínculo documental adicional. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1953 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1953/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1953 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1953/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1953 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1953-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    }
+  }
+}

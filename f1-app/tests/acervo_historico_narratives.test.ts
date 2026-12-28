@@ -23,7 +23,7 @@ async function runTests() {
   )
   const index = validateNarrativesIndex(rawIndex)
   assert.ok(index, "index.json must validate")
-  assert.deepEqual(index.available_seasons, [1950, 1954, 2004, 2009])
+  assert.deepEqual(index.available_seasons, [1950, 1951, 1952, 1953, 1954, 1955, 1956, 1957, 2004, 2009])
 
   for (const season of index.available_seasons) {
     const rawSeason = JSON.parse(

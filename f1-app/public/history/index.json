@@ -1,11 +1,82 @@
 {
   "version": 1,
-  "updated_at": "2026-12-22",
-  "available_seasons": [1950, 1954, 2004, 2009],
+  "updated_at": "2026-12-28",
+  "available_seasons": [
+    1950,
+    1951,
+    1952,
+    1953,
+    1954,
+    1955,
+    1956,
+    1957,
+    2004,
+    2009
+  ],
   "entries": {
-    "1950": ["Alfa Romeo", "Ferrari", "Maserati", "Talbot-Lago", "Simca", "ERA", "Alta", "Cooper", "Milano"],
-    "1954": ["Mercedes"],
-    "2004": ["Ferrari"],
-    "2009": ["Brawn"]
+    "1950": [
+      "Alfa Romeo",
+      "Ferrari",
+      "Maserati",
+      "Talbot-Lago",
+      "Simca",
+      "ERA",
+      "Alta",
+      "Cooper",
+      "Milano"
+    ],
+    "1951": [
+      "Ferrari",
+      "Alfa Romeo",
+      "Talbot-Lago",
+      "BRM"
+    ],
+    "1952": [
+      "Ferrari",
+      "Gordini",
+      "Cooper",
+      "Maserati",
+      "Connaught",
+      "Frazer Nash",
+      "HWM",
+      "Simca"
+    ],
+    "1953": [
+      "Ferrari",
+      "Maserati",
+      "Gordini"
+    ],
+    "1954": [
+      "Mercedes",
+      "Ferrari",
+      "Maserati",
+      "Gordini"
+    ],
+    "1955": [
+      "Mercedes",
+      "Ferrari",
+      "Maserati",
+      "Lancia"
+    ],
+    "1956": [
+      "Ferrari",
+      "Maserati",
+      "Connaught",
+      "Vanwall",
+      "Gordini"
+    ],
+    "1957": [
+      "Maserati",
+      "Vanwall",
+      "Ferrari",
+      "Connaught",
+      "Cooper"
+    ],
+    "2004": [
+      "Ferrari"
+    ],
+    "2009": [
+      "Brawn"
+    ]
   }
 }
