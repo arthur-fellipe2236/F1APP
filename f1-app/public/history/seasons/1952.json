@@ -412,6 +412,328 @@
           "accessed_at": "2026-12-28"
         }
       ]
+    },
+    "Veritas": {
+      "team_key": "Veritas",
+      "season": 1952,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Veritas",
+        "base": "Alemanha",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Veritas participa da temporada de 1952 na Classificação Operacional F1APP com 3 etapa(s) registrada(s) e 0 pontos.",
+      "sections": {
+        "context": "Integrante da Classificação Operacional F1APP de 1952 (era pré-Construtores, antes da criação oficial do Mundial de Construtores em 1958), Veritas figurou entre as equipes registradas na temporada sem somar pontos.",
+        "preparation": "A equipe registrou participação em 3 etapa(s) do calendário de 1952.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1952 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos associados à equipe na temporada de 1952 constam Fritz Riess, Toni Ulmen, Hans Klenk. No balanço operacional de equipes de 1952, encerrou na 9ª posição com 0 pontos, 0 vitória(s) e 0 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Classificação Operacional F1APP de 1952",
+            "summary": "9º lugar na classificação da temporada com 0 pontos em 3 etapa(s) registrada(s)."
+          }
+        ],
+        "legacy": "Participação registrada na Classificação Operacional F1APP de 1952 sem pontuação positiva."
+      },
+      "editorial_notes": "Registro em status partial (0 pontos): posição (9º), participação em 3 etapa(s) e presença na Classificação Operacional F1APP de 1952 são comprovadas pelas fontes citadas; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Em 1952 o campeonato oficial premiava apenas pilotos. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1952 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1952/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1952 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1952/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1952 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1952-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "AFM": {
+      "team_key": "AFM",
+      "season": 1952,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Alex von Falkenhausen Motorenbau (AFM)",
+        "base": "Munique, Alemanha",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Alex von Falkenhausen Motorenbau (AFM) participa da temporada de 1952 na Classificação Operacional F1APP com 2 etapa(s) registrada(s) e 0 pontos.",
+      "sections": {
+        "context": "Integrante da Classificação Operacional F1APP de 1952 (era pré-Construtores, antes da criação oficial do Mundial de Construtores em 1958), Alex von Falkenhausen Motorenbau (AFM) figurou entre as equipes registradas na temporada sem somar pontos.",
+        "preparation": "A equipe registrou participação em 2 etapa(s) do calendário de 1952.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1952 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos associados à equipe na temporada de 1952 constam Helmut Niedermayr, Willi Heeks, Hans von Stuck. No balanço operacional de equipes de 1952, encerrou na 10ª posição com 0 pontos, 0 vitória(s) e 0 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Classificação Operacional F1APP de 1952",
+            "summary": "10º lugar na classificação da temporada com 0 pontos em 2 etapa(s) registrada(s)."
+          }
+        ],
+        "legacy": "Participação registrada na Classificação Operacional F1APP de 1952 sem pontuação positiva."
+      },
+      "editorial_notes": "Registro em status partial (0 pontos): posição (10º), participação em 2 etapa(s) e presença na Classificação Operacional F1APP de 1952 são comprovadas pelas fontes citadas; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Em 1952 o campeonato oficial premiava apenas pilotos. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1952 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1952/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1952 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1952/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1952 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1952-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "ERA": {
+      "team_key": "ERA",
+      "season": 1952,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "English Racing Automobiles (ERA)",
+        "base": "Dunstable, Reino Unido",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "English Racing Automobiles (ERA) participa da temporada de 1952 na Classificação Operacional F1APP com 3 etapa(s) registrada(s) e 0 pontos.",
+      "sections": {
+        "context": "Integrante da Classificação Operacional F1APP de 1952 (era pré-Construtores, antes da criação oficial do Mundial de Construtores em 1958), English Racing Automobiles (ERA) figurou entre as equipes registradas na temporada sem somar pontos.",
+        "preparation": "A equipe registrou participação em 3 etapa(s) do calendário de 1952.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1952 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "A equipe consta na Classificação Operacional F1APP de 1952 sem pontuação positiva registrada. No balanço operacional de equipes de 1952, encerrou na 11ª posição com 0 pontos, 0 vitória(s) e 0 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Classificação Operacional F1APP de 1952",
+            "summary": "11º lugar na classificação da temporada com 0 pontos em 3 etapa(s) registrada(s)."
+          }
+        ],
+        "legacy": "Participação registrada na Classificação Operacional F1APP de 1952 sem pontuação positiva."
+      },
+      "editorial_notes": "Registro em status partial (0 pontos): posição (11º), participação em 3 etapa(s) e presença na Classificação Operacional F1APP de 1952 são comprovadas pelas fontes citadas; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Em 1952 o campeonato oficial premiava apenas pilotos. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1952 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1952/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1952 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1952/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1952 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1952-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Alta": {
+      "team_key": "Alta",
+      "season": 1952,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Alta Car and Engineering Company",
+        "base": "Tolworth, Reino Unido",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Alta Car and Engineering Company participa da temporada de 1952 na Classificação Operacional F1APP com 2 etapa(s) registrada(s) e 0 pontos.",
+      "sections": {
+        "context": "Integrante da Classificação Operacional F1APP de 1952 (era pré-Construtores, antes da criação oficial do Mundial de Construtores em 1958), Alta Car and Engineering Company figurou entre as equipes registradas na temporada sem somar pontos.",
+        "preparation": "A equipe registrou participação em 2 etapa(s) do calendário de 1952.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1952 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos associados à equipe na temporada de 1952 constam Graham Whitehead. No balanço operacional de equipes de 1952, encerrou na 12ª posição com 0 pontos, 0 vitória(s) e 0 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Classificação Operacional F1APP de 1952",
+            "summary": "12º lugar na classificação da temporada com 0 pontos em 2 etapa(s) registrada(s)."
+          }
+        ],
+        "legacy": "Participação registrada na Classificação Operacional F1APP de 1952 sem pontuação positiva."
+      },
+      "editorial_notes": "Registro em status partial (0 pontos): posição (12º), participação em 2 etapa(s) e presença na Classificação Operacional F1APP de 1952 são comprovadas pelas fontes citadas; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Em 1952 o campeonato oficial premiava apenas pilotos. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1952 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1952/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1952 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1952/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1952 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1952-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "BMW": {
+      "team_key": "BMW",
+      "season": 1952,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "BMW",
+        "base": "Alemanha",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "BMW participa da temporada de 1952 na Classificação Operacional F1APP com 1 etapa(s) registrada(s) e 0 pontos.",
+      "sections": {
+        "context": "Integrante da Classificação Operacional F1APP de 1952 (era pré-Construtores, antes da criação oficial do Mundial de Construtores em 1958), BMW figurou entre as equipes registradas na temporada sem somar pontos.",
+        "preparation": "A equipe registrou participação em 1 etapa(s) do calendário de 1952.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1952 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos associados à equipe na temporada de 1952 constam Ernst Klodwig, Marcel Balsa, Günther Bechem. No balanço operacional de equipes de 1952, encerrou na 13ª posição com 0 pontos, 0 vitória(s) e 0 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Classificação Operacional F1APP de 1952",
+            "summary": "13º lugar na classificação da temporada com 0 pontos em 1 etapa(s) registrada(s)."
+          }
+        ],
+        "legacy": "Participação registrada na Classificação Operacional F1APP de 1952 sem pontuação positiva."
+      },
+      "editorial_notes": "Registro em status partial (0 pontos): posição (13º), participação em 1 etapa(s) e presença na Classificação Operacional F1APP de 1952 são comprovadas pelas fontes citadas; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Em 1952 o campeonato oficial premiava apenas pilotos. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1952 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1952/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1952 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1952/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1952 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1952-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Aston Butterworth": {
+      "team_key": "Aston Butterworth",
+      "season": 1952,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Aston Butterworth",
+        "base": "Reino Unido",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Aston Butterworth participa da temporada de 1952 na Classificação Operacional F1APP com 3 etapa(s) registrada(s) e 0 pontos.",
+      "sections": {
+        "context": "Integrante da Classificação Operacional F1APP de 1952 (era pré-Construtores, antes da criação oficial do Mundial de Construtores em 1958), Aston Butterworth figurou entre as equipes registradas na temporada sem somar pontos.",
+        "preparation": "A equipe registrou participação em 3 etapa(s) do calendário de 1952.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1952 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos associados à equipe na temporada de 1952 constam Robin Montgomerie-Charrington, Bill Aston. No balanço operacional de equipes de 1952, encerrou na 14ª posição com 0 pontos, 0 vitória(s) e 0 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Classificação Operacional F1APP de 1952",
+            "summary": "14º lugar na classificação da temporada com 0 pontos em 3 etapa(s) registrada(s)."
+          }
+        ],
+        "legacy": "Participação registrada na Classificação Operacional F1APP de 1952 sem pontuação positiva."
+      },
+      "editorial_notes": "Registro em status partial (0 pontos): posição (14º), participação em 3 etapa(s) e presença na Classificação Operacional F1APP de 1952 são comprovadas pelas fontes citadas; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Em 1952 o campeonato oficial premiava apenas pilotos. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1952 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1952/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1952 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1952/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1952 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1952-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "OSCA": {
+      "team_key": "OSCA",
+      "season": 1952,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Officine Specializzate Costruzione Automobili (OSCA)",
+        "base": "Bolonha, Itália",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Officine Specializzate Costruzione Automobili (OSCA) participa da temporada de 1952 na Classificação Operacional F1APP com 1 etapa(s) registrada(s) e 0 pontos.",
+      "sections": {
+        "context": "Integrante da Classificação Operacional F1APP de 1952 (era pré-Construtores, antes da criação oficial do Mundial de Construtores em 1958), Officine Specializzate Costruzione Automobili (OSCA) figurou entre as equipes registradas na temporada sem somar pontos.",
+        "preparation": "A equipe registrou participação em 1 etapa(s) do calendário de 1952.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1952 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos associados à equipe na temporada de 1952 constam Élie Bayol. No balanço operacional de equipes de 1952, encerrou na 15ª posição com 0 pontos, 0 vitória(s) e 0 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Classificação Operacional F1APP de 1952",
+            "summary": "15º lugar na classificação da temporada com 0 pontos em 1 etapa(s) registrada(s)."
+          }
+        ],
+        "legacy": "Participação registrada na Classificação Operacional F1APP de 1952 sem pontuação positiva."
+      },
+      "editorial_notes": "Registro em status partial (0 pontos): posição (15º), participação em 1 etapa(s) e presença na Classificação Operacional F1APP de 1952 são comprovadas pelas fontes citadas; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Em 1952 o campeonato oficial premiava apenas pilotos. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1952 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1952/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1952 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1952/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1952 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1952-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
     }
   }
 }

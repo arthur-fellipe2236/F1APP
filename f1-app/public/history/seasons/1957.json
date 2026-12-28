@@ -290,6 +290,98 @@
           "accessed_at": "2026-12-28"
         }
       ]
+    },
+    "BRM": {
+      "team_key": "BRM",
+      "season": 1957,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "British Racing Motors",
+        "base": "Bourne, Reino Unido",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "British Racing Motors participa da temporada de 1957 na Classificação Operacional F1APP com 3 etapa(s) registrada(s) e 0 pontos.",
+      "sections": {
+        "context": "Integrante da Classificação Operacional F1APP de 1957 (era pré-Construtores, antes da criação oficial do Mundial de Construtores em 1958), British Racing Motors figurou entre as equipes registradas na temporada sem somar pontos.",
+        "preparation": "A equipe registrou participação em 3 etapa(s) do calendário de 1957.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1957 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos associados à equipe na temporada de 1957 constam Ron Flockhart, Herbert MacKay-Fraser, Jack Fairman. No balanço operacional de equipes de 1957, encerrou na 6ª posição com 0 pontos, 0 vitória(s) e 0 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Classificação Operacional F1APP de 1957",
+            "summary": "6º lugar na classificação da temporada com 0 pontos em 3 etapa(s) registrada(s)."
+          }
+        ],
+        "legacy": "Participação registrada na Classificação Operacional F1APP de 1957 sem pontuação positiva."
+      },
+      "editorial_notes": "Registro em status partial (0 pontos): posição (6º), participação em 3 etapa(s) e presença na Classificação Operacional F1APP de 1957 são comprovadas pelas fontes citadas; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Em 1957 o campeonato oficial premiava apenas pilotos. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1957 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1957/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1957 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1957/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1957 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1957-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Porsche": {
+      "team_key": "Porsche",
+      "season": 1957,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Porsche System Engineering",
+        "base": "Stuttgart, Alemanha",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Porsche System Engineering participa da temporada de 1957 na Classificação Operacional F1APP com 1 etapa(s) registrada(s) e 0 pontos.",
+      "sections": {
+        "context": "Integrante da Classificação Operacional F1APP de 1957 (era pré-Construtores, antes da criação oficial do Mundial de Construtores em 1958), Porsche System Engineering figurou entre as equipes registradas na temporada sem somar pontos.",
+        "preparation": "A equipe registrou participação em 1 etapa(s) do calendário de 1957.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1957 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos associados à equipe na temporada de 1957 constam Edgar Barth, Carel Godin de Beaufort, Umberto Maglioli. No balanço operacional de equipes de 1957, encerrou na 7ª posição com 0 pontos, 0 vitória(s) e 0 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Classificação Operacional F1APP de 1957",
+            "summary": "7º lugar na classificação da temporada com 0 pontos em 1 etapa(s) registrada(s)."
+          }
+        ],
+        "legacy": "Participação registrada na Classificação Operacional F1APP de 1957 sem pontuação positiva."
+      },
+      "editorial_notes": "Registro em status partial (0 pontos): posição (7º), participação em 1 etapa(s) e presença na Classificação Operacional F1APP de 1957 são comprovadas pelas fontes citadas; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Em 1957 o campeonato oficial premiava apenas pilotos. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1957 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1957/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1957 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1957/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1957 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1957-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
     }
   }
 }

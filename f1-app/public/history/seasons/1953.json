@@ -194,6 +194,420 @@
           "accessed_at": "2026-12-28"
         }
       ]
+    },
+    "Cooper": {
+      "team_key": "Cooper",
+      "season": 1953,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Cooper Car Company",
+        "base": "Surbiton, Reino Unido",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Cooper Car Company participa da temporada de 1953 na Classificação Operacional F1APP com 7 etapa(s) registrada(s) e 0 pontos.",
+      "sections": {
+        "context": "Integrante da Classificação Operacional F1APP de 1953 (era pré-Construtores, antes da criação oficial do Mundial de Construtores em 1958), Cooper Car Company figurou entre as equipes registradas na temporada sem somar pontos.",
+        "preparation": "A equipe registrou participação em 7 etapa(s) do calendário de 1953.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1953 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos associados à equipe na temporada de 1953 constam Stirling Moss, Ken Wharton, John Barber. No balanço operacional de equipes de 1953, encerrou na 4ª posição com 0 pontos, 0 vitória(s) e 0 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Classificação Operacional F1APP de 1953",
+            "summary": "4º lugar na classificação da temporada com 0 pontos em 7 etapa(s) registrada(s)."
+          }
+        ],
+        "legacy": "Participação registrada na Classificação Operacional F1APP de 1953 sem pontuação positiva."
+      },
+      "editorial_notes": "Registro em status partial (0 pontos): posição (4º), participação em 7 etapa(s) e presença na Classificação Operacional F1APP de 1953 são comprovadas pelas fontes citadas; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Em 1953 o campeonato oficial premiava apenas pilotos. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1953 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1953/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1953 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1953/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1953 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1953-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Connaught": {
+      "team_key": "Connaught",
+      "season": 1953,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Connaught Engineering",
+        "base": "Send, Surrey, Reino Unido",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Connaught Engineering participa da temporada de 1953 na Classificação Operacional F1APP com 6 etapa(s) registrada(s) e 0 pontos.",
+      "sections": {
+        "context": "Integrante da Classificação Operacional F1APP de 1953 (era pré-Construtores, antes da criação oficial do Mundial de Construtores em 1958), Connaught Engineering figurou entre as equipes registradas na temporada sem somar pontos.",
+        "preparation": "A equipe registrou participação em 6 etapa(s) do calendário de 1953.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1953 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos associados à equipe na temporada de 1953 constam Kenneth McAlpine, André Pilette, Johnny Claes. No balanço operacional de equipes de 1953, encerrou na 5ª posição com 0 pontos, 0 vitória(s) e 0 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Classificação Operacional F1APP de 1953",
+            "summary": "5º lugar na classificação da temporada com 0 pontos em 6 etapa(s) registrada(s)."
+          }
+        ],
+        "legacy": "Participação registrada na Classificação Operacional F1APP de 1953 sem pontuação positiva."
+      },
+      "editorial_notes": "Registro em status partial (0 pontos): posição (5º), participação em 6 etapa(s) e presença na Classificação Operacional F1APP de 1953 são comprovadas pelas fontes citadas; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Em 1953 o campeonato oficial premiava apenas pilotos. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1953 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1953/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1953 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1953/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1953 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1953-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "HWM": {
+      "team_key": "HWM",
+      "season": 1953,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Hersham and Walton Motors",
+        "base": "Walton-on-Thames, Reino Unido",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Hersham and Walton Motors participa da temporada de 1953 na Classificação Operacional F1APP com 6 etapa(s) registrada(s) e 0 pontos.",
+      "sections": {
+        "context": "Integrante da Classificação Operacional F1APP de 1953 (era pré-Construtores, antes da criação oficial do Mundial de Construtores em 1958), Hersham and Walton Motors figurou entre as equipes registradas na temporada sem somar pontos.",
+        "preparation": "A equipe registrou participação em 6 etapa(s) do calendário de 1953.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1953 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos associados à equipe na temporada de 1953 constam Peter Collins, Albert Scherrer, Paul Frère. No balanço operacional de equipes de 1953, encerrou na 6ª posição com 0 pontos, 0 vitória(s) e 0 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Classificação Operacional F1APP de 1953",
+            "summary": "6º lugar na classificação da temporada com 0 pontos em 6 etapa(s) registrada(s)."
+          }
+        ],
+        "legacy": "Participação registrada na Classificação Operacional F1APP de 1953 sem pontuação positiva."
+      },
+      "editorial_notes": "Registro em status partial (0 pontos): posição (6º), participação em 6 etapa(s) e presença na Classificação Operacional F1APP de 1953 são comprovadas pelas fontes citadas; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Em 1953 o campeonato oficial premiava apenas pilotos. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1953 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1953/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1953 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1953/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1953 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1953-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Veritas": {
+      "team_key": "Veritas",
+      "season": 1953,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Veritas",
+        "base": "Alemanha",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Veritas participa da temporada de 1953 na Classificação Operacional F1APP com 2 etapa(s) registrada(s) e 0 pontos.",
+      "sections": {
+        "context": "Integrante da Classificação Operacional F1APP de 1953 (era pré-Construtores, antes da criação oficial do Mundial de Construtores em 1958), Veritas figurou entre as equipes registradas na temporada sem somar pontos.",
+        "preparation": "A equipe registrou participação em 2 etapa(s) do calendário de 1953.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1953 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos associados à equipe na temporada de 1953 constam Hans Herrmann, Theo Helfrich, Wolfgang Seidel. No balanço operacional de equipes de 1953, encerrou na 7ª posição com 0 pontos, 0 vitória(s) e 0 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Classificação Operacional F1APP de 1953",
+            "summary": "7º lugar na classificação da temporada com 0 pontos em 2 etapa(s) registrada(s)."
+          }
+        ],
+        "legacy": "Participação registrada na Classificação Operacional F1APP de 1953 sem pontuação positiva."
+      },
+      "editorial_notes": "Registro em status partial (0 pontos): posição (7º), participação em 2 etapa(s) e presença na Classificação Operacional F1APP de 1953 são comprovadas pelas fontes citadas; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Em 1953 o campeonato oficial premiava apenas pilotos. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1953 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1953/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1953 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1953/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1953 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1953-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "OSCA": {
+      "team_key": "OSCA",
+      "season": 1953,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Officine Specializzate Costruzione Automobili (OSCA)",
+        "base": "Bolonha, Itália",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Officine Specializzate Costruzione Automobili (OSCA) participa da temporada de 1953 na Classificação Operacional F1APP com 2 etapa(s) registrada(s) e 0 pontos.",
+      "sections": {
+        "context": "Integrante da Classificação Operacional F1APP de 1953 (era pré-Construtores, antes da criação oficial do Mundial de Construtores em 1958), Officine Specializzate Costruzione Automobili (OSCA) figurou entre as equipes registradas na temporada sem somar pontos.",
+        "preparation": "A equipe registrou participação em 2 etapa(s) do calendário de 1953.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1953 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos associados à equipe na temporada de 1953 constam Louis Chiron, Élie Bayol. No balanço operacional de equipes de 1953, encerrou na 8ª posição com 0 pontos, 0 vitória(s) e 0 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Classificação Operacional F1APP de 1953",
+            "summary": "8º lugar na classificação da temporada com 0 pontos em 2 etapa(s) registrada(s)."
+          }
+        ],
+        "legacy": "Participação registrada na Classificação Operacional F1APP de 1953 sem pontuação positiva."
+      },
+      "editorial_notes": "Registro em status partial (0 pontos): posição (8º), participação em 2 etapa(s) e presença na Classificação Operacional F1APP de 1953 são comprovadas pelas fontes citadas; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Em 1953 o campeonato oficial premiava apenas pilotos. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1953 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1953/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1953 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1953/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1953 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1953-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "BMW": {
+      "team_key": "BMW",
+      "season": 1953,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "BMW",
+        "base": "Alemanha",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "BMW participa da temporada de 1953 na Classificação Operacional F1APP com 1 etapa(s) registrada(s) e 0 pontos.",
+      "sections": {
+        "context": "Integrante da Classificação Operacional F1APP de 1953 (era pré-Construtores, antes da criação oficial do Mundial de Construtores em 1958), BMW figurou entre as equipes registradas na temporada sem somar pontos.",
+        "preparation": "A equipe registrou participação em 1 etapa(s) do calendário de 1953.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1953 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos associados à equipe na temporada de 1953 constam Rudolf Krause, Ernst Klodwig. No balanço operacional de equipes de 1953, encerrou na 9ª posição com 0 pontos, 0 vitória(s) e 0 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Classificação Operacional F1APP de 1953",
+            "summary": "9º lugar na classificação da temporada com 0 pontos em 1 etapa(s) registrada(s)."
+          }
+        ],
+        "legacy": "Participação registrada na Classificação Operacional F1APP de 1953 sem pontuação positiva."
+      },
+      "editorial_notes": "Registro em status partial (0 pontos): posição (9º), participação em 1 etapa(s) e presença na Classificação Operacional F1APP de 1953 são comprovadas pelas fontes citadas; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Em 1953 o campeonato oficial premiava apenas pilotos. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1953 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1953/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1953 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1953/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1953 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1953-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "AFM": {
+      "team_key": "AFM",
+      "season": 1953,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Alex von Falkenhausen Motorenbau (AFM)",
+        "base": "Munique, Alemanha",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Alex von Falkenhausen Motorenbau (AFM) participa da temporada de 1953 na Classificação Operacional F1APP com 2 etapa(s) registrada(s) e 0 pontos.",
+      "sections": {
+        "context": "Integrante da Classificação Operacional F1APP de 1953 (era pré-Construtores, antes da criação oficial do Mundial de Construtores em 1958), Alex von Falkenhausen Motorenbau (AFM) figurou entre as equipes registradas na temporada sem somar pontos.",
+        "preparation": "A equipe registrou participação em 2 etapa(s) do calendário de 1953.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1953 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos associados à equipe na temporada de 1953 constam Hans von Stuck, Theo Fitzau, Günther Bechem. No balanço operacional de equipes de 1953, encerrou na 10ª posição com 0 pontos, 0 vitória(s) e 0 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Classificação Operacional F1APP de 1953",
+            "summary": "10º lugar na classificação da temporada com 0 pontos em 2 etapa(s) registrada(s)."
+          }
+        ],
+        "legacy": "Participação registrada na Classificação Operacional F1APP de 1953 sem pontuação positiva."
+      },
+      "editorial_notes": "Registro em status partial (0 pontos): posição (10º), participação em 2 etapa(s) e presença na Classificação Operacional F1APP de 1953 são comprovadas pelas fontes citadas; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Em 1953 o campeonato oficial premiava apenas pilotos. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1953 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1953/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1953 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1953/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1953 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1953-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Simca": {
+      "team_key": "Simca",
+      "season": 1953,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Simca-Gordini",
+        "base": "Paris, França",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Simca-Gordini participa da temporada de 1953 na Classificação Operacional F1APP com 2 etapa(s) registrada(s) e 0 pontos.",
+      "sections": {
+        "context": "Integrante da Classificação Operacional F1APP de 1953 (era pré-Construtores, antes da criação oficial do Mundial de Construtores em 1958), Simca-Gordini figurou entre as equipes registradas na temporada sem somar pontos.",
+        "preparation": "A equipe registrou participação em 2 etapa(s) do calendário de 1953.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1953 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos associados à equipe na temporada de 1953 constam Pablo Birger, Georges Berger. No balanço operacional de equipes de 1953, encerrou na 11ª posição com 0 pontos, 0 vitória(s) e 0 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Classificação Operacional F1APP de 1953",
+            "summary": "11º lugar na classificação da temporada com 0 pontos em 2 etapa(s) registrada(s)."
+          }
+        ],
+        "legacy": "Participação registrada na Classificação Operacional F1APP de 1953 sem pontuação positiva."
+      },
+      "editorial_notes": "Registro em status partial (0 pontos): posição (11º), participação em 2 etapa(s) e presença na Classificação Operacional F1APP de 1953 são comprovadas pelas fontes citadas; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Em 1953 o campeonato oficial premiava apenas pilotos. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1953 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1953/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1953 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1953/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1953 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1953-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "EMW": {
+      "team_key": "EMW",
+      "season": 1953,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Eisenacher Motorenwerk (EMW)",
+        "base": "Eisenach, Alemanha",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Eisenacher Motorenwerk (EMW) participa da temporada de 1953 na Classificação Operacional F1APP com 1 etapa(s) registrada(s) e 0 pontos.",
+      "sections": {
+        "context": "Integrante da Classificação Operacional F1APP de 1953 (era pré-Construtores, antes da criação oficial do Mundial de Construtores em 1958), Eisenacher Motorenwerk (EMW) figurou entre as equipes registradas na temporada sem somar pontos.",
+        "preparation": "A equipe registrou participação em 1 etapa(s) do calendário de 1953.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1953 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos associados à equipe na temporada de 1953 constam Edgar Barth. No balanço operacional de equipes de 1953, encerrou na 12ª posição com 0 pontos, 0 vitória(s) e 0 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Classificação Operacional F1APP de 1953",
+            "summary": "12º lugar na classificação da temporada com 0 pontos em 1 etapa(s) registrada(s)."
+          }
+        ],
+        "legacy": "Participação registrada na Classificação Operacional F1APP de 1953 sem pontuação positiva."
+      },
+      "editorial_notes": "Registro em status partial (0 pontos): posição (12º), participação em 1 etapa(s) e presença na Classificação Operacional F1APP de 1953 são comprovadas pelas fontes citadas; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Em 1953 o campeonato oficial premiava apenas pilotos. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1953 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1953/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1953 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1953/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1953 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1953-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
     }
   }
 }

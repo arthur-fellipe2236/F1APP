@@ -35,7 +35,14 @@
       "Ferrari",
       "Alfa Romeo",
       "Talbot-Lago",
-      "BRM"
+      "BRM",
+      "Simca",
+      "Maserati",
+      "ERA",
+      "HWM",
+      "OSCA",
+      "Alta",
+      "Veritas"
     ],
     "1952": [
       "Ferrari",
@@ -45,38 +52,71 @@
       "Connaught",
       "Frazer Nash",
       "HWM",
-      "Simca"
+      "Simca",
+      "Veritas",
+      "AFM",
+      "ERA",
+      "Alta",
+      "BMW",
+      "Aston Butterworth",
+      "OSCA"
     ],
     "1953": [
       "Ferrari",
       "Maserati",
-      "Gordini"
+      "Gordini",
+      "Cooper",
+      "Connaught",
+      "HWM",
+      "Veritas",
+      "OSCA",
+      "BMW",
+      "AFM",
+      "Simca",
+      "EMW"
     ],
     "1954": [
-      "Mercedes",
       "Ferrari",
+      "Mercedes",
       "Maserati",
-      "Gordini"
+      "Gordini",
+      "Vanwall",
+      "Cooper",
+      "Connaught",
+      "Klenk",
+      "HWM",
+      "Lancia"
     ],
     "1955": [
       "Mercedes",
       "Ferrari",
       "Maserati",
-      "Lancia"
+      "Lancia",
+      "Gordini",
+      "Vanwall",
+      "Cooper",
+      "Connaught",
+      "Arzani-Volpini"
     ],
     "1956": [
       "Ferrari",
       "Maserati",
       "Connaught",
       "Vanwall",
-      "Gordini"
+      "Gordini",
+      "Cooper",
+      "BRM",
+      "Bugatti",
+      "Emeryson"
     ],
     "1957": [
       "Maserati",
       "Vanwall",
       "Ferrari",
       "Connaught",
-      "Cooper"
+      "Cooper",
+      "BRM",
+      "Porsche"
     ],
     "1958": [
       "Vanwall",

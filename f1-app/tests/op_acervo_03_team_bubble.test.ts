@@ -80,10 +80,13 @@ test("filterTeamsWithPositivePoints exige points > 0 em 1952-2026 e exclui 0, nu
   ]
 
   const filtered1954 = filterTeamsWithPositivePoints(teams1954, standings1954, 1954)
+  const names1954 = filtered1954.map((t) => t.name)
   assert.deepEqual(
-    filtered1954.map((t) => t.name),
-    ["Ferrari", "Mercedes", "Maserati", "Gordini"],
+    names1954,
+    ["Ferrari", "Mercedes", "Maserati", "Gordini", "Vanwall", "Cooper", "Team Null"],
   )
+  assert.equal(new Set(names1954).size, names1954.length)
+  assert.ok(!names1954.includes("Kurtis Kraft"))
 
   const teams2026: Team[] = [
     { id: 1, name: "McLaren" },
@@ -101,7 +104,7 @@ test("filterTeamsWithPositivePoints exige points > 0 em 1952-2026 e exclui 0, nu
   assert.deepEqual(filterTeamsWithPositivePoints(teams2026, undefined, 2026), [])
 })
 
-test("Auditoria 1951: 4 equipes com pontuação positiva e 7 com zero pontos na API", () => {
+test("Elegibilidade 1951-1957: inclui todas as 11 equipes em teamStandings de 1951 (4 pontuadoras + 7 com 0 pontos), sem fallback nem duplicatas", () => {
   const teams1951: Team[] = [
     { id: 2, name: "Ferrari" },
     { id: 13, name: "Alfa Romeo" },
@@ -109,20 +112,36 @@ test("Auditoria 1951: 4 equipes com pontuação positiva e 7 com zero pontos na 
     { id: 81, name: "BRM" },
     { id: 155, name: "Simca" },
     { id: 123, name: "Maserati" },
+    { id: 150, name: "ERA" },
+    { id: 153, name: "HWM" },
+    { id: 179, name: "OSCA" },
+    { id: 151, name: "Alta" },
+    { id: 180, name: "Veritas" },
     { id: 130, name: "Kurtis Kraft" },
   ]
   const standings1951: TeamStanding[] = [
-    { position: 1, team_id: 2, team_name: "Ferrari", points: 46, wins: 3, podiums: 8, races: 7 },
-    { position: 2, team_id: 13, team_name: "Alfa Romeo", points: 44, wins: 5, podiums: 8, races: 7 },
+    { position: 1, team_id: 2, team_name: "Ferrari", points: 46, wins: 3, podiums: 13, races: 7 },
+    { position: 2, team_id: 13, team_name: "Alfa Romeo", points: 44, wins: 5, podiums: 11, races: 7 },
     { position: 3, team_id: 169, team_name: "Talbot-Lago", points: 3, wins: 0, podiums: 0, races: 7 },
     { position: 4, team_id: 81, team_name: "BRM", points: 2, wins: 0, podiums: 0, races: 2 },
     { position: 5, team_id: 155, team_name: "Simca", points: 0, wins: 0, podiums: 0, races: 4 },
     { position: 6, team_id: 123, team_name: "Maserati", points: 0, wins: 0, podiums: 0, races: 6 },
+    { position: 7, team_id: 150, team_name: "ERA", points: 0, wins: 0, podiums: 0, races: 2 },
+    { position: 8, team_id: 153, team_name: "HWM", points: 0, wins: 0, podiums: 0, races: 4 },
+    { position: 9, team_id: 179, name: "OSCA", team_name: "OSCA", points: 0, wins: 0, podiums: 0, races: 1 } as unknown as TeamStanding,
+    { position: 10, team_id: 151, team_name: "Alta", points: 0, wins: 0, podiums: 0, races: 1 },
+    { position: 11, team_id: 180, team_name: "Veritas", points: 0, wins: 0, podiums: 0, races: 1 },
   ]
-  assert.deepEqual(
-    filterTeamsWithPositivePoints(teams1951, standings1951, 1951).map((t) => t.name),
-    ["Ferrari", "Alfa Romeo", "Talbot-Lago", "BRM"],
-  )
+  const names1951 = filterTeamsWithPositivePoints(teams1951, standings1951, 1951).map((t) => t.name)
+  assert.deepEqual(names1951, [
+    "Ferrari", "Alfa Romeo", "Talbot-Lago", "BRM",
+    "Simca", "Maserati", "ERA", "HWM", "OSCA", "Alta", "Veritas",
+  ])
+  assert.equal(new Set(names1951).size, 11)
+  assert.ok(!names1951.includes("Kurtis Kraft"))
+  assert.deepEqual(filterTeamsWithPositivePoints(teams1951, [], 1951), [])
+  assert.deepEqual(filterTeamsWithPositivePoints(teams1951, null, 1957), [])
+  assert.deepEqual(filterTeamsWithPositivePoints(teams1951, undefined, 1953), [])
 })
 
 test("Sublote 1958-1963: inclui todas as equipes em teamStandings (incluindo 0 pontos), sem fallback nem duplicatas", () => {
