@@ -1,0 +1,474 @@
+{
+  "season": 1965,
+  "updated_at": "2026-12-28",
+  "teams": {
+    "Lotus": {
+      "team_key": "Lotus",
+      "season": 1965,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Team Lotus",
+        "base": "Cheshunt / Hethel, Reino Unido",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Team Lotus conquista o Campeonato de Construtores de 1965 com 54 ponto(s) e 6 vitória(s).",
+      "sections": {
+        "context": "Temporada de 10 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1965. Team Lotus constou na classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe registrou participação vinculada ao calendário de 1965 (10 etapa(s) oficial(is)) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1965 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1965 destacaram-se Jim Clark (54 pts, 6 vitória(s)), Mike Spence (10 pts, 0 vitória(s)), Richard Attwood (2 pts, 0 vitória(s)), Innes Ireland (0 pts, 0 vitória(s)). No balanço oficial da equipe em 1965, somou 54 ponto(s), 6 vitória(s) e 7 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 1965",
+            "summary": "1º lugar com 54 ponto(s), 6 vitória(s) e 7 pódio(s) na temporada (10 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "Team Lotus finalizou a temporada de 1965 na 1ª colocação do Campeonato de Construtores com 54 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (1º), pontos (54), vitórias (6) e pódios (7) em 1965 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1965 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1965/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1965 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1965/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1965 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1965/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1965 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1965-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "BRM": {
+      "team_key": "BRM",
+      "season": 1965,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "British Racing Motors",
+        "base": "Bourne, Reino Unido",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "British Racing Motors encerra o Campeonato de Construtores de 1965 na 2ª posição com 45 ponto(s).",
+      "sections": {
+        "context": "Temporada de 10 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1965. British Racing Motors constou na classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe registrou participação vinculada ao calendário de 1965 (10 etapa(s) oficial(is)) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1965 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1965 destacaram-se Graham Hill (40 pts, 2 vitória(s)), Jackie Stewart (33 pts, 1 vitória(s)), Masten Gregory (0 pts, 0 vitória(s)), Lucien Bianchi (0 pts, 0 vitória(s)). No balanço oficial da equipe em 1965, somou 45 ponto(s), 3 vitória(s) e 11 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 1965",
+            "summary": "2º lugar com 45 ponto(s), 3 vitória(s) e 11 pódio(s) na temporada (10 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "British Racing Motors finalizou a temporada de 1965 na 2ª colocação do Campeonato de Construtores com 45 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (2º), pontos (45), vitórias (3) e pódios (11) em 1965 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1965 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1965/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1965 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1965/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1965 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1965/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1965 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1965-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Brabham": {
+      "team_key": "Brabham",
+      "season": 1965,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Motor Racing Developments (Brabham)",
+        "base": "Chessington, Reino Unido",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Motor Racing Developments (Brabham) encerra o Campeonato de Construtores de 1965 na 3ª posição com 27 ponto(s).",
+      "sections": {
+        "context": "Temporada de 10 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1965. Motor Racing Developments (Brabham) constou na classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe registrou participação vinculada ao calendário de 1965 (10 etapa(s) oficial(is)) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1965 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1965 destacaram-se Dan Gurney (25 pts, 0 vitória(s)), Jack Brabham (9 pts, 0 vitória(s)), Denny Hulme (5 pts, 0 vitória(s)), Jo Siffert (5 pts, 0 vitória(s)). No balanço oficial da equipe em 1965, somou 27 ponto(s), 0 vitória(s) e 6 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 1965",
+            "summary": "3º lugar com 27 ponto(s), 0 vitória(s) e 6 pódio(s) na temporada (10 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "Motor Racing Developments (Brabham) finalizou a temporada de 1965 na 3ª colocação do Campeonato de Construtores com 27 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (3º), pontos (27), vitórias (0) e pódios (6) em 1965 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1965 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1965/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1965 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1965/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1965 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1965/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1965 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1965-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Ferrari": {
+      "team_key": "Ferrari",
+      "season": 1965,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Scuderia Ferrari",
+        "base": "Maranello, Itália",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Scuderia Ferrari encerra o Campeonato de Construtores de 1965 na 4ª posição com 26 ponto(s).",
+      "sections": {
+        "context": "Temporada de 10 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1965. Scuderia Ferrari constou na classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe registrou participação vinculada ao calendário de 1965 (10 etapa(s) oficial(is)) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1965 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1965 destacaram-se John Surtees (17 pts, 0 vitória(s)), Lorenzo Bandini (13 pts, 0 vitória(s)), Pedro Rodríguez (2 pts, 0 vitória(s)), Nino Vaccarella (0 pts, 0 vitória(s)). No balanço oficial da equipe em 1965, somou 26 ponto(s), 0 vitória(s) e 4 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 1965",
+            "summary": "4º lugar com 26 ponto(s), 0 vitória(s) e 4 pódio(s) na temporada (10 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "Scuderia Ferrari finalizou a temporada de 1965 na 4ª colocação do Campeonato de Construtores com 26 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (4º), pontos (26), vitórias (0) e pódios (4) em 1965 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1965 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1965/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1965 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1965/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1965 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1965/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1965 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1965-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Cooper": {
+      "team_key": "Cooper",
+      "season": 1965,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Cooper Car Company",
+        "base": "Surbiton, Reino Unido",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Cooper Car Company encerra o Campeonato de Construtores de 1965 na 5ª posição com 14 ponto(s).",
+      "sections": {
+        "context": "Temporada de 10 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1965. Cooper Car Company constou na classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe registrou participação vinculada ao calendário de 1965 (10 etapa(s) oficial(is)) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1965 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1965 destacaram-se Bruce McLaren (10 pts, 0 vitória(s)), Jochen Rindt (4 pts, 0 vitória(s)), John Rhodes (0 pts, 0 vitória(s)), John Love (0 pts, 0 vitória(s)). No balanço oficial da equipe em 1965, somou 14 ponto(s), 0 vitória(s) e 1 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 1965",
+            "summary": "5º lugar com 14 ponto(s), 0 vitória(s) e 1 pódio(s) na temporada (10 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "Cooper Car Company finalizou a temporada de 1965 na 5ª colocação do Campeonato de Construtores com 14 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (5º), pontos (14), vitórias (0) e pódios (1) em 1965 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1965 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1965/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1965 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1965/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1965 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1965/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1965 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1965-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Honda": {
+      "team_key": "Honda",
+      "season": 1965,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Honda R&D Co.",
+        "base": "Tóquio, Japão",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Honda R&D Co. encerra o Campeonato de Construtores de 1965 na 6ª posição com 11 ponto(s).",
+      "sections": {
+        "context": "Temporada de 10 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1965. Honda R&D Co. constou na classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe registrou participação vinculada ao calendário de 1965 (10 etapa(s) oficial(is)) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1965 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1965 destacaram-se Richie Ginther (11 pts, 1 vitória(s)), Ronnie Bucknum (2 pts, 0 vitória(s)). No balanço oficial da equipe em 1965, somou 11 ponto(s), 1 vitória(s) e 1 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 1965",
+            "summary": "6º lugar com 11 ponto(s), 1 vitória(s) e 1 pódio(s) na temporada (10 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "Honda R&D Co. finalizou a temporada de 1965 na 6ª colocação do Campeonato de Construtores com 11 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (6º), pontos (11), vitórias (1) e pódios (1) em 1965 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1965 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1965/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1965 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1965/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1965 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1965/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1965 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1965-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Alfa Romeo": {
+      "team_key": "Alfa Romeo",
+      "season": 1965,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Alfa Romeo",
+        "base": "Milão, Itália",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Alfa Romeo integra a classificação do Campeonato de Construtores de 1965 sem pontuação registrada (0 pontos).",
+      "sections": {
+        "context": "Temporada de 10 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1965. Alfa Romeo constou na classificação oficial de construtores da temporada sem pontos computados.",
+        "preparation": "A equipe registrou participação vinculada ao calendário de 1965 (10 etapa(s) oficial(is)) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1965 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1965 destacaram-se Peter de Klerk (0 pts, 0 vitória(s)). No balanço oficial da equipe em 1965, somou 0 ponto(s), 0 vitória(s) e 0 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 1965",
+            "summary": "7º lugar com 0 ponto(s), 0 vitória(s) e 0 pódio(s) na temporada (10 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "Alfa Romeo finalizou a temporada de 1965 na 7ª colocação do Campeonato de Construtores com 0 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (7º), pontos (0), vitórias (0) e pódios (0) em 1965 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1965 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1965/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1965 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1965/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1965 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1965/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1965 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1965-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "LDS-Alfa Romeo": {
+      "team_key": "LDS-Alfa Romeo",
+      "season": 1965,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "LDS-Alfa Romeo",
+        "base": "África do Sul",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "LDS-Alfa Romeo integra a classificação do Campeonato de Construtores de 1965 sem pontuação registrada (0 pontos).",
+      "sections": {
+        "context": "Temporada de 10 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1965. LDS-Alfa Romeo constou na classificação oficial de construtores da temporada sem pontos computados.",
+        "preparation": "A equipe registrou participação vinculada ao calendário de 1965 (10 etapa(s) oficial(is)) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1965 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1965 destacaram-se Sam Tingle (0 pts, 0 vitória(s)). No balanço oficial da equipe em 1965, somou 0 ponto(s), 0 vitória(s) e 0 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 1965",
+            "summary": "8º lugar com 0 ponto(s), 0 vitória(s) e 0 pódio(s) na temporada (10 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "LDS-Alfa Romeo finalizou a temporada de 1965 na 8ª colocação do Campeonato de Construtores com 0 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (8º), pontos (0), vitórias (0) e pódios (0) em 1965 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1965 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1965/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1965 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1965/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1965 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1965/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1965 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1965-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "RE": {
+      "team_key": "RE",
+      "season": 1965,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "RE",
+        "base": "África do Sul",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "RE integra a classificação do Campeonato de Construtores de 1965 sem pontuação registrada (0 pontos).",
+      "sections": {
+        "context": "Temporada de 10 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1965. RE constou na classificação oficial de construtores da temporada sem pontos computados.",
+        "preparation": "A equipe registrou participação vinculada ao calendário de 1965 (10 etapa(s) oficial(is)) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1965 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1965 destacaram-se Ray Reed (0 pts, 0 vitória(s)). No balanço oficial da equipe em 1965, somou 0 ponto(s), 0 vitória(s) e 0 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 1965",
+            "summary": "9º lugar com 0 ponto(s), 0 vitória(s) e 0 pódio(s) na temporada (10 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "RE finalizou a temporada de 1965 na 9ª colocação do Campeonato de Construtores com 0 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (9º), pontos (0), vitórias (0) e pódios (0) em 1965 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1965 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1965/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1965 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1965/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1965 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1965/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1965 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1965-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    }
+  }
+}

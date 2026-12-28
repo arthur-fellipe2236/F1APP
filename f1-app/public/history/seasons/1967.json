@@ -1,0 +1,630 @@
+{
+  "season": 1967,
+  "updated_at": "2026-12-28",
+  "teams": {
+    "Brabham": {
+      "team_key": "Brabham",
+      "season": 1967,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Motor Racing Developments (Brabham)",
+        "base": "Chessington, Reino Unido",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Motor Racing Developments (Brabham) conquista o Campeonato de Construtores de 1967 com 63 ponto(s) e 4 vitória(s).",
+      "sections": {
+        "context": "Temporada de 11 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1967. Motor Racing Developments (Brabham) constou na classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe registrou participação vinculada ao calendário de 1967 (11 etapa(s) oficial(is)) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1967 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1967 destacaram-se Denny Hulme (51 pts, 2 vitória(s)), Jack Brabham (46 pts, 2 vitória(s)), Bob Anderson (2 pts, 0 vitória(s)), Guy Ligier (1 pts, 0 vitória(s)). No balanço oficial da equipe em 1967, somou 63 ponto(s), 4 vitória(s) e 14 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 1967",
+            "summary": "1º lugar com 63 ponto(s), 4 vitória(s) e 14 pódio(s) na temporada (11 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "Motor Racing Developments (Brabham) finalizou a temporada de 1967 na 1ª colocação do Campeonato de Construtores com 63 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (1º), pontos (63), vitórias (4) e pódios (14) em 1967 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1967 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1967/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1967 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1967/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1967 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1967/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1967 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1967-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Lotus": {
+      "team_key": "Lotus",
+      "season": 1967,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Team Lotus",
+        "base": "Cheshunt / Hethel, Reino Unido",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Team Lotus encerra o Campeonato de Construtores de 1967 na 2ª posição com 50 ponto(s).",
+      "sections": {
+        "context": "Temporada de 11 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1967. Team Lotus constou na classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe registrou participação vinculada ao calendário de 1967 (11 etapa(s) oficial(is)) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1967 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1967 destacaram-se Jim Clark (41 pts, 4 vitória(s)), Graham Hill (15 pts, 0 vitória(s)), Jackie Oliver (0 pts, 0 vitória(s)), Giancarlo Baghetti (0 pts, 0 vitória(s)). No balanço oficial da equipe em 1967, somou 50 ponto(s), 4 vitória(s) e 7 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 1967",
+            "summary": "2º lugar com 50 ponto(s), 4 vitória(s) e 7 pódio(s) na temporada (11 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "Team Lotus finalizou a temporada de 1967 na 2ª colocação do Campeonato de Construtores com 50 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (2º), pontos (50), vitórias (4) e pódios (7) em 1967 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1967 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1967/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1967 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1967/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1967 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1967/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1967 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1967-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Cooper": {
+      "team_key": "Cooper",
+      "season": 1967,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Cooper Car Company",
+        "base": "Surbiton, Reino Unido",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Cooper Car Company encerra o Campeonato de Construtores de 1967 na 3ª posição com 28 ponto(s).",
+      "sections": {
+        "context": "Temporada de 11 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1967. Cooper Car Company constou na classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe registrou participação vinculada ao calendário de 1967 (11 etapa(s) oficial(is)) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1967 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1967 destacaram-se Pedro Rodríguez (15 pts, 1 vitória(s)), John Love (6 pts, 0 vitória(s)), Jo Siffert (6 pts, 0 vitória(s)), Jochen Rindt (6 pts, 0 vitória(s)). No balanço oficial da equipe em 1967, somou 28 ponto(s), 1 vitória(s) e 2 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 1967",
+            "summary": "3º lugar com 28 ponto(s), 1 vitória(s) e 2 pódio(s) na temporada (11 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "Cooper Car Company finalizou a temporada de 1967 na 3ª colocação do Campeonato de Construtores com 28 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (3º), pontos (28), vitórias (1) e pódios (2) em 1967 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1967 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1967/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1967 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1967/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1967 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1967/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1967 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1967-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Honda": {
+      "team_key": "Honda",
+      "season": 1967,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Honda R&D Co.",
+        "base": "Tóquio, Japão",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Honda R&D Co. encerra o Campeonato de Construtores de 1967 na 4ª posição com 20 ponto(s).",
+      "sections": {
+        "context": "Temporada de 11 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1967. Honda R&D Co. constou na classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe registrou participação vinculada ao calendário de 1967 (11 etapa(s) oficial(is)) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1967 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1967 destacaram-se John Surtees (20 pts, 1 vitória(s)). No balanço oficial da equipe em 1967, somou 20 ponto(s), 1 vitória(s) e 2 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 1967",
+            "summary": "4º lugar com 20 ponto(s), 1 vitória(s) e 2 pódio(s) na temporada (11 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "Honda R&D Co. finalizou a temporada de 1967 na 4ª colocação do Campeonato de Construtores com 20 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (4º), pontos (20), vitórias (1) e pódios (2) em 1967 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1967 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1967/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1967 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1967/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1967 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1967/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1967 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1967-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Ferrari": {
+      "team_key": "Ferrari",
+      "season": 1967,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Scuderia Ferrari",
+        "base": "Maranello, Itália",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Scuderia Ferrari encerra o Campeonato de Construtores de 1967 na 5ª posição com 20 ponto(s).",
+      "sections": {
+        "context": "Temporada de 11 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1967. Scuderia Ferrari constou na classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe registrou participação vinculada ao calendário de 1967 (11 etapa(s) oficial(is)) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1967 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1967 destacaram-se Chris Amon (20 pts, 0 vitória(s)), Mike Parkes (2 pts, 0 vitória(s)), Lorenzo Bandini (0 pts, 0 vitória(s)), Jonathan Williams (0 pts, 0 vitória(s)). No balanço oficial da equipe em 1967, somou 20 ponto(s), 0 vitória(s) e 4 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 1967",
+            "summary": "5º lugar com 20 ponto(s), 0 vitória(s) e 4 pódio(s) na temporada (11 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "Scuderia Ferrari finalizou a temporada de 1967 na 5ª colocação do Campeonato de Construtores com 20 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (5º), pontos (20), vitórias (0) e pódios (4) em 1967 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1967 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1967/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1967 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1967/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1967 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1967/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1967 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1967-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "BRM": {
+      "team_key": "BRM",
+      "season": 1967,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "British Racing Motors",
+        "base": "Bourne, Reino Unido",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "British Racing Motors encerra o Campeonato de Construtores de 1967 na 6ª posição com 17 ponto(s).",
+      "sections": {
+        "context": "Temporada de 11 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1967. British Racing Motors constou na classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe registrou participação vinculada ao calendário de 1967 (11 etapa(s) oficial(is)) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1967 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1967 destacaram-se Jackie Stewart (10 pts, 0 vitória(s)), Mike Spence (9 pts, 0 vitória(s)), Chris Irwin (2 pts, 0 vitória(s)), David Hobbs (0 pts, 0 vitória(s)). No balanço oficial da equipe em 1967, somou 17 ponto(s), 0 vitória(s) e 2 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 1967",
+            "summary": "6º lugar com 17 ponto(s), 0 vitória(s) e 2 pódio(s) na temporada (11 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "British Racing Motors finalizou a temporada de 1967 na 6ª colocação do Campeonato de Construtores com 17 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (6º), pontos (17), vitórias (0) e pódios (2) em 1967 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1967 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1967/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1967 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1967/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1967 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1967/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1967 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1967-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Eagle": {
+      "team_key": "Eagle",
+      "season": 1967,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Anglo American Racers (Eagle)",
+        "base": "Santa Ana, EUA / Rye, Reino Unido",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Anglo American Racers (Eagle) encerra o Campeonato de Construtores de 1967 na 7ª posição com 13 ponto(s).",
+      "sections": {
+        "context": "Temporada de 11 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1967. Anglo American Racers (Eagle) constou na classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe registrou participação vinculada ao calendário de 1967 (11 etapa(s) oficial(is)) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1967 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1967 destacaram-se Dan Gurney (13 pts, 1 vitória(s)), Ludovico Scarfiotti (1 pts, 0 vitória(s)), Al Pease (0 pts, 0 vitória(s)). No balanço oficial da equipe em 1967, somou 13 ponto(s), 1 vitória(s) e 2 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 1967",
+            "summary": "7º lugar com 13 ponto(s), 1 vitória(s) e 2 pódio(s) na temporada (11 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "Anglo American Racers (Eagle) finalizou a temporada de 1967 na 7ª colocação do Campeonato de Construtores com 13 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (7º), pontos (13), vitórias (1) e pódios (2) em 1967 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1967 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1967/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1967 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1967/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1967 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1967/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1967 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1967-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "McLaren": {
+      "team_key": "McLaren",
+      "season": 1967,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Bruce McLaren Motor Racing",
+        "base": "Colnbrook, Reino Unido",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Bruce McLaren Motor Racing encerra o Campeonato de Construtores de 1967 na 8ª posição com 3 ponto(s).",
+      "sections": {
+        "context": "Temporada de 11 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1967. Bruce McLaren Motor Racing constou na classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe registrou participação vinculada ao calendário de 1967 (11 etapa(s) oficial(is)) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1967 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1967 destacaram-se Bruce McLaren (3 pts, 0 vitória(s)), Jean-Pierre Beltoise (0 pts, 0 vitória(s)). No balanço oficial da equipe em 1967, somou 3 ponto(s), 0 vitória(s) e 0 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 1967",
+            "summary": "8º lugar com 3 ponto(s), 0 vitória(s) e 0 pódio(s) na temporada (11 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "Bruce McLaren Motor Racing finalizou a temporada de 1967 na 8ª colocação do Campeonato de Construtores com 3 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (8º), pontos (3), vitórias (0) e pódios (0) em 1967 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1967 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1967/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1967 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1967/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1967 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1967/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1967 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1967-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "LDS-Climax": {
+      "team_key": "LDS-Climax",
+      "season": 1967,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "LDS-Climax",
+        "base": "África do Sul",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "LDS-Climax integra a classificação do Campeonato de Construtores de 1967 sem pontuação registrada (0 pontos).",
+      "sections": {
+        "context": "Temporada de 11 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1967. LDS-Climax constou na classificação oficial de construtores da temporada sem pontos computados.",
+        "preparation": "A equipe registrou participação vinculada ao calendário de 1967 (11 etapa(s) oficial(is)) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1967 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1967 destacaram-se Sam Tingle (0 pts, 0 vitória(s)). No balanço oficial da equipe em 1967, somou 0 ponto(s), 0 vitória(s) e 0 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 1967",
+            "summary": "9º lugar com 0 ponto(s), 0 vitória(s) e 0 pódio(s) na temporada (11 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "LDS-Climax finalizou a temporada de 1967 na 9ª colocação do Campeonato de Construtores com 0 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (9º), pontos (0), vitórias (0) e pódios (0) em 1967 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1967 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1967/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1967 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1967/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1967 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1967/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1967 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1967-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Lola": {
+      "team_key": "Lola",
+      "season": 1967,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Lola Cars",
+        "base": "Huntingdon, Reino Unido",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Lola Cars integra a classificação do Campeonato de Construtores de 1967 sem pontuação registrada (0 pontos).",
+      "sections": {
+        "context": "Temporada de 11 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1967. Lola Cars constou na classificação oficial de construtores da temporada sem pontos computados.",
+        "preparation": "A equipe registrou participação vinculada ao calendário de 1967 (11 etapa(s) oficial(is)) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1967 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1967 destacaram-se Hubert Hahne (0 pts, 0 vitória(s)). No balanço oficial da equipe em 1967, somou 0 ponto(s), 0 vitória(s) e 0 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 1967",
+            "summary": "10º lugar com 0 ponto(s), 0 vitória(s) e 0 pódio(s) na temporada (11 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "Lola Cars finalizou a temporada de 1967 na 10ª colocação do Campeonato de Construtores com 0 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (10º), pontos (0), vitórias (0) e pódios (0) em 1967 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1967 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1967/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1967 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1967/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1967 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1967/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1967 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1967-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Matra": {
+      "team_key": "Matra",
+      "season": 1967,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Equipe Matra Sports",
+        "base": "Vélizy-Villacoublay, França",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Equipe Matra Sports integra a classificação do Campeonato de Construtores de 1967 sem pontuação registrada (0 pontos).",
+      "sections": {
+        "context": "Temporada de 11 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1967. Equipe Matra Sports constou na classificação oficial de construtores da temporada sem pontos computados.",
+        "preparation": "A equipe registrou participação vinculada ao calendário de 1967 (11 etapa(s) oficial(is)) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1967 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1967 destacaram-se Johnny Servoz-Gavin (0 pts, 0 vitória(s)), Jo Schlesser (0 pts, 0 vitória(s)). No balanço oficial da equipe em 1967, somou 0 ponto(s), 0 vitória(s) e 0 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 1967",
+            "summary": "11º lugar com 0 ponto(s), 0 vitória(s) e 0 pódio(s) na temporada (11 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "Equipe Matra Sports finalizou a temporada de 1967 na 11ª colocação do Campeonato de Construtores com 0 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (11º), pontos (0), vitórias (0) e pódios (0) em 1967 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1967 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1967/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1967 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1967/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1967 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1967/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1967 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1967-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Protos": {
+      "team_key": "Protos",
+      "season": 1967,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Protos",
+        "base": "Alemanha",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Protos integra a classificação do Campeonato de Construtores de 1967 sem pontuação registrada (0 pontos).",
+      "sections": {
+        "context": "Temporada de 11 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1967. Protos constou na classificação oficial de construtores da temporada sem pontos computados.",
+        "preparation": "A equipe registrou participação vinculada ao calendário de 1967 (11 etapa(s) oficial(is)) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1967 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1967 destacaram-se Brian Hart (0 pts, 0 vitória(s)), Kurt Ahrens (0 pts, 0 vitória(s)). No balanço oficial da equipe em 1967, somou 0 ponto(s), 0 vitória(s) e 0 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 1967",
+            "summary": "12º lugar com 0 ponto(s), 0 vitória(s) e 0 pódio(s) na temporada (11 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "Protos finalizou a temporada de 1967 na 12ª colocação do Campeonato de Construtores com 0 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (12º), pontos (0), vitórias (0) e pódios (0) em 1967 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1967 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1967/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1967 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1967/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1967 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1967/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1967 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1967-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    }
+  }
+}

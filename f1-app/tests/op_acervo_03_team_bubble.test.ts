@@ -6,6 +6,7 @@ import {
   filterTeamsWithPositivePoints,
   getSeasonClassificationNote,
   getSeasonClassificationTitle,
+  mergeTeamsWithStandings,
 } from "../src/lib/historical-team-modal"
 
 function test(name: string, fn: () => void) {
@@ -173,6 +174,46 @@ test("Sublote 1958-1963: inclui todas as equipes em teamStandings (incluindo 0 p
   assert.ok(!names.includes("Sem Classificação"))
   assert.deepEqual(filterTeamsWithPositivePoints(teams1958, [], 1958), [])
   assert.deepEqual(filterTeamsWithPositivePoints(teams1958, null, 1963), [])
+})
+
+test("Lote 1964-1969: inclui todas as equipes em teamStandings (incluindo 0 pontos) e resolve divergência de /teams em 1967-1968", () => {
+  const teams1967FromApi: Team[] = [
+    { id: 53, name: "Brabham" },
+    { id: 26, name: "Lotus" },
+    { id: 100, name: "Cooper" },
+    { id: 32, name: "Honda" },
+    { id: 2, name: "Ferrari" },
+    { id: 81, name: "BRM" },
+    { id: 102, name: "Eagle" },
+    { id: 104, name: "LDS-Climax" },
+    { id: 52, name: "Lola" },
+    { id: 95, name: "Matra" },
+    { id: 999, name: "Fora da Classificação" },
+  ]
+  const standings1967: TeamStanding[] = [
+    { position: 1, team_id: 53, team_name: "Brabham", points: 63, wins: 4, podiums: 14, races: 11 },
+    { position: 2, team_id: 26, team_name: "Lotus", points: 50, wins: 4, podiums: 7, races: 11 },
+    { position: 3, team_id: 100, team_name: "Cooper", points: 28, wins: 1, podiums: 2, races: 11 },
+    { position: 4, team_id: 32, team_name: "Honda", points: 20, wins: 1, podiums: 2, races: 9 },
+    { position: 5, team_id: 2, team_name: "Ferrari", points: 20, wins: 0, podiums: 4, races: 9 },
+    { position: 6, team_id: 81, team_name: "BRM", points: 17, wins: 0, podiums: 2, races: 11 },
+    { position: 7, team_id: 102, team_name: "Eagle", points: 13, wins: 1, podiums: 2, races: 9 },
+    { position: 8, team_id: 8, team_name: "McLaren", points: 3, wins: 0, podiums: 0, races: 7 },
+    { position: 9, team_id: 104, team_name: "LDS-Climax", points: 0, wins: 0, podiums: 0, races: 1 },
+    { position: 10, team_id: 52, team_name: "Lola", points: 0, wins: 0, podiums: 0, races: 2 },
+    { position: 11, team_id: 95, team_name: "Matra", points: 0, wins: 0, podiums: 0, races: 3 },
+    { position: 12, team_id: 105, team_name: "Protos", points: 0, wins: 0, podiums: 0, races: 1 },
+  ]
+  const merged1967 = mergeTeamsWithStandings(teams1967FromApi, standings1967)
+  const names1967 = filterTeamsWithPositivePoints(merged1967, standings1967, 1967).map((t) => t.name)
+  assert.equal(names1967.length, 12)
+  assert.ok(names1967.includes("McLaren"))
+  assert.ok(names1967.includes("Protos"))
+  assert.ok(!names1967.includes("Fora da Classificação"))
+  assert.equal(new Set(names1967).size, 12)
+
+  assert.deepEqual(filterTeamsWithPositivePoints(merged1967, [], 1967), [])
+  assert.deepEqual(filterTeamsWithPositivePoints(merged1967, null, 1969), [])
 })
 test("Regras históricas: 1950-1957 = Classificação Operacional F1APP; 1958+ = Campeonato de Construtores", () => {
   assert.equal(getSeasonClassificationTitle(1950), "Classificação Operacional F1APP")
