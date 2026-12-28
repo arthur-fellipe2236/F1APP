@@ -771,14 +771,22 @@ export function EditorialHistoricalGallery({
                 viewportHeight: viewportSize.height,
                 measuredWidth: bubbleSize?.width,
                 measuredHeight: bubbleSize?.height,
+                preferredWidth: 440,
               })
             : null
+        const safeDesktopTop = desktopLayout
+          ? Math.max(desktopLayout.top, 96)
+          : undefined
+        const safeDesktopMaxHeight =
+          desktopLayout && safeDesktopTop != null
+            ? Math.min(desktopLayout.maxHeight, Math.max(240, viewportSize.height - safeDesktopTop - 12))
+            : undefined
         const desktopStyle = desktopLayout
           ? {
-              top: `${desktopLayout.top}px`,
+              top: `${safeDesktopTop}px`,
               left: `${desktopLayout.left}px`,
               width: `${desktopLayout.width}px`,
-              maxHeight: `${desktopLayout.maxHeight}px`,
+              maxHeight: `${safeDesktopMaxHeight}px`,
             }
           : undefined
 
@@ -790,13 +798,13 @@ export function EditorialHistoricalGallery({
             aria-label={`Histórico de ${officialName} (${selectedSeason})`}
             style={desktopStyle}
             className={cn(
-              "fixed z-[60] rounded-xl border border-[var(--border-medium)] bg-[var(--bg-surface)] text-[var(--text-headline)] shadow-2xl p-3.5 space-y-3 overflow-y-auto",
+              "fixed z-[60] rounded-2xl border border-slate-900/20 border-t-[3px] border-t-[#e10600] bg-white text-slate-900 shadow-[0_24px_60px_rgba(15,23,42,0.28)] p-4 sm:p-5 space-y-3.5 overflow-y-auto dark:border-white/25 dark:border-t-[#e10600] dark:bg-[#141923] dark:text-white dark:shadow-[0_24px_60px_rgba(0,0,0,0.85)]",
               !isDesktop && "inset-x-3 bottom-20 max-h-[72dvh]",
             )}
           >
-            <div className="flex items-start justify-between gap-2.5">
-              <div className="flex items-center gap-2.5 min-w-0">
-                <div className="h-10 w-12 shrink-0 rounded-md bg-black/30 border border-[var(--border-fine)] flex items-center justify-center p-1 overflow-hidden">
+            <div className="flex items-start justify-between gap-3">
+              <div className="flex items-center gap-3 min-w-0">
+                <div className="h-[52px] w-[60px] shrink-0 rounded-[10px] bg-slate-100 border border-slate-900/15 flex items-center justify-center p-1.5 overflow-hidden dark:bg-[#0d1118] dark:border-white/15">
                   {bubbleLogoPath && !bubbleLogoBroken ? (
                     <img
                       src={bubbleLogoPath}
@@ -804,14 +812,16 @@ export function EditorialHistoricalGallery({
                       className="max-h-full max-w-full object-contain"
                     />
                   ) : (
-                    <ImageOff className="h-3.5 w-3.5 text-[var(--text-muted)]" aria-hidden="true" />
+                    <ImageOff className="h-4 w-4 text-slate-500 dark:text-slate-400" aria-hidden="true" />
                   )}
                 </div>
                 <div className="min-w-0">
-                  <div className="text-[10px] font-mono uppercase tracking-wider text-[var(--theme-primary)]">
+                  <div className="text-[11px] font-mono font-bold uppercase tracking-[0.08em] text-[#e10600] dark:text-[#ff6b66]">
                     Temporada {selectedSeason}
                   </div>
-                  <h4 className="text-sm font-bold leading-tight truncate">{officialName}</h4>
+                  <h4 className="editorial-title-serif text-lg sm:text-[20px] font-bold leading-tight line-clamp-2">
+                    {officialName}
+                  </h4>
                 </div>
               </div>
               <button
@@ -821,32 +831,32 @@ export function EditorialHistoricalGallery({
                   bubbleTriggerRef.current?.focus()
                 }}
                 aria-label="Fechar resumo histórico"
-                className="rounded-md p-1 text-[var(--text-muted)] hover:text-[var(--text-headline)] hover:bg-white/5 cursor-pointer"
+                className="h-8 w-8 shrink-0 inline-flex items-center justify-center rounded-lg border border-slate-900/15 bg-slate-100 text-slate-700 hover:text-slate-950 hover:bg-slate-200 dark:border-white/20 dark:bg-[#1e2533] dark:text-slate-200 dark:hover:text-white dark:hover:bg-white/10 cursor-pointer transition-colors"
               >
                 <X className="h-4 w-4" aria-hidden="true" />
               </button>
             </div>
 
-            <div className="rounded-lg border border-[var(--border-fine)] bg-[var(--bg-surface-elevated)] p-2.5 space-y-1.5">
-              <div className="flex items-center justify-between gap-2 text-[10px] font-mono uppercase tracking-wider text-[var(--text-muted)]">
-                <span className="inline-flex items-center gap-1">
-                  <Trophy className="h-3 w-3 text-amber-400" aria-hidden="true" />
+            <div className="rounded-xl border border-slate-900/15 bg-[#f4f5f7] p-3.5 space-y-2 dark:border-white/15 dark:bg-[#1b2230]">
+              <div className="flex items-center justify-between gap-2 text-[11.5px] font-mono font-bold uppercase tracking-[0.06em] text-amber-700 dark:text-amber-400">
+                <span className="inline-flex items-center gap-1.5">
+                  <Trophy className="h-3.5 w-3.5 text-amber-500 dark:text-amber-400 shrink-0" aria-hidden="true" />
                   <span>{classificationTitle}</span>
                 </span>
                 {preConstructors && (
-                  <span className="rounded border border-amber-500/30 bg-amber-500/10 px-1.5 py-0.5 text-[9px] text-amber-300">
+                  <span className="rounded border border-amber-600/35 bg-amber-500/15 px-1.5 py-0.5 text-[10.5px] font-bold text-amber-800 dark:border-amber-400/35 dark:text-amber-200">
                     Pré-1958
                   </span>
                 )}
               </div>
 
               {standingsLoading ? (
-                <div className="h-8 rounded bg-white/5 animate-pulse" />
+                <div className="h-10 rounded bg-slate-200 dark:bg-white/10 animate-pulse" />
               ) : teamStanding ? (
-                <div className="grid grid-cols-4 gap-1.5 text-xs pt-0.5">
+                <div className="grid grid-cols-4 gap-2.5 pt-0.5">
                   <div>
-                    <span className="block text-[10px] text-[var(--text-muted)]">Pos.</span>
-                    <strong className="font-mono">
+                    <span className="block text-[11.5px] text-slate-600 dark:text-slate-300">Pos.</span>
+                    <strong className="font-mono text-[17px] font-bold text-slate-950 dark:text-white">
                       {teamStanding.excluded
                         ? teamStanding.position_text || "EXCL"
                         : teamStanding.position != null
@@ -855,60 +865,66 @@ export function EditorialHistoricalGallery({
                     </strong>
                   </div>
                   <div>
-                    <span className="block text-[10px] text-[var(--text-muted)]">Pontos</span>
-                    <strong className="font-mono">{teamStanding.points}</strong>
+                    <span className="block text-[11.5px] text-slate-600 dark:text-slate-300">Pontos</span>
+                    <strong className="font-mono text-[17px] font-bold text-slate-950 dark:text-white">
+                      {teamStanding.points}
+                    </strong>
                   </div>
                   <div>
-                    <span className="block text-[10px] text-[var(--text-muted)]">Vitórias</span>
-                    <strong className="font-mono">{teamStanding.wins}</strong>
+                    <span className="block text-[11.5px] text-slate-600 dark:text-slate-300">Vitórias</span>
+                    <strong className="font-mono text-[17px] font-bold text-slate-950 dark:text-white">
+                      {teamStanding.wins}
+                    </strong>
                   </div>
                   <div>
-                    <span className="block text-[10px] text-[var(--text-muted)]">Pódios</span>
-                    <strong className="font-mono">{teamStanding.podiums}</strong>
+                    <span className="block text-[11.5px] text-slate-600 dark:text-slate-300">Pódios</span>
+                    <strong className="font-mono text-[17px] font-bold text-slate-950 dark:text-white">
+                      {teamStanding.podiums}
+                    </strong>
                   </div>
                 </div>
               ) : (
-                <p className="text-[11px] text-[var(--text-muted)]">
+                <p className="text-xs text-slate-600 dark:text-slate-300">
                   Classificação indisponível para {selectedSeason}.
                 </p>
               )}
 
               {classificationNote && (
-                <p className="text-[10px] leading-snug text-[var(--text-muted)]">
+                <p className="pt-2 border-t border-slate-900/10 dark:border-white/10 text-[11.5px] leading-snug text-slate-600 dark:text-slate-300">
                   {classificationNote}
                 </p>
               )}
             </div>
 
             {narrativeLoading ? (
-              <div className="h-10 rounded bg-white/5 animate-pulse" />
+              <div className="h-12 rounded bg-slate-200 dark:bg-white/10 animate-pulse" />
             ) : (
-              <p className="text-xs leading-relaxed text-[var(--text-body)] line-clamp-3">
+              <p className="text-[13.5px] leading-relaxed text-slate-800 dark:text-slate-200 line-clamp-4">
                 {narrative?.sections?.context ||
                   narrative?.headline ||
                   `${officialName} integrou a temporada de ${selectedSeason} da Fórmula 1. Abra a ficha completa para consultar história, campanha e números.`}
               </p>
             )}
 
-            <div className="flex flex-wrap items-center gap-1.5 pt-1 border-t border-[var(--border-fine)]">
+            <div className="flex flex-wrap items-center gap-2 pt-3 border-t border-slate-900/10 dark:border-white/15">
               <button
                 type="button"
                 onClick={() => handleOpenFullModal(bubbleTeam, "historia")}
-                className="flex-1 rounded-md bg-[var(--theme-primary)] px-2.5 py-1.5 text-[11px] font-semibold text-white hover:opacity-90 transition-opacity cursor-pointer"
+                className="flex-1 rounded-lg bg-[#e10600] px-3.5 py-2.5 text-[13px] font-bold text-white hover:opacity-90 transition-opacity cursor-pointer"
               >
                 Abrir ficha completa
               </button>
               <button
                 type="button"
                 onClick={() => handleOpenFullModal(bubbleTeam, "campanha")}
-                className="rounded-md border border-[var(--border-medium)] px-2 py-1.5 text-[11px] font-medium hover:bg-white/5 cursor-pointer"
+                className="rounded-lg border border-slate-900/20 bg-slate-100 px-3 py-2 text-[12.5px] font-semibold text-slate-900 hover:bg-slate-200 dark:border-white/20 dark:bg-[#1e2533] dark:text-slate-100 dark:hover:bg-white/10 cursor-pointer transition-colors"
               >
                 Campanha
               </button>
               <button
                 type="button"
                 onClick={() => handleOpenFullModal(bubbleTeam, "numeros")}
-                className="rounded-md border border-[var(--border-medium)] px-2 py-1.5 text-[11px] font-medium hover:bg-white/5 cursor-pointer"
+                className="rounded-lg border border-slate-900/20 bg-slate-100 px-3 py-2 text-[12.5px] font-semibold text-slate-900 hover:bg-slate-200 dark:border-white/20 dark:bg-[#1e2533] dark:text-slate-100 dark:hover:bg-white/10 cursor-pointer transition-colors"
               >
                 Números
               </button>
