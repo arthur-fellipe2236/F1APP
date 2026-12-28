@@ -1,0 +1,474 @@
+{
+  "season": 2003,
+  "updated_at": "2026-12-28",
+  "teams": {
+    "Ferrari": {
+      "team_key": "Ferrari",
+      "season": 2003,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Ferrari",
+        "base": "Maranello, Itália",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Ferrari conquista o Campeonato de Construtores de 2003 com 158 ponto(s) e 8 vitória(s).",
+      "sections": {
+        "context": "Temporada de 16 etapa(s) do Campeonato de Construtores da Fórmula 1 em 2003. Ferrari integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 2003 (16 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 2003 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 2003 destacaram-se Michael Schumacher (93 pts, 6 vitória(s)), Rubens Barrichello (65 pts, 2 vitória(s)). No balanço oficial da equipe em 2003, somou 158 ponto(s), 8 vitória(s) e 16 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 2003",
+            "summary": "1º lugar com 158 ponto(s), 8 vitória(s) e 16 pódio(s) na temporada (16 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "Ferrari finalizou a temporada de 2003 na 1ª colocação do Campeonato de Construtores com 158 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (1º), pontos (158), vitórias (8) e pódios (16) em 2003 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "2003 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2003/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2003 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2003/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2003 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2003/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2003 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/2003-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Williams": {
+      "team_key": "Williams",
+      "season": 2003,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Williams",
+        "base": "Grove, Reino Unido",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Williams encerra o Campeonato de Construtores de 2003 na 2ª posição com 144 ponto(s).",
+      "sections": {
+        "context": "Temporada de 16 etapa(s) do Campeonato de Construtores da Fórmula 1 em 2003. Williams integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 2003 (16 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 2003 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 2003 destacaram-se Juan Pablo Montoya (82 pts, 2 vitória(s)), Ralf Schumacher (58 pts, 2 vitória(s)), Marc Gené (4 pts, 0 vitória(s)). No balanço oficial da equipe em 2003, somou 144 ponto(s), 4 vitória(s) e 12 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 2003",
+            "summary": "2º lugar com 144 ponto(s), 4 vitória(s) e 12 pódio(s) na temporada (16 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "Williams finalizou a temporada de 2003 na 2ª colocação do Campeonato de Construtores com 144 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (2º), pontos (144), vitórias (4) e pódios (12) em 2003 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "2003 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2003/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2003 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2003/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2003 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2003/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2003 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/2003-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "McLaren": {
+      "team_key": "McLaren",
+      "season": 2003,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "McLaren",
+        "base": "Woking, Reino Unido",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "McLaren encerra o Campeonato de Construtores de 2003 na 3ª posição com 142 ponto(s).",
+      "sections": {
+        "context": "Temporada de 16 etapa(s) do Campeonato de Construtores da Fórmula 1 em 2003. McLaren integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 2003 (16 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 2003 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 2003 destacaram-se Kimi Räikkönen (91 pts, 1 vitória(s)), David Coulthard (51 pts, 1 vitória(s)). No balanço oficial da equipe em 2003, somou 142 ponto(s), 2 vitória(s) e 13 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 2003",
+            "summary": "3º lugar com 142 ponto(s), 2 vitória(s) e 13 pódio(s) na temporada (16 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "McLaren finalizou a temporada de 2003 na 3ª colocação do Campeonato de Construtores com 142 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (3º), pontos (142), vitórias (2) e pódios (13) em 2003 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "2003 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2003/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2003 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2003/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2003 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2003/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2003 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/2003-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Renault": {
+      "team_key": "Renault",
+      "season": 2003,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Renault",
+        "base": "Enstone, França",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Renault encerra o Campeonato de Construtores de 2003 na 4ª posição com 88 ponto(s).",
+      "sections": {
+        "context": "Temporada de 16 etapa(s) do Campeonato de Construtores da Fórmula 1 em 2003. Renault integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 2003 (16 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 2003 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 2003 destacaram-se Fernando Alonso (55 pts, 1 vitória(s)), Jarno Trulli (33 pts, 0 vitória(s)). No balanço oficial da equipe em 2003, somou 88 ponto(s), 1 vitória(s) e 5 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 2003",
+            "summary": "4º lugar com 88 ponto(s), 1 vitória(s) e 5 pódio(s) na temporada (16 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "Renault finalizou a temporada de 2003 na 4ª colocação do Campeonato de Construtores com 88 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (4º), pontos (88), vitórias (1) e pódios (5) em 2003 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "2003 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2003/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2003 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2003/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2003 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2003/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2003 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/2003-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "BAR": {
+      "team_key": "BAR",
+      "season": 2003,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "BAR",
+        "base": "Brackley, Reino Unido",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "BAR encerra o Campeonato de Construtores de 2003 na 5ª posição com 26 ponto(s).",
+      "sections": {
+        "context": "Temporada de 16 etapa(s) do Campeonato de Construtores da Fórmula 1 em 2003. BAR integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 2003 (16 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 2003 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 2003 destacaram-se Jenson Button (17 pts, 0 vitória(s)), Jacques Villeneuve (6 pts, 0 vitória(s)), Takuma Sato (3 pts, 0 vitória(s)). No balanço oficial da equipe em 2003, somou 26 ponto(s), 0 vitória(s) e 0 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 2003",
+            "summary": "5º lugar com 26 ponto(s), 0 vitória(s) e 0 pódio(s) na temporada (16 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "BAR finalizou a temporada de 2003 na 5ª colocação do Campeonato de Construtores com 26 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (5º), pontos (26), vitórias (0) e pódios (0) em 2003 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "2003 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2003/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2003 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2003/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2003 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2003/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2003 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/2003-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Sauber": {
+      "team_key": "Sauber",
+      "season": 2003,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Sauber",
+        "base": "Hinwil, Suíça",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Sauber encerra o Campeonato de Construtores de 2003 na 6ª posição com 19 ponto(s).",
+      "sections": {
+        "context": "Temporada de 16 etapa(s) do Campeonato de Construtores da Fórmula 1 em 2003. Sauber integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 2003 (16 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 2003 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 2003 destacaram-se Heinz-Harald Frentzen (13 pts, 0 vitória(s)), Nick Heidfeld (6 pts, 0 vitória(s)). No balanço oficial da equipe em 2003, somou 19 ponto(s), 0 vitória(s) e 1 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 2003",
+            "summary": "6º lugar com 19 ponto(s), 0 vitória(s) e 1 pódio(s) na temporada (16 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "Sauber finalizou a temporada de 2003 na 6ª colocação do Campeonato de Construtores com 19 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (6º), pontos (19), vitórias (0) e pódios (1) em 2003 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "2003 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2003/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2003 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2003/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2003 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2003/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2003 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/2003-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Jaguar": {
+      "team_key": "Jaguar",
+      "season": 2003,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Jaguar",
+        "base": "Milton Keynes, Reino Unido",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Jaguar encerra o Campeonato de Construtores de 2003 na 7ª posição com 18 ponto(s).",
+      "sections": {
+        "context": "Temporada de 16 etapa(s) do Campeonato de Construtores da Fórmula 1 em 2003. Jaguar integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 2003 (16 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 2003 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 2003 destacaram-se Mark Webber (17 pts, 0 vitória(s)), Justin Wilson (1 pts, 0 vitória(s)), Antônio Pizzonia (0 pts, 0 vitória(s)). No balanço oficial da equipe em 2003, somou 18 ponto(s), 0 vitória(s) e 0 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 2003",
+            "summary": "7º lugar com 18 ponto(s), 0 vitória(s) e 0 pódio(s) na temporada (16 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "Jaguar finalizou a temporada de 2003 na 7ª colocação do Campeonato de Construtores com 18 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (7º), pontos (18), vitórias (0) e pódios (0) em 2003 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "2003 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2003/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2003 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2003/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2003 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2003/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2003 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/2003-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Toyota": {
+      "team_key": "Toyota",
+      "season": 2003,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Toyota",
+        "base": "Colônia, Alemanha",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Toyota encerra o Campeonato de Construtores de 2003 na 8ª posição com 16 ponto(s).",
+      "sections": {
+        "context": "Temporada de 16 etapa(s) do Campeonato de Construtores da Fórmula 1 em 2003. Toyota integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 2003 (16 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 2003 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 2003 destacaram-se Cristiano da Matta (10 pts, 0 vitória(s)), Olivier Panis (6 pts, 0 vitória(s)). No balanço oficial da equipe em 2003, somou 16 ponto(s), 0 vitória(s) e 0 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 2003",
+            "summary": "8º lugar com 16 ponto(s), 0 vitória(s) e 0 pódio(s) na temporada (16 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "Toyota finalizou a temporada de 2003 na 8ª colocação do Campeonato de Construtores com 16 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (8º), pontos (16), vitórias (0) e pódios (0) em 2003 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "2003 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2003/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2003 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2003/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2003 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2003/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2003 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/2003-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Jordan": {
+      "team_key": "Jordan",
+      "season": 2003,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Jordan",
+        "base": "Silverstone, Irlanda",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Jordan encerra o Campeonato de Construtores de 2003 na 9ª posição com 13 ponto(s).",
+      "sections": {
+        "context": "Temporada de 16 etapa(s) do Campeonato de Construtores da Fórmula 1 em 2003. Jordan integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 2003 (16 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 2003 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 2003 destacaram-se Giancarlo Fisichella (12 pts, 1 vitória(s)), Ralph Firman (1 pts, 0 vitória(s)), Zsolt Baumgartner (0 pts, 0 vitória(s)). No balanço oficial da equipe em 2003, somou 13 ponto(s), 1 vitória(s) e 1 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 2003",
+            "summary": "9º lugar com 13 ponto(s), 1 vitória(s) e 1 pódio(s) na temporada (16 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "Jordan finalizou a temporada de 2003 na 9ª colocação do Campeonato de Construtores com 13 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (9º), pontos (13), vitórias (1) e pódios (1) em 2003 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "2003 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2003/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2003 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2003/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2003 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2003/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2003 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/2003-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    }
+  }
+}

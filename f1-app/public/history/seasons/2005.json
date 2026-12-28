@@ -1,0 +1,526 @@
+{
+  "season": 2005,
+  "updated_at": "2026-12-28",
+  "teams": {
+    "Renault": {
+      "team_key": "Renault",
+      "season": 2005,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Renault",
+        "base": "Enstone, França",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Renault conquista o Campeonato de Construtores de 2005 com 191 ponto(s) e 8 vitória(s).",
+      "sections": {
+        "context": "Temporada de 19 etapa(s) do Campeonato de Construtores da Fórmula 1 em 2005. Renault integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 2005 (19 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 2005 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 2005 destacaram-se Fernando Alonso (133 pts, 7 vitória(s)), Giancarlo Fisichella (58 pts, 1 vitória(s)). No balanço oficial da equipe em 2005, somou 191 ponto(s), 8 vitória(s) e 18 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 2005",
+            "summary": "1º lugar com 191 ponto(s), 8 vitória(s) e 18 pódio(s) na temporada (19 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "Renault finalizou a temporada de 2005 na 1ª colocação do Campeonato de Construtores com 191 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (1º), pontos (191), vitórias (8) e pódios (18) em 2005 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "2005 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2005/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2005 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2005/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2005 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2005/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2005 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/2005-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "McLaren": {
+      "team_key": "McLaren",
+      "season": 2005,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "McLaren",
+        "base": "Woking, Reino Unido",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "McLaren encerra o Campeonato de Construtores de 2005 na 2ª posição com 182 ponto(s).",
+      "sections": {
+        "context": "Temporada de 19 etapa(s) do Campeonato de Construtores da Fórmula 1 em 2005. McLaren integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 2005 (19 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 2005 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 2005 destacaram-se Kimi Räikkönen (112 pts, 7 vitória(s)), Juan Pablo Montoya (60 pts, 3 vitória(s)), Alexander Wurz (6 pts, 0 vitória(s)), Pedro de la Rosa (4 pts, 0 vitória(s)). No balanço oficial da equipe em 2005, somou 182 ponto(s), 10 vitória(s) e 18 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 2005",
+            "summary": "2º lugar com 182 ponto(s), 10 vitória(s) e 18 pódio(s) na temporada (19 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "McLaren finalizou a temporada de 2005 na 2ª colocação do Campeonato de Construtores com 182 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (2º), pontos (182), vitórias (10) e pódios (18) em 2005 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "2005 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2005/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2005 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2005/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2005 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2005/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2005 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/2005-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Ferrari": {
+      "team_key": "Ferrari",
+      "season": 2005,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Ferrari",
+        "base": "Maranello, Itália",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Ferrari encerra o Campeonato de Construtores de 2005 na 3ª posição com 100 ponto(s).",
+      "sections": {
+        "context": "Temporada de 19 etapa(s) do Campeonato de Construtores da Fórmula 1 em 2005. Ferrari integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 2005 (19 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 2005 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 2005 destacaram-se Michael Schumacher (62 pts, 1 vitória(s)), Rubens Barrichello (38 pts, 0 vitória(s)). No balanço oficial da equipe em 2005, somou 100 ponto(s), 1 vitória(s) e 9 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 2005",
+            "summary": "3º lugar com 100 ponto(s), 1 vitória(s) e 9 pódio(s) na temporada (19 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "Ferrari finalizou a temporada de 2005 na 3ª colocação do Campeonato de Construtores com 100 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (3º), pontos (100), vitórias (1) e pódios (9) em 2005 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "2005 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2005/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2005 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2005/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2005 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2005/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2005 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/2005-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Toyota": {
+      "team_key": "Toyota",
+      "season": 2005,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Toyota",
+        "base": "Colônia, Alemanha",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Toyota encerra o Campeonato de Construtores de 2005 na 4ª posição com 88 ponto(s).",
+      "sections": {
+        "context": "Temporada de 19 etapa(s) do Campeonato de Construtores da Fórmula 1 em 2005. Toyota integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 2005 (19 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 2005 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 2005 destacaram-se Ralf Schumacher (45 pts, 0 vitória(s)), Jarno Trulli (43 pts, 0 vitória(s)), Ricardo Zonta (0 pts, 0 vitória(s)). No balanço oficial da equipe em 2005, somou 88 ponto(s), 0 vitória(s) e 5 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 2005",
+            "summary": "4º lugar com 88 ponto(s), 0 vitória(s) e 5 pódio(s) na temporada (19 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "Toyota finalizou a temporada de 2005 na 4ª colocação do Campeonato de Construtores com 88 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (4º), pontos (88), vitórias (0) e pódios (5) em 2005 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "2005 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2005/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2005 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2005/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2005 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2005/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2005 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/2005-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Williams": {
+      "team_key": "Williams",
+      "season": 2005,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Williams",
+        "base": "Grove, Reino Unido",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Williams encerra o Campeonato de Construtores de 2005 na 5ª posição com 66 ponto(s).",
+      "sections": {
+        "context": "Temporada de 19 etapa(s) do Campeonato de Construtores da Fórmula 1 em 2005. Williams integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 2005 (19 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 2005 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 2005 destacaram-se Mark Webber (36 pts, 0 vitória(s)), Nick Heidfeld (28 pts, 0 vitória(s)), Antônio Pizzonia (2 pts, 0 vitória(s)). No balanço oficial da equipe em 2005, somou 66 ponto(s), 0 vitória(s) e 4 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 2005",
+            "summary": "5º lugar com 66 ponto(s), 0 vitória(s) e 4 pódio(s) na temporada (19 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "Williams finalizou a temporada de 2005 na 5ª colocação do Campeonato de Construtores com 66 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (5º), pontos (66), vitórias (0) e pódios (4) em 2005 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "2005 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2005/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2005 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2005/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2005 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2005/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2005 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/2005-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "BAR": {
+      "team_key": "BAR",
+      "season": 2005,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "BAR",
+        "base": "Brackley, Reino Unido",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "BAR encerra o Campeonato de Construtores de 2005 na 6ª posição com 38 ponto(s).",
+      "sections": {
+        "context": "Temporada de 19 etapa(s) do Campeonato de Construtores da Fórmula 1 em 2005. BAR integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 2005 (19 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 2005 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 2005 destacaram-se Jenson Button (37 pts, 0 vitória(s)), Takuma Sato (1 pts, 0 vitória(s)), Anthony Davidson (0 pts, 0 vitória(s)). No balanço oficial da equipe em 2005, somou 38 ponto(s), 0 vitória(s) e 2 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 2005",
+            "summary": "6º lugar com 38 ponto(s), 0 vitória(s) e 2 pódio(s) na temporada (19 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "BAR finalizou a temporada de 2005 na 6ª colocação do Campeonato de Construtores com 38 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (6º), pontos (38), vitórias (0) e pódios (2) em 2005 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "2005 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2005/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2005 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2005/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2005 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2005/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2005 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/2005-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Red Bull Racing": {
+      "team_key": "Red Bull Racing",
+      "season": 2005,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Red Bull Racing",
+        "base": "Milton Keynes, Reino Unido",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Red Bull Racing encerra o Campeonato de Construtores de 2005 na 7ª posição com 34 ponto(s).",
+      "sections": {
+        "context": "Temporada de 19 etapa(s) do Campeonato de Construtores da Fórmula 1 em 2005. Red Bull Racing integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 2005 (19 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 2005 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 2005 destacaram-se David Coulthard (24 pts, 0 vitória(s)), Christian Klien (9 pts, 0 vitória(s)), Vitantonio Liuzzi (1 pts, 0 vitória(s)). No balanço oficial da equipe em 2005, somou 34 ponto(s), 0 vitória(s) e 0 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 2005",
+            "summary": "7º lugar com 34 ponto(s), 0 vitória(s) e 0 pódio(s) na temporada (19 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "Red Bull Racing finalizou a temporada de 2005 na 7ª colocação do Campeonato de Construtores com 34 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (7º), pontos (34), vitórias (0) e pódios (0) em 2005 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "2005 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2005/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2005 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2005/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2005 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2005/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2005 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/2005-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Sauber": {
+      "team_key": "Sauber",
+      "season": 2005,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Sauber",
+        "base": "Hinwil, Suíça",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Sauber encerra o Campeonato de Construtores de 2005 na 8ª posição com 20 ponto(s).",
+      "sections": {
+        "context": "Temporada de 19 etapa(s) do Campeonato de Construtores da Fórmula 1 em 2005. Sauber integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 2005 (19 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 2005 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 2005 destacaram-se Felipe Massa (11 pts, 0 vitória(s)), Jacques Villeneuve (9 pts, 0 vitória(s)). No balanço oficial da equipe em 2005, somou 20 ponto(s), 0 vitória(s) e 0 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 2005",
+            "summary": "8º lugar com 20 ponto(s), 0 vitória(s) e 0 pódio(s) na temporada (19 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "Sauber finalizou a temporada de 2005 na 8ª colocação do Campeonato de Construtores com 20 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (8º), pontos (20), vitórias (0) e pódios (0) em 2005 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "2005 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2005/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2005 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2005/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2005 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2005/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2005 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/2005-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Jordan": {
+      "team_key": "Jordan",
+      "season": 2005,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Jordan",
+        "base": "Silverstone, Irlanda",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Jordan encerra o Campeonato de Construtores de 2005 na 9ª posição com 12 ponto(s).",
+      "sections": {
+        "context": "Temporada de 19 etapa(s) do Campeonato de Construtores da Fórmula 1 em 2005. Jordan integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 2005 (19 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 2005 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 2005 destacaram-se Tiago Monteiro (7 pts, 0 vitória(s)), Narain Karthikeyan (5 pts, 0 vitória(s)). No balanço oficial da equipe em 2005, somou 12 ponto(s), 0 vitória(s) e 1 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 2005",
+            "summary": "9º lugar com 12 ponto(s), 0 vitória(s) e 1 pódio(s) na temporada (19 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "Jordan finalizou a temporada de 2005 na 9ª colocação do Campeonato de Construtores com 12 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (9º), pontos (12), vitórias (0) e pódios (1) em 2005 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "2005 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2005/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2005 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2005/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2005 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2005/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2005 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/2005-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Minardi": {
+      "team_key": "Minardi",
+      "season": 2005,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Minardi",
+        "base": "Faenza, Itália",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Minardi encerra o Campeonato de Construtores de 2005 na 10ª posição com 7 ponto(s).",
+      "sections": {
+        "context": "Temporada de 19 etapa(s) do Campeonato de Construtores da Fórmula 1 em 2005. Minardi integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 2005 (19 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 2005 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 2005 destacaram-se Christijan Albers (4 pts, 0 vitória(s)), Patrick Friesacher (3 pts, 0 vitória(s)), Robert Doornbos (0 pts, 0 vitória(s)). No balanço oficial da equipe em 2005, somou 7 ponto(s), 0 vitória(s) e 0 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 2005",
+            "summary": "10º lugar com 7 ponto(s), 0 vitória(s) e 0 pódio(s) na temporada (19 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "Minardi finalizou a temporada de 2005 na 10ª colocação do Campeonato de Construtores com 7 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (10º), pontos (7), vitórias (0) e pódios (0) em 2005 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "2005 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2005/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2005 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2005/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2005 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2005/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2005 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/2005-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    }
+  }
+}
