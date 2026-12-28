@@ -369,6 +369,8 @@ export const TEAM_SEASON_LOGOS: Record<string, Record<number, TeamLogoAsset>> = 
     2010: { url: "/teams/historical/2010_mercedes.png", color: "#0A141A", className: "object-contain p-0.5 filter-none" },
     2011: { url: "/teams/historical/2010_mercedes.png", color: "#0A141A", className: "object-contain p-0.5 filter-none" },
     ...Object.fromEntries(Array.from({ length: 8 }, (_, i) => [2012 + i, { url: "/teams/historical/2012_mercedes.png", color: "#0A141A", className: "object-contain p-0.5 filter-none" }])),
+    ...Object.fromEntries(Array.from({ length: 6 }, (_, i) => [2020 + i, { url: "/teams/historical/2020_2025_mercedes.png", color: "#0A141A", className: "object-contain p-0.5 filter-none" }])),
+    ...Object.fromEntries(Array.from({ length: 2 }, (_, i) => [2026 + i, { url: "/teams/historical/2026_mercedes.png", color: "#0A141A", className: "object-contain p-0.5 filter-none" }])),
   },
   "Red Bull": {
     ...Object.fromEntries(Array.from({ length: 13 }, (_, i) => [2005 + i, { url: "/teams/red_bull_racing_classic.svg", color: "#001A30", className: "object-contain p-0.5 filter-none" }])),

@@ -200,19 +200,20 @@ test('6. OP-08.06D2: Homologação Integrada dos Novos Ativos Promovidos (T2, T3
 
   const merc2020 = teamLogo('Mercedes', 2020);
   assert.ok(merc2020);
-  assert.equal(merc2020?.url, '/teams/mercedes_amg_petronas.svg');
+  assert.equal(merc2020?.url, '/teams/historical/2020_2025_mercedes.png');
 
   const merc2024 = teamLogo('Mercedes', 2024);
   assert.ok(merc2024);
-  assert.equal(merc2024?.url, '/teams/mercedes_amg_petronas.svg');
+  assert.equal(merc2024?.url, '/teams/historical/2020_2025_mercedes.png');
 
   const merc2026 = teamLogo('Mercedes', 2026);
   assert.ok(merc2026);
-  assert.equal(merc2026?.url, '/teams/mercedes_amg_petronas.svg');
+  assert.equal(merc2026?.url, '/teams/historical/2026_mercedes.png');
 
   assert.notEqual(merc1954?.url, merc2014?.url);
   assert.notEqual(merc2010?.url, merc2012?.url);
   assert.notEqual(merc2019?.url, merc2020?.url);
+  assert.notEqual(merc2024?.url, merc2026?.url);
 
   // Alpine 2021-2026
   const alp2021 = teamLogo('Alpine', 2021);
