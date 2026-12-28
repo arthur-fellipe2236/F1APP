@@ -73,7 +73,12 @@
     2018,
     2019,
     2020,
-    2021
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
   ],
   "entries": {
     "1950": [
@@ -2388,6 +2393,328 @@
       "Haas": {
         "status": "partial",
         "headline": "Haas encerra o Campeonato de Construtores de 2021 na 10ª posição com 0 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      }
+    },
+    "2022": {
+      "Red Bull Racing": {
+        "status": "partial",
+        "headline": "Red Bull Racing conquista o Campeonato de Construtores de 2022 com 759 ponto(s) e 17 vitória(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "Ferrari": {
+        "status": "partial",
+        "headline": "Ferrari encerra o Campeonato de Construtores de 2022 na 2ª posição com 554 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "Mercedes": {
+        "status": "partial",
+        "headline": "Mercedes encerra o Campeonato de Construtores de 2022 na 3ª posição com 515 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "Alpine": {
+        "status": "partial",
+        "headline": "Alpine encerra o Campeonato de Construtores de 2022 na 4ª posição com 173 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "McLaren": {
+        "status": "partial",
+        "headline": "McLaren encerra o Campeonato de Construtores de 2022 na 5ª posição com 159 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "Alfa Romeo": {
+        "status": "partial",
+        "headline": "Alfa Romeo encerra o Campeonato de Construtores de 2022 na 6ª posição com 55 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "Aston Martin": {
+        "status": "partial",
+        "headline": "Aston Martin encerra o Campeonato de Construtores de 2022 na 7ª posição com 55 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "Haas": {
+        "status": "partial",
+        "headline": "Haas encerra o Campeonato de Construtores de 2022 na 8ª posição com 37 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "AlphaTauri": {
+        "status": "partial",
+        "headline": "AlphaTauri encerra o Campeonato de Construtores de 2022 na 9ª posição com 35 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "Williams": {
+        "status": "partial",
+        "headline": "Williams encerra o Campeonato de Construtores de 2022 na 10ª posição com 8 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      }
+    },
+    "2023": {
+      "Red Bull Racing": {
+        "status": "partial",
+        "headline": "Red Bull Racing conquista o Campeonato de Construtores de 2023 com 860 ponto(s) e 21 vitória(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "Mercedes": {
+        "status": "partial",
+        "headline": "Mercedes encerra o Campeonato de Construtores de 2023 na 2ª posição com 409 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "Ferrari": {
+        "status": "partial",
+        "headline": "Ferrari encerra o Campeonato de Construtores de 2023 na 3ª posição com 406 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "McLaren": {
+        "status": "partial",
+        "headline": "McLaren encerra o Campeonato de Construtores de 2023 na 4ª posição com 302 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "Aston Martin": {
+        "status": "partial",
+        "headline": "Aston Martin encerra o Campeonato de Construtores de 2023 na 5ª posição com 280 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "Alpine": {
+        "status": "partial",
+        "headline": "Alpine encerra o Campeonato de Construtores de 2023 na 6ª posição com 120 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "Williams": {
+        "status": "partial",
+        "headline": "Williams encerra o Campeonato de Construtores de 2023 na 7ª posição com 28 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "AlphaTauri": {
+        "status": "partial",
+        "headline": "AlphaTauri encerra o Campeonato de Construtores de 2023 na 8ª posição com 25 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "Alfa Romeo": {
+        "status": "partial",
+        "headline": "Alfa Romeo encerra o Campeonato de Construtores de 2023 na 9ª posição com 16 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "Haas": {
+        "status": "partial",
+        "headline": "Haas encerra o Campeonato de Construtores de 2023 na 10ª posição com 12 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      }
+    },
+    "2024": {
+      "McLaren": {
+        "status": "partial",
+        "headline": "McLaren conquista o Campeonato de Construtores de 2024 com 666 ponto(s) e 6 vitória(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "Ferrari": {
+        "status": "partial",
+        "headline": "Ferrari encerra o Campeonato de Construtores de 2024 na 2ª posição com 652 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "Red Bull Racing": {
+        "status": "partial",
+        "headline": "Red Bull Racing encerra o Campeonato de Construtores de 2024 na 3ª posição com 589 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "Mercedes": {
+        "status": "partial",
+        "headline": "Mercedes encerra o Campeonato de Construtores de 2024 na 4ª posição com 468 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "Aston Martin": {
+        "status": "partial",
+        "headline": "Aston Martin encerra o Campeonato de Construtores de 2024 na 5ª posição com 94 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "Alpine": {
+        "status": "partial",
+        "headline": "Alpine encerra o Campeonato de Construtores de 2024 na 6ª posição com 65 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "Haas": {
+        "status": "partial",
+        "headline": "Haas encerra o Campeonato de Construtores de 2024 na 7ª posição com 58 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "RB": {
+        "status": "partial",
+        "headline": "RB encerra o Campeonato de Construtores de 2024 na 8ª posição com 46 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "Williams": {
+        "status": "partial",
+        "headline": "Williams encerra o Campeonato de Construtores de 2024 na 9ª posição com 17 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "Sauber": {
+        "status": "partial",
+        "headline": "Sauber encerra o Campeonato de Construtores de 2024 na 10ª posição com 4 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "Kick Sauber": {
+        "status": "partial",
+        "headline": "Kick Sauber encerra o Campeonato de Construtores de 2024 na 11ª posição com 0 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      }
+    },
+    "2025": {
+      "McLaren": {
+        "status": "partial",
+        "headline": "McLaren conquista o Campeonato de Construtores de 2025 com 833 ponto(s) e 14 vitória(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "Red Bull Racing": {
+        "status": "partial",
+        "headline": "Red Bull Racing encerra o Campeonato de Construtores de 2025 na 2ª posição com 502 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "Mercedes": {
+        "status": "partial",
+        "headline": "Mercedes encerra o Campeonato de Construtores de 2025 na 3ª posição com 469 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "Ferrari": {
+        "status": "partial",
+        "headline": "Ferrari encerra o Campeonato de Construtores de 2025 na 4ª posição com 398 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "Williams": {
+        "status": "partial",
+        "headline": "Williams encerra o Campeonato de Construtores de 2025 na 5ª posição com 137 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "Aston Martin": {
+        "status": "partial",
+        "headline": "Aston Martin encerra o Campeonato de Construtores de 2025 na 6ª posição com 89 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "Haas": {
+        "status": "partial",
+        "headline": "Haas encerra o Campeonato de Construtores de 2025 na 7ª posição com 79 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "Kick Sauber": {
+        "status": "partial",
+        "headline": "Kick Sauber encerra o Campeonato de Construtores de 2025 na 8ª posição com 70 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "Racing Bulls": {
+        "status": "partial",
+        "headline": "Racing Bulls encerra o Campeonato de Construtores de 2025 na 9ª posição com 41 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "Alpine": {
+        "status": "partial",
+        "headline": "Alpine encerra o Campeonato de Construtores de 2025 na 10ª posição com 22 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      }
+    },
+    "2026": {
+      "Mercedes": {
+        "status": "partial",
+        "headline": "Mercedes conquista o Campeonato de Construtores de 2026 com 734 ponto(s) e 13 vitória(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "Ferrari": {
+        "status": "partial",
+        "headline": "Ferrari encerra o Campeonato de Construtores de 2026 na 2ª posição com 545 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "McLaren": {
+        "status": "partial",
+        "headline": "McLaren encerra o Campeonato de Construtores de 2026 na 3ª posição com 486 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "Red Bull Racing": {
+        "status": "partial",
+        "headline": "Red Bull Racing encerra o Campeonato de Construtores de 2026 na 4ª posição com 485 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "Racing Bulls": {
+        "status": "partial",
+        "headline": "Racing Bulls encerra o Campeonato de Construtores de 2026 na 5ª posição com 116 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "Alpine": {
+        "status": "partial",
+        "headline": "Alpine encerra o Campeonato de Construtores de 2026 na 6ª posição com 89 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "Haas": {
+        "status": "partial",
+        "headline": "Haas encerra o Campeonato de Construtores de 2026 na 7ª posição com 32 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "Audi": {
+        "status": "partial",
+        "headline": "Audi encerra o Campeonato de Construtores de 2026 na 8ª posição com 29 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "Williams": {
+        "status": "partial",
+        "headline": "Williams encerra o Campeonato de Construtores de 2026 na 9ª posição com 16 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "Aston Martin": {
+        "status": "partial",
+        "headline": "Aston Martin encerra o Campeonato de Construtores de 2026 na 10ª posição com 7 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "Cadillac": {
+        "status": "partial",
+        "headline": "Cadillac encerra o Campeonato de Construtores de 2026 na 11ª posição com 0 ponto(s).",
         "photo_count": 0,
         "source_count": 4
       }
