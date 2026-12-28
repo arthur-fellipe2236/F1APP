@@ -939,7 +939,7 @@ export function EditorialHistoricalGallery({
           if (!open) handleCloseModal()
         }}
       >
-        <DialogContent className="sm:max-w-2xl !flex !flex-col !max-h-[90dvh] !overflow-hidden p-3 sm:p-5 bg-[var(--bg-surface)] text-[var(--text-headline)] border border-[var(--border-medium)]">
+        <DialogContent className="sm:max-w-3xl !flex !flex-col !max-h-[90dvh] !overflow-hidden rounded-2xl border border-slate-900/15 border-t-[3px] border-t-[#e10600] bg-white p-4 sm:p-6 text-slate-900 shadow-2xl dark:border-white/15 dark:border-t-[#e10600] dark:bg-[#141923] dark:text-white">
           {selectedTeam && selectedSeason != null && (() => {
             const narrative = findNarrativeForTeam(
               seasonNarratives,
@@ -980,35 +980,35 @@ export function EditorialHistoricalGallery({
               : "Em curadoria"
 
             return (
-              <div className="flex flex-col min-h-0 flex-1 gap-3 overflow-hidden">
+              <div className="flex flex-col min-h-0 flex-1 gap-4 overflow-hidden">
                 <DialogHeader className="pr-10 shrink-0">
-                  <div className="flex items-start gap-3">
-                    <div className="h-12 w-16 sm:h-14 sm:w-20 shrink-0 rounded-lg bg-black/30 border border-[var(--border-fine)] flex items-center justify-center p-1.5 sm:p-2 overflow-hidden">
+                  <div className="flex items-start gap-3.5">
+                    <div className="h-14 w-20 sm:h-16 sm:w-24 shrink-0 rounded-xl border border-slate-900/10 bg-slate-100 dark:border-white/10 dark:bg-[#0d1118] flex items-center justify-center p-2 overflow-hidden">
                       {modalLogoPath && !modalLogoBroken ? (
                         <img
                           src={modalLogoPath}
                           alt={`Logo ${officialName} (${selectedSeason})`}
                           onError={() => markLogoBroken(modalBrokenKey)}
-                          className="max-h-9 sm:max-h-10 max-w-full object-contain"
+                          className="max-h-10 sm:max-h-12 max-w-full object-contain"
                         />
                       ) : (
-                        <ImageOff className="h-4 w-4 text-[var(--text-muted)]" aria-hidden="true" />
+                        <ImageOff className="h-5 w-5 text-slate-400 dark:text-slate-500" aria-hidden="true" />
                       )}
                     </div>
                     <div className="min-w-0 flex-1">
-                      <div className="flex flex-wrap items-center gap-1.5 sm:gap-2">
-                        <span className="font-mono text-[10px] font-bold uppercase tracking-wider text-[var(--theme-primary)]">
+                      <div className="flex flex-wrap items-center gap-2">
+                        <span className="font-mono text-[11px] font-bold uppercase tracking-wider text-[#c8100a] dark:text-[#ff4d45]">
                           Fórmula 1 • Temporada {selectedSeason}
                         </span>
-                        <span className="inline-flex items-center rounded-full border border-[var(--border-fine)] bg-[var(--bg-surface-elevated)] px-2 py-0.5 text-[10px] font-mono uppercase text-[var(--text-muted)]">
+                        <span className="inline-flex items-center rounded-full border border-slate-900/15 bg-slate-100 px-2.5 py-0.5 text-[10.5px] font-mono font-semibold uppercase text-slate-700 dark:border-white/15 dark:bg-[#1b2230] dark:text-slate-300">
                           {statusBadgeLabel}
                         </span>
                       </div>
-                      <DialogTitle className="text-base sm:text-lg font-bold leading-tight text-[var(--text-headline)] mt-0.5">
+                      <DialogTitle className="text-xl sm:text-2xl font-bold leading-snug text-slate-900 dark:text-white mt-1">
                         {officialName}
                       </DialogTitle>
                       {registeredName && officialName !== registeredName && (
-                        <DialogDescription className="text-xs text-[var(--text-muted)]">
+                        <DialogDescription className="text-xs sm:text-[13px] text-slate-600 dark:text-slate-300 mt-0.5">
                           Registro no manifesto: {registeredName}
                         </DialogDescription>
                       )}
@@ -1016,36 +1016,36 @@ export function EditorialHistoricalGallery({
                   </div>
                 </DialogHeader>
 
-                <div className="flex-1 min-h-0 overflow-y-auto pr-1 space-y-3">
+                <div className="flex-1 min-h-0 overflow-y-auto pr-1 space-y-4">
                   {narrative?.headline && (
-                    <p className="text-xs sm:text-sm leading-relaxed text-[var(--text-body)] border-l-2 border-[var(--theme-primary)] pl-3">
+                    <p className="text-sm sm:text-[15px] leading-relaxed text-slate-700 dark:text-slate-200 border-l-[3px] border-[#e10600] pl-3.5 py-0.5">
                       {narrative.headline}
                     </p>
                   )}
 
-                  <div className="grid grid-cols-1 sm:grid-cols-3 gap-2 text-xs">
-                    <div className="rounded-lg border border-[var(--border-fine)] bg-[var(--bg-surface-elevated)] p-2 sm:p-2.5 space-y-0.5">
-                      <div className="flex items-center gap-1.5 text-[10px] font-mono uppercase text-[var(--text-muted)]">
-                        <Building2 className="h-3 w-3" aria-hidden="true" />
+                  <div className="grid grid-cols-1 sm:grid-cols-3 gap-2.5 text-sm">
+                    <div className="rounded-xl border border-slate-900/10 bg-[#f4f5f7] p-3 sm:p-3.5 space-y-1 dark:border-white/10 dark:bg-[#1b2230]">
+                      <div className="flex items-center gap-1.5 text-[11px] font-mono font-semibold uppercase tracking-wider text-slate-600 dark:text-slate-300">
+                        <Building2 className="h-3.5 w-3.5" aria-hidden="true" />
                         <span>Sede</span>
                       </div>
-                      <div className="font-medium text-[var(--text-headline)]">{identity.base}</div>
+                      <div className="text-[13px] sm:text-sm font-semibold text-slate-900 dark:text-white leading-snug">{identity.base}</div>
                     </div>
-                    <div className="rounded-lg border border-[var(--border-fine)] bg-[var(--bg-surface-elevated)] p-2 sm:p-2.5 space-y-0.5">
-                      <div className="flex items-center gap-1.5 text-[10px] font-mono uppercase text-[var(--text-muted)]">
-                        <Cpu className="h-3 w-3" aria-hidden="true" />
+                    <div className="rounded-xl border border-slate-900/10 bg-[#f4f5f7] p-3 sm:p-3.5 space-y-1 dark:border-white/10 dark:bg-[#1b2230]">
+                      <div className="flex items-center gap-1.5 text-[11px] font-mono font-semibold uppercase tracking-wider text-slate-600 dark:text-slate-300">
+                        <Cpu className="h-3.5 w-3.5" aria-hidden="true" />
                         <span>{identity.chassis ? "Chassi & Motor" : "Motor"}</span>
                       </div>
-                      <div className="font-medium text-[var(--text-headline)]">
+                      <div className="text-[13px] sm:text-sm font-semibold text-slate-900 dark:text-white leading-snug">
                         {identity.chassis ? `${identity.chassis} • ${identity.engine}` : identity.engine}
                       </div>
                     </div>
-                    <div className="rounded-lg border border-[var(--border-fine)] bg-[var(--bg-surface-elevated)] p-2 sm:p-2.5 space-y-0.5">
-                      <div className="flex items-center gap-1.5 text-[10px] font-mono uppercase text-[var(--text-muted)]">
-                        <Calendar className="h-3 w-3" aria-hidden="true" />
+                    <div className="rounded-xl border border-slate-900/10 bg-[#f4f5f7] p-3 sm:p-3.5 space-y-1 dark:border-white/10 dark:bg-[#1b2230]">
+                      <div className="flex items-center gap-1.5 text-[11px] font-mono font-semibold uppercase tracking-wider text-slate-600 dark:text-slate-300">
+                        <Calendar className="h-3.5 w-3.5" aria-hidden="true" />
                         <span>{identity.teamPrincipal ? "Chefia / Fundação" : "Fundação"}</span>
                       </div>
-                      <div className="font-medium text-[var(--text-headline)]">
+                      <div className="text-[13px] sm:text-sm font-semibold text-slate-900 dark:text-white leading-snug">
                         {identity.teamPrincipal
                           ? `${identity.teamPrincipal} • ${identity.founded}`
                           : identity.founded}
@@ -1058,65 +1058,74 @@ export function EditorialHistoricalGallery({
                     onValueChange={(value) =>
                       setActiveModalTab(value as "historia" | "campanha" | "numeros")
                     }
-                    className="flex flex-col gap-3"
+                    className="flex flex-col gap-3.5"
                   >
-                    <TabsList className="w-full grid grid-cols-3 shrink-0 bg-[var(--bg-surface-elevated)] border border-[var(--border-fine)] sticky top-0 z-10">
-                      <TabsTrigger value="historia" className="text-[11px] sm:text-xs">
-                        <BookOpen className="h-3.5 w-3.5" aria-hidden="true" />
+                    <TabsList className="w-full h-auto grid grid-cols-3 shrink-0 rounded-xl border border-slate-900/10 bg-[#f4f5f7] p-1 dark:border-white/10 dark:bg-[#0d1118] sticky top-0 z-10">
+                      <TabsTrigger
+                        value="historia"
+                        className="gap-1 sm:gap-1.5 rounded-lg px-1.5 sm:px-3 py-2 text-[11px] sm:text-[13px] font-semibold text-slate-600 data-[state=active]:bg-white data-[state=active]:text-slate-900 data-[state=active]:shadow-sm dark:text-slate-300 dark:data-[state=active]:bg-[#232b3b] dark:data-[state=active]:text-white cursor-pointer"
+                      >
+                        <BookOpen className="h-3 w-3 sm:h-3.5 sm:w-3.5 shrink-0" aria-hidden="true" />
                         <span>História</span>
                       </TabsTrigger>
-                      <TabsTrigger value="campanha" className="text-[11px] sm:text-xs">
-                        <Flag className="h-3.5 w-3.5" aria-hidden="true" />
+                      <TabsTrigger
+                        value="campanha"
+                        className="gap-1 sm:gap-1.5 rounded-lg px-1.5 sm:px-3 py-2 text-[11px] sm:text-[13px] font-semibold text-slate-600 data-[state=active]:bg-white data-[state=active]:text-slate-900 data-[state=active]:shadow-sm dark:text-slate-300 dark:data-[state=active]:bg-[#232b3b] dark:data-[state=active]:text-white cursor-pointer"
+                      >
+                        <Flag className="h-3 w-3 sm:h-3.5 sm:w-3.5 shrink-0" aria-hidden="true" />
                         <span>Campanha</span>
                       </TabsTrigger>
-                      <TabsTrigger value="numeros" className="text-[11px] sm:text-xs">
-                        <Trophy className="h-3.5 w-3.5" aria-hidden="true" />
-                        <span className="truncate">Números &amp; Fontes</span>
+                      <TabsTrigger
+                        value="numeros"
+                        className="gap-1 sm:gap-1.5 rounded-lg px-1 sm:px-3 py-2 text-[10.5px] sm:text-[13px] font-semibold text-slate-600 data-[state=active]:bg-white data-[state=active]:text-slate-900 data-[state=active]:shadow-sm dark:text-slate-300 dark:data-[state=active]:bg-[#232b3b] dark:data-[state=active]:text-white cursor-pointer whitespace-nowrap"
+                      >
+                        <Trophy className="h-3 w-3 sm:h-3.5 sm:w-3.5 shrink-0" aria-hidden="true" />
+                        <span>Números &amp; Fontes</span>
                       </TabsTrigger>
                     </TabsList>
 
                     <div className="space-y-4">
-                    <TabsContent value="historia" className="space-y-3 mt-0">
+                    <TabsContent value="historia" className="space-y-3.5 mt-0">
                       {narrativeLoading ? (
-                        <div className="space-y-2 py-2" role="status" aria-label="Carregando narrativa histórica">
-                          <div className="h-16 rounded-lg bg-white/5 animate-pulse" />
-                          <div className="h-24 rounded-lg bg-white/5 animate-pulse" />
+                        <div className="space-y-2.5 py-2" role="status" aria-label="Carregando narrativa histórica">
+                          <div className="h-16 rounded-xl bg-slate-200 dark:bg-white/10 animate-pulse" />
+                          <div className="h-24 rounded-xl bg-slate-200 dark:bg-white/10 animate-pulse" />
                         </div>
                       ) : narrativeError ? (
                         <div
                           role="alert"
-                          className="rounded-lg border border-[var(--border-accent)] bg-[var(--bg-surface-elevated)] p-3 space-y-2 text-xs"
+                          className="rounded-xl border border-[#e10600]/40 bg-[#f4f5f7] dark:bg-[#1b2230] p-4 space-y-2.5 text-sm"
                         >
-                          <p className="flex items-start gap-2 text-[var(--text-body)]">
-                            <AlertCircle className="h-4 w-4 shrink-0 text-[var(--theme-primary)]" />
+                          <p className="flex items-start gap-2 text-slate-800 dark:text-slate-200">
+                            <AlertCircle className="h-4 w-4 shrink-0 text-[#e10600]" />
                             <span>{narrativeError}</span>
                           </p>
                           <button
                             type="button"
                             onClick={() => void loadNarrativeForSeason(selectedSeason)}
-                            className="inline-flex items-center gap-1.5 rounded border border-[var(--border-medium)] px-2.5 py-1 text-[11px] font-medium hover:bg-white/5 cursor-pointer"
+                            className="inline-flex items-center gap-1.5 rounded-lg border border-slate-900/20 bg-white px-3 py-1.5 text-xs font-semibold text-slate-900 hover:bg-slate-100 dark:border-white/20 dark:bg-[#232b3b] dark:text-white dark:hover:bg-white/10 cursor-pointer"
                           >
-                            <RefreshCw className="h-3 w-3" />
+                            <RefreshCw className="h-3.5 w-3.5" />
                             Tentar novamente
                           </button>
                         </div>
                       ) : narrative ? (
                         <>
                           {narrative.photos && narrative.photos.length > 0 && (
-                            <div className="grid grid-cols-1 gap-3">
+                            <div className="grid grid-cols-1 gap-3.5">
                               {narrative.photos.map((photo) => (
                                 <figure
                                   key={photo.url}
-                                  className="rounded-lg border border-[var(--border-fine)] bg-[var(--bg-surface-elevated)] overflow-hidden"
+                                  className="rounded-xl border border-slate-900/10 bg-[#f4f5f7] dark:border-white/10 dark:bg-[#1b2230] overflow-hidden"
                                 >
                                   <img
                                     src={photo.url}
                                     alt={photo.alt}
                                     className="w-full max-h-56 object-cover"
                                   />
-                                  <figcaption className="p-2.5 text-[11px] text-[var(--text-muted)] space-y-0.5">
-                                    <p className="text-[var(--text-body)]">{photo.caption}</p>
-                                    <p className="font-mono text-[10px]">
+                                  <figcaption className="p-3 text-xs text-slate-600 dark:text-slate-300 space-y-1">
+                                    <p className="text-slate-800 dark:text-slate-100">{photo.caption}</p>
+                                    <p className="font-mono text-[11px]">
                                       Crédito: {photo.credit} • Licença: {photo.license}
                                     </p>
                                   </figcaption>
@@ -1125,39 +1134,39 @@ export function EditorialHistoricalGallery({
                             </div>
                           )}
 
-                          <div className="space-y-2.5 text-xs leading-relaxed text-[var(--text-body)]">
-                            <section className="rounded-lg border border-[var(--border-fine)] bg-[var(--bg-surface-elevated)] p-3 space-y-1">
-                              <h4 className="font-mono text-[10px] font-bold uppercase tracking-wider text-[var(--text-muted)]">
+                          <div className="space-y-3 text-sm leading-relaxed text-slate-800 dark:text-slate-200">
+                            <section className="rounded-xl border border-slate-900/10 bg-[#f4f5f7] p-3.5 sm:p-4 space-y-1.5 dark:border-white/10 dark:bg-[#1b2230]">
+                              <h4 className="font-mono text-[11.5px] sm:text-xs font-bold uppercase tracking-wider text-slate-600 dark:text-slate-300">
                                 Contexto e Trajetória
                               </h4>
                               <p>{narrative.sections.context}</p>
                             </section>
 
                             {narrative.sections.preparation && (
-                              <section className="rounded-lg border border-[var(--border-fine)] bg-[var(--bg-surface-elevated)] p-3 space-y-1">
-                                <h4 className="font-mono text-[10px] font-bold uppercase tracking-wider text-[var(--text-muted)]">
+                              <section className="rounded-xl border border-slate-900/10 bg-[#f4f5f7] p-3.5 sm:p-4 space-y-1.5 dark:border-white/10 dark:bg-[#1b2230]">
+                                <h4 className="font-mono text-[11.5px] sm:text-xs font-bold uppercase tracking-wider text-slate-600 dark:text-slate-300">
                                   Preparação para a Temporada
                                 </h4>
                                 <p>{narrative.sections.preparation}</p>
                               </section>
                             )}
 
-                            <section className="rounded-lg border border-[var(--border-fine)] bg-[var(--bg-surface-elevated)] p-3 space-y-1">
-                              <h4 className="font-mono text-[10px] font-bold uppercase tracking-wider text-[var(--text-muted)]">
+                            <section className="rounded-xl border border-slate-900/10 bg-[#f4f5f7] p-3.5 sm:p-4 space-y-1.5 dark:border-white/10 dark:bg-[#1b2230]">
+                              <h4 className="font-mono text-[11.5px] sm:text-xs font-bold uppercase tracking-wider text-slate-600 dark:text-slate-300">
                                 Carro, Motor e Evolução Técnica
                               </h4>
                               <p>{narrative.sections.technical}</p>
                             </section>
 
-                            <section className="rounded-lg border border-[var(--border-fine)] bg-[var(--bg-surface-elevated)] p-3 space-y-1">
-                              <h4 className="font-mono text-[10px] font-bold uppercase tracking-wider text-[var(--text-muted)]">
+                            <section className="rounded-xl border border-slate-900/10 bg-[#f4f5f7] p-3.5 sm:p-4 space-y-1.5 dark:border-white/10 dark:bg-[#1b2230]">
+                              <h4 className="font-mono text-[11.5px] sm:text-xs font-bold uppercase tracking-wider text-slate-600 dark:text-slate-300">
                                 Pilotos e Episódios Marcantes
                               </h4>
                               <p>{narrative.sections.drivers_and_episodes}</p>
                             </section>
 
-                            <section className="rounded-lg border border-[var(--border-fine)] bg-[var(--bg-surface-elevated)] p-3 space-y-1">
-                              <h4 className="font-mono text-[10px] font-bold uppercase tracking-wider text-[var(--text-muted)]">
+                            <section className="rounded-xl border border-slate-900/10 bg-[#f4f5f7] p-3.5 sm:p-4 space-y-1.5 dark:border-white/10 dark:bg-[#1b2230]">
+                              <h4 className="font-mono text-[11.5px] sm:text-xs font-bold uppercase tracking-wider text-slate-600 dark:text-slate-300">
                                 Resultado Final e Legado
                               </h4>
                               <p>{narrative.sections.legacy}</p>
@@ -1165,57 +1174,57 @@ export function EditorialHistoricalGallery({
                           </div>
 
                           {narrative.editorial_notes && (
-                            <div className="rounded-lg border border-[var(--border-fine)] bg-black/20 p-3 text-[11px] text-[var(--text-muted)] flex items-start gap-2">
-                              <Info className="h-3.5 w-3.5 shrink-0 mt-0.5 text-[var(--theme-primary)]" aria-hidden="true" />
+                            <div className="rounded-xl border border-slate-900/10 bg-[#f4f5f7] p-3.5 text-xs sm:text-[13px] text-slate-700 dark:border-white/10 dark:bg-[#1b2230] dark:text-slate-300 flex items-start gap-2.5">
+                              <Info className="h-4 w-4 shrink-0 mt-0.5 text-[#c8100a] dark:text-[#ff4d45]" aria-hidden="true" />
                               <span>{narrative.editorial_notes}</span>
                             </div>
                           )}
                         </>
                       ) : (
-                        <div className="rounded-lg border border-[var(--border-fine)] bg-[var(--bg-surface-elevated)] p-4 space-y-2 text-xs text-[var(--text-muted)]">
-                          <p className="font-semibold text-[var(--text-headline)]">
+                        <div className="rounded-xl border border-slate-900/10 bg-[#f4f5f7] p-4 space-y-2 text-sm text-slate-700 dark:border-white/10 dark:bg-[#1b2230] dark:text-slate-300">
+                          <p className="font-semibold text-slate-900 dark:text-white">
                             Narrativa editorial em curadoria
                           </p>
                           <p className="leading-relaxed">
-                            O relato histórico detalhado de <strong className="text-[var(--text-headline)]">{officialName}</strong> na temporada{" "}
-                            <strong className="text-[var(--text-headline)]">{selectedSeason}</strong> ainda está em fase de pesquisa e revisão documental.
+                            O relato histórico detalhado de <strong className="text-slate-900 dark:text-white">{officialName}</strong> na temporada{" "}
+                            <strong className="text-slate-900 dark:text-white">{selectedSeason}</strong> ainda está em fase de pesquisa e revisão documental.
                           </p>
                           {identity.anachronismPrevented && (
-                            <p className="text-[11px]">
+                            <p className="text-xs sm:text-[13px]">
                               Metadados da equipe moderna foram omitidos para evitar anacronismo histórico nesta temporada.
                             </p>
                           )}
-                          <p className="text-[11px]">
-                            Consulte a aba <strong className="text-[var(--text-headline)]">Números &amp; Fontes</strong> para ver a classificação e os pilotos disponíveis na API oficial.
+                          <p className="text-xs sm:text-[13px]">
+                            Consulte a aba <strong className="text-slate-900 dark:text-white">Números &amp; Fontes</strong> para ver a classificação e os pilotos disponíveis na API oficial.
                           </p>
                         </div>
                       )}
                     </TabsContent>
 
-                    <TabsContent value="campanha" className="space-y-2.5 mt-0">
+                    <TabsContent value="campanha" className="space-y-3 mt-0">
                       {narrative?.sections.campaign_highlights &&
                       narrative.sections.campaign_highlights.length > 0 ? (
-                        <div className="space-y-2">
+                        <div className="space-y-2.5">
                           {narrative.sections.campaign_highlights.map((item, idx) => (
                             <div
                               key={`${item.round ?? idx}-${item.gp}`}
-                              className="rounded-lg border border-[var(--border-fine)] bg-[var(--bg-surface-elevated)] p-3 space-y-1 text-xs"
+                              className="rounded-xl border border-slate-900/10 bg-[#f4f5f7] p-3.5 sm:p-4 space-y-1.5 text-sm dark:border-white/10 dark:bg-[#1b2230]"
                             >
                               <div className="flex flex-wrap items-center gap-2">
                                 {item.round != null && (
-                                  <span className="font-mono text-[10px] font-bold uppercase px-1.5 py-0.5 rounded bg-white/5 border border-white/10">
+                                  <span className="font-mono text-[11px] font-bold uppercase px-2 py-0.5 rounded-md bg-white border border-slate-900/15 text-slate-700 dark:bg-[#232b3b] dark:border-white/15 dark:text-slate-200">
                                     Etapa {item.round}
                                   </span>
                                 )}
-                                <strong className="text-[var(--text-headline)]">{item.gp}</strong>
+                                <strong className="text-slate-900 dark:text-white">{item.gp}</strong>
                               </div>
-                              <p className="text-[var(--text-body)] leading-relaxed">{item.summary}</p>
+                              <p className="text-slate-800 dark:text-slate-200 leading-relaxed">{item.summary}</p>
                             </div>
                           ))}
                         </div>
                       ) : (
-                        <div className="rounded-lg border border-[var(--border-fine)] bg-[var(--bg-surface-elevated)] p-4 text-xs text-[var(--text-muted)] space-y-1.5">
-                          <p className="font-semibold text-[var(--text-headline)]">
+                        <div className="rounded-xl border border-slate-900/10 bg-[#f4f5f7] p-4 text-sm text-slate-700 dark:border-white/10 dark:bg-[#1b2230] dark:text-slate-300 space-y-1.5">
+                          <p className="font-semibold text-slate-900 dark:text-white">
                             Cronologia corrida a corrida em curadoria
                           </p>
                           <p>
@@ -1227,50 +1236,50 @@ export function EditorialHistoricalGallery({
 
                     <TabsContent value="numeros" className="space-y-4 mt-0">
                       {standingsLoading ? (
-                        <div className="space-y-2 py-2" role="status" aria-label="Carregando histórico da temporada">
-                          <div className="h-16 rounded-lg bg-white/5 animate-pulse" />
-                          <div className="h-24 rounded-lg bg-white/5 animate-pulse" />
+                        <div className="space-y-2.5 py-2" role="status" aria-label="Carregando histórico da temporada">
+                          <div className="h-16 rounded-xl bg-slate-200 dark:bg-white/10 animate-pulse" />
+                          <div className="h-24 rounded-xl bg-slate-200 dark:bg-white/10 animate-pulse" />
                         </div>
                       ) : standingsError ? (
                         <div
                           role="alert"
-                          className="rounded-lg border border-[var(--border-accent)] bg-[var(--bg-surface-elevated)] p-3 space-y-2 text-xs"
+                          className="rounded-xl border border-[#e10600]/40 bg-[#f4f5f7] dark:bg-[#1b2230] p-4 space-y-2.5 text-sm"
                         >
-                          <p className="flex items-start gap-2 text-[var(--text-body)]">
-                            <AlertCircle className="h-4 w-4 shrink-0 text-[var(--theme-primary)]" />
+                          <p className="flex items-start gap-2 text-slate-800 dark:text-slate-200">
+                            <AlertCircle className="h-4 w-4 shrink-0 text-[#e10600]" />
                             <span>{standingsError}</span>
                           </p>
                           <button
                             type="button"
                             onClick={() => void loadStandingsForSeason(selectedSeason)}
-                            className="inline-flex items-center gap-1.5 rounded border border-[var(--border-medium)] px-2.5 py-1 text-[11px] font-medium hover:bg-white/5 cursor-pointer"
+                            className="inline-flex items-center gap-1.5 rounded-lg border border-slate-900/20 bg-white px-3 py-1.5 text-xs font-semibold text-slate-900 hover:bg-slate-100 dark:border-white/20 dark:bg-[#232b3b] dark:text-white dark:hover:bg-white/10 cursor-pointer"
                           >
-                            <RefreshCw className="h-3 w-3" />
+                            <RefreshCw className="h-3.5 w-3.5" />
                             Tentar novamente
                           </button>
                         </div>
                       ) : (
                         <>
-                          <div className="space-y-2">
-                            <h4 className="text-xs font-mono font-bold uppercase tracking-wider text-[var(--text-muted)] flex items-center gap-1.5">
-                              <Trophy className="h-3.5 w-3.5 text-amber-400" aria-hidden="true" />
+                          <div className="space-y-2.5">
+                            <h4 className="text-xs font-mono font-bold uppercase tracking-wider text-slate-600 dark:text-slate-300 flex items-center gap-1.5">
+                              <Trophy className="h-4 w-4 text-amber-500 dark:text-amber-400" aria-hidden="true" />
                               <span>
                                 {getSeasonClassificationTitle(selectedSeason)} ({selectedSeason})
                               </span>
                             </h4>
 
                             {preConstructors && (
-                              <p className="rounded-lg border border-amber-500/30 bg-amber-500/5 px-3 py-2 text-[11px] text-[var(--text-muted)]">
+                              <p className="rounded-xl border border-amber-500/35 bg-amber-500/10 px-3.5 py-2.5 text-xs sm:text-[13px] text-amber-900 dark:text-amber-200">
                                 {getSeasonClassificationNote(selectedSeason)}
                               </p>
                             )}
 
                             {teamStanding ? (
-                              <div className="rounded-lg border border-[var(--border-fine)] bg-[var(--bg-surface-elevated)] p-3 space-y-2">
-                                <div className="grid grid-cols-2 sm:grid-cols-5 gap-2 text-xs">
+                              <div className="rounded-xl border border-slate-900/10 bg-[#f4f5f7] p-3.5 sm:p-4 space-y-2 dark:border-white/10 dark:bg-[#1b2230]">
+                                <div className="grid grid-cols-2 sm:grid-cols-5 gap-3 text-sm">
                                   <div>
-                                    <span className="block text-[10px] text-[var(--text-muted)]">Posição</span>
-                                    <strong className="font-mono text-sm">
+                                    <span className="block text-[11px] font-medium text-slate-600 dark:text-slate-300">Posição</span>
+                                    <strong className="font-mono text-base font-bold text-slate-900 dark:text-white">
                                       {teamStanding.excluded
                                         ? teamStanding.position_text || "EXCL"
                                         : teamStanding.position != null
@@ -1279,28 +1288,28 @@ export function EditorialHistoricalGallery({
                                     </strong>
                                   </div>
                                   <div>
-                                    <span className="block text-[10px] text-[var(--text-muted)]">Pontos</span>
-                                    <strong className="font-mono text-sm">{teamStanding.points}</strong>
+                                    <span className="block text-[11px] font-medium text-slate-600 dark:text-slate-300">Pontos</span>
+                                    <strong className="font-mono text-base font-bold text-slate-900 dark:text-white">{teamStanding.points}</strong>
                                   </div>
                                   <div>
-                                    <span className="block text-[10px] text-[var(--text-muted)]">Vitórias</span>
-                                    <strong className="font-mono text-sm">{teamStanding.wins}</strong>
+                                    <span className="block text-[11px] font-medium text-slate-600 dark:text-slate-300">Vitórias</span>
+                                    <strong className="font-mono text-base font-bold text-slate-900 dark:text-white">{teamStanding.wins}</strong>
                                   </div>
                                   <div>
-                                    <span className="block text-[10px] text-[var(--text-muted)]">Pódios</span>
-                                    <strong className="font-mono text-sm">{teamStanding.podiums}</strong>
+                                    <span className="block text-[11px] font-medium text-slate-600 dark:text-slate-300">Pódios</span>
+                                    <strong className="font-mono text-base font-bold text-slate-900 dark:text-white">{teamStanding.podiums}</strong>
                                   </div>
                                   <div>
-                                    <span className="block text-[10px] text-[var(--text-muted)]">Corridas</span>
-                                    <strong className="font-mono text-sm">{teamStanding.races}</strong>
+                                    <span className="block text-[11px] font-medium text-slate-600 dark:text-slate-300">Corridas</span>
+                                    <strong className="font-mono text-base font-bold text-slate-900 dark:text-white">{teamStanding.races}</strong>
                                   </div>
                                 </div>
                                 {teamStanding.sanction_note && (
-                                  <p className="text-[11px] text-amber-400">{teamStanding.sanction_note}</p>
+                                  <p className="text-xs text-amber-700 dark:text-amber-300">{teamStanding.sanction_note}</p>
                                 )}
                               </div>
                             ) : (
-                              <p className="rounded-lg border border-[var(--border-fine)] bg-[var(--bg-surface-elevated)] p-3 text-xs text-[var(--text-muted)]">
+                              <p className="rounded-xl border border-slate-900/10 bg-[#f4f5f7] p-3.5 text-sm text-slate-700 dark:border-white/10 dark:bg-[#1b2230] dark:text-slate-300">
                                 {preConstructors
                                   ? "Classificação operacional indisponível para esta equipe na temporada (Mundial de Construtores instituído em 1958)."
                                   : `Classificação de construtores indisponível para esta equipe na temporada ${selectedSeason}.`}
@@ -1308,33 +1317,33 @@ export function EditorialHistoricalGallery({
                             )}
                           </div>
 
-                          <div className="space-y-2">
-                            <h4 className="text-xs font-mono font-bold uppercase tracking-wider text-[var(--text-muted)] flex items-center gap-1.5">
-                              <Users className="h-3.5 w-3.5" aria-hidden="true" />
+                          <div className="space-y-2.5">
+                            <h4 className="text-xs font-mono font-bold uppercase tracking-wider text-slate-600 dark:text-slate-300 flex items-center gap-1.5">
+                              <Users className="h-4 w-4" aria-hidden="true" />
                               <span>Pilotos na Temporada ({selectedSeason})</span>
                             </h4>
 
                             {teamDrivers.length > 0 ? (
-                              <div className="space-y-1.5">
+                              <div className="space-y-2">
                                 {teamDrivers.map((driver) => (
                                   <div
                                     key={driver.driver_id ?? `${driver.position}-${driver.driver_name}`}
-                                    className="flex items-center justify-between gap-2 rounded-lg border border-[var(--border-fine)] bg-[var(--bg-surface-elevated)] px-3 py-2 text-xs"
+                                    className="flex items-center justify-between gap-2 rounded-xl border border-slate-900/10 bg-[#f4f5f7] px-3.5 py-2.5 text-[13px] sm:text-sm dark:border-white/10 dark:bg-[#1b2230]"
                                   >
-                                    <div className="flex items-center gap-2 min-w-0">
-                                      <span className="font-mono font-bold text-[11px] px-1.5 py-0.5 rounded bg-white/5 border border-white/10 shrink-0">
+                                    <div className="flex items-center gap-2.5 min-w-0">
+                                      <span className="font-mono font-bold text-xs px-2 py-0.5 rounded-md bg-white border border-slate-900/15 text-slate-800 dark:bg-[#232b3b] dark:border-white/15 dark:text-slate-100 shrink-0">
                                         {driver.position != null ? `${driver.position}º` : "-"}
                                       </span>
-                                      <span className="font-semibold truncate">{driver.driver_name}</span>
+                                      <span className="font-semibold text-slate-900 dark:text-white truncate">{driver.driver_name}</span>
                                     </div>
-                                    <span className="font-mono font-bold shrink-0">
+                                    <span className="font-mono font-bold text-slate-900 dark:text-white shrink-0">
                                       {driver.points != null ? `${driver.points} pts` : "Dados incompletos"}
                                     </span>
                                   </div>
                                 ))}
                               </div>
                             ) : (
-                              <p className="rounded-lg border border-[var(--border-fine)] bg-[var(--bg-surface-elevated)] p-3 text-xs text-[var(--text-muted)]">
+                              <p className="rounded-xl border border-slate-900/10 bg-[#f4f5f7] p-3.5 text-sm text-slate-700 dark:border-white/10 dark:bg-[#1b2230] dark:text-slate-300">
                                 Dados de pilotos indisponíveis ou incompletos para esta equipe em {selectedSeason}.
                               </p>
                             )}
@@ -1342,36 +1351,36 @@ export function EditorialHistoricalGallery({
                         </>
                       )}
 
-                      <div className="space-y-2">
-                        <h4 className="text-xs font-mono font-bold uppercase tracking-wider text-[var(--text-muted)] flex items-center gap-1.5">
-                          <BookOpen className="h-3.5 w-3.5" aria-hidden="true" />
+                      <div className="space-y-2.5">
+                        <h4 className="text-xs font-mono font-bold uppercase tracking-wider text-slate-600 dark:text-slate-300 flex items-center gap-1.5">
+                          <BookOpen className="h-4 w-4" aria-hidden="true" />
                           <span>Fontes e Referências</span>
                         </h4>
 
                         {narrative && narrative.sources.length > 0 ? (
-                          <ul className="space-y-1.5">
+                          <ul className="space-y-2">
                             {narrative.sources.map((src) => (
                               <li
                                 key={src.url}
-                                className="rounded-lg border border-[var(--border-fine)] bg-[var(--bg-surface-elevated)] px-3 py-2 text-xs"
+                                className="rounded-xl border border-slate-900/10 bg-[#f4f5f7] px-3.5 py-2.5 text-[13px] sm:text-sm dark:border-white/10 dark:bg-[#1b2230]"
                               >
                                 <a
                                   href={src.url}
                                   target="_blank"
                                   rel="noopener noreferrer"
-                                  className="inline-flex items-center gap-1.5 font-medium text-[var(--theme-primary)] hover:underline"
+                                  className="inline-flex items-center gap-1.5 font-semibold text-[#c8100a] dark:text-[#ff645e] hover:underline"
                                 >
                                   <span>{src.title}</span>
-                                  <ExternalLink className="h-3 w-3 shrink-0" aria-hidden="true" />
+                                  <ExternalLink className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
                                 </a>
-                                <div className="text-[10px] font-mono text-[var(--text-muted)] mt-0.5">
+                                <div className="text-[11px] font-mono text-slate-600 dark:text-slate-300 mt-1">
                                   {src.publisher} • Verificado em {src.accessed_at}
                                 </div>
                               </li>
                             ))}
                           </ul>
                         ) : (
-                          <p className="rounded-lg border border-[var(--border-fine)] bg-[var(--bg-surface-elevated)] p-3 text-xs text-[var(--text-muted)]">
+                          <p className="rounded-xl border border-slate-900/10 bg-[#f4f5f7] p-3.5 text-sm text-slate-700 dark:border-white/10 dark:bg-[#1b2230] dark:text-slate-300">
                             Referências documentais em curadoria para {officialName} ({selectedSeason}).
                           </p>
                         )}
