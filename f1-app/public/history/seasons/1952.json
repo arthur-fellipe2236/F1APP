@@ -1,0 +1,405 @@
+{
+  "season": 1952,
+  "updated_at": "2026-12-28",
+  "teams": {
+    "Ferrari": {
+      "team_key": "Ferrari",
+      "season": 1952,
+      "status": "published",
+      "identity_override": {
+        "official_name": "Scuderia Ferrari",
+        "base": "Maranello, Itália",
+        "chassis": "Ferrari 500",
+        "engine": "Ferrari 2.0L 4-cilindros em linha aspirado"
+      },
+      "headline": "Domínio absoluto com o Ferrari 500 sob regulamento de Fórmula 2: 7 vitórias em 7 etapas europeias e título de Alberto Ascari.",
+      "sections": {
+        "context": "Com a retirada da Alfa Romeo e a escassez de carros de F1 de 4,5L/1,5L, o Mundial de Pilotos de 1952 foi disputado sob regulamento técnico de Fórmula 2 (2,0 litros aspirados). A Ferrari apresentou o projeto mais competitivo do grid na Classificação Operacional F1APP.",
+        "preparation": "A Scuderia estruturou o programa com Alberto Ascari, Nino Farina, Piero Taruffi e Luigi Villoresi, além de entradas apoiadas como a de Rudi Fischer.",
+        "technical": "Projetado por Aurelio Lampredi, o Ferrari 500 utilizava motor 4-cilindros em linha de 2,0 litros leve, equilibrado e altamente confiável.",
+        "drivers_and_episodes": "Piero Taruffi venceu a abertura na Suíça; na sequência, Ascari venceu seis etapas consecutivas (Bélgica, França, Grã-Bretanha, Alemanha, Holanda e Itália) para conquistar seu primeiro título mundial com pontuação máxima de 36 pontos, seguido por Farina (24) e Taruffi (22).",
+        "campaign_highlights": [
+          {
+            "round": 1,
+            "gp": "GP da Suíça (Bremgarten)",
+            "summary": "Vitória de Piero Taruffi na abertura da temporada sob regras de F2."
+          },
+          {
+            "round": 3,
+            "gp": "GP da Bélgica (Spa-Francorchamps)",
+            "summary": "Início da sequência de seis vitórias seguidas de Alberto Ascari."
+          },
+          {
+            "round": 8,
+            "gp": "GP da Itália (Monza)",
+            "summary": "Sexta vitória consecutiva de Ascari, fechando campanha perfeita da equipe na Europa."
+          }
+        ],
+        "legacy": "Na Classificação Operacional F1APP de 1952, a Ferrari liderou com 56 pontos, 7 vitórias e 17 pódios em 8 provas registradas."
+      },
+      "editorial_notes": "Em 1952 o campeonato oficial premiava apenas pilotos (Mundial de Construtores instituído em 1958). Fotografias aguardam verificação de licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1952 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1952/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1952 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1952/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1952 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1952-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Gordini": {
+      "team_key": "Gordini",
+      "season": 1952,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Equipe Gordini",
+        "base": "Paris, França",
+        "chassis": "Gordini Type 16",
+        "engine": "Gordini 2.0L 6-cilindros em linha aspirado"
+      },
+      "headline": "Principal desafiante da Ferrari em 1952 com dois pódios e o 2º lugar na Classificação Operacional F1APP.",
+      "sections": {
+        "context": "Sob comando de Amédée Gordini, a equipe francesa aproveitou a adoção das regras de Fórmula 2 em 1952 para enfrentar as marcas italianas com carros leves e ágeis.",
+        "preparation": "Robert Manzon, Jean Behra e Maurice Trintignant lideraram a escalação azul ao longo da temporada europeia.",
+        "technical": "O Gordini Type 16 estreou motor 6-cilindros em linha de 2,0 litros montado em chassi compacto de bom comportamento em circuitos travados.",
+        "drivers_and_episodes": "Robert Manzon foi 3º na Bélgica (9 pontos no ano) e Jean Behra foi 3º na Suíça (6 pontos no ano), levando a Gordini ao 2º posto operacional com 15 pontos.",
+        "campaign_highlights": [
+          {
+            "round": 1,
+            "gp": "GP da Suíça (Bremgarten)",
+            "summary": "Jean Behra conquistou o 3º lugar logo na abertura do campeonato."
+          },
+          {
+            "round": 3,
+            "gp": "GP da Bélgica (Spa-Francorchamps)",
+            "summary": "Pódio de Robert Manzon com o 3º lugar sob chuva."
+          }
+        ],
+        "legacy": "Com 15 pontos e 2 pódios em 7 provas, a Gordini fechou 1952 como a segunda força da Classificação Operacional F1APP."
+      },
+      "editorial_notes": "Registros operacionais de 1952 distinguem inscrições Gordini T16 das participações Simca-Gordini T15. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1952 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1952/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1952 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1952/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1952 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1952-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Cooper": {
+      "team_key": "Cooper",
+      "season": 1952,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Cooper Car Company",
+        "base": "Surbiton, Reino Unido",
+        "chassis": "Cooper T20",
+        "engine": "Bristol 2.0L 6-cilindros em linha"
+      },
+      "headline": "Ascensão britânica em 1952 impulsionada pelo pódio de Mike Hawthorn em Silverstone e 12 pontos operacionais.",
+      "sections": {
+        "context": "O regulamento de Fórmula 2 permitiu que construtores britânicos entrassem no Mundial em 1952. A Cooper destacou-se na Classificação Operacional F1APP com o T20.",
+        "preparation": "Equipes clientes e inscrições apoiadas pela fábrica alinharam pilotos britânicos como Mike Hawthorn, Ken Wharton e Alan Brown.",
+        "technical": "O Cooper T20 combinou chassi leve dianteiro/convencional ao motor Bristol 6-cilindros de 2,0 litros.",
+        "drivers_and_episodes": "Mike Hawthorn brilhou com 3º lugar no GP da Grã-Bretanha (Silverstone) e 4º na Bélgica e na Holanda (10 pontos), enquanto Ken Wharton somou pontos na Suíça.",
+        "campaign_highlights": [
+          {
+            "round": 5,
+            "gp": "GP da Grã-Bretanha (Silverstone)",
+            "summary": "Mike Hawthorn levou o Cooper T20 ao 3º lugar, primeiro pódio da marca no Mundial."
+          }
+        ],
+        "legacy": "A Cooper alcançou 12 pontos e 1 pódio em 6 etapas na Classificação Operacional F1APP de 1952, revelando Mike Hawthorn ao cenário mundial."
+      },
+      "editorial_notes": "Parte das participações Cooper em 1952 ocorreu por inscrições independentes (como Leslie Hawthorn/AHM Bryde). Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1952 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1952/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1952 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1952/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1952 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1952-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Maserati": {
+      "team_key": "Maserati",
+      "season": 1952,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Officine Alfieri Maserati",
+        "base": "Modena, Itália",
+        "chassis": "Maserati A6GCM",
+        "engine": "Maserati 2.0L 6-cilindros em linha"
+      },
+      "headline": "Transição para o A6GCM de Fórmula 2 e pódio de José Froilán González em Monza.",
+      "sections": {
+        "context": "Em 1952, a Maserati preparou o modelo A6GCM para as regras de 2,0 litros, estreando gradualmente ao longo da temporada na Classificação Operacional F1APP.",
+        "preparation": "Juan Manuel Fangio sofreu grave acidente em prova extra-campeonato em Monza antes da estreia completa, cabendo a José Froilán González liderar a reação no fim do ano.",
+        "technical": "O Maserati A6GCM utilizava motor 6-cilindros em linha de 2,0 litros, evoluindo aerodinâmica e potência até o GP da Itália.",
+        "drivers_and_episodes": "González liderou parte do GP da Itália em Monza e terminou em 2º lugar (com volta mais rápida dividida), rendendo 6 pontos operacionais à Maserati.",
+        "campaign_highlights": [
+          {
+            "round": 8,
+            "gp": "GP da Itália (Monza)",
+            "summary": "2º lugar de José Froilán González após disputar a liderança com a Ferrari."
+          }
+        ],
+        "legacy": "Com 6 pontos e 1 pódio em 6 provas, a Maserati preparou a base que a levaria a brigar por vitórias em 1953."
+      },
+      "editorial_notes": "Detalhes de inscrições privadas do A6GCM e Plate-Maserati em 1952 aguardam consolidação documental. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1952 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1952/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1952 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1952/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1952 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1952-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Connaught": {
+      "team_key": "Connaught",
+      "season": 1952,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Connaught Engineering",
+        "base": "Send, Surrey, Reino Unido",
+        "chassis": "Connaught Type A",
+        "engine": "Lea-Francis 2.0L 4-cilindros em linha"
+      },
+      "headline": "Estreia britânica pontuadora em Silverstone com o Type A e 3 pontos na Classificação Operacional F1APP.",
+      "sections": {
+        "context": "Aproveitando o regulamento de 2,0 litros em 1952, a Connaught estreou no Campeonato Mundial em etapas europeias selecionadas.",
+        "preparation": "A equipe inscreveu múltiplos carros especialmente no GP da Grã-Bretanha em Silverstone, além de aparições em Zandvoort e Monza.",
+        "technical": "O Connaught Type A usava motor Lea-Francis de 4 cilindros em linha preparado para 2,0 litros em chassi tubular britânico.",
+        "drivers_and_episodes": "Dennis Poore conquistou o 4º lugar no GP da Grã-Bretanha em Silverstone, garantindo os 3 pontos da Connaught na temporada.",
+        "campaign_highlights": [
+          {
+            "round": 5,
+            "gp": "GP da Grã-Bretanha (Silverstone)",
+            "summary": "4º lugar de Dennis Poore na estreia mundialista da marca."
+          }
+        ],
+        "legacy": "Com 3 pontos em 3 etapas, a Connaught estabeleceu presença britânica regular nos grids da década de 1950."
+      },
+      "editorial_notes": "Chefia técnica e especificações de preparação do motor Lea-Francis aguardam vínculo a ficha primária. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1952 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1952/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1952 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1952/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1952 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1952-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Frazer Nash": {
+      "team_key": "Frazer Nash",
+      "season": 1952,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "AFN Ltd. (Frazer Nash)",
+        "base": "Isleworth, Reino Unido",
+        "chassis": "Frazer Nash FN48 / 421",
+        "engine": "Bristol 2.0L 6-cilindros em linha"
+      },
+      "headline": "Presença britânica na abertura suíça de 1952 com 4º lugar de Ken Wharton e 3 pontos operacionais.",
+      "sections": {
+        "context": "O regulamento de Fórmula 2 de 1952 abriu espaço para carros da Frazer Nash alinharem em provas europeias da Classificação Operacional F1APP.",
+        "preparation": "Pilotos como Ken Wharton e Tony Crook inscreveram monopostos derivados dos projetos esportivos da marca.",
+        "technical": "Os modelos FN48 e 421 empregavam motor Bristol de 2,0 litros e 6 cilindros em linha.",
+        "drivers_and_episodes": "Ken Wharton terminou em 4º lugar no GP da Suíça (Bremgarten), somando os 3 pontos da Frazer Nash na temporada.",
+        "campaign_highlights": [
+          {
+            "round": 1,
+            "gp": "GP da Suíça (Bremgarten)",
+            "summary": "4º lugar de Ken Wharton garantiu os 3 pontos da marca em 1952."
+          }
+        ],
+        "legacy": "A Frazer Nash concluiu 1952 com 3 pontos em 4 provas na Classificação Operacional F1APP."
+      },
+      "editorial_notes": "Registros individuais por chassi inscrito em 1952 aguardam verificação complementar. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1952 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1952/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1952 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1952/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1952 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1952-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "HWM": {
+      "team_key": "HWM",
+      "season": 1952,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Hersham and Walton Motors",
+        "base": "Walton-on-Thames, Reino Unido",
+        "chassis": "HWM 52",
+        "engine": "Alta 2.0L 4-cilindros em linha"
+      },
+      "headline": "Campanha europeia da HWM em 1952 pontuada pelo 5º lugar de Paul Frère em Spa-Francorchamps.",
+      "sections": {
+        "context": "A HWM foi uma das pioneiras britânicas a disputar o calendário continental sob as regras de Fórmula 2 em 1952.",
+        "preparation": "A equipe escalou nomes como Lance Macklin, Peter Collins, George Abecassis e o belga Paul Frère.",
+        "technical": "O HWM 52 utilizava motor Alta de 4 cilindros e 2,0 litros montado em chassi tubular simples e resistente.",
+        "drivers_and_episodes": "Paul Frère alcançou o 5º lugar no GP da Bélgica em Spa-Francorchamps, rendendo os 2 pontos da equipe na temporada.",
+        "campaign_highlights": [
+          {
+            "round": 3,
+            "gp": "GP da Bélgica (Spa-Francorchamps)",
+            "summary": "5º lugar de Paul Frère assegurou os 2 pontos da HWM em 1952."
+          }
+        ],
+        "legacy": "Com 2 pontos em 6 etapas, a HWM manteve presença ativa na transição britânica para os Grandes Prêmios."
+      },
+      "editorial_notes": "Detalhes completos de pilotos inscritos por etapa e chefia de equipe aguardam verificação documental adicional. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1952 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1952/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1952 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1952/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1952 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1952-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Simca": {
+      "team_key": "Simca",
+      "season": 1952,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Simca-Gordini",
+        "base": "Paris, França",
+        "chassis": "Simca-Gordini T15",
+        "engine": "Gordini 1.5L / Simca 4-cilindros"
+      },
+      "headline": "Participações do projeto Simca-Gordini em 1952 com 2 pontos na Classificação Operacional F1APP.",
+      "sections": {
+        "context": "Antes da separação definitiva para os carros Gordini T16 de 2,0 litros, modelos Simca-Gordini T15 ainda alinharam em cinco provas de 1952.",
+        "preparation": "Pilotos independentes e inscrições ligadas ao projeto francês mantiveram os T15 ativos no grid.",
+        "technical": "Baseado na arquitetura anterior à linha T16, o Simca-Gordini T15 competiu em desvantagem de cilindrada diante dos Fórmula 2 de 2,0 litros.",
+        "drivers_and_episodes": "A marca obteve 2 pontos na Classificação Operacional F1APP de 1952 ao longo de 5 participações registradas.",
+        "campaign_highlights": [
+          {
+            "round": 4,
+            "gp": "GP da França (Rouen-Les-Essarts)",
+            "summary": "Participação francesa em casa na temporada de transição para a Fórmula 2."
+          }
+        ],
+        "legacy": "Com 2 pontos em 5 etapas, 1952 marcou a despedida do nome Simca das classificações operacionais da década."
+      },
+      "editorial_notes": "Atribuição exata de pontos entre inscrições privadas do Simca-Gordini T15 aguarda auditoria complementar por ficha de prova. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1952 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1952/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1952 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1952/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1952 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1952-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    }
+  }
+}

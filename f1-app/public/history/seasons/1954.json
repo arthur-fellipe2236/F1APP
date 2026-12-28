@@ -1,6 +1,6 @@
 {
   "season": 1954,
-  "updated_at": "2026-12-22",
+  "updated_at": "2026-12-28",
   "teams": {
     "Mercedes": {
       "team_key": "Mercedes",
@@ -58,6 +58,165 @@
           "publisher": "Mercedes-AMG PETRONAS Formula One Team",
           "url": "https://www.mercedesamgf1.com/stories/juan-manuel-fangio-1954-world-champion",
           "accessed_at": "2026-12-22"
+        }
+      ]
+    },
+    "Ferrari": {
+      "team_key": "Ferrari",
+      "season": 1954,
+      "status": "published",
+      "identity_override": {
+        "official_name": "Scuderia Ferrari",
+        "base": "Maranello, Itália",
+        "chassis": "Ferrari 625 / 553 Squalo",
+        "engine": "Ferrari 2.5L 4-cilindros em linha aspirado"
+      },
+      "headline": "Regularidade com o modelo 625 rende duas vitórias e o 1º lugar na Classificação Operacional F1APP de 1954.",
+      "sections": {
+        "context": "Na estreia do regulamento de motores aspirados de 2,5 litros em 1954, a Ferrari enfrentou a chegada da Mercedes-Benz e a competitividade da Maserati na Classificação Operacional F1APP.",
+        "preparation": "José Froilán González retornou a Maranello para liderar o time ao lado de Mike Hawthorn, Maurice Trintignant e Nino Farina.",
+        "technical": "Enquanto o 553 Squalo apresentava dificuldades de acerto, o confiável Ferrari 625 com motor 4-cilindros de 2,5 litros foi a principal arma da equipe.",
+        "drivers_and_episodes": "González venceu em Silverstone (25,14 pontos, vice-campeão) e Hawthorn venceu na Espanha (24,64 pontos, 3º lugar), garantindo regularidade com 14 pódios.",
+        "campaign_highlights": [
+          {
+            "round": 5,
+            "gp": "GP da Grã-Bretanha (Silverstone)",
+            "summary": "Vitória de José Froilán González pela Ferrari diante de Mike Hawthorn em 2º."
+          },
+          {
+            "round": 9,
+            "gp": "GP da Espanha (Pedralbes)",
+            "summary": "Vitória de Mike Hawthorn no encerramento da temporada."
+          }
+        ],
+        "legacy": "Com 48 pontos, 2 vitórias e 14 pódios nas 8 etapas europeias, a Ferrari liderou a Classificação Operacional F1APP de 1954."
+      },
+      "editorial_notes": "Em 1954 o campeonato oficial premiava apenas pilotos (Mundial de Construtores instituído em 1958). Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1954 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1954/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1954 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1954/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1954 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1954-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Maserati": {
+      "team_key": "Maserati",
+      "season": 1954,
+      "status": "published",
+      "identity_override": {
+        "official_name": "Officine Alfieri Maserati",
+        "base": "Modena, Itália",
+        "chassis": "Maserati 250F",
+        "engine": "Maserati 2.5L 6-cilindros em linha aspirado"
+      },
+      "headline": "Estreia do icônico Maserati 250F com duas vitórias de Fangio no início de 1954 e 34 pontos operacionais.",
+      "sections": {
+        "context": "Para o regulamento de 2,5 litros de 1954, a Maserati estreou o 250F, um dos monopostos mais longevos e celebrados da história da Fórmula 1.",
+        "preparation": "Juan Manuel Fangio iniciou o campeonato pela Maserati enquanto aguardava a estreia da Mercedes-Benz, sendo sucedido por Onofre Marimón, Luigi Musso, Roberto Mieres e Stirling Moss (em inscrições privadas/oficiais).",
+        "technical": "O Maserati 250F combinava chassi tubular equilibrado a um motor 6-cilindros em linha de 2,5 litros aspirado.",
+        "drivers_and_episodes": "Fangio venceu na Argentina e na Bélgica pelo time de Modena antes de transferir-se para a Mercedes. Musso (2º na Espanha), Marimón (3º na Grã-Bretanha) e Moss somaram novos pontos para a marca.",
+        "campaign_highlights": [
+          {
+            "round": 1,
+            "gp": "GP da Argentina (Buenos Aires)",
+            "summary": "Vitória de Juan Manuel Fangio na estreia do Maserati 250F."
+          },
+          {
+            "round": 3,
+            "gp": "GP da Bélgica (Spa-Francorchamps)",
+            "summary": "Segunda vitória de Fangio pelo 250F antes de assumir o Mercedes W196."
+          }
+        ],
+        "legacy": "A Maserati encerrou 1954 com 34 pontos, 2 vitórias e 5 pódios na 3ª posição da Classificação Operacional F1APP."
+      },
+      "editorial_notes": "Em 1954 o campeonato oficial premiava apenas pilotos. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1954 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1954/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1954 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1954/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1954 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1954-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Gordini": {
+      "team_key": "Gordini",
+      "season": 1954,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Equipe Gordini",
+        "base": "Paris, França",
+        "chassis": "Gordini Type 16",
+        "engine": "Gordini 2.5L 6-cilindros em linha"
+      },
+      "headline": "Adaptação ao regulamento de 2,5 litros em 1954 com 4 pontos na Classificação Operacional F1APP.",
+      "sections": {
+        "context": "Com recursos limitados frente a Ferrari, Mercedes e Maserati em 1954, a Gordini adaptou sua base técnica para o novo teto de 2,5 litros.",
+        "preparation": "Jean Behra, Élie Bayol, André Pilette e Jacques Pollet integraram as inscrições francesas ao longo do calendário.",
+        "technical": "O chassi Type 16 recebeu motor 6-cilindros elevado para 2,5 litros, enfrentando recorrentes problemas de confiabilidade.",
+        "drivers_and_episodes": "Com pontuações de Élie Bayol (5º na Argentina) e André Pilette (5º na Bélgica), a Gordini totalizou 4 pontos operacionais.",
+        "campaign_highlights": [
+          {
+            "round": 1,
+            "gp": "GP da Argentina (Buenos Aires)",
+            "summary": "5º lugar de Élie Bayol abriu a pontuação da Gordini em 1954."
+          },
+          {
+            "round": 3,
+            "gp": "GP da Bélgica (Spa-Francorchamps)",
+            "summary": "5º lugar de André Pilette consolidou os 4 pontos da equipe."
+          }
+        ],
+        "legacy": "Com 4 pontos em 8 etapas, a Gordini manteve presença francesa na Classificação Operacional F1APP de 1954."
+      },
+      "editorial_notes": "Detalhes completos de inscrições individuais em 1954 aguardam verificação documental adicional. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1954 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1954/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1954 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1954/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1954 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1954-f1-world-championship/",
+          "accessed_at": "2026-12-28"
         }
       ]
     }

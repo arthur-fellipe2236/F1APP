@@ -1,0 +1,272 @@
+{
+  "season": 1956,
+  "updated_at": "2026-12-28",
+  "teams": {
+    "Ferrari": {
+      "team_key": "Ferrari",
+      "season": 1956,
+      "status": "published",
+      "identity_override": {
+        "official_name": "Scuderia Ferrari",
+        "base": "Maranello, Itália",
+        "chassis": "Lancia-Ferrari D50",
+        "engine": "Lancia/Ferrari 2.5L V8 aspirado"
+      },
+      "headline": "Tetracampeonato de Juan Manuel Fangio com o Lancia-Ferrari D50 e liderança de 1956 com 44 pontos.",
+      "sections": {
+        "context": "Com a retirada da Mercedes-Benz ao fim de 1955 e a incorporação dos Lancia D50, a Scuderia Ferrari atraiu Juan Manuel Fangio e retomou a ponta da Classificação Operacional F1APP.",
+        "preparation": "Além de Fangio, Maranello contou com Peter Collins, Eugenio Castellotti, Luigi Musso e Paul Frère.",
+        "technical": "A Ferrari evoluiu o chassi e o motor V8 de 2,5 litros do D50, removendo gradualmente os tanques laterais pontudos originais da Lancia.",
+        "drivers_and_episodes": "Fangio venceu na Argentina (com Musso), na Grã-Bretanha e na Alemanha; Collins venceu na Bélgica e na França e protagonizou o gesto histórico de ceder seu carro a Fangio em Monza, garantindo o 4º título do argentino (30 pontos contra 27 de Moss).",
+        "campaign_highlights": [
+          {
+            "round": 1,
+            "gp": "GP da Argentina (Buenos Aires)",
+            "summary": "Vitória compartilhada por Luigi Musso e Juan Manuel Fangio na abertura."
+          },
+          {
+            "round": 4,
+            "gp": "GP da Bélgica (Spa-Francorchamps)",
+            "summary": "Primeira vitória de Peter Collins na F1."
+          },
+          {
+            "round": 7,
+            "gp": "GP da Alemanha (Nürburgring)",
+            "summary": "Vitória dominante de Fangio com o D50."
+          },
+          {
+            "round": 8,
+            "gp": "GP da Itália (Monza)",
+            "summary": "Collins cedeu seu D50 a Fangio, assegurando o 2º lugar e o tetracampeonato mundial ao argentino."
+          }
+        ],
+        "legacy": "Na Classificação Operacional F1APP de 1956, a Ferrari somou 44 pontos, 6 vitórias e 14 pódios em 7 etapas."
+      },
+      "editorial_notes": "Em 1956 o campeonato oficial premiava apenas pilotos. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1956 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1956/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1956 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1956/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1956 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1956-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Maserati": {
+      "team_key": "Maserati",
+      "season": 1956,
+      "status": "published",
+      "identity_override": {
+        "official_name": "Officine Alfieri Maserati",
+        "base": "Modena, Itália",
+        "chassis": "Maserati 250F",
+        "engine": "Maserati 2.5L 6-cilindros em linha"
+      },
+      "headline": "Disputa acirrada pelo título até Monza com Stirling Moss e duas vitórias do 250F em 1956.",
+      "sections": {
+        "context": "Em 1956, a Maserati contratou Stirling Moss e formou forte dupla com Jean Behra, levando a decisão do título contra a Ferrari até a última etapa.",
+        "preparation": "A fábrica de Modena preparou versões revisadas do 250F para enfrentar os Lancia-Ferrari D50.",
+        "technical": "O 250F manteve o confiável motor 6-cilindros em linha de 2,5 litros e chassi altamente equilibrado.",
+        "drivers_and_episodes": "Moss venceu em Mônaco e na Itália (Monza), encerrando como vice-campeão com 27 pontos (3 atrás de Fangio), enquanto Behra somou 5 pódios e 22 pontos.",
+        "campaign_highlights": [
+          {
+            "round": 2,
+            "gp": "GP de Mônaco (Monte Carlo)",
+            "summary": "Vitória de Stirling Moss liderando de ponta a ponta nas ruas do principado."
+          },
+          {
+            "round": 8,
+            "gp": "GP da Itália (Monza)",
+            "summary": "Triunfo de Moss em Monza em disputa direta pelo título mundial até a bandeirada."
+          }
+        ],
+        "legacy": "Com 39 pontos, 2 vitórias e 11 pódios, a Maserati ficou a apenas 5 pontos da Ferrari na Classificação Operacional F1APP de 1956."
+      },
+      "editorial_notes": "Em 1956 o campeonato oficial premiava apenas pilotos. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1956 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1956/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1956 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1956/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1956 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1956-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Connaught": {
+      "team_key": "Connaught",
+      "season": 1956,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Connaught Engineering",
+        "base": "Send, Surrey, Reino Unido",
+        "chassis": "Connaught Type B",
+        "engine": "Alta 2.5L 4-cilindros em linha"
+      },
+      "headline": "Primeiro pódio britânico de fábrica com o Type B em Monza e 3º lugar operacional em 1956.",
+      "sections": {
+        "context": "Em 1956, a Connaught deu um salto competitivo com o modelo Type B (streamliner e convencional), destacando-se na Classificação Operacional F1APP.",
+        "preparation": "Jack Fairman e Ron Flockhart lideraram as participações mais competitivas da equipe britânica em Silverstone e Monza.",
+        "technical": "O Connaught Type B combinava motor Alta de 2,5 litros e 4 cilindros a uma carroceria aerodinâmica eficiente em circuitos velozes.",
+        "drivers_and_episodes": "Jack Fairman foi 4º em Silverstone e 5º em Monza; Ron Flockhart conquistou o 3º lugar em Monza, garantindo pódio histórico e 7 pontos operacionais para a Connaught.",
+        "campaign_highlights": [
+          {
+            "round": 6,
+            "gp": "GP da Grã-Bretanha (Silverstone)",
+            "summary": "4º lugar de Jack Fairman diante da torcida britânica."
+          },
+          {
+            "round": 8,
+            "gp": "GP da Itália (Monza)",
+            "summary": "3º lugar de Ron Flockhart e 5º de Jack Fairman em pista italiana."
+          }
+        ],
+        "legacy": "Com 7 pontos e 1 pódio em 3 provas, a Connaught garantiu a 3ª posição da Classificação Operacional F1APP de 1956."
+      },
+      "editorial_notes": "Especificações detalhadas de preparação do motor Alta por etapa aguardam vínculo adicional. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1956 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1956/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1956 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1956/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1956 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1956-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Vanwall": {
+      "team_key": "Vanwall",
+      "season": 1956,
+      "status": "published",
+      "identity_override": {
+        "official_name": "Vandervell Products Ltd.",
+        "base": "Acton, Londres, Reino Unido",
+        "chassis": "Vanwall VW56",
+        "engine": "Vanwall 2.5L 4-cilindros em linha",
+        "team_principal": "Tony Vandervell"
+      },
+      "headline": "Evolução técnica da Vanwall em 1956 com chassi desenhado por Colin Chapman e primeiros 3 pontos operacionais.",
+      "sections": {
+        "context": "Financiada pelo industrial Tony Vandervell, a Vanwall iniciou em 1956 a ascensão que a levaria a desafiar Ferrari e Maserati.",
+        "preparation": "A equipe contratou Colin Chapman para redesenhar o chassi VW56 e contou com Harry Schell, Maurice Trintignant e José Froilán González.",
+        "technical": "O VW56 uniu chassi tubular leve com aerodinâmica aprimorada por Frank Costin ao motor 4-cilindros de 2,5 litros com injeção.",
+        "drivers_and_episodes": "Harry Schell alcançou o 4º lugar no GP da Bélgica em Spa-Francorchamps, somando os 3 pontos operacionais da Vanwall em 1956.",
+        "campaign_highlights": [
+          {
+            "round": 4,
+            "gp": "GP da Bélgica (Spa-Francorchamps)",
+            "summary": "4º lugar de Harry Schell marcou os primeiros pontos da Vanwall na Classificação Operacional F1APP."
+          }
+        ],
+        "legacy": "Os 3 pontos de 1956 prepararam o terreno para a explosão competitiva da Vanwall em 1957 e o título de 1958."
+      },
+      "editorial_notes": "Em 1956 o campeonato oficial premiava apenas pilotos. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1956 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1956/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1956 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1956/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1956 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1956-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Gordini": {
+      "team_key": "Gordini",
+      "season": 1956,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Equipe Gordini",
+        "base": "Paris, França",
+        "chassis": "Gordini Type 32 / Type 16",
+        "engine": "Gordini 2.5L 8-cilindros / 6-cilindros"
+      },
+      "headline": "Última temporada pontuadora da Gordini em 1956 com 2 pontos na Classificação Operacional F1APP.",
+      "sections": {
+        "context": "Em 1956, a Equipe Gordini viveu sua derradeira campanha pontuadora no Mundial, dividida entre o antigo Type 16 e o novo Type 32 de 8 cilindros.",
+        "preparation": "Robert Manzon, Élie Bayol, Hernando da Silva Ramos e André Simon conduziram os carros franceses em cinco provas.",
+        "technical": "O Gordini Type 32 introduziu motor 8-cilindros em linha de 2,5 litros, mas a falta de recursos limitou sua confiabilidade.",
+        "drivers_and_episodes": "Hernando da Silva Ramos conquistou o 5º lugar no GP de Mônaco, rendendo os 2 pontos da equipe na temporada.",
+        "campaign_highlights": [
+          {
+            "round": 2,
+            "gp": "GP de Mônaco (Monte Carlo)",
+            "summary": "5º lugar de Hernando da Silva Ramos assegurou os 2 pontos da Gordini."
+          }
+        ],
+        "legacy": "Com 2 pontos em 5 etapas, a Gordini encerrou seu ciclo como construtor na Classificação Operacional F1APP."
+      },
+      "editorial_notes": "Distribuição exata de chassis Type 16 e Type 32 por piloto/etapa aguarda confirmação documental complementar. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1956 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1956/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1956 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1956/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1956 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1956-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    }
+  }
+}

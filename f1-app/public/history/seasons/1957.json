@@ -1,0 +1,272 @@
+{
+  "season": 1957,
+  "updated_at": "2026-12-28",
+  "teams": {
+    "Maserati": {
+      "team_key": "Maserati",
+      "season": 1957,
+      "status": "published",
+      "identity_override": {
+        "official_name": "Officine Alfieri Maserati",
+        "base": "Modena, Itália",
+        "chassis": "Maserati 250F",
+        "engine": "Maserati 2.5L 6-cilindros em linha"
+      },
+      "headline": "Pentacampeonato lendário de Juan Manuel Fangio com o Maserati 250F e liderança de 1957 com 44 pontos.",
+      "sections": {
+        "context": "De volta à Maserati em 1957, Juan Manuel Fangio protagonizou uma das temporadas mais memoráveis da história da Fórmula 1 no último ano pré-Construtores (Classificação Operacional F1APP).",
+        "preparation": "A equipe de Modena reuniu Fangio, Jean Behra, Carlos Menditeguy e Harry Schell em torno da evolução leve do 250F.",
+        "technical": "O Maserati 250F de 1957 recebeu chassi aliviado e melhorias no motor 6-cilindros de 2,5 litros, mantendo agilidade superior.",
+        "drivers_and_episodes": "Fangio venceu na Argentina, Mônaco, França e na antológica prova da Alemanha em Nürburgring, garantindo seu quinto título mundial com 40 pontos. Masten Gregory, Schell, Behra e Menditeguy também somaram pódios.",
+        "campaign_highlights": [
+          {
+            "round": 1,
+            "gp": "GP da Argentina (Buenos Aires)",
+            "summary": "Vitória de Fangio diante do público local na abertura de 1957."
+          },
+          {
+            "round": 2,
+            "gp": "GP de Mônaco (Monte Carlo)",
+            "summary": "Triunfo de Fangio após evitar acidente múltiplo no porto."
+          },
+          {
+            "round": 6,
+            "gp": "GP da Alemanha (Nürburgring)",
+            "summary": "Recuperação histórica de Fangio quebrando recordes de volta para vencer e selar o pentacampeonato."
+          }
+        ],
+        "legacy": "A Maserati liderou a Classificação Operacional F1APP de 1957 com 44 pontos, 4 vitórias e 10 pódios em 7 provas."
+      },
+      "editorial_notes": "Em 1957 o campeonato oficial premiava apenas pilotos (Mundial de Construtores instituído em 1958). Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1957 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1957/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1957 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1957/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1957 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1957-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Vanwall": {
+      "team_key": "Vanwall",
+      "season": 1957,
+      "status": "published",
+      "identity_override": {
+        "official_name": "Vandervell Products Ltd.",
+        "base": "Acton, Londres, Reino Unido",
+        "chassis": "Vanwall VW5",
+        "engine": "Vanwall 2.5L 4-cilindros em linha",
+        "team_principal": "Tony Vandervell"
+      },
+      "headline": "Primeira vitória de um carro britânico no Mundial (Aintree) e 4 triunfos da Vanwall em 1957.",
+      "sections": {
+        "context": "Com Stirling Moss, Tony Brooks e Stuart Lewis-Evans, a Vanwall transformou-se em potência vencedora em 1957, prenúncio do título inaugural de construtores de 1958.",
+        "preparation": "Tony Vandervell formou um trio inteiramente britânico para explorar a velocidade do VW5 nos circuitos europeus.",
+        "technical": "O Vanwall VW5 combinou chassi projetado por Colin Chapman, aerodinâmica de Frank Costin e motor 4-cilindros de 2,5 litros com freios a disco Goodyear.",
+        "drivers_and_episodes": "Stirling Moss e Tony Brooks dividiram a vitória histórica no GP da Grã-Bretanha em Aintree (primeira de um construtor britânico no Mundial). Moss ainda venceu em Pescara e na Itália (Monza), encerrando como vice-campeão com 25 pontos.",
+        "campaign_highlights": [
+          {
+            "round": 5,
+            "gp": "GP da Grã-Bretanha (Aintree)",
+            "summary": "Vitória compartilhada por Stirling Moss e Tony Brooks, primeira de um carro britânico no Mundial."
+          },
+          {
+            "round": 7,
+            "gp": "GP de Pescara (Pescara)",
+            "summary": "Triunfo dominante de Stirling Moss no circuito de rua italiano."
+          },
+          {
+            "round": 8,
+            "gp": "GP da Itália (Monza)",
+            "summary": "Vitória de Moss fechando a temporada com 4 triunfos da Vanwall no ano."
+          }
+        ],
+        "legacy": "Com 29 pontos, 4 vitórias e 5 pódios em 6 provas, a Vanwall terminou em 2º na Classificação Operacional F1APP de 1957."
+      },
+      "editorial_notes": "Em 1957 o campeonato oficial premiava apenas pilotos. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1957 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1957/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1957 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1957/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1957 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1957-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Ferrari": {
+      "team_key": "Ferrari",
+      "season": 1957,
+      "status": "published",
+      "identity_override": {
+        "official_name": "Scuderia Ferrari",
+        "base": "Maranello, Itália",
+        "chassis": "Ferrari 801",
+        "engine": "Ferrari 2.5L V8 aspirado"
+      },
+      "headline": "Sete pódios sem vitórias para o modelo 801 em temporada difícil para Maranello em 1957.",
+      "sections": {
+        "context": "Sem Fangio, que se transferiu para a Maserati, a Scuderia Ferrari enfrentou em 1957 uma temporada de transição técnica e perdas trágicas fora da F1.",
+        "preparation": "Luigi Musso, Mike Hawthorn, Peter Collins, Maurice Trintignant e Wolfgang von Trips defenderam a equipe ao longo do ano.",
+        "technical": "O Ferrari 801 representou uma evolução pesada do D50, perdendo agilidade frente ao Maserati 250F e ao Vanwall VW5.",
+        "drivers_and_episodes": "Apesar de não vencer corridas no campeonato, a Ferrari somou sete pódios — com destaque para os segundos lugares de Musso na França e na Grã-Bretanha — garantindo 25 pontos.",
+        "campaign_highlights": [
+          {
+            "round": 4,
+            "gp": "GP da França (Rouen-Les-Essarts)",
+            "summary": "2º lugar de Luigi Musso e 3º de Peter Collins para a Ferrari."
+          },
+          {
+            "round": 5,
+            "gp": "GP da Grã-Bretanha (Aintree)",
+            "summary": "Novo 2º lugar de Luigi Musso e 3º de Mike Hawthorn."
+          }
+        ],
+        "legacy": "Com 25 pontos e 7 pódios em 7 etapas, a Ferrari fechou 1957 em 3º na Classificação Operacional F1APP antes da estreia do Dino 246 em 1958."
+      },
+      "editorial_notes": "Em 1957 o campeonato oficial premiava apenas pilotos. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1957 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1957/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1957 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1957/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1957 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1957-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Connaught": {
+      "team_key": "Connaught",
+      "season": 1957,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Connaught Engineering",
+        "base": "Send, Surrey, Reino Unido",
+        "chassis": "Connaught Type B",
+        "engine": "Alta 2.5L 4-cilindros em linha"
+      },
+      "headline": "4º lugar de Stuart Lewis-Evans em Mônaco garante os 3 pontos da Connaught em 1957.",
+      "sections": {
+        "context": "Enfrentando dificuldades financeiras em 1957, a Connaught concentrou sua participação oficial na etapa de Mônaco.",
+        "preparation": "Stuart Lewis-Evans e Ivor Bueb alinharam os Type B nas ruas do principado.",
+        "technical": "O Connaught Type B manteve a configuração de motor Alta 4-cilindros de 2,5 litros.",
+        "drivers_and_episodes": "Stuart Lewis-Evans escapou dos incidentes iniciais em Monte Carlo e terminou em 4º lugar, rendendo os 3 pontos da marca na temporada.",
+        "campaign_highlights": [
+          {
+            "round": 2,
+            "gp": "GP de Mônaco (Monte Carlo)",
+            "summary": "4º lugar de Stuart Lewis-Evans garantiu os 3 pontos da Connaught em 1957."
+          }
+        ],
+        "legacy": "Os 3 pontos de Mônaco colocaram a Connaught na 4ª posição da Classificação Operacional F1APP de 1957."
+      },
+      "editorial_notes": "Detalhes internos sobre a dissolução da estrutura oficial em 1957 aguardam confirmação documental adicional. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1957 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1957/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1957 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1957/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1957 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1957-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Cooper": {
+      "team_key": "Cooper",
+      "season": 1957,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Cooper Car Company",
+        "base": "Surbiton, Reino Unido",
+        "chassis": "Cooper T43",
+        "engine": "Climax 2.0L 4-cilindros em linha"
+      },
+      "headline": "Chegada dos Cooper de motor traseiro ao Mundial em 1957 com os primeiros 2 pontos em Aintree.",
+      "sections": {
+        "context": "Em 1957, a Cooper introduziu o conceito de motor traseiro-central no Campeonato Mundial de Fórmula 1, antecipando a revolução técnica que dominaria a categoria.",
+        "preparation": "Jack Brabham e Roy Salvadori pilotaram os leves T43 equipados com motor Coventry Climax em cinco etapas.",
+        "technical": "O Cooper T43 posicionava o motor Climax 4-cilindros atrás do piloto, reduzindo peso e área frontal frente aos tradicionais carros de motor dianteiro.",
+        "drivers_and_episodes": "No GP da Grã-Bretanha em Aintree, Roy Salvadori levou o Cooper T43 ao 5º lugar, conquistando os 2 pontos da marca na Classificação Operacional F1APP.",
+        "campaign_highlights": [
+          {
+            "round": 5,
+            "gp": "GP da Grã-Bretanha (Aintree)",
+            "summary": "5º lugar de Roy Salvadori garantiu os primeiros pontos do Cooper T43 de motor traseiro no Mundial."
+          }
+        ],
+        "legacy": "Embora modesta em pontos (2 pontos em 5 provas), a campanha de 1957 inaugurou a era do motor traseiro na Fórmula 1."
+      },
+      "editorial_notes": "Variações de cilindrada do motor Climax (1.5L/2.0L) entre etapas de 1957 aguardam vinculação por ficha de corrida. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1957 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1957/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1957 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1957/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1957 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1957-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    }
+  }
+}
