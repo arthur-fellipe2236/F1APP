@@ -1,0 +1,474 @@
+{
+  "season": 1985,
+  "updated_at": "2026-12-28",
+  "teams": {
+    "McLaren": {
+      "team_key": "McLaren",
+      "season": 1985,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "McLaren International",
+        "base": "Woking, Reino Unido",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "McLaren International conquista o Campeonato de Construtores de 1985 com 90 ponto(s) e 6 vitória(s).",
+      "sections": {
+        "context": "Temporada de 16 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1985. McLaren International integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 1985 (16 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1985 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1985 destacaram-se Alain Prost (73 pts, 5 vitória(s)), Niki Lauda (14 pts, 1 vitória(s)), John Watson (0 pts, 0 vitória(s)). No balanço oficial da equipe em 1985, somou 90 ponto(s), 6 vitória(s) e 12 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 1985",
+            "summary": "1º lugar com 90 ponto(s), 6 vitória(s) e 12 pódio(s) na temporada (16 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "McLaren International finalizou a temporada de 1985 na 1ª colocação do Campeonato de Construtores com 90 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (1º), pontos (90), vitórias (6) e pódios (12) em 1985 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1985 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1985/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1985 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1985/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1985 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1985/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1985 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1985-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Ferrari": {
+      "team_key": "Ferrari",
+      "season": 1985,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Scuderia Ferrari",
+        "base": "Maranello, Itália",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Scuderia Ferrari encerra o Campeonato de Construtores de 1985 na 2ª posição com 82 ponto(s).",
+      "sections": {
+        "context": "Temporada de 16 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1985. Scuderia Ferrari integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 1985 (16 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1985 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1985 destacaram-se Michele Alboreto (53 pts, 2 vitória(s)), Stefan Johansson (26 pts, 0 vitória(s)), René Arnoux (3 pts, 0 vitória(s)). No balanço oficial da equipe em 1985, somou 82 ponto(s), 2 vitória(s) e 10 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 1985",
+            "summary": "2º lugar com 82 ponto(s), 2 vitória(s) e 10 pódio(s) na temporada (16 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "Scuderia Ferrari finalizou a temporada de 1985 na 2ª colocação do Campeonato de Construtores com 82 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (2º), pontos (82), vitórias (2) e pódios (10) em 1985 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1985 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1985/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1985 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1985/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1985 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1985/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1985 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1985-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Williams": {
+      "team_key": "Williams",
+      "season": 1985,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Williams Grand Prix Engineering",
+        "base": "Didcot, Reino Unido",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Williams Grand Prix Engineering encerra o Campeonato de Construtores de 1985 na 3ª posição com 71 ponto(s).",
+      "sections": {
+        "context": "Temporada de 16 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1985. Williams Grand Prix Engineering integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 1985 (16 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1985 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1985 destacaram-se Keke Rosberg (40 pts, 2 vitória(s)), Nigel Mansell (31 pts, 2 vitória(s)). No balanço oficial da equipe em 1985, somou 71 ponto(s), 4 vitória(s) e 8 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 1985",
+            "summary": "3º lugar com 71 ponto(s), 4 vitória(s) e 8 pódio(s) na temporada (16 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "Williams Grand Prix Engineering finalizou a temporada de 1985 na 3ª colocação do Campeonato de Construtores com 71 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (3º), pontos (71), vitórias (4) e pódios (8) em 1985 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1985 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1985/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1985 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1985/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1985 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1985/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1985 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1985-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Lotus": {
+      "team_key": "Lotus",
+      "season": 1985,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Team Lotus",
+        "base": "Hethel, Reino Unido",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Team Lotus encerra o Campeonato de Construtores de 1985 na 4ª posição com 71 ponto(s).",
+      "sections": {
+        "context": "Temporada de 16 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1985. Team Lotus integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 1985 (16 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1985 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1985 destacaram-se Ayrton Senna (38 pts, 2 vitória(s)), Elio de Angelis (33 pts, 1 vitória(s)). No balanço oficial da equipe em 1985, somou 71 ponto(s), 3 vitória(s) e 9 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 1985",
+            "summary": "4º lugar com 71 ponto(s), 3 vitória(s) e 9 pódio(s) na temporada (16 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "Team Lotus finalizou a temporada de 1985 na 4ª colocação do Campeonato de Construtores com 71 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (4º), pontos (71), vitórias (3) e pódios (9) em 1985 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1985 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1985/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1985 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1985/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1985 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1985/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1985 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1985-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Brabham": {
+      "team_key": "Brabham",
+      "season": 1985,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Motor Racing Developments (Brabham)",
+        "base": "Chessington, Reino Unido",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Motor Racing Developments (Brabham) encerra o Campeonato de Construtores de 1985 na 5ª posição com 26 ponto(s).",
+      "sections": {
+        "context": "Temporada de 16 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1985. Motor Racing Developments (Brabham) integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 1985 (16 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1985 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1985 destacaram-se Nelson Piquet (21 pts, 1 vitória(s)), Marc Surer (5 pts, 0 vitória(s)). No balanço oficial da equipe em 1985, somou 26 ponto(s), 1 vitória(s) e 2 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 1985",
+            "summary": "5º lugar com 26 ponto(s), 1 vitória(s) e 2 pódio(s) na temporada (16 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "Motor Racing Developments (Brabham) finalizou a temporada de 1985 na 5ª colocação do Campeonato de Construtores com 26 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (5º), pontos (26), vitórias (1) e pódios (2) em 1985 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1985 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1985/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1985 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1985/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1985 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1985/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1985 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1985-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Ligier": {
+      "team_key": "Ligier",
+      "season": 1985,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Equipe Ligier",
+        "base": "Vichy, França",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Equipe Ligier encerra o Campeonato de Construtores de 1985 na 6ª posição com 23 ponto(s).",
+      "sections": {
+        "context": "Temporada de 16 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1985. Equipe Ligier integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 1985 (16 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1985 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1985 destacaram-se Jacques Laffite (16 pts, 0 vitória(s)), Philippe Streiff (4 pts, 0 vitória(s)), Andrea de Cesaris (3 pts, 0 vitória(s)). No balanço oficial da equipe em 1985, somou 23 ponto(s), 0 vitória(s) e 4 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 1985",
+            "summary": "6º lugar com 23 ponto(s), 0 vitória(s) e 4 pódio(s) na temporada (16 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "Equipe Ligier finalizou a temporada de 1985 na 6ª colocação do Campeonato de Construtores com 23 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (6º), pontos (23), vitórias (0) e pódios (4) em 1985 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1985 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1985/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1985 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1985/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1985 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1985/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1985 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1985-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Renault": {
+      "team_key": "Renault",
+      "season": 1985,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Equipe Renault Elf",
+        "base": "Viry-Châtillon, França",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Equipe Renault Elf encerra o Campeonato de Construtores de 1985 na 7ª posição com 16 ponto(s).",
+      "sections": {
+        "context": "Temporada de 16 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1985. Equipe Renault Elf integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 1985 (16 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1985 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1985 destacaram-se Patrick Tambay (11 pts, 0 vitória(s)), Derek Warwick (5 pts, 0 vitória(s)), François Hesnault (0 pts, 0 vitória(s)). No balanço oficial da equipe em 1985, somou 16 ponto(s), 0 vitória(s) e 2 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 1985",
+            "summary": "7º lugar com 16 ponto(s), 0 vitória(s) e 2 pódio(s) na temporada (16 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "Equipe Renault Elf finalizou a temporada de 1985 na 7ª colocação do Campeonato de Construtores com 16 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (7º), pontos (16), vitórias (0) e pódios (2) em 1985 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1985 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1985/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1985 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1985/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1985 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1985/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1985 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1985-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Arrows": {
+      "team_key": "Arrows",
+      "season": 1985,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Arrows Grand Prix International",
+        "base": "Milton Keynes, Reino Unido",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Arrows Grand Prix International encerra o Campeonato de Construtores de 1985 na 8ª posição com 14 ponto(s).",
+      "sections": {
+        "context": "Temporada de 16 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1985. Arrows Grand Prix International integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 1985 (16 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1985 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1985 destacaram-se Thierry Boutsen (11 pts, 0 vitória(s)), Gerhard Berger (3 pts, 0 vitória(s)). No balanço oficial da equipe em 1985, somou 14 ponto(s), 0 vitória(s) e 1 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 1985",
+            "summary": "8º lugar com 14 ponto(s), 0 vitória(s) e 1 pódio(s) na temporada (16 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "Arrows Grand Prix International finalizou a temporada de 1985 na 8ª colocação do Campeonato de Construtores com 14 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (8º), pontos (14), vitórias (0) e pódios (1) em 1985 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1985 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1985/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1985 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1985/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1985 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1985/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1985 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1985-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Tyrrell": {
+      "team_key": "Tyrrell",
+      "season": 1985,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Tyrrell Racing Organisation",
+        "base": "Ockham, Reino Unido",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Tyrrell Racing Organisation encerra o Campeonato de Construtores de 1985 na 9ª posição com 7 ponto(s).",
+      "sections": {
+        "context": "Temporada de 16 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1985. Tyrrell Racing Organisation integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 1985 (16 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1985 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1985 destacaram-se Stefan Bellof (4 pts, 0 vitória(s)), Ivan Capelli (3 pts, 0 vitória(s)), Martin Brundle (0 pts, 0 vitória(s)). No balanço oficial da equipe em 1985, somou 7 ponto(s), 0 vitória(s) e 0 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 1985",
+            "summary": "9º lugar com 7 ponto(s), 0 vitória(s) e 0 pódio(s) na temporada (16 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "Tyrrell Racing Organisation finalizou a temporada de 1985 na 9ª colocação do Campeonato de Construtores com 7 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (9º), pontos (7), vitórias (0) e pódios (0) em 1985 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1985 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1985/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1985 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1985/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1985 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1985/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1985 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1985-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    }
+  }
+}

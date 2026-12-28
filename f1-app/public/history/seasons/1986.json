@@ -1,0 +1,526 @@
+{
+  "season": 1986,
+  "updated_at": "2026-12-28",
+  "teams": {
+    "Williams": {
+      "team_key": "Williams",
+      "season": 1986,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Williams Grand Prix Engineering",
+        "base": "Didcot, Reino Unido",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Williams Grand Prix Engineering conquista o Campeonato de Construtores de 1986 com 141 ponto(s) e 9 vitória(s).",
+      "sections": {
+        "context": "Temporada de 16 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1986. Williams Grand Prix Engineering integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 1986 (16 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1986 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1986 destacaram-se Nigel Mansell (70 pts, 5 vitória(s)), Nelson Piquet (69 pts, 4 vitória(s)). No balanço oficial da equipe em 1986, somou 141 ponto(s), 9 vitória(s) e 19 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 1986",
+            "summary": "1º lugar com 141 ponto(s), 9 vitória(s) e 19 pódio(s) na temporada (16 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "Williams Grand Prix Engineering finalizou a temporada de 1986 na 1ª colocação do Campeonato de Construtores com 141 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (1º), pontos (141), vitórias (9) e pódios (19) em 1986 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1986 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1986/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1986 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1986/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1986 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1986/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1986 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1986-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "McLaren": {
+      "team_key": "McLaren",
+      "season": 1986,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "McLaren International",
+        "base": "Woking, Reino Unido",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "McLaren International encerra o Campeonato de Construtores de 1986 na 2ª posição com 96 ponto(s).",
+      "sections": {
+        "context": "Temporada de 16 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1986. McLaren International integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 1986 (16 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1986 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1986 destacaram-se Alain Prost (72 pts, 4 vitória(s)), Keke Rosberg (22 pts, 0 vitória(s)). No balanço oficial da equipe em 1986, somou 96 ponto(s), 4 vitória(s) e 12 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 1986",
+            "summary": "2º lugar com 96 ponto(s), 4 vitória(s) e 12 pódio(s) na temporada (16 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "McLaren International finalizou a temporada de 1986 na 2ª colocação do Campeonato de Construtores com 96 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (2º), pontos (96), vitórias (4) e pódios (12) em 1986 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1986 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1986/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1986 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1986/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1986 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1986/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1986 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1986-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Lotus": {
+      "team_key": "Lotus",
+      "season": 1986,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Team Lotus",
+        "base": "Hethel, Reino Unido",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Team Lotus encerra o Campeonato de Construtores de 1986 na 3ª posição com 58 ponto(s).",
+      "sections": {
+        "context": "Temporada de 16 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1986. Team Lotus integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 1986 (16 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1986 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1986 destacaram-se Ayrton Senna (55 pts, 2 vitória(s)), Johnny Dumfries (3 pts, 0 vitória(s)). No balanço oficial da equipe em 1986, somou 58 ponto(s), 2 vitória(s) e 8 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 1986",
+            "summary": "3º lugar com 58 ponto(s), 2 vitória(s) e 8 pódio(s) na temporada (16 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "Team Lotus finalizou a temporada de 1986 na 3ª colocação do Campeonato de Construtores com 58 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (3º), pontos (58), vitórias (2) e pódios (8) em 1986 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1986 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1986/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1986 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1986/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1986 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1986/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1986 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1986-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Ferrari": {
+      "team_key": "Ferrari",
+      "season": 1986,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Scuderia Ferrari",
+        "base": "Maranello, Itália",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Scuderia Ferrari encerra o Campeonato de Construtores de 1986 na 4ª posição com 37 ponto(s).",
+      "sections": {
+        "context": "Temporada de 16 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1986. Scuderia Ferrari integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 1986 (16 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1986 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1986 destacaram-se Stefan Johansson (23 pts, 0 vitória(s)), Michele Alboreto (14 pts, 0 vitória(s)). No balanço oficial da equipe em 1986, somou 37 ponto(s), 0 vitória(s) e 5 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 1986",
+            "summary": "4º lugar com 37 ponto(s), 0 vitória(s) e 5 pódio(s) na temporada (16 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "Scuderia Ferrari finalizou a temporada de 1986 na 4ª colocação do Campeonato de Construtores com 37 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (4º), pontos (37), vitórias (0) e pódios (5) em 1986 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1986 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1986/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1986 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1986/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1986 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1986/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1986 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1986-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Ligier": {
+      "team_key": "Ligier",
+      "season": 1986,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Equipe Ligier",
+        "base": "Vichy, França",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Equipe Ligier encerra o Campeonato de Construtores de 1986 na 5ª posição com 29 ponto(s).",
+      "sections": {
+        "context": "Temporada de 16 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1986. Equipe Ligier integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 1986 (16 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1986 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1986 destacaram-se Jacques Laffite (14 pts, 0 vitória(s)), René Arnoux (14 pts, 0 vitória(s)), Philippe Alliot (1 pts, 0 vitória(s)). No balanço oficial da equipe em 1986, somou 29 ponto(s), 0 vitória(s) e 2 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 1986",
+            "summary": "5º lugar com 29 ponto(s), 0 vitória(s) e 2 pódio(s) na temporada (16 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "Equipe Ligier finalizou a temporada de 1986 na 5ª colocação do Campeonato de Construtores com 29 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (5º), pontos (29), vitórias (0) e pódios (2) em 1986 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1986 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1986/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1986 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1986/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1986 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1986/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1986 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1986-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Benetton": {
+      "team_key": "Benetton",
+      "season": 1986,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Benetton Formula",
+        "base": "Witney, Reino Unido",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Benetton Formula encerra o Campeonato de Construtores de 1986 na 6ª posição com 19 ponto(s).",
+      "sections": {
+        "context": "Temporada de 16 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1986. Benetton Formula integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 1986 (16 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1986 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1986 destacaram-se Gerhard Berger (17 pts, 1 vitória(s)), Teo Fabi (2 pts, 0 vitória(s)). No balanço oficial da equipe em 1986, somou 19 ponto(s), 1 vitória(s) e 2 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 1986",
+            "summary": "6º lugar com 19 ponto(s), 1 vitória(s) e 2 pódio(s) na temporada (16 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "Benetton Formula finalizou a temporada de 1986 na 6ª colocação do Campeonato de Construtores com 19 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (6º), pontos (19), vitórias (1) e pódios (2) em 1986 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1986 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1986/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1986 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1986/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1986 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1986/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1986 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1986-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Tyrrell": {
+      "team_key": "Tyrrell",
+      "season": 1986,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Tyrrell Racing Organisation",
+        "base": "Ockham, Reino Unido",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Tyrrell Racing Organisation encerra o Campeonato de Construtores de 1986 na 7ª posição com 11 ponto(s).",
+      "sections": {
+        "context": "Temporada de 16 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1986. Tyrrell Racing Organisation integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 1986 (16 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1986 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1986 destacaram-se Martin Brundle (8 pts, 0 vitória(s)), Philippe Streiff (3 pts, 0 vitória(s)). No balanço oficial da equipe em 1986, somou 11 ponto(s), 0 vitória(s) e 0 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 1986",
+            "summary": "7º lugar com 11 ponto(s), 0 vitória(s) e 0 pódio(s) na temporada (16 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "Tyrrell Racing Organisation finalizou a temporada de 1986 na 7ª colocação do Campeonato de Construtores com 11 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (7º), pontos (11), vitórias (0) e pódios (0) em 1986 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1986 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1986/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1986 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1986/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1986 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1986/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1986 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1986-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Lola": {
+      "team_key": "Lola",
+      "season": 1986,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Team Haas (USA) Ltd. (Lola)",
+        "base": "Colnbrook, Reino Unido",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Team Haas (USA) Ltd. (Lola) encerra o Campeonato de Construtores de 1986 na 8ª posição com 6 ponto(s).",
+      "sections": {
+        "context": "Temporada de 16 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1986. Team Haas (USA) Ltd. (Lola) integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 1986 (16 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1986 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1986 destacaram-se Alan Jones (4 pts, 0 vitória(s)), Patrick Tambay (2 pts, 0 vitória(s)), Eddie Cheever (0 pts, 0 vitória(s)). No balanço oficial da equipe em 1986, somou 6 ponto(s), 0 vitória(s) e 0 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 1986",
+            "summary": "8º lugar com 6 ponto(s), 0 vitória(s) e 0 pódio(s) na temporada (16 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "Team Haas (USA) Ltd. (Lola) finalizou a temporada de 1986 na 8ª colocação do Campeonato de Construtores com 6 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (8º), pontos (6), vitórias (0) e pódios (0) em 1986 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1986 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1986/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1986 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1986/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1986 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1986/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1986 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1986-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Brabham": {
+      "team_key": "Brabham",
+      "season": 1986,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Motor Racing Developments (Brabham)",
+        "base": "Chessington, Reino Unido",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Motor Racing Developments (Brabham) encerra o Campeonato de Construtores de 1986 na 9ª posição com 2 ponto(s).",
+      "sections": {
+        "context": "Temporada de 16 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1986. Motor Racing Developments (Brabham) integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 1986 (16 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1986 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1986 destacaram-se Riccardo Patrese (2 pts, 0 vitória(s)), Derek Warwick (0 pts, 0 vitória(s)), Elio de Angelis (0 pts, 0 vitória(s)). No balanço oficial da equipe em 1986, somou 2 ponto(s), 0 vitória(s) e 0 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 1986",
+            "summary": "9º lugar com 2 ponto(s), 0 vitória(s) e 0 pódio(s) na temporada (16 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "Motor Racing Developments (Brabham) finalizou a temporada de 1986 na 9ª colocação do Campeonato de Construtores com 2 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (9º), pontos (2), vitórias (0) e pódios (0) em 1986 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1986 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1986/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1986 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1986/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1986 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1986/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1986 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1986-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Arrows": {
+      "team_key": "Arrows",
+      "season": 1986,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Arrows Grand Prix International",
+        "base": "Milton Keynes, Reino Unido",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Arrows Grand Prix International encerra o Campeonato de Construtores de 1986 na 10ª posição com 1 ponto(s).",
+      "sections": {
+        "context": "Temporada de 16 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1986. Arrows Grand Prix International integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 1986 (16 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1986 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1986 destacaram-se Christian Danner (1 pts, 0 vitória(s)), Thierry Boutsen (0 pts, 0 vitória(s)), Marc Surer (0 pts, 0 vitória(s)). No balanço oficial da equipe em 1986, somou 1 ponto(s), 0 vitória(s) e 0 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 1986",
+            "summary": "10º lugar com 1 ponto(s), 0 vitória(s) e 0 pódio(s) na temporada (16 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "Arrows Grand Prix International finalizou a temporada de 1986 na 10ª colocação do Campeonato de Construtores com 1 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (10º), pontos (1), vitórias (0) e pódios (0) em 1986 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1986 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1986/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1986 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1986/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1986 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1986/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1986 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1986-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    }
+  }
+}
