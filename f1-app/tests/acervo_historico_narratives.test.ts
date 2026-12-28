@@ -23,7 +23,7 @@ async function runTests() {
   )
   const index = validateNarrativesIndex(rawIndex)
   assert.ok(index, "index.json must validate")
-  assert.deepEqual(index.available_seasons, [1950, 1951, 1952, 1953, 1954, 1955, 1956, 1957, 1958, 1959, 1960, 1961, 1962, 1963, 1964, 1965, 1966, 1967, 1968, 1969, 1970, 1971, 1972, 1973, 1974, 1975, 1976, 1977, 1978, 1979, 1980, 1981, 1982, 1983, 1984, 1985, 1986, 1987, 1988, 1989, 1990, 1991, 1992, 1993, 1994, 1995, 1996, 1997, 1998, 1999, 2000, 2001, 2002, 2003, 2004, 2005, 2009])
+  assert.deepEqual(index.available_seasons, Array.from({ length: 60 }, (_, index) => 1950 + index))
 
   for (const season of index.available_seasons) {
     const rawSeason = JSON.parse(
@@ -43,6 +43,31 @@ async function runTests() {
       assert.deepEqual(narrative.photos ?? [], [], "pilot entries must not ship unverified photos")
     }
   }
+
+  // 1a. Cobertura 2006–2008: todas as equipes de teamStandings, inclusive zero pontos e exclusão.
+  const expectedTeams: Record<number, string[]> = {
+    2006: ["Renault", "Ferrari", "McLaren", "Honda", "BMW Sauber", "Toyota", "Red Bull Racing", "Williams", "Toro Rosso", "MF1", "Super Aguri", "Spyker MF1"],
+    2007: ["Ferrari", "BMW Sauber", "Renault", "Williams", "Red Bull Racing", "Toyota", "Toro Rosso", "Honda", "Super Aguri", "Spyker", "McLaren"],
+    2008: ["Ferrari", "McLaren", "BMW Sauber", "Renault", "Toyota", "Toro Rosso", "Red Bull Racing", "Williams", "Honda", "Force India", "Super Aguri"],
+  }
+  for (const [seasonKey, names] of Object.entries(expectedTeams)) {
+    const season = Number(seasonKey)
+    const file = validateSeasonNarrativesFile(
+      JSON.parse(fs.readFileSync(path.join(PUBLIC_HISTORY_DIR, "seasons", `${season}.json`), "utf8")),
+    )
+    assert.ok(file, `season ${season} must validate`)
+    assert.deepEqual(Object.keys(file.teams), names, `season ${season} must include every team in teamStandings`)
+    for (const name of names) {
+      assert.ok(file.teams[name], `${season}/${name} narrative must exist`)
+      assert.equal(file.teams[name].status, "partial")
+      assert.equal(file.teams[name].sources.length, 2)
+    }
+  }
+  const mclaren2007 = JSON.parse(
+    fs.readFileSync(path.join(PUBLIC_HISTORY_DIR, "seasons", "2007.json"), "utf8"),
+  ).teams.McLaren
+  assert.match(mclaren2007.sections.context, /excluída do Campeonato Mundial de Construtores/)
+  assert.match(mclaren2007.sections.context, /8 vitórias e 24 pódios/)
 
   // 1b. Specific Wave 1 + Wave 2 (1950) checks: 9 teams, omitted founded, Talbot/Simca/Alfa/Milano rules, fallback for others
   const season1950 = validateSeasonNarrativesFile(
@@ -183,10 +208,10 @@ async function runTests() {
     "cached 1954 should not refetch",
   )
 
-  const unindexed = await store.loadSeason(2006)
+  const unindexed = await store.loadSeason(2010)
   assert.equal(unindexed, null)
   assert.equal(
-    calls.filter((c) => c === "/history/seasons/2006.json").length,
+    calls.filter((c) => c === "/history/seasons/2010.json").length,
     0,
     "unindexed season should not trigger season JSON fetch",
   )
