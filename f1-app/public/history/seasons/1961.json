@@ -1,0 +1,266 @@
+{
+  "season": 1961,
+  "updated_at": "2026-12-28",
+  "teams": {
+    "Ferrari": {
+      "team_key": "Ferrari",
+      "season": 1961,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Scuderia Ferrari",
+        "base": "Maranello, Itália",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Scuderia Ferrari conquista o Campeonato de Construtores de 1961 com 45 pontos e 5 vitória(s).",
+      "sections": {
+        "context": "Estreia do novo regulamento técnico de 1,5 litro no Campeonato de Construtores da Fórmula 1. Scuderia Ferrari integrou a classificação oficial de equipes com pontuação positiva.",
+        "preparation": "A equipe disputou 7 etapa(s) válida(s) do calendário de 1961 no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1961 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os principais pontuadores ligados à equipe na classificação de pilotos de 1961 destacaram-se Phil Hill (34 pts, 2 vitória(s)), Wolfgang von Trips (33 pts, 2 vitória(s)), Richie Ginther (16 pts). No balanço de equipe da temporada, somou 45 pontos, 5 vitória(s) e 14 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 1961",
+            "summary": "1º lugar com 45 pontos, 5 vitória(s) e 14 pódio(s) em 7 etapa(s) registrada(s)."
+          }
+        ],
+        "legacy": "Scuderia Ferrari finalizou a temporada de 1961 na 1ª colocação do Campeonato de Construtores com 45 pontos."
+      },
+      "editorial_notes": "Registro em status partial: posição (1º), pontos (45), vitórias (5), pódios (14) e pilotos de 1961 são comprovados pelas fontes oficiais citadas; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1961 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1961/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1961 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1961/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1961 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1961/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1961 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1961-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Lotus": {
+      "team_key": "Lotus",
+      "season": 1961,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Team Lotus",
+        "base": "Cheshunt, Reino Unido",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Team Lotus encerra o Campeonato de Construtores de 1961 na 2ª posição com 35 pontos.",
+      "sections": {
+        "context": "Estreia do novo regulamento técnico de 1,5 litro no Campeonato de Construtores da Fórmula 1. Team Lotus integrou a classificação oficial de equipes com pontuação positiva.",
+        "preparation": "A equipe disputou 8 etapa(s) válida(s) do calendário de 1961 no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1961 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os principais pontuadores ligados à equipe na classificação de pilotos de 1961 destacaram-se Stirling Moss (21 pts, 2 vitória(s)), Innes Ireland (12 pts, 1 vitória(s)), Jim Clark (11 pts). No balanço de equipe da temporada, somou 35 pontos, 3 vitória(s) e 5 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 1961",
+            "summary": "2º lugar com 35 pontos, 3 vitória(s) e 5 pódio(s) em 8 etapa(s) registrada(s)."
+          }
+        ],
+        "legacy": "Team Lotus finalizou a temporada de 1961 na 2ª colocação do Campeonato de Construtores com 35 pontos."
+      },
+      "editorial_notes": "Registro em status partial: posição (2º), pontos (35), vitórias (3), pódios (5) e pilotos de 1961 são comprovados pelas fontes oficiais citadas; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1961 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1961/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1961 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1961/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1961 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1961/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1961 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1961-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Porsche": {
+      "team_key": "Porsche",
+      "season": 1961,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Porsche System Engineering",
+        "base": "Stuttgart, Alemanha",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Porsche System Engineering encerra o Campeonato de Construtores de 1961 na 3ª posição com 22 pontos.",
+      "sections": {
+        "context": "Estreia do novo regulamento técnico de 1,5 litro no Campeonato de Construtores da Fórmula 1. Porsche System Engineering integrou a classificação oficial de equipes com pontuação positiva.",
+        "preparation": "A equipe disputou 8 etapa(s) válida(s) do calendário de 1961 no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1961 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os principais pontuadores ligados à equipe na classificação de pilotos de 1961 destacaram-se Dan Gurney (21 pts). No balanço de equipe da temporada, somou 22 pontos, 0 vitória(s) e 3 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 1961",
+            "summary": "3º lugar com 22 pontos, 0 vitória(s) e 3 pódio(s) em 8 etapa(s) registrada(s)."
+          }
+        ],
+        "legacy": "Porsche System Engineering finalizou a temporada de 1961 na 3ª colocação do Campeonato de Construtores com 22 pontos."
+      },
+      "editorial_notes": "Registro em status partial: posição (3º), pontos (22), vitórias (0), pódios (3) e pilotos de 1961 são comprovados pelas fontes oficiais citadas; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1961 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1961/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1961 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1961/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1961 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1961/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1961 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1961-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Cooper": {
+      "team_key": "Cooper",
+      "season": 1961,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Cooper Car Company",
+        "base": "Surbiton, Reino Unido",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Cooper Car Company encerra o Campeonato de Construtores de 1961 na 4ª posição com 14 pontos.",
+      "sections": {
+        "context": "Estreia do novo regulamento técnico de 1,5 litro no Campeonato de Construtores da Fórmula 1. Cooper Car Company integrou a classificação oficial de equipes com pontuação positiva.",
+        "preparation": "A equipe disputou 8 etapa(s) válida(s) do calendário de 1961 no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1961 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os principais pontuadores ligados à equipe na classificação de pilotos de 1961 destacaram-se Bruce McLaren (11 pts). No balanço de equipe da temporada, somou 14 pontos, 0 vitória(s) e 1 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 1961",
+            "summary": "4º lugar com 14 pontos, 0 vitória(s) e 1 pódio(s) em 8 etapa(s) registrada(s)."
+          }
+        ],
+        "legacy": "Cooper Car Company finalizou a temporada de 1961 na 4ª colocação do Campeonato de Construtores com 14 pontos."
+      },
+      "editorial_notes": "Registro em status partial: posição (4º), pontos (14), vitórias (0), pódios (1) e pilotos de 1961 são comprovados pelas fontes oficiais citadas; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1961 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1961/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1961 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1961/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1961 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1961/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1961 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1961-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "BRM": {
+      "team_key": "BRM",
+      "season": 1961,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "British Racing Motors",
+        "base": "Bourne, Reino Unido",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "British Racing Motors encerra o Campeonato de Construtores de 1961 na 5ª posição com 7 pontos.",
+      "sections": {
+        "context": "Estreia do novo regulamento técnico de 1,5 litro no Campeonato de Construtores da Fórmula 1. British Racing Motors integrou a classificação oficial de equipes com pontuação positiva.",
+        "preparation": "A equipe disputou 8 etapa(s) válida(s) do calendário de 1961 no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1961 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os principais pontuadores ligados à equipe na classificação de pilotos de 1961 destacaram-se Tony Brooks (6 pts). No balanço de equipe da temporada, somou 7 pontos, 0 vitória(s) e 1 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 1961",
+            "summary": "5º lugar com 7 pontos, 0 vitória(s) e 1 pódio(s) em 8 etapa(s) registrada(s)."
+          }
+        ],
+        "legacy": "British Racing Motors finalizou a temporada de 1961 na 5ª colocação do Campeonato de Construtores com 7 pontos."
+      },
+      "editorial_notes": "Registro em status partial: posição (5º), pontos (7), vitórias (0), pódios (1) e pilotos de 1961 são comprovados pelas fontes oficiais citadas; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1961 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1961/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1961 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1961/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1961 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1961/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1961 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1961-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    }
+  }
+}

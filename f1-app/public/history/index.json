@@ -10,6 +10,12 @@
     1955,
     1956,
     1957,
+    1958,
+    1959,
+    1960,
+    1961,
+    1962,
+    1963,
     2004,
     2009
   ],
@@ -71,6 +77,52 @@
       "Ferrari",
       "Connaught",
       "Cooper"
+    ],
+    "1958": [
+      "Vanwall",
+      "Ferrari",
+      "Cooper",
+      "BRM",
+      "Maserati",
+      "Lotus"
+    ],
+    "1959": [
+      "Cooper",
+      "Ferrari",
+      "BRM",
+      "Lotus"
+    ],
+    "1960": [
+      "Cooper",
+      "Lotus",
+      "Ferrari",
+      "BRM",
+      "Porsche"
+    ],
+    "1961": [
+      "Ferrari",
+      "Lotus",
+      "Porsche",
+      "Cooper",
+      "BRM"
+    ],
+    "1962": [
+      "BRM",
+      "Lotus",
+      "Cooper",
+      "Lola",
+      "Porsche",
+      "Ferrari",
+      "Brabham"
+    ],
+    "1963": [
+      "Lotus",
+      "BRM",
+      "Brabham",
+      "Ferrari",
+      "Cooper",
+      "BRP",
+      "Porsche"
     ],
     "2004": [
       "Ferrari"

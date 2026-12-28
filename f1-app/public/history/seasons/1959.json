@@ -1,0 +1,214 @@
+{
+  "season": 1959,
+  "updated_at": "2026-12-28",
+  "teams": {
+    "Cooper": {
+      "team_key": "Cooper",
+      "season": 1959,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Cooper Car Company",
+        "base": "Surbiton, Reino Unido",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Cooper Car Company conquista o Campeonato de Construtores de 1959 com 40 pontos e 5 vitória(s).",
+      "sections": {
+        "context": "Segunda edição do Campeonato de Construtores da Fórmula 1, marcada pela consolidação dos monopostos britânicos na disputa pelo título. Cooper Car Company integrou a classificação oficial de equipes com pontuação positiva.",
+        "preparation": "A equipe disputou 8 etapa(s) válida(s) do calendário de 1959 no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1959 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os principais pontuadores ligados à equipe na classificação de pilotos de 1959 destacaram-se Jack Brabham (31 pts, 2 vitória(s)), Stirling Moss (25.5 pts, 2 vitória(s)), Maurice Trintignant (19 pts). No balanço de equipe da temporada, somou 40 pontos, 5 vitória(s) e 13 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 1959",
+            "summary": "1º lugar com 40 pontos, 5 vitória(s) e 13 pódio(s) em 8 etapa(s) registrada(s)."
+          }
+        ],
+        "legacy": "Cooper Car Company finalizou a temporada de 1959 na 1ª colocação do Campeonato de Construtores com 40 pontos."
+      },
+      "editorial_notes": "Registro em status partial: posição (1º), pontos (40), vitórias (5), pódios (13) e pilotos de 1959 são comprovados pelas fontes oficiais citadas; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1959 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1959/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1959 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1959/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1959 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1959/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1959 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1959-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Ferrari": {
+      "team_key": "Ferrari",
+      "season": 1959,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Scuderia Ferrari",
+        "base": "Maranello, Itália",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Scuderia Ferrari encerra o Campeonato de Construtores de 1959 na 2ª posição com 32 pontos.",
+      "sections": {
+        "context": "Segunda edição do Campeonato de Construtores da Fórmula 1, marcada pela consolidação dos monopostos britânicos na disputa pelo título. Scuderia Ferrari integrou a classificação oficial de equipes com pontuação positiva.",
+        "preparation": "A equipe disputou 7 etapa(s) válida(s) do calendário de 1959 no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1959 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os principais pontuadores ligados à equipe na classificação de pilotos de 1959 destacaram-se Tony Brooks (27 pts, 2 vitória(s)), Phil Hill (20 pts), Dan Gurney (13 pts). No balanço de equipe da temporada, somou 32 pontos, 2 vitória(s) e 9 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 1959",
+            "summary": "2º lugar com 32 pontos, 2 vitória(s) e 9 pódio(s) em 7 etapa(s) registrada(s)."
+          }
+        ],
+        "legacy": "Scuderia Ferrari finalizou a temporada de 1959 na 2ª colocação do Campeonato de Construtores com 32 pontos."
+      },
+      "editorial_notes": "Registro em status partial: posição (2º), pontos (32), vitórias (2), pódios (9) e pilotos de 1959 são comprovados pelas fontes oficiais citadas; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1959 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1959/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1959 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1959/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1959 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1959/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1959 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1959-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "BRM": {
+      "team_key": "BRM",
+      "season": 1959,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "British Racing Motors",
+        "base": "Bourne, Reino Unido",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "British Racing Motors encerra o Campeonato de Construtores de 1959 na 3ª posição com 18 pontos.",
+      "sections": {
+        "context": "Segunda edição do Campeonato de Construtores da Fórmula 1, marcada pela consolidação dos monopostos britânicos na disputa pelo título. British Racing Motors integrou a classificação oficial de equipes com pontuação positiva.",
+        "preparation": "A equipe disputou 7 etapa(s) válida(s) do calendário de 1959 no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1959 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os principais pontuadores ligados à equipe na classificação de pilotos de 1959 destacaram-se Jo Bonnier (10 pts, 1 vitória(s)). No balanço de equipe da temporada, somou 18 pontos, 1 vitória(s) e 2 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 1959",
+            "summary": "3º lugar com 18 pontos, 1 vitória(s) e 2 pódio(s) em 7 etapa(s) registrada(s)."
+          }
+        ],
+        "legacy": "British Racing Motors finalizou a temporada de 1959 na 3ª colocação do Campeonato de Construtores com 18 pontos."
+      },
+      "editorial_notes": "Registro em status partial: posição (3º), pontos (18), vitórias (1), pódios (2) e pilotos de 1959 são comprovados pelas fontes oficiais citadas; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1959 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1959/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1959 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1959/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1959 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1959/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1959 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1959-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Lotus": {
+      "team_key": "Lotus",
+      "season": 1959,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Team Lotus",
+        "base": "Cheshunt, Reino Unido",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Team Lotus encerra o Campeonato de Construtores de 1959 na 4ª posição com 5 pontos.",
+      "sections": {
+        "context": "Segunda edição do Campeonato de Construtores da Fórmula 1, marcada pela consolidação dos monopostos britânicos na disputa pelo título. Team Lotus integrou a classificação oficial de equipes com pontuação positiva.",
+        "preparation": "A equipe disputou 8 etapa(s) válida(s) do calendário de 1959 no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1959 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "A equipe Lotus pontuou no Campeonato de Construtores de 1959 por meio de suas inscrições registradas no calendário oficial. No balanço de equipe da temporada, somou 5 pontos, 0 vitória(s) e 0 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 1959",
+            "summary": "4º lugar com 5 pontos, 0 vitória(s) e 0 pódio(s) em 8 etapa(s) registrada(s)."
+          }
+        ],
+        "legacy": "Team Lotus finalizou a temporada de 1959 na 4ª colocação do Campeonato de Construtores com 5 pontos."
+      },
+      "editorial_notes": "Registro em status partial: posição (4º), pontos (5), vitórias (0), pódios (0) e pilotos de 1959 são comprovados pelas fontes oficiais citadas; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1959 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1959/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1959 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1959/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1959 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1959/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1959 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1959-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    }
+  }
+}

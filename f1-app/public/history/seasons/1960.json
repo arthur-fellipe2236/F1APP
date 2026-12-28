@@ -1,0 +1,266 @@
+{
+  "season": 1960,
+  "updated_at": "2026-12-28",
+  "teams": {
+    "Cooper": {
+      "team_key": "Cooper",
+      "season": 1960,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Cooper Car Company",
+        "base": "Surbiton, Reino Unido",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Cooper Car Company conquista o Campeonato de Construtores de 1960 com 48 pontos e 6 vitória(s).",
+      "sections": {
+        "context": "Última temporada do regulamento de motores aspirados de 2,5 litros no Campeonato de Construtores da Fórmula 1. Cooper Car Company integrou a classificação oficial de equipes com pontuação positiva.",
+        "preparation": "A equipe disputou 9 etapa(s) válida(s) do calendário de 1960 no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1960 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os principais pontuadores ligados à equipe na classificação de pilotos de 1960 destacaram-se Jack Brabham (43 pts, 5 vitória(s)), Bruce McLaren (34 pts, 1 vitória(s)), Phil Hill (16 pts, 1 vitória(s)). No balanço de equipe da temporada, somou 48 pontos, 6 vitória(s) e 15 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 1960",
+            "summary": "1º lugar com 48 pontos, 6 vitória(s) e 15 pódio(s) em 9 etapa(s) registrada(s)."
+          }
+        ],
+        "legacy": "Cooper Car Company finalizou a temporada de 1960 na 1ª colocação do Campeonato de Construtores com 48 pontos."
+      },
+      "editorial_notes": "Registro em status partial: posição (1º), pontos (48), vitórias (6), pódios (15) e pilotos de 1960 são comprovados pelas fontes oficiais citadas; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1960 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1960/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1960 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1960/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1960 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1960/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1960 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1960-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Lotus": {
+      "team_key": "Lotus",
+      "season": 1960,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Team Lotus",
+        "base": "Cheshunt, Reino Unido",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Team Lotus encerra o Campeonato de Construtores de 1960 na 2ª posição com 34 pontos.",
+      "sections": {
+        "context": "Última temporada do regulamento de motores aspirados de 2,5 litros no Campeonato de Construtores da Fórmula 1. Team Lotus integrou a classificação oficial de equipes com pontuação positiva.",
+        "preparation": "A equipe disputou 8 etapa(s) válida(s) do calendário de 1960 no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1960 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os principais pontuadores ligados à equipe na classificação de pilotos de 1960 destacaram-se Stirling Moss (19 pts, 2 vitória(s)), Innes Ireland (18 pts), Jim Clark (8 pts). No balanço de equipe da temporada, somou 34 pontos, 2 vitória(s) e 7 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 1960",
+            "summary": "2º lugar com 34 pontos, 2 vitória(s) e 7 pódio(s) em 8 etapa(s) registrada(s)."
+          }
+        ],
+        "legacy": "Team Lotus finalizou a temporada de 1960 na 2ª colocação do Campeonato de Construtores com 34 pontos."
+      },
+      "editorial_notes": "Registro em status partial: posição (2º), pontos (34), vitórias (2), pódios (7) e pilotos de 1960 são comprovados pelas fontes oficiais citadas; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1960 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1960/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1960 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1960/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1960 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1960/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1960 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1960-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Ferrari": {
+      "team_key": "Ferrari",
+      "season": 1960,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Scuderia Ferrari",
+        "base": "Maranello, Itália",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Scuderia Ferrari encerra o Campeonato de Construtores de 1960 na 3ª posição com 26 pontos.",
+      "sections": {
+        "context": "Última temporada do regulamento de motores aspirados de 2,5 litros no Campeonato de Construtores da Fórmula 1. Scuderia Ferrari integrou a classificação oficial de equipes com pontuação positiva.",
+        "preparation": "A equipe disputou 8 etapa(s) válida(s) do calendário de 1960 no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1960 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os principais pontuadores ligados à equipe na classificação de pilotos de 1960 destacaram-se Richie Ginther (8 pts). No balanço de equipe da temporada, somou 26 pontos, 1 vitória(s) e 5 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 1960",
+            "summary": "3º lugar com 26 pontos, 1 vitória(s) e 5 pódio(s) em 8 etapa(s) registrada(s)."
+          }
+        ],
+        "legacy": "Scuderia Ferrari finalizou a temporada de 1960 na 3ª colocação do Campeonato de Construtores com 26 pontos."
+      },
+      "editorial_notes": "Registro em status partial: posição (3º), pontos (26), vitórias (1), pódios (5) e pilotos de 1960 são comprovados pelas fontes oficiais citadas; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1960 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1960/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1960 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1960/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1960 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1960/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1960 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1960-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "BRM": {
+      "team_key": "BRM",
+      "season": 1960,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "British Racing Motors",
+        "base": "Bourne, Reino Unido",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "British Racing Motors encerra o Campeonato de Construtores de 1960 na 4ª posição com 8 pontos.",
+      "sections": {
+        "context": "Última temporada do regulamento de motores aspirados de 2,5 litros no Campeonato de Construtores da Fórmula 1. British Racing Motors integrou a classificação oficial de equipes com pontuação positiva.",
+        "preparation": "A equipe disputou 8 etapa(s) válida(s) do calendário de 1960 no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1960 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "A equipe BRM pontuou no Campeonato de Construtores de 1960 por meio de suas inscrições registradas no calendário oficial. No balanço de equipe da temporada, somou 8 pontos, 0 vitória(s) e 1 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 1960",
+            "summary": "4º lugar com 8 pontos, 0 vitória(s) e 1 pódio(s) em 8 etapa(s) registrada(s)."
+          }
+        ],
+        "legacy": "British Racing Motors finalizou a temporada de 1960 na 4ª colocação do Campeonato de Construtores com 8 pontos."
+      },
+      "editorial_notes": "Registro em status partial: posição (4º), pontos (8), vitórias (0), pódios (1) e pilotos de 1960 são comprovados pelas fontes oficiais citadas; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1960 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1960/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1960 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1960/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1960 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1960/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1960 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1960-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Porsche": {
+      "team_key": "Porsche",
+      "season": 1960,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Porsche System Engineering",
+        "base": "Stuttgart, Alemanha",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Porsche System Engineering encerra o Campeonato de Construtores de 1960 na 5ª posição com 1 pontos.",
+      "sections": {
+        "context": "Última temporada do regulamento de motores aspirados de 2,5 litros no Campeonato de Construtores da Fórmula 1. Porsche System Engineering integrou a classificação oficial de equipes com pontuação positiva.",
+        "preparation": "A equipe disputou 1 etapa(s) válida(s) do calendário de 1960 no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1960 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "A equipe Porsche pontuou no Campeonato de Construtores de 1960 por meio de suas inscrições registradas no calendário oficial. No balanço de equipe da temporada, somou 1 pontos, 0 vitória(s) e 0 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 1960",
+            "summary": "5º lugar com 1 pontos, 0 vitória(s) e 0 pódio(s) em 1 etapa(s) registrada(s)."
+          }
+        ],
+        "legacy": "Porsche System Engineering finalizou a temporada de 1960 na 5ª colocação do Campeonato de Construtores com 1 pontos."
+      },
+      "editorial_notes": "Registro em status partial: posição (5º), pontos (1), vitórias (0), pódios (0) e pilotos de 1960 são comprovados pelas fontes oficiais citadas; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1960 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1960/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1960 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1960/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1960 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1960/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1960 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1960-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    }
+  }
+}
