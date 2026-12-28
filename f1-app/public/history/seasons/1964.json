@@ -1,0 +1,526 @@
+{
+  "season": 1964,
+  "updated_at": "2026-12-28",
+  "teams": {
+    "Ferrari": {
+      "team_key": "Ferrari",
+      "season": 1964,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Scuderia Ferrari",
+        "base": "Maranello, Itália",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Scuderia Ferrari conquista o Campeonato de Construtores de 1964 com 45 ponto(s) e 3 vitória(s).",
+      "sections": {
+        "context": "Temporada de 10 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1964. Scuderia Ferrari constou na classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe registrou participação vinculada ao calendário de 1964 (10 etapa(s) oficial(is)) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1964 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1964 destacaram-se John Surtees (40 pts, 2 vitória(s)), Lorenzo Bandini (23 pts, 1 vitória(s)), Pedro Rodríguez (1 pts, 0 vitória(s)), Ludovico Scarfiotti (0 pts, 0 vitória(s)). No balanço oficial da equipe em 1964, somou 45 ponto(s), 3 vitória(s) e 10 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 1964",
+            "summary": "1º lugar com 45 ponto(s), 3 vitória(s) e 10 pódio(s) na temporada (10 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "Scuderia Ferrari finalizou a temporada de 1964 na 1ª colocação do Campeonato de Construtores com 45 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (1º), pontos (45), vitórias (3) e pódios (10) em 1964 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1964 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1964/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1964 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1964/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1964 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1964/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1964 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1964-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "BRM": {
+      "team_key": "BRM",
+      "season": 1964,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "British Racing Motors",
+        "base": "Bourne, Reino Unido",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "British Racing Motors encerra o Campeonato de Construtores de 1964 na 2ª posição com 42 ponto(s).",
+      "sections": {
+        "context": "Temporada de 10 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1964. British Racing Motors constou na classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe registrou participação vinculada ao calendário de 1964 (10 etapa(s) oficial(is)) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1964 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1964 destacaram-se Graham Hill (39 pts, 2 vitória(s)), Richie Ginther (23 pts, 0 vitória(s)), Tony Maggs (4 pts, 0 vitória(s)), Maurice Trintignant (2 pts, 0 vitória(s)). No balanço oficial da equipe em 1964, somou 42 ponto(s), 2 vitória(s) e 7 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 1964",
+            "summary": "2º lugar com 42 ponto(s), 2 vitória(s) e 7 pódio(s) na temporada (10 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "British Racing Motors finalizou a temporada de 1964 na 2ª colocação do Campeonato de Construtores com 42 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (2º), pontos (42), vitórias (2) e pódios (7) em 1964 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1964 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1964/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1964 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1964/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1964 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1964/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1964 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1964-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Lotus": {
+      "team_key": "Lotus",
+      "season": 1964,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Team Lotus",
+        "base": "Cheshunt / Hethel, Reino Unido",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Team Lotus encerra o Campeonato de Construtores de 1964 na 3ª posição com 37 ponto(s).",
+      "sections": {
+        "context": "Temporada de 10 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1964. Team Lotus constou na classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe registrou participação vinculada ao calendário de 1964 (10 etapa(s) oficial(is)) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1964 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1964 destacaram-se Jim Clark (32 pts, 3 vitória(s)), Peter Arundell (11 pts, 0 vitória(s)), Mike Spence (4 pts, 0 vitória(s)), Chris Amon (2 pts, 0 vitória(s)). No balanço oficial da equipe em 1964, somou 37 ponto(s), 3 vitória(s) e 5 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 1964",
+            "summary": "3º lugar com 37 ponto(s), 3 vitória(s) e 5 pódio(s) na temporada (10 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "Team Lotus finalizou a temporada de 1964 na 3ª colocação do Campeonato de Construtores com 37 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (3º), pontos (37), vitórias (3) e pódios (5) em 1964 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1964 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1964/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1964 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1964/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1964 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1964/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1964 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1964-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Brabham": {
+      "team_key": "Brabham",
+      "season": 1964,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Motor Racing Developments (Brabham)",
+        "base": "Chessington, Reino Unido",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Motor Racing Developments (Brabham) encerra o Campeonato de Construtores de 1964 na 4ª posição com 33 ponto(s).",
+      "sections": {
+        "context": "Temporada de 10 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1964. Motor Racing Developments (Brabham) constou na classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe registrou participação vinculada ao calendário de 1964 (10 etapa(s) oficial(is)) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1964 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1964 destacaram-se Dan Gurney (19 pts, 2 vitória(s)), Jack Brabham (11 pts, 0 vitória(s)), Jo Siffert (7 pts, 0 vitória(s)), Bob Anderson (5 pts, 0 vitória(s)). No balanço oficial da equipe em 1964, somou 33 ponto(s), 2 vitória(s) e 6 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 1964",
+            "summary": "4º lugar com 33 ponto(s), 2 vitória(s) e 6 pódio(s) na temporada (10 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "Motor Racing Developments (Brabham) finalizou a temporada de 1964 na 4ª colocação do Campeonato de Construtores com 33 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (4º), pontos (33), vitórias (2) e pódios (6) em 1964 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1964 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1964/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1964 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1964/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1964 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1964/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1964 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1964-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Cooper": {
+      "team_key": "Cooper",
+      "season": 1964,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Cooper Car Company",
+        "base": "Surbiton, Reino Unido",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Cooper Car Company encerra o Campeonato de Construtores de 1964 na 5ª posição com 16 ponto(s).",
+      "sections": {
+        "context": "Temporada de 10 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1964. Cooper Car Company constou na classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe registrou participação vinculada ao calendário de 1964 (10 etapa(s) oficial(is)) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1964 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1964 destacaram-se Bruce McLaren (13 pts, 0 vitória(s)), Phil Hill (1 pts, 0 vitória(s)), John Taylor (0 pts, 0 vitória(s)), Edgar Barth (0 pts, 0 vitória(s)). No balanço oficial da equipe em 1964, somou 16 ponto(s), 0 vitória(s) e 2 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 1964",
+            "summary": "5º lugar com 16 ponto(s), 0 vitória(s) e 2 pódio(s) na temporada (10 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "Cooper Car Company finalizou a temporada de 1964 na 5ª colocação do Campeonato de Construtores com 16 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (5º), pontos (16), vitórias (0) e pódios (2) em 1964 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1964 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1964/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1964 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1964/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1964 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1964/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1964 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1964-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "BRP": {
+      "team_key": "BRP",
+      "season": 1964,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "British Racing Partnership",
+        "base": "Reino Unido",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "British Racing Partnership encerra o Campeonato de Construtores de 1964 na 6ª posição com 5 ponto(s).",
+      "sections": {
+        "context": "Temporada de 10 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1964. British Racing Partnership constou na classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe registrou participação vinculada ao calendário de 1964 (10 etapa(s) oficial(is)) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1964 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1964 destacaram-se Innes Ireland (4 pts, 0 vitória(s)), Trevor Taylor (1 pts, 0 vitória(s)). No balanço oficial da equipe em 1964, somou 5 ponto(s), 0 vitória(s) e 0 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 1964",
+            "summary": "6º lugar com 5 ponto(s), 0 vitória(s) e 0 pódio(s) na temporada (10 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "British Racing Partnership finalizou a temporada de 1964 na 6ª colocação do Campeonato de Construtores com 5 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (6º), pontos (5), vitórias (0) e pódios (0) em 1964 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1964 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1964/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1964 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1964/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1964 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1964/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1964 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1964-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Honda": {
+      "team_key": "Honda",
+      "season": 1964,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Honda R&D Co.",
+        "base": "Tóquio, Japão",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Honda R&D Co. integra a classificação do Campeonato de Construtores de 1964 sem pontuação registrada (0 pontos).",
+      "sections": {
+        "context": "Temporada de 10 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1964. Honda R&D Co. constou na classificação oficial de construtores da temporada sem pontos computados.",
+        "preparation": "A equipe registrou participação vinculada ao calendário de 1964 (10 etapa(s) oficial(is)) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1964 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1964 destacaram-se Ronnie Bucknum (0 pts, 0 vitória(s)). No balanço oficial da equipe em 1964, somou 0 ponto(s), 0 vitória(s) e 0 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 1964",
+            "summary": "7º lugar com 0 ponto(s), 0 vitória(s) e 0 pódio(s) na temporada (10 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "Honda R&D Co. finalizou a temporada de 1964 na 7ª colocação do Campeonato de Construtores com 0 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (7º), pontos (0), vitórias (0) e pódios (0) em 1964 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1964 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1964/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1964 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1964/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1964 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1964/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1964 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1964-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Scirocco": {
+      "team_key": "Scirocco",
+      "season": 1964,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Scirocco-Powell Racing Cars",
+        "base": "Reino Unido",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Scirocco-Powell Racing Cars integra a classificação do Campeonato de Construtores de 1964 sem pontuação registrada (0 pontos).",
+      "sections": {
+        "context": "Temporada de 10 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1964. Scirocco-Powell Racing Cars constou na classificação oficial de construtores da temporada sem pontos computados.",
+        "preparation": "A equipe registrou participação vinculada ao calendário de 1964 (10 etapa(s) oficial(is)) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1964 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1964 destacaram-se André Pilette (0 pts, 0 vitória(s)). No balanço oficial da equipe em 1964, somou 0 ponto(s), 0 vitória(s) e 0 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 1964",
+            "summary": "8º lugar com 0 ponto(s), 0 vitória(s) e 0 pódio(s) na temporada (10 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "Scirocco-Powell Racing Cars finalizou a temporada de 1964 na 8ª colocação do Campeonato de Construtores com 0 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (8º), pontos (0), vitórias (0) e pódios (0) em 1964 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1964 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1964/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1964 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1964/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1964 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1964/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1964 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1964-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Derrington": {
+      "team_key": "Derrington",
+      "season": 1964,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Derrington-Francis",
+        "base": "Reino Unido",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Derrington-Francis integra a classificação do Campeonato de Construtores de 1964 sem pontuação registrada (0 pontos).",
+      "sections": {
+        "context": "Temporada de 10 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1964. Derrington-Francis constou na classificação oficial de construtores da temporada sem pontos computados.",
+        "preparation": "A equipe registrou participação vinculada ao calendário de 1964 (10 etapa(s) oficial(is)) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1964 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1964 destacaram-se Mário de Araújo Cabral (0 pts, 0 vitória(s)). No balanço oficial da equipe em 1964, somou 0 ponto(s), 0 vitória(s) e 0 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 1964",
+            "summary": "9º lugar com 0 ponto(s), 0 vitória(s) e 0 pódio(s) na temporada (10 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "Derrington-Francis finalizou a temporada de 1964 na 9ª colocação do Campeonato de Construtores com 0 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (9º), pontos (0), vitórias (0) e pódios (0) em 1964 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1964 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1964/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1964 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1964/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1964 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1964/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1964 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1964-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Porsche": {
+      "team_key": "Porsche",
+      "season": 1964,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Porsche",
+        "base": "Stuttgart, Alemanha",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Porsche integra a classificação do Campeonato de Construtores de 1964 sem pontuação registrada (0 pontos).",
+      "sections": {
+        "context": "Temporada de 10 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1964. Porsche constou na classificação oficial de construtores da temporada sem pontos computados.",
+        "preparation": "A equipe registrou participação vinculada ao calendário de 1964 (10 etapa(s) oficial(is)) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1964 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1964 destacaram-se Carel Godin de Beaufort (0 pts, 0 vitória(s)). No balanço oficial da equipe em 1964, somou 0 ponto(s), 0 vitória(s) e 0 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 1964",
+            "summary": "10º lugar com 0 ponto(s), 0 vitória(s) e 0 pódio(s) na temporada (10 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "Porsche finalizou a temporada de 1964 na 10ª colocação do Campeonato de Construtores com 0 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (10º), pontos (0), vitórias (0) e pódios (0) em 1964 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1964 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1964/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1964 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1964/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1964 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1964/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1964 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1964-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    }
+  }
+}

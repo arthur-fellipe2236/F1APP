@@ -16,6 +16,12 @@
     1961,
     1962,
     1963,
+    1964,
+    1965,
+    1966,
+    1967,
+    1968,
+    1969,
     2004,
     2009
   ],
@@ -200,6 +206,78 @@
       "Alfa Romeo",
       "Gilby",
       "De Tomaso"
+    ],
+    "1964": [
+      "Ferrari",
+      "BRM",
+      "Lotus",
+      "Brabham",
+      "Cooper",
+      "BRP",
+      "Honda",
+      "Scirocco",
+      "Derrington",
+      "Porsche"
+    ],
+    "1965": [
+      "Lotus",
+      "BRM",
+      "Brabham",
+      "Ferrari",
+      "Cooper",
+      "Honda",
+      "Alfa Romeo",
+      "LDS-Alfa Romeo",
+      "RE"
+    ],
+    "1966": [
+      "Brabham",
+      "Ferrari",
+      "Cooper",
+      "BRM",
+      "Lotus",
+      "Eagle",
+      "Honda",
+      "McLaren",
+      "Shannon"
+    ],
+    "1967": [
+      "Brabham",
+      "Lotus",
+      "Cooper",
+      "Honda",
+      "Ferrari",
+      "BRM",
+      "Eagle",
+      "McLaren",
+      "LDS-Climax",
+      "Lola",
+      "Matra",
+      "Protos"
+    ],
+    "1968": [
+      "Lotus",
+      "McLaren",
+      "Matra",
+      "Ferrari",
+      "BRM",
+      "Honda",
+      "Cooper",
+      "Brabham",
+      "Eagle",
+      "Lola",
+      "LDS"
+    ],
+    "1969": [
+      "Matra",
+      "Brabham",
+      "Lotus",
+      "McLaren",
+      "BRM",
+      "Ferrari",
+      "Cooper",
+      "BRM-Ford",
+      "Eagle"
     ],
     "2004": [
       "Ferrari"

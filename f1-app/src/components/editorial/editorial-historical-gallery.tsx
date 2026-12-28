@@ -41,6 +41,7 @@ import {
   getSeasonClassificationNote,
   getSeasonClassificationTitle,
   isPreConstructorsEra,
+  mergeTeamsWithStandings,
   type HistoricalBubbleAnchorRect,
 } from "@/lib/historical-team-modal"
 import { createRequestGate } from "@/lib/request-gate"
@@ -185,7 +186,8 @@ export function EditorialHistoricalGallery({
       }
 
       const rawList = Array.isArray(response.data) ? response.data : []
-      const filteredList = filterTeamsWithPositivePoints(rawList, standingsEntry.teams, seasonYear)
+      const mergedList = mergeTeamsWithStandings(rawList, standingsEntry.teams)
+      const filteredList = filterTeamsWithPositivePoints(mergedList, standingsEntry.teams, seasonYear)
       teamsCacheRef.current.set(seasonYear, filteredList)
       setSeasonStandings(standingsEntry)
       setTeams(filteredList)

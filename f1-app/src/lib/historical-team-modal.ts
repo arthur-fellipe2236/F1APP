@@ -28,9 +28,41 @@ export function getSeasonClassificationNote(season: number | null | undefined): 
 /**
  * Filtra as equipes elegíveis para a galeria histórica:
  * - Em 1950: preserva as 9 equipes registradas na classificação operacional.
- * - De 1951 a 2026 (incluindo 1952-2026): exige registro em teamStandings com points > 0,
- *   excluindo points = 0, null/indefinidos e construtores fora da classificação (ex.: Indianápolis).
+ * - De 1951 a 1969: inclui todas as equipes presentes em teamStandings (inclusive 0 pontos).
+ * - De 1970 a 2026: exige registro em teamStandings com points > 0,
+ *   excluindo points = 0, null/indefinidos e construtores fora da classificação.
  */
+export function mergeTeamsWithStandings(
+  teams: Team[],
+  teamStandings: TeamStanding[] | null | undefined,
+): Team[] {
+  const baseTeams = Array.isArray(teams) ? [...teams] : []
+  if (!Array.isArray(teamStandings) || teamStandings.length === 0) return baseTeams
+
+  const seenIds = new Set(baseTeams.map((t) => t.id))
+  const seenNames = new Set(baseTeams.map((t) => normalizeKey(t.name)).filter(Boolean))
+
+  for (const standing of teamStandings) {
+    const rawId = standing.team_id
+    const name = (standing.team_name ?? "").trim()
+    const key = normalizeKey(name)
+    if (!name) continue
+    if ((typeof rawId === "number" && seenIds.has(rawId)) || (key && seenNames.has(key))) continue
+    const id = typeof rawId === "number" ? rawId : -(baseTeams.length + 1)
+    seenIds.add(id)
+    if (key) seenNames.add(key)
+    baseTeams.push({
+      id,
+      name,
+      base_country: null,
+      engine_manufacturer: null,
+      founded_year: null,
+    })
+  }
+
+  return baseTeams
+}
+
 export function filterTeamsWithPositivePoints(
   teams: Team[],
   teamStandings: TeamStanding[] | null | undefined,
@@ -43,7 +75,7 @@ export function filterTeamsWithPositivePoints(
     const standing = findTeamStandingForSeason(team, teamStandings, season)
     if (standing == null) return false
     if (season === 1950) return true
-    if (season >= 1951 && season <= 1963) return true
+    if (season >= 1951 && season <= 1969) return true
     return typeof standing.points === "number" && Number.isFinite(standing.points) && standing.points > 0
   })
 }
