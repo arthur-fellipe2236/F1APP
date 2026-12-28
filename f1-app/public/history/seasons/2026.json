@@ -1,0 +1,578 @@
+{
+  "season": 2026,
+  "updated_at": "2026-12-28",
+  "teams": {
+    "Mercedes": {
+      "team_key": "Mercedes",
+      "season": 2026,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Mercedes",
+        "base": "Brackley, Alemanha",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Mercedes conquista o Campeonato de Construtores de 2026 com 734 ponto(s) e 13 vitória(s).",
+      "sections": {
+        "context": "Temporada de 23 etapa(s) do Campeonato de Construtores da Fórmula 1 em 2026. Mercedes integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 2026 (23 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 2026 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 2026 destacaram-se Andrea Kimi Antonelli (442 pts, 10 vitória(s)), George Russell (292 pts, 3 vitória(s)). No balanço oficial da equipe em 2026, somou 734 ponto(s), 13 vitória(s) e 27 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 2026",
+            "summary": "1º lugar com 734 ponto(s), 13 vitória(s) e 27 pódio(s) na temporada (23 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "Mercedes finalizou a temporada de 2026 na 1ª colocação do Campeonato de Construtores com 734 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (1º), pontos (734), vitórias (13) e pódios (27) em 2026 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "2026 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2026/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2026 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2026/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2026 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2026/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2026 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/2026-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Ferrari": {
+      "team_key": "Ferrari",
+      "season": 2026,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Ferrari",
+        "base": "Maranello, Itália",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Ferrari encerra o Campeonato de Construtores de 2026 na 2ª posição com 545 ponto(s).",
+      "sections": {
+        "context": "Temporada de 23 etapa(s) do Campeonato de Construtores da Fórmula 1 em 2026. Ferrari integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 2026 (23 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 2026 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 2026 destacaram-se Lewis Hamilton (283 pts, 1 vitória(s)), Charles Leclerc (262 pts, 1 vitória(s)). No balanço oficial da equipe em 2026, somou 545 ponto(s), 2 vitória(s) e 13 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 2026",
+            "summary": "2º lugar com 545 ponto(s), 2 vitória(s) e 13 pódio(s) na temporada (23 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "Ferrari finalizou a temporada de 2026 na 2ª colocação do Campeonato de Construtores com 545 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (2º), pontos (545), vitórias (2) e pódios (13) em 2026 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "2026 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2026/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2026 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2026/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2026 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2026/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2026 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/2026-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "McLaren": {
+      "team_key": "McLaren",
+      "season": 2026,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "McLaren",
+        "base": "Woking, Reino Unido",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "McLaren encerra o Campeonato de Construtores de 2026 na 3ª posição com 486 ponto(s).",
+      "sections": {
+        "context": "Temporada de 23 etapa(s) do Campeonato de Construtores da Fórmula 1 em 2026. McLaren integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 2026 (23 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 2026 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 2026 destacaram-se Lando Norris (286 pts, 3 vitória(s)), Oscar Piastri (200 pts, 0 vitória(s)). No balanço oficial da equipe em 2026, somou 486 ponto(s), 3 vitória(s) e 12 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 2026",
+            "summary": "3º lugar com 486 ponto(s), 3 vitória(s) e 12 pódio(s) na temporada (23 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "McLaren finalizou a temporada de 2026 na 3ª colocação do Campeonato de Construtores com 486 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (3º), pontos (486), vitórias (3) e pódios (12) em 2026 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "2026 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2026/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2026 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2026/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2026 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2026/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2026 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/2026-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Red Bull Racing": {
+      "team_key": "Red Bull Racing",
+      "season": 2026,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Red Bull Racing",
+        "base": "Milton Keynes, Reino Unido",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Red Bull Racing encerra o Campeonato de Construtores de 2026 na 4ª posição com 485 ponto(s).",
+      "sections": {
+        "context": "Temporada de 23 etapa(s) do Campeonato de Construtores da Fórmula 1 em 2026. Red Bull Racing integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 2026 (23 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 2026 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 2026 destacaram-se Max Verstappen (341 pts, 5 vitória(s)), Isack Hadjar (130 pts, 0 vitória(s)). No balanço oficial da equipe em 2026, somou 485 ponto(s), 5 vitória(s) e 17 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 2026",
+            "summary": "4º lugar com 485 ponto(s), 5 vitória(s) e 17 pódio(s) na temporada (23 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "Red Bull Racing finalizou a temporada de 2026 na 4ª colocação do Campeonato de Construtores com 485 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (4º), pontos (485), vitórias (5) e pódios (17) em 2026 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "2026 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2026/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2026 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2026/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2026 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2026/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2026 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/2026-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Racing Bulls": {
+      "team_key": "Racing Bulls",
+      "season": 2026,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Racing Bulls",
+        "base": "Faenza, Itália",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Racing Bulls encerra o Campeonato de Construtores de 2026 na 5ª posição com 116 ponto(s).",
+      "sections": {
+        "context": "Temporada de 23 etapa(s) do Campeonato de Construtores da Fórmula 1 em 2026. Racing Bulls integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 2026 (23 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 2026 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 2026 destacaram-se Liam Lawson (91 pts, 0 vitória(s)), Arvid Lindblad (38 pts, 0 vitória(s)), Yuki Tsunoda (1 pts, 0 vitória(s)). No balanço oficial da equipe em 2026, somou 116 ponto(s), 0 vitória(s) e 0 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 2026",
+            "summary": "5º lugar com 116 ponto(s), 0 vitória(s) e 0 pódio(s) na temporada (23 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "Racing Bulls finalizou a temporada de 2026 na 5ª colocação do Campeonato de Construtores com 116 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (5º), pontos (116), vitórias (0) e pódios (0) em 2026 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "2026 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2026/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2026 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2026/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2026 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2026/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2026 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/2026-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Alpine": {
+      "team_key": "Alpine",
+      "season": 2026,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Alpine",
+        "base": "Enstone, França",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Alpine encerra o Campeonato de Construtores de 2026 na 6ª posição com 89 ponto(s).",
+      "sections": {
+        "context": "Temporada de 23 etapa(s) do Campeonato de Construtores da Fórmula 1 em 2026. Alpine integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 2026 (23 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 2026 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 2026 destacaram-se Pierre Gasly (54 pts, 0 vitória(s)), Franco Colapinto (35 pts, 0 vitória(s)). No balanço oficial da equipe em 2026, somou 89 ponto(s), 0 vitória(s) e 0 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 2026",
+            "summary": "6º lugar com 89 ponto(s), 0 vitória(s) e 0 pódio(s) na temporada (23 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "Alpine finalizou a temporada de 2026 na 6ª colocação do Campeonato de Construtores com 89 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (6º), pontos (89), vitórias (0) e pódios (0) em 2026 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "2026 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2026/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2026 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2026/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2026 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2026/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2026 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/2026-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Haas": {
+      "team_key": "Haas",
+      "season": 2026,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Haas",
+        "base": "Kannapolis, Estados Unidos",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Haas encerra o Campeonato de Construtores de 2026 na 7ª posição com 32 ponto(s).",
+      "sections": {
+        "context": "Temporada de 23 etapa(s) do Campeonato de Construtores da Fórmula 1 em 2026. Haas integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 2026 (23 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 2026 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 2026 destacaram-se Oliver Bearman (24 pts, 0 vitória(s)), Esteban Ocon (7 pts, 0 vitória(s)), Ryo Hirakawa (1 pts, 0 vitória(s)), Rafael Camara (0 pts, 0 vitória(s)). No balanço oficial da equipe em 2026, somou 32 ponto(s), 0 vitória(s) e 0 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 2026",
+            "summary": "7º lugar com 32 ponto(s), 0 vitória(s) e 0 pódio(s) na temporada (23 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "Haas finalizou a temporada de 2026 na 7ª colocação do Campeonato de Construtores com 32 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (7º), pontos (32), vitórias (0) e pódios (0) em 2026 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "2026 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2026/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2026 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2026/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2026 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2026/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2026 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/2026-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Audi": {
+      "team_key": "Audi",
+      "season": 2026,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Audi",
+        "base": "Neuburg an der Donau, Alemanha",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Audi encerra o Campeonato de Construtores de 2026 na 8ª posição com 29 ponto(s).",
+      "sections": {
+        "context": "Temporada de 23 etapa(s) do Campeonato de Construtores da Fórmula 1 em 2026. Audi integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 2026 (23 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 2026 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 2026 destacaram-se Gabriel Bortoleto (15 pts, 0 vitória(s)), Nico Hulkenberg (14 pts, 0 vitória(s)). No balanço oficial da equipe em 2026, somou 29 ponto(s), 0 vitória(s) e 0 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 2026",
+            "summary": "8º lugar com 29 ponto(s), 0 vitória(s) e 0 pódio(s) na temporada (23 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "Audi finalizou a temporada de 2026 na 8ª colocação do Campeonato de Construtores com 29 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (8º), pontos (29), vitórias (0) e pódios (0) em 2026 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "2026 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2026/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2026 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2026/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2026 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2026/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2026 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/2026-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Williams": {
+      "team_key": "Williams",
+      "season": 2026,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Williams",
+        "base": "Grove, Reino Unido",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Williams encerra o Campeonato de Construtores de 2026 na 9ª posição com 16 ponto(s).",
+      "sections": {
+        "context": "Temporada de 23 etapa(s) do Campeonato de Construtores da Fórmula 1 em 2026. Williams integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 2026 (23 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 2026 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 2026 destacaram-se Carlos Sainz (11 pts, 0 vitória(s)), Alexander Albon (5 pts, 0 vitória(s)). No balanço oficial da equipe em 2026, somou 16 ponto(s), 0 vitória(s) e 0 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 2026",
+            "summary": "9º lugar com 16 ponto(s), 0 vitória(s) e 0 pódio(s) na temporada (23 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "Williams finalizou a temporada de 2026 na 9ª colocação do Campeonato de Construtores com 16 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (9º), pontos (16), vitórias (0) e pódios (0) em 2026 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "2026 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2026/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2026 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2026/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2026 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2026/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2026 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/2026-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Aston Martin": {
+      "team_key": "Aston Martin",
+      "season": 2026,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Aston Martin",
+        "base": "Silverstone, Reino Unido",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Aston Martin encerra o Campeonato de Construtores de 2026 na 10ª posição com 7 ponto(s).",
+      "sections": {
+        "context": "Temporada de 23 etapa(s) do Campeonato de Construtores da Fórmula 1 em 2026. Aston Martin integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 2026 (23 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 2026 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 2026 destacaram-se Fernando Alonso (7 pts, 0 vitória(s)), Lance Stroll (0 pts, 0 vitória(s)). No balanço oficial da equipe em 2026, somou 7 ponto(s), 0 vitória(s) e 0 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 2026",
+            "summary": "10º lugar com 7 ponto(s), 0 vitória(s) e 0 pódio(s) na temporada (23 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "Aston Martin finalizou a temporada de 2026 na 10ª colocação do Campeonato de Construtores com 7 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (10º), pontos (7), vitórias (0) e pódios (0) em 2026 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "2026 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2026/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2026 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2026/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2026 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2026/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2026 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/2026-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Cadillac": {
+      "team_key": "Cadillac",
+      "season": 2026,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Cadillac",
+        "base": "Fishers, Estados Unidos",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Cadillac encerra o Campeonato de Construtores de 2026 na 11ª posição com 0 ponto(s).",
+      "sections": {
+        "context": "Temporada de 23 etapa(s) do Campeonato de Construtores da Fórmula 1 em 2026. Cadillac integrou a classificação oficial de construtores da temporada sem pontuar na classificação oficial (0 ponto(s)).",
+        "preparation": "A equipe disputou a temporada de 2026 (23 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 2026 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 2026 destacaram-se Valtteri Bottas (0 pts, 0 vitória(s)), Sergio Perez (0 pts, 0 vitória(s)). No balanço oficial da equipe em 2026, somou 0 ponto(s), 0 vitória(s) e 0 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 2026",
+            "summary": "11º lugar com 0 ponto(s), 0 vitória(s) e 0 pódio(s) na temporada (23 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "Cadillac finalizou a temporada de 2026 na 11ª colocação do Campeonato de Construtores com 0 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (11º), pontos (0), vitórias (0) e pódios (0) em 2026 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "2026 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2026/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2026 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2026/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2026 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2026/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2026 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/2026-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    }
+  }
+}

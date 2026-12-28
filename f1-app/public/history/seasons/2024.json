@@ -1,0 +1,578 @@
+{
+  "season": 2024,
+  "updated_at": "2026-12-28",
+  "teams": {
+    "McLaren": {
+      "team_key": "McLaren",
+      "season": 2024,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "McLaren",
+        "base": "Woking, Reino Unido",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "McLaren conquista o Campeonato de Construtores de 2024 com 666 ponto(s) e 6 vitória(s).",
+      "sections": {
+        "context": "Temporada de 24 etapa(s) do Campeonato de Construtores da Fórmula 1 em 2024. McLaren integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 2024 (24 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 2024 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 2024 destacaram-se Lando Norris (374 pts, 4 vitória(s)), Oscar Piastri (292 pts, 2 vitória(s)). No balanço oficial da equipe em 2024, somou 666 ponto(s), 6 vitória(s) e 21 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 2024",
+            "summary": "1º lugar com 666 ponto(s), 6 vitória(s) e 21 pódio(s) na temporada (24 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "McLaren finalizou a temporada de 2024 na 1ª colocação do Campeonato de Construtores com 666 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (1º), pontos (666), vitórias (6) e pódios (21) em 2024 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "2024 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2024/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2024 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2024/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2024 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2024/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2024 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/2024-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Ferrari": {
+      "team_key": "Ferrari",
+      "season": 2024,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Ferrari",
+        "base": "Maranello, Itália",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Ferrari encerra o Campeonato de Construtores de 2024 na 2ª posição com 652 ponto(s).",
+      "sections": {
+        "context": "Temporada de 24 etapa(s) do Campeonato de Construtores da Fórmula 1 em 2024. Ferrari integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 2024 (24 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 2024 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 2024 destacaram-se Charles Leclerc (356 pts, 3 vitória(s)), Carlos Sainz (290 pts, 2 vitória(s)). No balanço oficial da equipe em 2024, somou 652 ponto(s), 5 vitória(s) e 22 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 2024",
+            "summary": "2º lugar com 652 ponto(s), 5 vitória(s) e 22 pódio(s) na temporada (24 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "Ferrari finalizou a temporada de 2024 na 2ª colocação do Campeonato de Construtores com 652 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (2º), pontos (652), vitórias (5) e pódios (22) em 2024 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "2024 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2024/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2024 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2024/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2024 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2024/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2024 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/2024-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Red Bull Racing": {
+      "team_key": "Red Bull Racing",
+      "season": 2024,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Red Bull Racing",
+        "base": "Milton Keynes, Reino Unido",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Red Bull Racing encerra o Campeonato de Construtores de 2024 na 3ª posição com 589 ponto(s).",
+      "sections": {
+        "context": "Temporada de 24 etapa(s) do Campeonato de Construtores da Fórmula 1 em 2024. Red Bull Racing integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 2024 (24 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 2024 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 2024 destacaram-se Max Verstappen (437 pts, 9 vitória(s)), Sergio Perez (152 pts, 0 vitória(s)). No balanço oficial da equipe em 2024, somou 589 ponto(s), 9 vitória(s) e 18 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 2024",
+            "summary": "3º lugar com 589 ponto(s), 9 vitória(s) e 18 pódio(s) na temporada (24 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "Red Bull Racing finalizou a temporada de 2024 na 3ª colocação do Campeonato de Construtores com 589 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (3º), pontos (589), vitórias (9) e pódios (18) em 2024 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "2024 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2024/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2024 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2024/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2024 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2024/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2024 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/2024-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Mercedes": {
+      "team_key": "Mercedes",
+      "season": 2024,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Mercedes",
+        "base": "Brackley, Alemanha",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Mercedes encerra o Campeonato de Construtores de 2024 na 4ª posição com 468 ponto(s).",
+      "sections": {
+        "context": "Temporada de 24 etapa(s) do Campeonato de Construtores da Fórmula 1 em 2024. Mercedes integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 2024 (24 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 2024 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 2024 destacaram-se George Russell (245 pts, 2 vitória(s)), Lewis Hamilton (223 pts, 2 vitória(s)). No balanço oficial da equipe em 2024, somou 468 ponto(s), 4 vitória(s) e 9 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 2024",
+            "summary": "4º lugar com 468 ponto(s), 4 vitória(s) e 9 pódio(s) na temporada (24 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "Mercedes finalizou a temporada de 2024 na 4ª colocação do Campeonato de Construtores com 468 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (4º), pontos (468), vitórias (4) e pódios (9) em 2024 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "2024 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2024/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2024 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2024/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2024 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2024/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2024 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/2024-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Aston Martin": {
+      "team_key": "Aston Martin",
+      "season": 2024,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Aston Martin",
+        "base": "Silverstone, Reino Unido",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Aston Martin encerra o Campeonato de Construtores de 2024 na 5ª posição com 94 ponto(s).",
+      "sections": {
+        "context": "Temporada de 24 etapa(s) do Campeonato de Construtores da Fórmula 1 em 2024. Aston Martin integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 2024 (24 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 2024 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 2024 destacaram-se Fernando Alonso (70 pts, 0 vitória(s)), Lance Stroll (24 pts, 0 vitória(s)). No balanço oficial da equipe em 2024, somou 94 ponto(s), 0 vitória(s) e 0 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 2024",
+            "summary": "5º lugar com 94 ponto(s), 0 vitória(s) e 0 pódio(s) na temporada (24 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "Aston Martin finalizou a temporada de 2024 na 5ª colocação do Campeonato de Construtores com 94 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (5º), pontos (94), vitórias (0) e pódios (0) em 2024 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "2024 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2024/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2024 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2024/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2024 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2024/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2024 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/2024-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Alpine": {
+      "team_key": "Alpine",
+      "season": 2024,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Alpine",
+        "base": "Enstone, França",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Alpine encerra o Campeonato de Construtores de 2024 na 6ª posição com 65 ponto(s).",
+      "sections": {
+        "context": "Temporada de 24 etapa(s) do Campeonato de Construtores da Fórmula 1 em 2024. Alpine integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 2024 (24 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 2024 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 2024 destacaram-se Pierre Gasly (42 pts, 0 vitória(s)), Esteban Ocon (23 pts, 0 vitória(s)), Jack Doohan (0 pts, 0 vitória(s)). No balanço oficial da equipe em 2024, somou 65 ponto(s), 0 vitória(s) e 2 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 2024",
+            "summary": "6º lugar com 65 ponto(s), 0 vitória(s) e 2 pódio(s) na temporada (24 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "Alpine finalizou a temporada de 2024 na 6ª colocação do Campeonato de Construtores com 65 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (6º), pontos (65), vitórias (0) e pódios (2) em 2024 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "2024 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2024/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2024 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2024/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2024 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2024/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2024 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/2024-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Haas": {
+      "team_key": "Haas",
+      "season": 2024,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Haas",
+        "base": "Kannapolis, Estados Unidos",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Haas encerra o Campeonato de Construtores de 2024 na 7ª posição com 58 ponto(s).",
+      "sections": {
+        "context": "Temporada de 24 etapa(s) do Campeonato de Construtores da Fórmula 1 em 2024. Haas integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 2024 (24 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 2024 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 2024 destacaram-se Nico Hulkenberg (41 pts, 0 vitória(s)), Kevin Magnussen (16 pts, 0 vitória(s)), Oliver Bearman (7 pts, 0 vitória(s)). No balanço oficial da equipe em 2024, somou 58 ponto(s), 0 vitória(s) e 0 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 2024",
+            "summary": "7º lugar com 58 ponto(s), 0 vitória(s) e 0 pódio(s) na temporada (24 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "Haas finalizou a temporada de 2024 na 7ª colocação do Campeonato de Construtores com 58 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (7º), pontos (58), vitórias (0) e pódios (0) em 2024 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "2024 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2024/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2024 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2024/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2024 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2024/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2024 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/2024-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "RB": {
+      "team_key": "RB",
+      "season": 2024,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "RB",
+        "base": "Faenza, Itália",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "RB encerra o Campeonato de Construtores de 2024 na 8ª posição com 46 ponto(s).",
+      "sections": {
+        "context": "Temporada de 24 etapa(s) do Campeonato de Construtores da Fórmula 1 em 2024. RB integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 2024 (24 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 2024 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 2024 destacaram-se Yuki Tsunoda (30 pts, 0 vitória(s)), Daniel Ricciardo (12 pts, 0 vitória(s)), Liam Lawson (4 pts, 0 vitória(s)). No balanço oficial da equipe em 2024, somou 46 ponto(s), 0 vitória(s) e 0 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 2024",
+            "summary": "8º lugar com 46 ponto(s), 0 vitória(s) e 0 pódio(s) na temporada (24 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "RB finalizou a temporada de 2024 na 8ª colocação do Campeonato de Construtores com 46 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (8º), pontos (46), vitórias (0) e pódios (0) em 2024 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "2024 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2024/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2024 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2024/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2024 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2024/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2024 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/2024-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Williams": {
+      "team_key": "Williams",
+      "season": 2024,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Williams",
+        "base": "Grove, Reino Unido",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Williams encerra o Campeonato de Construtores de 2024 na 9ª posição com 17 ponto(s).",
+      "sections": {
+        "context": "Temporada de 24 etapa(s) do Campeonato de Construtores da Fórmula 1 em 2024. Williams integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 2024 (24 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 2024 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 2024 destacaram-se Alexander Albon (12 pts, 0 vitória(s)), Franco Colapinto (5 pts, 0 vitória(s)), Logan Sargeant (0 pts, 0 vitória(s)). No balanço oficial da equipe em 2024, somou 17 ponto(s), 0 vitória(s) e 0 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 2024",
+            "summary": "9º lugar com 17 ponto(s), 0 vitória(s) e 0 pódio(s) na temporada (24 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "Williams finalizou a temporada de 2024 na 9ª colocação do Campeonato de Construtores com 17 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (9º), pontos (17), vitórias (0) e pódios (0) em 2024 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "2024 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2024/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2024 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2024/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2024 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2024/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2024 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/2024-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Sauber": {
+      "team_key": "Sauber",
+      "season": 2024,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Sauber",
+        "base": "Hinwil, Suíça",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Sauber encerra o Campeonato de Construtores de 2024 na 10ª posição com 4 ponto(s).",
+      "sections": {
+        "context": "Temporada de 24 etapa(s) do Campeonato de Construtores da Fórmula 1 em 2024. Sauber integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 2024 (24 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 2024 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 2024 destacaram-se Guanyu Zhou (4 pts, 0 vitória(s)), Valtteri Bottas (0 pts, 0 vitória(s)). No balanço oficial da equipe em 2024, somou 4 ponto(s), 0 vitória(s) e 0 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 2024",
+            "summary": "10º lugar com 4 ponto(s), 0 vitória(s) e 0 pódio(s) na temporada (24 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "Sauber finalizou a temporada de 2024 na 10ª colocação do Campeonato de Construtores com 4 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (10º), pontos (4), vitórias (0) e pódios (0) em 2024 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "2024 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2024/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2024 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2024/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2024 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2024/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2024 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/2024-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Kick Sauber": {
+      "team_key": "Kick Sauber",
+      "season": 2024,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Kick Sauber",
+        "base": "Hinwil, Suíça",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Kick Sauber encerra o Campeonato de Construtores de 2024 na 11ª posição com 0 ponto(s).",
+      "sections": {
+        "context": "Temporada de 24 etapa(s) do Campeonato de Construtores da Fórmula 1 em 2024. Kick Sauber integrou a classificação oficial de construtores da temporada sem pontuar na classificação oficial (0 ponto(s)).",
+        "preparation": "A equipe disputou a temporada de 2024 (24 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 2024 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "No balanço oficial da equipe em 2024, somou 0 ponto(s), 0 vitória(s) e 0 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 2024",
+            "summary": "11º lugar com 0 ponto(s), 0 vitória(s) e 0 pódio(s) na temporada (24 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "Kick Sauber finalizou a temporada de 2024 na 11ª colocação do Campeonato de Construtores com 0 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (11º), pontos (0), vitórias (0) e pódios (0) em 2024 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "2024 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2024/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2024 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2024/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2024 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2024/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2024 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/2024-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    }
+  }
+}
