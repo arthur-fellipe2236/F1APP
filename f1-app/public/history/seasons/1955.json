@@ -244,6 +244,236 @@
           "accessed_at": "2026-12-28"
         }
       ]
+    },
+    "Gordini": {
+      "team_key": "Gordini",
+      "season": 1955,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Equipe Gordini",
+        "base": "Paris, França",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Equipe Gordini participa da temporada de 1955 na Classificação Operacional F1APP com 5 etapa(s) registrada(s) e 0 pontos.",
+      "sections": {
+        "context": "Integrante da Classificação Operacional F1APP de 1955 (era pré-Construtores, antes da criação oficial do Mundial de Construtores em 1958), Equipe Gordini figurou entre as equipes registradas na temporada sem somar pontos.",
+        "preparation": "A equipe registrou participação em 5 etapa(s) do calendário de 1955.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1955 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos associados à equipe na temporada de 1955 constam Jacques Pollet, Mike Sparken, Hernando da Silva Ramos. No balanço operacional de equipes de 1955, encerrou na 5ª posição com 0 pontos, 0 vitória(s) e 0 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Classificação Operacional F1APP de 1955",
+            "summary": "5º lugar na classificação da temporada com 0 pontos em 5 etapa(s) registrada(s)."
+          }
+        ],
+        "legacy": "Participação registrada na Classificação Operacional F1APP de 1955 sem pontuação positiva."
+      },
+      "editorial_notes": "Registro em status partial (0 pontos): posição (5º), participação em 5 etapa(s) e presença na Classificação Operacional F1APP de 1955 são comprovadas pelas fontes citadas; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Em 1955 o campeonato oficial premiava apenas pilotos. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1955 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1955/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1955 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1955/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1955 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1955-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Vanwall": {
+      "team_key": "Vanwall",
+      "season": 1955,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Vandervell Products Ltd.",
+        "base": "Acton, Londres, Reino Unido",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Vandervell Products Ltd. participa da temporada de 1955 na Classificação Operacional F1APP com 4 etapa(s) registrada(s) e 0 pontos.",
+      "sections": {
+        "context": "Integrante da Classificação Operacional F1APP de 1955 (era pré-Construtores, antes da criação oficial do Mundial de Construtores em 1958), Vandervell Products Ltd. figurou entre as equipes registradas na temporada sem somar pontos.",
+        "preparation": "A equipe registrou participação em 4 etapa(s) do calendário de 1955.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1955 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos associados à equipe na temporada de 1955 constam Harry Schell, Ken Wharton. No balanço operacional de equipes de 1955, encerrou na 6ª posição com 0 pontos, 0 vitória(s) e 0 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Classificação Operacional F1APP de 1955",
+            "summary": "6º lugar na classificação da temporada com 0 pontos em 4 etapa(s) registrada(s)."
+          }
+        ],
+        "legacy": "Participação registrada na Classificação Operacional F1APP de 1955 sem pontuação positiva."
+      },
+      "editorial_notes": "Registro em status partial (0 pontos): posição (6º), participação em 4 etapa(s) e presença na Classificação Operacional F1APP de 1955 são comprovadas pelas fontes citadas; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Em 1955 o campeonato oficial premiava apenas pilotos. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1955 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1955/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1955 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1955/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1955 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1955-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Cooper": {
+      "team_key": "Cooper",
+      "season": 1955,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Cooper Car Company",
+        "base": "Surbiton, Reino Unido",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Cooper Car Company participa da temporada de 1955 na Classificação Operacional F1APP com 1 etapa(s) registrada(s) e 0 pontos.",
+      "sections": {
+        "context": "Integrante da Classificação Operacional F1APP de 1955 (era pré-Construtores, antes da criação oficial do Mundial de Construtores em 1958), Cooper Car Company figurou entre as equipes registradas na temporada sem somar pontos.",
+        "preparation": "A equipe registrou participação em 1 etapa(s) do calendário de 1955.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1955 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos associados à equipe na temporada de 1955 constam Jack Brabham. No balanço operacional de equipes de 1955, encerrou na 7ª posição com 0 pontos, 0 vitória(s) e 0 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Classificação Operacional F1APP de 1955",
+            "summary": "7º lugar na classificação da temporada com 0 pontos em 1 etapa(s) registrada(s)."
+          }
+        ],
+        "legacy": "Participação registrada na Classificação Operacional F1APP de 1955 sem pontuação positiva."
+      },
+      "editorial_notes": "Registro em status partial (0 pontos): posição (7º), participação em 1 etapa(s) e presença na Classificação Operacional F1APP de 1955 são comprovadas pelas fontes citadas; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Em 1955 o campeonato oficial premiava apenas pilotos. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1955 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1955/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1955 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1955/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1955 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1955-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Connaught": {
+      "team_key": "Connaught",
+      "season": 1955,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Connaught Engineering",
+        "base": "Send, Surrey, Reino Unido",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Connaught Engineering participa da temporada de 1955 na Classificação Operacional F1APP com 1 etapa(s) registrada(s) e 0 pontos.",
+      "sections": {
+        "context": "Integrante da Classificação Operacional F1APP de 1955 (era pré-Construtores, antes da criação oficial do Mundial de Construtores em 1958), Connaught Engineering figurou entre as equipes registradas na temporada sem somar pontos.",
+        "preparation": "A equipe registrou participação em 1 etapa(s) do calendário de 1955.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1955 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos associados à equipe na temporada de 1955 constam Kenneth McAlpine, Peter Walker, Tony Rolt. No balanço operacional de equipes de 1955, encerrou na 8ª posição com 0 pontos, 0 vitória(s) e 0 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Classificação Operacional F1APP de 1955",
+            "summary": "8º lugar na classificação da temporada com 0 pontos em 1 etapa(s) registrada(s)."
+          }
+        ],
+        "legacy": "Participação registrada na Classificação Operacional F1APP de 1955 sem pontuação positiva."
+      },
+      "editorial_notes": "Registro em status partial (0 pontos): posição (8º), participação em 1 etapa(s) e presença na Classificação Operacional F1APP de 1955 são comprovadas pelas fontes citadas; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Em 1955 o campeonato oficial premiava apenas pilotos. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1955 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1955/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1955 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1955/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1955 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1955-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Arzani-Volpini": {
+      "team_key": "Arzani-Volpini",
+      "season": 1955,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Scuderia Volpini (Arzani-Volpini)",
+        "base": "Itália",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Scuderia Volpini (Arzani-Volpini) participa da temporada de 1955 na Classificação Operacional F1APP com 1 etapa(s) registrada(s) e 0 pontos.",
+      "sections": {
+        "context": "Integrante da Classificação Operacional F1APP de 1955 (era pré-Construtores, antes da criação oficial do Mundial de Construtores em 1958), Scuderia Volpini (Arzani-Volpini) figurou entre as equipes registradas na temporada sem somar pontos.",
+        "preparation": "A equipe registrou participação em 1 etapa(s) do calendário de 1955.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1955 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos associados à equipe na temporada de 1955 constam Luigi Piotti. No balanço operacional de equipes de 1955, encerrou na 9ª posição com 0 pontos, 0 vitória(s) e 0 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Classificação Operacional F1APP de 1955",
+            "summary": "9º lugar na classificação da temporada com 0 pontos em 1 etapa(s) registrada(s)."
+          }
+        ],
+        "legacy": "Participação registrada na Classificação Operacional F1APP de 1955 sem pontuação positiva."
+      },
+      "editorial_notes": "Registro em status partial (0 pontos): posição (9º), participação em 1 etapa(s) e presença na Classificação Operacional F1APP de 1955 são comprovadas pelas fontes citadas; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Em 1955 o campeonato oficial premiava apenas pilotos. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1955 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1955/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1955 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1955/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1955 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1955-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
     }
   }
 }

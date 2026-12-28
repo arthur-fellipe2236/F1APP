@@ -43,7 +43,7 @@ export function filterTeamsWithPositivePoints(
     const standing = findTeamStandingForSeason(team, teamStandings, season)
     if (standing == null) return false
     if (season === 1950) return true
-    if (season >= 1958 && season <= 1963) return true
+    if (season >= 1951 && season <= 1963) return true
     return typeof standing.points === "number" && Number.isFinite(standing.points) && standing.points > 0
   })
 }

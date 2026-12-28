@@ -236,6 +236,328 @@
           "accessed_at": "2026-12-28"
         }
       ]
+    },
+    "Simca": {
+      "team_key": "Simca",
+      "season": 1951,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Simca-Gordini",
+        "base": "Paris, França",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Simca-Gordini participa da temporada de 1951 na Classificação Operacional F1APP com 4 etapa(s) registrada(s) e 0 pontos.",
+      "sections": {
+        "context": "Integrante da Classificação Operacional F1APP de 1951 (era pré-Construtores, antes da criação oficial do Mundial de Construtores em 1958), Simca-Gordini figurou entre as equipes registradas na temporada sem somar pontos.",
+        "preparation": "A equipe registrou participação em 4 etapa(s) do calendário de 1951.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1951 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos associados à equipe na temporada de 1951 constam André Simon, Robert Manzon, Maurice Trintignant. No balanço operacional de equipes de 1951, encerrou na 5ª posição com 0 pontos, 0 vitória(s) e 0 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Classificação Operacional F1APP de 1951",
+            "summary": "5º lugar na classificação da temporada com 0 pontos em 4 etapa(s) registrada(s)."
+          }
+        ],
+        "legacy": "Participação registrada na Classificação Operacional F1APP de 1951 sem pontuação positiva."
+      },
+      "editorial_notes": "Registro em status partial (0 pontos): posição (5º), participação em 4 etapa(s) e presença na Classificação Operacional F1APP de 1951 são comprovadas pelas fontes citadas; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Em 1951 o campeonato oficial premiava apenas pilotos. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1951 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1951/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1951 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1951/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1951 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1951-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Maserati": {
+      "team_key": "Maserati",
+      "season": 1951,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Officine Alfieri Maserati",
+        "base": "Modena, Itália",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Officine Alfieri Maserati participa da temporada de 1951 na Classificação Operacional F1APP com 6 etapa(s) registrada(s) e 0 pontos.",
+      "sections": {
+        "context": "Integrante da Classificação Operacional F1APP de 1951 (era pré-Construtores, antes da criação oficial do Mundial de Construtores em 1958), Officine Alfieri Maserati figurou entre as equipes registradas na temporada sem somar pontos.",
+        "preparation": "A equipe registrou participação em 6 etapa(s) do calendário de 1951.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1951 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos associados à equipe na temporada de 1951 constam Paco Godia, Harry Schell, Philip Fotheringham-Parker. No balanço operacional de equipes de 1951, encerrou na 6ª posição com 0 pontos, 0 vitória(s) e 0 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Classificação Operacional F1APP de 1951",
+            "summary": "6º lugar na classificação da temporada com 0 pontos em 6 etapa(s) registrada(s)."
+          }
+        ],
+        "legacy": "Participação registrada na Classificação Operacional F1APP de 1951 sem pontuação positiva."
+      },
+      "editorial_notes": "Registro em status partial (0 pontos): posição (6º), participação em 6 etapa(s) e presença na Classificação Operacional F1APP de 1951 são comprovadas pelas fontes citadas; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Em 1951 o campeonato oficial premiava apenas pilotos. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1951 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1951/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1951 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1951/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1951 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1951-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "ERA": {
+      "team_key": "ERA",
+      "season": 1951,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "English Racing Automobiles (ERA)",
+        "base": "Dunstable, Reino Unido",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "English Racing Automobiles (ERA) participa da temporada de 1951 na Classificação Operacional F1APP com 1 etapa(s) registrada(s) e 0 pontos.",
+      "sections": {
+        "context": "Integrante da Classificação Operacional F1APP de 1951 (era pré-Construtores, antes da criação oficial do Mundial de Construtores em 1958), English Racing Automobiles (ERA) figurou entre as equipes registradas na temporada sem somar pontos.",
+        "preparation": "A equipe registrou participação em 1 etapa(s) do calendário de 1951.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1951 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos associados à equipe na temporada de 1951 constam Brian Shawe Taylor, Bob Gerard. No balanço operacional de equipes de 1951, encerrou na 7ª posição com 0 pontos, 0 vitória(s) e 0 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Classificação Operacional F1APP de 1951",
+            "summary": "7º lugar na classificação da temporada com 0 pontos em 1 etapa(s) registrada(s)."
+          }
+        ],
+        "legacy": "Participação registrada na Classificação Operacional F1APP de 1951 sem pontuação positiva."
+      },
+      "editorial_notes": "Registro em status partial (0 pontos): posição (7º), participação em 1 etapa(s) e presença na Classificação Operacional F1APP de 1951 são comprovadas pelas fontes citadas; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Em 1951 o campeonato oficial premiava apenas pilotos. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1951 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1951/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1951 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1951/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1951 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1951-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "HWM": {
+      "team_key": "HWM",
+      "season": 1951,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Hersham and Walton Motors",
+        "base": "Walton-on-Thames, Reino Unido",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Hersham and Walton Motors participa da temporada de 1951 na Classificação Operacional F1APP com 1 etapa(s) registrada(s) e 0 pontos.",
+      "sections": {
+        "context": "Integrante da Classificação Operacional F1APP de 1951 (era pré-Construtores, antes da criação oficial do Mundial de Construtores em 1958), Hersham and Walton Motors figurou entre as equipes registradas na temporada sem somar pontos.",
+        "preparation": "A equipe registrou participação em 1 etapa(s) do calendário de 1951.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1951 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos associados à equipe na temporada de 1951 constam Stirling Moss, George Abecassis. No balanço operacional de equipes de 1951, encerrou na 8ª posição com 0 pontos, 0 vitória(s) e 0 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Classificação Operacional F1APP de 1951",
+            "summary": "8º lugar na classificação da temporada com 0 pontos em 1 etapa(s) registrada(s)."
+          }
+        ],
+        "legacy": "Participação registrada na Classificação Operacional F1APP de 1951 sem pontuação positiva."
+      },
+      "editorial_notes": "Registro em status partial (0 pontos): posição (8º), participação em 1 etapa(s) e presença na Classificação Operacional F1APP de 1951 são comprovadas pelas fontes citadas; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Em 1951 o campeonato oficial premiava apenas pilotos. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1951 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1951/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1951 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1951/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1951 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1951-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "OSCA": {
+      "team_key": "OSCA",
+      "season": 1951,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Officine Specializzate Costruzione Automobili (OSCA)",
+        "base": "Bolonha, Itália",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Officine Specializzate Costruzione Automobili (OSCA) participa da temporada de 1951 na Classificação Operacional F1APP com 1 etapa(s) registrada(s) e 0 pontos.",
+      "sections": {
+        "context": "Integrante da Classificação Operacional F1APP de 1951 (era pré-Construtores, antes da criação oficial do Mundial de Construtores em 1958), Officine Specializzate Costruzione Automobili (OSCA) figurou entre as equipes registradas na temporada sem somar pontos.",
+        "preparation": "A equipe registrou participação em 1 etapa(s) do calendário de 1951.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1951 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos associados à equipe na temporada de 1951 constam Franco Rol. No balanço operacional de equipes de 1951, encerrou na 9ª posição com 0 pontos, 0 vitória(s) e 0 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Classificação Operacional F1APP de 1951",
+            "summary": "9º lugar na classificação da temporada com 0 pontos em 1 etapa(s) registrada(s)."
+          }
+        ],
+        "legacy": "Participação registrada na Classificação Operacional F1APP de 1951 sem pontuação positiva."
+      },
+      "editorial_notes": "Registro em status partial (0 pontos): posição (9º), participação em 1 etapa(s) e presença na Classificação Operacional F1APP de 1951 são comprovadas pelas fontes citadas; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Em 1951 o campeonato oficial premiava apenas pilotos. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1951 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1951/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1951 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1951/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1951 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1951-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Alta": {
+      "team_key": "Alta",
+      "season": 1951,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Alta Car and Engineering Company",
+        "base": "Tolworth, Reino Unido",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Alta Car and Engineering Company participa da temporada de 1951 na Classificação Operacional F1APP com 1 etapa(s) registrada(s) e 0 pontos.",
+      "sections": {
+        "context": "Integrante da Classificação Operacional F1APP de 1951 (era pré-Construtores, antes da criação oficial do Mundial de Construtores em 1958), Alta Car and Engineering Company figurou entre as equipes registradas na temporada sem somar pontos.",
+        "preparation": "A equipe registrou participação em 1 etapa(s) do calendário de 1951.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1951 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos associados à equipe na temporada de 1951 constam Joe Kelly. No balanço operacional de equipes de 1951, encerrou na 10ª posição com 0 pontos, 0 vitória(s) e 0 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Classificação Operacional F1APP de 1951",
+            "summary": "10º lugar na classificação da temporada com 0 pontos em 1 etapa(s) registrada(s)."
+          }
+        ],
+        "legacy": "Participação registrada na Classificação Operacional F1APP de 1951 sem pontuação positiva."
+      },
+      "editorial_notes": "Registro em status partial (0 pontos): posição (10º), participação em 1 etapa(s) e presença na Classificação Operacional F1APP de 1951 são comprovadas pelas fontes citadas; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Em 1951 o campeonato oficial premiava apenas pilotos. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1951 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1951/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1951 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1951/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1951 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1951-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Veritas": {
+      "team_key": "Veritas",
+      "season": 1951,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Veritas",
+        "base": "Alemanha",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Veritas participa da temporada de 1951 na Classificação Operacional F1APP com 1 etapa(s) registrada(s) e 0 pontos.",
+      "sections": {
+        "context": "Integrante da Classificação Operacional F1APP de 1951 (era pré-Construtores, antes da criação oficial do Mundial de Construtores em 1958), Veritas figurou entre as equipes registradas na temporada sem somar pontos.",
+        "preparation": "A equipe registrou participação em 1 etapa(s) do calendário de 1951.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1951 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos associados à equipe na temporada de 1951 constam Peter Hirt. No balanço operacional de equipes de 1951, encerrou na 11ª posição com 0 pontos, 0 vitória(s) e 0 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Classificação Operacional F1APP de 1951",
+            "summary": "11º lugar na classificação da temporada com 0 pontos em 1 etapa(s) registrada(s)."
+          }
+        ],
+        "legacy": "Participação registrada na Classificação Operacional F1APP de 1951 sem pontuação positiva."
+      },
+      "editorial_notes": "Registro em status partial (0 pontos): posição (11º), participação em 1 etapa(s) e presença na Classificação Operacional F1APP de 1951 são comprovadas pelas fontes citadas; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Em 1951 o campeonato oficial premiava apenas pilotos. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1951 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1951/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1951 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1951/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1951 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1951-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
     }
   }
 }
