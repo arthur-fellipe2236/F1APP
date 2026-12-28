@@ -46,6 +46,12 @@
     1991,
     1992,
     1993,
+    1994,
+    1995,
+    1996,
+    1997,
+    1998,
+    1999,
     2004,
     2009
   ],
@@ -628,6 +634,372 @@
       "Larrousse",
       "Jordan"
     ],
+    "1994": {
+      "Williams": {
+        "status": "partial",
+        "headline": "Williams conquista o Campeonato de Construtores de 1994 com 118 ponto(s) e 7 vitória(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "Benetton": {
+        "status": "partial",
+        "headline": "Benetton encerra o Campeonato de Construtores de 1994 na 2ª posição com 103 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "Ferrari": {
+        "status": "partial",
+        "headline": "Ferrari encerra o Campeonato de Construtores de 1994 na 3ª posição com 71 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "McLaren": {
+        "status": "partial",
+        "headline": "McLaren encerra o Campeonato de Construtores de 1994 na 4ª posição com 42 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "Jordan": {
+        "status": "partial",
+        "headline": "Jordan encerra o Campeonato de Construtores de 1994 na 5ª posição com 28 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "Ligier": {
+        "status": "partial",
+        "headline": "Ligier encerra o Campeonato de Construtores de 1994 na 6ª posição com 13 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "Tyrrell": {
+        "status": "partial",
+        "headline": "Tyrrell encerra o Campeonato de Construtores de 1994 na 7ª posição com 13 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "Sauber": {
+        "status": "partial",
+        "headline": "Sauber encerra o Campeonato de Construtores de 1994 na 8ª posição com 12 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "Footwork": {
+        "status": "partial",
+        "headline": "Footwork encerra o Campeonato de Construtores de 1994 na 9ª posição com 9 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "Minardi": {
+        "status": "partial",
+        "headline": "Minardi encerra o Campeonato de Construtores de 1994 na 10ª posição com 5 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "Larrousse": {
+        "status": "partial",
+        "headline": "Larrousse encerra o Campeonato de Construtores de 1994 na 11ª posição com 2 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      }
+    },
+    "1995": {
+      "Benetton": {
+        "status": "partial",
+        "headline": "Benetton conquista o Campeonato de Construtores de 1995 com 147 ponto(s) e 11 vitória(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "Williams": {
+        "status": "partial",
+        "headline": "Williams encerra o Campeonato de Construtores de 1995 na 2ª posição com 118 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "Ferrari": {
+        "status": "partial",
+        "headline": "Ferrari encerra o Campeonato de Construtores de 1995 na 3ª posição com 73 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "McLaren": {
+        "status": "partial",
+        "headline": "McLaren encerra o Campeonato de Construtores de 1995 na 4ª posição com 30 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "Ligier": {
+        "status": "partial",
+        "headline": "Ligier encerra o Campeonato de Construtores de 1995 na 5ª posição com 24 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "Jordan": {
+        "status": "partial",
+        "headline": "Jordan encerra o Campeonato de Construtores de 1995 na 6ª posição com 21 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "Sauber": {
+        "status": "partial",
+        "headline": "Sauber encerra o Campeonato de Construtores de 1995 na 7ª posição com 18 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "Footwork": {
+        "status": "partial",
+        "headline": "Footwork encerra o Campeonato de Construtores de 1995 na 8ª posição com 5 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "Tyrrell": {
+        "status": "partial",
+        "headline": "Tyrrell encerra o Campeonato de Construtores de 1995 na 9ª posição com 5 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "Minardi": {
+        "status": "partial",
+        "headline": "Minardi encerra o Campeonato de Construtores de 1995 na 10ª posição com 1 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      }
+    },
+    "1996": {
+      "Williams": {
+        "status": "partial",
+        "headline": "Williams conquista o Campeonato de Construtores de 1996 com 175 ponto(s) e 12 vitória(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "Ferrari": {
+        "status": "partial",
+        "headline": "Ferrari encerra o Campeonato de Construtores de 1996 na 2ª posição com 70 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "Benetton": {
+        "status": "partial",
+        "headline": "Benetton encerra o Campeonato de Construtores de 1996 na 3ª posição com 68 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "McLaren": {
+        "status": "partial",
+        "headline": "McLaren encerra o Campeonato de Construtores de 1996 na 4ª posição com 49 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "Jordan": {
+        "status": "partial",
+        "headline": "Jordan encerra o Campeonato de Construtores de 1996 na 5ª posição com 22 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "Ligier": {
+        "status": "partial",
+        "headline": "Ligier encerra o Campeonato de Construtores de 1996 na 6ª posição com 15 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "Sauber": {
+        "status": "partial",
+        "headline": "Sauber encerra o Campeonato de Construtores de 1996 na 7ª posição com 11 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "Tyrrell": {
+        "status": "partial",
+        "headline": "Tyrrell encerra o Campeonato de Construtores de 1996 na 8ª posição com 5 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "Footwork": {
+        "status": "partial",
+        "headline": "Footwork encerra o Campeonato de Construtores de 1996 na 9ª posição com 1 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      }
+    },
+    "1997": {
+      "Williams": {
+        "status": "partial",
+        "headline": "Williams conquista o Campeonato de Construtores de 1997 com 123 ponto(s) e 8 vitória(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "Ferrari": {
+        "status": "partial",
+        "headline": "Ferrari encerra o Campeonato de Construtores de 1997 na 2ª posição com 102 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "Benetton": {
+        "status": "partial",
+        "headline": "Benetton encerra o Campeonato de Construtores de 1997 na 3ª posição com 67 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "McLaren": {
+        "status": "partial",
+        "headline": "McLaren encerra o Campeonato de Construtores de 1997 na 4ª posição com 63 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "Jordan": {
+        "status": "partial",
+        "headline": "Jordan encerra o Campeonato de Construtores de 1997 na 5ª posição com 33 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "Prost": {
+        "status": "partial",
+        "headline": "Prost encerra o Campeonato de Construtores de 1997 na 6ª posição com 21 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "Sauber": {
+        "status": "partial",
+        "headline": "Sauber encerra o Campeonato de Construtores de 1997 na 7ª posição com 16 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "Arrows": {
+        "status": "partial",
+        "headline": "Arrows encerra o Campeonato de Construtores de 1997 na 8ª posição com 9 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "Stewart": {
+        "status": "partial",
+        "headline": "Stewart encerra o Campeonato de Construtores de 1997 na 9ª posição com 6 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "Tyrrell": {
+        "status": "partial",
+        "headline": "Tyrrell encerra o Campeonato de Construtores de 1997 na 10ª posição com 2 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      }
+    },
+    "1998": {
+      "McLaren": {
+        "status": "partial",
+        "headline": "McLaren conquista o Campeonato de Construtores de 1998 com 156 ponto(s) e 9 vitória(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "Ferrari": {
+        "status": "partial",
+        "headline": "Ferrari encerra o Campeonato de Construtores de 1998 na 2ª posição com 133 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "Williams": {
+        "status": "partial",
+        "headline": "Williams encerra o Campeonato de Construtores de 1998 na 3ª posição com 38 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "Jordan": {
+        "status": "partial",
+        "headline": "Jordan encerra o Campeonato de Construtores de 1998 na 4ª posição com 34 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "Benetton": {
+        "status": "partial",
+        "headline": "Benetton encerra o Campeonato de Construtores de 1998 na 5ª posição com 33 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "Sauber": {
+        "status": "partial",
+        "headline": "Sauber encerra o Campeonato de Construtores de 1998 na 6ª posição com 10 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "Arrows": {
+        "status": "partial",
+        "headline": "Arrows encerra o Campeonato de Construtores de 1998 na 7ª posição com 6 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "Stewart": {
+        "status": "partial",
+        "headline": "Stewart encerra o Campeonato de Construtores de 1998 na 8ª posição com 5 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "Prost": {
+        "status": "partial",
+        "headline": "Prost encerra o Campeonato de Construtores de 1998 na 9ª posição com 1 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      }
+    },
+    "1999": {
+      "Ferrari": {
+        "status": "partial",
+        "headline": "Ferrari conquista o Campeonato de Construtores de 1999 com 128 ponto(s) e 6 vitória(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "McLaren": {
+        "status": "partial",
+        "headline": "McLaren encerra o Campeonato de Construtores de 1999 na 2ª posição com 124 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "Jordan": {
+        "status": "partial",
+        "headline": "Jordan encerra o Campeonato de Construtores de 1999 na 3ª posição com 61 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "Stewart": {
+        "status": "partial",
+        "headline": "Stewart encerra o Campeonato de Construtores de 1999 na 4ª posição com 36 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "Williams": {
+        "status": "partial",
+        "headline": "Williams encerra o Campeonato de Construtores de 1999 na 5ª posição com 35 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "Benetton": {
+        "status": "partial",
+        "headline": "Benetton encerra o Campeonato de Construtores de 1999 na 6ª posição com 16 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "Prost": {
+        "status": "partial",
+        "headline": "Prost encerra o Campeonato de Construtores de 1999 na 7ª posição com 9 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "Sauber": {
+        "status": "partial",
+        "headline": "Sauber encerra o Campeonato de Construtores de 1999 na 8ª posição com 5 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "Arrows": {
+        "status": "partial",
+        "headline": "Arrows encerra o Campeonato de Construtores de 1999 na 9ª posição com 1 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "Minardi": {
+        "status": "partial",
+        "headline": "Minardi encerra o Campeonato de Construtores de 1999 na 10ª posição com 1 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      }
+    },
     "2004": [
       "Ferrari"
     ],
