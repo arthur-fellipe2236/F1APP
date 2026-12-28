@@ -1,0 +1,526 @@
+{
+  "season": 2015,
+  "updated_at": "2026-12-28",
+  "teams": {
+    "Mercedes": {
+      "team_key": "Mercedes",
+      "season": 2015,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Mercedes",
+        "base": "Brackley, Alemanha",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Mercedes conquista o Campeonato de Construtores de 2015 com 703 ponto(s) e 16 vitória(s).",
+      "sections": {
+        "context": "Temporada de 19 etapa(s) do Campeonato de Construtores da Fórmula 1 em 2015. Mercedes integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 2015 (19 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 2015 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 2015 destacaram-se Lewis Hamilton (381 pts, 10 vitória(s)), Nico Rosberg (322 pts, 6 vitória(s)). No balanço oficial da equipe em 2015, somou 703 ponto(s), 16 vitória(s) e 32 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 2015",
+            "summary": "1º lugar com 703 ponto(s), 16 vitória(s) e 32 pódio(s) na temporada (19 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "Mercedes finalizou a temporada de 2015 na 1ª colocação do Campeonato de Construtores com 703 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (1º), pontos (703), vitórias (16) e pódios (32) em 2015 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "2015 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2015/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2015 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2015/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2015 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2015/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2015 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/2015-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Ferrari": {
+      "team_key": "Ferrari",
+      "season": 2015,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Ferrari",
+        "base": "Maranello, Itália",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Ferrari encerra o Campeonato de Construtores de 2015 na 2ª posição com 428 ponto(s).",
+      "sections": {
+        "context": "Temporada de 19 etapa(s) do Campeonato de Construtores da Fórmula 1 em 2015. Ferrari integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 2015 (19 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 2015 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 2015 destacaram-se Sebastian Vettel (278 pts, 3 vitória(s)), Kimi Räikkönen (150 pts, 0 vitória(s)). No balanço oficial da equipe em 2015, somou 428 ponto(s), 3 vitória(s) e 16 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 2015",
+            "summary": "2º lugar com 428 ponto(s), 3 vitória(s) e 16 pódio(s) na temporada (19 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "Ferrari finalizou a temporada de 2015 na 2ª colocação do Campeonato de Construtores com 428 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (2º), pontos (428), vitórias (3) e pódios (16) em 2015 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "2015 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2015/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2015 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2015/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2015 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2015/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2015 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/2015-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Williams": {
+      "team_key": "Williams",
+      "season": 2015,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Williams",
+        "base": "Grove, Reino Unido",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Williams encerra o Campeonato de Construtores de 2015 na 3ª posição com 257 ponto(s).",
+      "sections": {
+        "context": "Temporada de 19 etapa(s) do Campeonato de Construtores da Fórmula 1 em 2015. Williams integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 2015 (19 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 2015 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 2015 destacaram-se Valtteri Bottas (136 pts, 0 vitória(s)), Felipe Massa (121 pts, 0 vitória(s)). No balanço oficial da equipe em 2015, somou 257 ponto(s), 0 vitória(s) e 4 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 2015",
+            "summary": "3º lugar com 257 ponto(s), 0 vitória(s) e 4 pódio(s) na temporada (19 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "Williams finalizou a temporada de 2015 na 3ª colocação do Campeonato de Construtores com 257 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (3º), pontos (257), vitórias (0) e pódios (4) em 2015 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "2015 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2015/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2015 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2015/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2015 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2015/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2015 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/2015-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Red Bull Racing": {
+      "team_key": "Red Bull Racing",
+      "season": 2015,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Red Bull Racing",
+        "base": "Milton Keynes, Reino Unido",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Red Bull Racing encerra o Campeonato de Construtores de 2015 na 4ª posição com 187 ponto(s).",
+      "sections": {
+        "context": "Temporada de 19 etapa(s) do Campeonato de Construtores da Fórmula 1 em 2015. Red Bull Racing integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 2015 (19 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 2015 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 2015 destacaram-se Daniil Kvyat (95 pts, 0 vitória(s)), Daniel Ricciardo (92 pts, 0 vitória(s)). No balanço oficial da equipe em 2015, somou 187 ponto(s), 0 vitória(s) e 3 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 2015",
+            "summary": "4º lugar com 187 ponto(s), 0 vitória(s) e 3 pódio(s) na temporada (19 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "Red Bull Racing finalizou a temporada de 2015 na 4ª colocação do Campeonato de Construtores com 187 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (4º), pontos (187), vitórias (0) e pódios (3) em 2015 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "2015 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2015/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2015 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2015/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2015 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2015/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2015 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/2015-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Force India": {
+      "team_key": "Force India",
+      "season": 2015,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Force India",
+        "base": "Silverstone, Reino Unido",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Force India encerra o Campeonato de Construtores de 2015 na 5ª posição com 136 ponto(s).",
+      "sections": {
+        "context": "Temporada de 19 etapa(s) do Campeonato de Construtores da Fórmula 1 em 2015. Force India integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 2015 (19 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 2015 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 2015 destacaram-se Sergio Perez (78 pts, 0 vitória(s)), Nico Hulkenberg (58 pts, 0 vitória(s)). No balanço oficial da equipe em 2015, somou 136 ponto(s), 0 vitória(s) e 1 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 2015",
+            "summary": "5º lugar com 136 ponto(s), 0 vitória(s) e 1 pódio(s) na temporada (19 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "Force India finalizou a temporada de 2015 na 5ª colocação do Campeonato de Construtores com 136 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (5º), pontos (136), vitórias (0) e pódios (1) em 2015 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "2015 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2015/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2015 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2015/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2015 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2015/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2015 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/2015-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Lotus F1": {
+      "team_key": "Lotus F1",
+      "season": 2015,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Lotus F1",
+        "base": "Enstone, Reino Unido",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Lotus F1 encerra o Campeonato de Construtores de 2015 na 6ª posição com 78 ponto(s).",
+      "sections": {
+        "context": "Temporada de 19 etapa(s) do Campeonato de Construtores da Fórmula 1 em 2015. Lotus F1 integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 2015 (19 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 2015 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 2015 destacaram-se Romain Grosjean (51 pts, 0 vitória(s)), Pastor Maldonado (27 pts, 0 vitória(s)). No balanço oficial da equipe em 2015, somou 78 ponto(s), 0 vitória(s) e 1 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 2015",
+            "summary": "6º lugar com 78 ponto(s), 0 vitória(s) e 1 pódio(s) na temporada (19 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "Lotus F1 finalizou a temporada de 2015 na 6ª colocação do Campeonato de Construtores com 78 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (6º), pontos (78), vitórias (0) e pódios (1) em 2015 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "2015 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2015/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2015 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2015/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2015 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2015/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2015 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/2015-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Toro Rosso": {
+      "team_key": "Toro Rosso",
+      "season": 2015,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Toro Rosso",
+        "base": "Faenza, Itália",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Toro Rosso encerra o Campeonato de Construtores de 2015 na 7ª posição com 67 ponto(s).",
+      "sections": {
+        "context": "Temporada de 19 etapa(s) do Campeonato de Construtores da Fórmula 1 em 2015. Toro Rosso integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 2015 (19 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 2015 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 2015 destacaram-se Max Verstappen (49 pts, 0 vitória(s)), Carlos Sainz (18 pts, 0 vitória(s)). No balanço oficial da equipe em 2015, somou 67 ponto(s), 0 vitória(s) e 0 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 2015",
+            "summary": "7º lugar com 67 ponto(s), 0 vitória(s) e 0 pódio(s) na temporada (19 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "Toro Rosso finalizou a temporada de 2015 na 7ª colocação do Campeonato de Construtores com 67 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (7º), pontos (67), vitórias (0) e pódios (0) em 2015 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "2015 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2015/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2015 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2015/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2015 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2015/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2015 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/2015-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Sauber": {
+      "team_key": "Sauber",
+      "season": 2015,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Sauber",
+        "base": "Hinwil, Suíça",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Sauber encerra o Campeonato de Construtores de 2015 na 8ª posição com 36 ponto(s).",
+      "sections": {
+        "context": "Temporada de 19 etapa(s) do Campeonato de Construtores da Fórmula 1 em 2015. Sauber integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 2015 (19 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 2015 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 2015 destacaram-se Felipe Nasr (27 pts, 0 vitória(s)), Marcus Ericsson (9 pts, 0 vitória(s)). No balanço oficial da equipe em 2015, somou 36 ponto(s), 0 vitória(s) e 0 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 2015",
+            "summary": "8º lugar com 36 ponto(s), 0 vitória(s) e 0 pódio(s) na temporada (19 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "Sauber finalizou a temporada de 2015 na 8ª colocação do Campeonato de Construtores com 36 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (8º), pontos (36), vitórias (0) e pódios (0) em 2015 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "2015 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2015/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2015 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2015/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2015 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2015/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2015 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/2015-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "McLaren": {
+      "team_key": "McLaren",
+      "season": 2015,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "McLaren",
+        "base": "Woking, Reino Unido",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "McLaren encerra o Campeonato de Construtores de 2015 na 9ª posição com 27 ponto(s).",
+      "sections": {
+        "context": "Temporada de 19 etapa(s) do Campeonato de Construtores da Fórmula 1 em 2015. McLaren integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 2015 (19 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 2015 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 2015 destacaram-se Jenson Button (16 pts, 0 vitória(s)), Fernando Alonso (11 pts, 0 vitória(s)), Kevin Magnussen (0 pts, 0 vitória(s)). No balanço oficial da equipe em 2015, somou 27 ponto(s), 0 vitória(s) e 0 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 2015",
+            "summary": "9º lugar com 27 ponto(s), 0 vitória(s) e 0 pódio(s) na temporada (19 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "McLaren finalizou a temporada de 2015 na 9ª colocação do Campeonato de Construtores com 27 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (9º), pontos (27), vitórias (0) e pódios (0) em 2015 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "2015 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2015/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2015 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2015/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2015 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2015/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2015 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/2015-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Manor Marussia": {
+      "team_key": "Manor Marussia",
+      "season": 2015,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Manor Marussia",
+        "base": "Banbury, Reino Unido",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Manor Marussia encerra o Campeonato de Construtores de 2015 na 10ª posição com 0 ponto(s).",
+      "sections": {
+        "context": "Temporada de 19 etapa(s) do Campeonato de Construtores da Fórmula 1 em 2015. Manor Marussia integrou a classificação oficial de construtores da temporada sem pontuar na classificação oficial (0 ponto(s)).",
+        "preparation": "A equipe disputou a temporada de 2015 (19 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 2015 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 2015 destacaram-se Roberto Merhi (0 pts, 0 vitória(s)), Alexander Rossi (0 pts, 0 vitória(s)), Will Stevens (0 pts, 0 vitória(s)). No balanço oficial da equipe em 2015, somou 0 ponto(s), 0 vitória(s) e 0 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 2015",
+            "summary": "10º lugar com 0 ponto(s), 0 vitória(s) e 0 pódio(s) na temporada (19 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "Manor Marussia finalizou a temporada de 2015 na 10ª colocação do Campeonato de Construtores com 0 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (10º), pontos (0), vitórias (0) e pódios (0) em 2015 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "2015 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2015/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2015 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2015/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2015 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2015/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2015 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/2015-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    }
+  }
+}

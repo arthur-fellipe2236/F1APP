@@ -1,0 +1,578 @@
+{
+  "season": 2013,
+  "updated_at": "2026-12-28",
+  "teams": {
+    "Red Bull Racing": {
+      "team_key": "Red Bull Racing",
+      "season": 2013,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Red Bull Racing",
+        "base": "Milton Keynes, Reino Unido",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Red Bull Racing conquista o Campeonato de Construtores de 2013 com 596 ponto(s) e 13 vitória(s).",
+      "sections": {
+        "context": "Temporada de 19 etapa(s) do Campeonato de Construtores da Fórmula 1 em 2013. Red Bull Racing integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 2013 (19 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 2013 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 2013 destacaram-se Sebastian Vettel (397 pts, 13 vitória(s)), Mark Webber (199 pts, 0 vitória(s)). No balanço oficial da equipe em 2013, somou 596 ponto(s), 13 vitória(s) e 24 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 2013",
+            "summary": "1º lugar com 596 ponto(s), 13 vitória(s) e 24 pódio(s) na temporada (19 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "Red Bull Racing finalizou a temporada de 2013 na 1ª colocação do Campeonato de Construtores com 596 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (1º), pontos (596), vitórias (13) e pódios (24) em 2013 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "2013 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2013/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2013 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2013/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2013 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2013/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2013 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/2013-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Mercedes": {
+      "team_key": "Mercedes",
+      "season": 2013,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Mercedes",
+        "base": "Brackley, Alemanha",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Mercedes encerra o Campeonato de Construtores de 2013 na 2ª posição com 360 ponto(s).",
+      "sections": {
+        "context": "Temporada de 19 etapa(s) do Campeonato de Construtores da Fórmula 1 em 2013. Mercedes integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 2013 (19 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 2013 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 2013 destacaram-se Lewis Hamilton (189 pts, 1 vitória(s)), Nico Rosberg (171 pts, 2 vitória(s)). No balanço oficial da equipe em 2013, somou 360 ponto(s), 3 vitória(s) e 9 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 2013",
+            "summary": "2º lugar com 360 ponto(s), 3 vitória(s) e 9 pódio(s) na temporada (19 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "Mercedes finalizou a temporada de 2013 na 2ª colocação do Campeonato de Construtores com 360 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (2º), pontos (360), vitórias (3) e pódios (9) em 2013 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "2013 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2013/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2013 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2013/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2013 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2013/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2013 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/2013-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Ferrari": {
+      "team_key": "Ferrari",
+      "season": 2013,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Ferrari",
+        "base": "Maranello, Itália",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Ferrari encerra o Campeonato de Construtores de 2013 na 3ª posição com 354 ponto(s).",
+      "sections": {
+        "context": "Temporada de 19 etapa(s) do Campeonato de Construtores da Fórmula 1 em 2013. Ferrari integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 2013 (19 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 2013 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 2013 destacaram-se Fernando Alonso (242 pts, 2 vitória(s)), Felipe Massa (112 pts, 0 vitória(s)). No balanço oficial da equipe em 2013, somou 354 ponto(s), 2 vitória(s) e 10 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 2013",
+            "summary": "3º lugar com 354 ponto(s), 2 vitória(s) e 10 pódio(s) na temporada (19 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "Ferrari finalizou a temporada de 2013 na 3ª colocação do Campeonato de Construtores com 354 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (3º), pontos (354), vitórias (2) e pódios (10) em 2013 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "2013 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2013/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2013 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2013/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2013 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2013/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2013 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/2013-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Lotus F1": {
+      "team_key": "Lotus F1",
+      "season": 2013,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Lotus F1",
+        "base": "Enstone, Reino Unido",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Lotus F1 encerra o Campeonato de Construtores de 2013 na 4ª posição com 315 ponto(s).",
+      "sections": {
+        "context": "Temporada de 19 etapa(s) do Campeonato de Construtores da Fórmula 1 em 2013. Lotus F1 integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 2013 (19 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 2013 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 2013 destacaram-se Kimi Räikkönen (183 pts, 1 vitória(s)), Romain Grosjean (132 pts, 0 vitória(s)), Heikki Kovalainen (0 pts, 0 vitória(s)). No balanço oficial da equipe em 2013, somou 315 ponto(s), 1 vitória(s) e 14 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 2013",
+            "summary": "4º lugar com 315 ponto(s), 1 vitória(s) e 14 pódio(s) na temporada (19 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "Lotus F1 finalizou a temporada de 2013 na 4ª colocação do Campeonato de Construtores com 315 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (4º), pontos (315), vitórias (1) e pódios (14) em 2013 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "2013 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2013/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2013 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2013/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2013 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2013/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2013 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/2013-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "McLaren": {
+      "team_key": "McLaren",
+      "season": 2013,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "McLaren",
+        "base": "Woking, Reino Unido",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "McLaren encerra o Campeonato de Construtores de 2013 na 5ª posição com 122 ponto(s).",
+      "sections": {
+        "context": "Temporada de 19 etapa(s) do Campeonato de Construtores da Fórmula 1 em 2013. McLaren integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 2013 (19 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 2013 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 2013 destacaram-se Jenson Button (73 pts, 0 vitória(s)), Sergio Perez (49 pts, 0 vitória(s)). No balanço oficial da equipe em 2013, somou 122 ponto(s), 0 vitória(s) e 0 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 2013",
+            "summary": "5º lugar com 122 ponto(s), 0 vitória(s) e 0 pódio(s) na temporada (19 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "McLaren finalizou a temporada de 2013 na 5ª colocação do Campeonato de Construtores com 122 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (5º), pontos (122), vitórias (0) e pódios (0) em 2013 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "2013 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2013/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2013 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2013/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2013 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2013/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2013 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/2013-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Force India": {
+      "team_key": "Force India",
+      "season": 2013,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Force India",
+        "base": "Silverstone, Reino Unido",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Force India encerra o Campeonato de Construtores de 2013 na 6ª posição com 77 ponto(s).",
+      "sections": {
+        "context": "Temporada de 19 etapa(s) do Campeonato de Construtores da Fórmula 1 em 2013. Force India integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 2013 (19 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 2013 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 2013 destacaram-se Paul di Resta (48 pts, 0 vitória(s)), Adrian Sutil (29 pts, 0 vitória(s)). No balanço oficial da equipe em 2013, somou 77 ponto(s), 0 vitória(s) e 0 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 2013",
+            "summary": "6º lugar com 77 ponto(s), 0 vitória(s) e 0 pódio(s) na temporada (19 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "Force India finalizou a temporada de 2013 na 6ª colocação do Campeonato de Construtores com 77 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (6º), pontos (77), vitórias (0) e pódios (0) em 2013 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "2013 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2013/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2013 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2013/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2013 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2013/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2013 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/2013-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Sauber": {
+      "team_key": "Sauber",
+      "season": 2013,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Sauber",
+        "base": "Hinwil, Suíça",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Sauber encerra o Campeonato de Construtores de 2013 na 7ª posição com 57 ponto(s).",
+      "sections": {
+        "context": "Temporada de 19 etapa(s) do Campeonato de Construtores da Fórmula 1 em 2013. Sauber integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 2013 (19 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 2013 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 2013 destacaram-se Nico Hulkenberg (51 pts, 0 vitória(s)), Esteban Gutiérrez (6 pts, 0 vitória(s)). No balanço oficial da equipe em 2013, somou 57 ponto(s), 0 vitória(s) e 0 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 2013",
+            "summary": "7º lugar com 57 ponto(s), 0 vitória(s) e 0 pódio(s) na temporada (19 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "Sauber finalizou a temporada de 2013 na 7ª colocação do Campeonato de Construtores com 57 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (7º), pontos (57), vitórias (0) e pódios (0) em 2013 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "2013 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2013/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2013 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2013/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2013 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2013/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2013 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/2013-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Toro Rosso": {
+      "team_key": "Toro Rosso",
+      "season": 2013,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Toro Rosso",
+        "base": "Faenza, Itália",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Toro Rosso encerra o Campeonato de Construtores de 2013 na 8ª posição com 33 ponto(s).",
+      "sections": {
+        "context": "Temporada de 19 etapa(s) do Campeonato de Construtores da Fórmula 1 em 2013. Toro Rosso integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 2013 (19 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 2013 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 2013 destacaram-se Daniel Ricciardo (20 pts, 0 vitória(s)), Jean-Éric Vergne (13 pts, 0 vitória(s)). No balanço oficial da equipe em 2013, somou 33 ponto(s), 0 vitória(s) e 0 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 2013",
+            "summary": "8º lugar com 33 ponto(s), 0 vitória(s) e 0 pódio(s) na temporada (19 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "Toro Rosso finalizou a temporada de 2013 na 8ª colocação do Campeonato de Construtores com 33 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (8º), pontos (33), vitórias (0) e pódios (0) em 2013 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "2013 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2013/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2013 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2013/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2013 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2013/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2013 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/2013-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Williams": {
+      "team_key": "Williams",
+      "season": 2013,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Williams",
+        "base": "Grove, Reino Unido",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Williams encerra o Campeonato de Construtores de 2013 na 9ª posição com 5 ponto(s).",
+      "sections": {
+        "context": "Temporada de 19 etapa(s) do Campeonato de Construtores da Fórmula 1 em 2013. Williams integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 2013 (19 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 2013 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 2013 destacaram-se Valtteri Bottas (4 pts, 0 vitória(s)), Pastor Maldonado (1 pts, 0 vitória(s)). No balanço oficial da equipe em 2013, somou 5 ponto(s), 0 vitória(s) e 0 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 2013",
+            "summary": "9º lugar com 5 ponto(s), 0 vitória(s) e 0 pódio(s) na temporada (19 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "Williams finalizou a temporada de 2013 na 9ª colocação do Campeonato de Construtores com 5 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (9º), pontos (5), vitórias (0) e pódios (0) em 2013 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "2013 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2013/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2013 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2013/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2013 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2013/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2013 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/2013-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Marussia": {
+      "team_key": "Marussia",
+      "season": 2013,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Marussia",
+        "base": "Banbury, Reino Unido",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Marussia encerra o Campeonato de Construtores de 2013 na 10ª posição com 0 ponto(s).",
+      "sections": {
+        "context": "Temporada de 19 etapa(s) do Campeonato de Construtores da Fórmula 1 em 2013. Marussia integrou a classificação oficial de construtores da temporada sem pontuar na classificação oficial (0 ponto(s)).",
+        "preparation": "A equipe disputou a temporada de 2013 (19 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 2013 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 2013 destacaram-se Jules Bianchi (0 pts, 0 vitória(s)), Max Chilton (0 pts, 0 vitória(s)). No balanço oficial da equipe em 2013, somou 0 ponto(s), 0 vitória(s) e 0 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 2013",
+            "summary": "10º lugar com 0 ponto(s), 0 vitória(s) e 0 pódio(s) na temporada (19 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "Marussia finalizou a temporada de 2013 na 10ª colocação do Campeonato de Construtores com 0 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (10º), pontos (0), vitórias (0) e pódios (0) em 2013 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "2013 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2013/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2013 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2013/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2013 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2013/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2013 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/2013-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Caterham": {
+      "team_key": "Caterham",
+      "season": 2013,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Caterham",
+        "base": "Leafield, Reino Unido",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Caterham encerra o Campeonato de Construtores de 2013 na 11ª posição com 0 ponto(s).",
+      "sections": {
+        "context": "Temporada de 19 etapa(s) do Campeonato de Construtores da Fórmula 1 em 2013. Caterham integrou a classificação oficial de construtores da temporada sem pontuar na classificação oficial (0 ponto(s)).",
+        "preparation": "A equipe disputou a temporada de 2013 (19 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 2013 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 2013 destacaram-se Charles Pic (0 pts, 0 vitória(s)), Giedo van der Garde (0 pts, 0 vitória(s)). No balanço oficial da equipe em 2013, somou 0 ponto(s), 0 vitória(s) e 0 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 2013",
+            "summary": "11º lugar com 0 ponto(s), 0 vitória(s) e 0 pódio(s) na temporada (19 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "Caterham finalizou a temporada de 2013 na 11ª colocação do Campeonato de Construtores com 0 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (11º), pontos (0), vitórias (0) e pódios (0) em 2013 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "2013 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2013/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2013 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2013/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2013 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2013/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2013 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/2013-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    }
+  }
+}

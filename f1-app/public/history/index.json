@@ -61,7 +61,13 @@
     2006,
     2007,
     2008,
-    2009
+    2009,
+    2010,
+    2011,
+    2012,
+    2013,
+    2014,
+    2015
   ],
   "entries": {
     "1950": [
@@ -1581,6 +1587,426 @@
     },
     "2009": [
       "Brawn"
-    ]
+    ],
+    "2010": {
+      "Red Bull Racing": {
+        "status": "partial",
+        "headline": "Red Bull Racing conquista o Campeonato de Construtores de 2010 com 498 ponto(s) e 9 vitória(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "McLaren": {
+        "status": "partial",
+        "headline": "McLaren encerra o Campeonato de Construtores de 2010 na 2ª posição com 454 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "Ferrari": {
+        "status": "partial",
+        "headline": "Ferrari encerra o Campeonato de Construtores de 2010 na 3ª posição com 396 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "Mercedes": {
+        "status": "partial",
+        "headline": "Mercedes encerra o Campeonato de Construtores de 2010 na 4ª posição com 214 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "Renault": {
+        "status": "partial",
+        "headline": "Renault encerra o Campeonato de Construtores de 2010 na 5ª posição com 163 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "Williams": {
+        "status": "partial",
+        "headline": "Williams encerra o Campeonato de Construtores de 2010 na 6ª posição com 69 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "Force India": {
+        "status": "partial",
+        "headline": "Force India encerra o Campeonato de Construtores de 2010 na 7ª posição com 68 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "Sauber": {
+        "status": "partial",
+        "headline": "Sauber encerra o Campeonato de Construtores de 2010 na 8ª posição com 44 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "Toro Rosso": {
+        "status": "partial",
+        "headline": "Toro Rosso encerra o Campeonato de Construtores de 2010 na 9ª posição com 13 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "Lotus": {
+        "status": "partial",
+        "headline": "Lotus encerra o Campeonato de Construtores de 2010 na 10ª posição com 0 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "HRT": {
+        "status": "partial",
+        "headline": "HRT encerra o Campeonato de Construtores de 2010 na 11ª posição com 0 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "Virgin": {
+        "status": "partial",
+        "headline": "Virgin encerra o Campeonato de Construtores de 2010 na 12ª posição com 0 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      }
+    },
+    "2011": {
+      "Red Bull Racing": {
+        "status": "partial",
+        "headline": "Red Bull Racing conquista o Campeonato de Construtores de 2011 com 650 ponto(s) e 12 vitória(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "McLaren": {
+        "status": "partial",
+        "headline": "McLaren encerra o Campeonato de Construtores de 2011 na 2ª posição com 497 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "Ferrari": {
+        "status": "partial",
+        "headline": "Ferrari encerra o Campeonato de Construtores de 2011 na 3ª posição com 375 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "Mercedes": {
+        "status": "partial",
+        "headline": "Mercedes encerra o Campeonato de Construtores de 2011 na 4ª posição com 165 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "Renault": {
+        "status": "partial",
+        "headline": "Renault encerra o Campeonato de Construtores de 2011 na 5ª posição com 73 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "Force India": {
+        "status": "partial",
+        "headline": "Force India encerra o Campeonato de Construtores de 2011 na 6ª posição com 69 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "Sauber": {
+        "status": "partial",
+        "headline": "Sauber encerra o Campeonato de Construtores de 2011 na 7ª posição com 44 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "Toro Rosso": {
+        "status": "partial",
+        "headline": "Toro Rosso encerra o Campeonato de Construtores de 2011 na 8ª posição com 41 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "Williams": {
+        "status": "partial",
+        "headline": "Williams encerra o Campeonato de Construtores de 2011 na 9ª posição com 5 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "Lotus": {
+        "status": "partial",
+        "headline": "Lotus encerra o Campeonato de Construtores de 2011 na 10ª posição com 0 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "HRT": {
+        "status": "partial",
+        "headline": "HRT encerra o Campeonato de Construtores de 2011 na 11ª posição com 0 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "Virgin": {
+        "status": "partial",
+        "headline": "Virgin encerra o Campeonato de Construtores de 2011 na 12ª posição com 0 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      }
+    },
+    "2012": {
+      "Red Bull Racing": {
+        "status": "partial",
+        "headline": "Red Bull Racing conquista o Campeonato de Construtores de 2012 com 460 ponto(s) e 7 vitória(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "Ferrari": {
+        "status": "partial",
+        "headline": "Ferrari encerra o Campeonato de Construtores de 2012 na 2ª posição com 400 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "McLaren": {
+        "status": "partial",
+        "headline": "McLaren encerra o Campeonato de Construtores de 2012 na 3ª posição com 378 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "Lotus F1": {
+        "status": "partial",
+        "headline": "Lotus F1 encerra o Campeonato de Construtores de 2012 na 4ª posição com 303 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "Mercedes": {
+        "status": "partial",
+        "headline": "Mercedes encerra o Campeonato de Construtores de 2012 na 5ª posição com 142 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "Sauber": {
+        "status": "partial",
+        "headline": "Sauber encerra o Campeonato de Construtores de 2012 na 6ª posição com 126 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "Force India": {
+        "status": "partial",
+        "headline": "Force India encerra o Campeonato de Construtores de 2012 na 7ª posição com 109 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "Williams": {
+        "status": "partial",
+        "headline": "Williams encerra o Campeonato de Construtores de 2012 na 8ª posição com 76 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "Toro Rosso": {
+        "status": "partial",
+        "headline": "Toro Rosso encerra o Campeonato de Construtores de 2012 na 9ª posição com 26 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "Caterham": {
+        "status": "partial",
+        "headline": "Caterham encerra o Campeonato de Construtores de 2012 na 10ª posição com 0 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "Marussia": {
+        "status": "partial",
+        "headline": "Marussia encerra o Campeonato de Construtores de 2012 na 11ª posição com 0 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "HRT": {
+        "status": "partial",
+        "headline": "HRT encerra o Campeonato de Construtores de 2012 na 12ª posição com 0 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      }
+    },
+    "2013": {
+      "Red Bull Racing": {
+        "status": "partial",
+        "headline": "Red Bull Racing conquista o Campeonato de Construtores de 2013 com 596 ponto(s) e 13 vitória(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "Mercedes": {
+        "status": "partial",
+        "headline": "Mercedes encerra o Campeonato de Construtores de 2013 na 2ª posição com 360 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "Ferrari": {
+        "status": "partial",
+        "headline": "Ferrari encerra o Campeonato de Construtores de 2013 na 3ª posição com 354 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "Lotus F1": {
+        "status": "partial",
+        "headline": "Lotus F1 encerra o Campeonato de Construtores de 2013 na 4ª posição com 315 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "McLaren": {
+        "status": "partial",
+        "headline": "McLaren encerra o Campeonato de Construtores de 2013 na 5ª posição com 122 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "Force India": {
+        "status": "partial",
+        "headline": "Force India encerra o Campeonato de Construtores de 2013 na 6ª posição com 77 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "Sauber": {
+        "status": "partial",
+        "headline": "Sauber encerra o Campeonato de Construtores de 2013 na 7ª posição com 57 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "Toro Rosso": {
+        "status": "partial",
+        "headline": "Toro Rosso encerra o Campeonato de Construtores de 2013 na 8ª posição com 33 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "Williams": {
+        "status": "partial",
+        "headline": "Williams encerra o Campeonato de Construtores de 2013 na 9ª posição com 5 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "Marussia": {
+        "status": "partial",
+        "headline": "Marussia encerra o Campeonato de Construtores de 2013 na 10ª posição com 0 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "Caterham": {
+        "status": "partial",
+        "headline": "Caterham encerra o Campeonato de Construtores de 2013 na 11ª posição com 0 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      }
+    },
+    "2014": {
+      "Mercedes": {
+        "status": "partial",
+        "headline": "Mercedes conquista o Campeonato de Construtores de 2014 com 701 ponto(s) e 16 vitória(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "Red Bull Racing": {
+        "status": "partial",
+        "headline": "Red Bull Racing encerra o Campeonato de Construtores de 2014 na 2ª posição com 405 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "Williams": {
+        "status": "partial",
+        "headline": "Williams encerra o Campeonato de Construtores de 2014 na 3ª posição com 320 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "Ferrari": {
+        "status": "partial",
+        "headline": "Ferrari encerra o Campeonato de Construtores de 2014 na 4ª posição com 216 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "McLaren": {
+        "status": "partial",
+        "headline": "McLaren encerra o Campeonato de Construtores de 2014 na 5ª posição com 181 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "Force India": {
+        "status": "partial",
+        "headline": "Force India encerra o Campeonato de Construtores de 2014 na 6ª posição com 155 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "Toro Rosso": {
+        "status": "partial",
+        "headline": "Toro Rosso encerra o Campeonato de Construtores de 2014 na 7ª posição com 30 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "Lotus F1": {
+        "status": "partial",
+        "headline": "Lotus F1 encerra o Campeonato de Construtores de 2014 na 8ª posição com 10 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "Marussia": {
+        "status": "partial",
+        "headline": "Marussia encerra o Campeonato de Construtores de 2014 na 9ª posição com 2 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "Sauber": {
+        "status": "partial",
+        "headline": "Sauber encerra o Campeonato de Construtores de 2014 na 10ª posição com 0 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "Caterham": {
+        "status": "partial",
+        "headline": "Caterham encerra o Campeonato de Construtores de 2014 na 11ª posição com 0 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      }
+    },
+    "2015": {
+      "Mercedes": {
+        "status": "partial",
+        "headline": "Mercedes conquista o Campeonato de Construtores de 2015 com 703 ponto(s) e 16 vitória(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "Ferrari": {
+        "status": "partial",
+        "headline": "Ferrari encerra o Campeonato de Construtores de 2015 na 2ª posição com 428 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "Williams": {
+        "status": "partial",
+        "headline": "Williams encerra o Campeonato de Construtores de 2015 na 3ª posição com 257 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "Red Bull Racing": {
+        "status": "partial",
+        "headline": "Red Bull Racing encerra o Campeonato de Construtores de 2015 na 4ª posição com 187 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "Force India": {
+        "status": "partial",
+        "headline": "Force India encerra o Campeonato de Construtores de 2015 na 5ª posição com 136 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "Lotus F1": {
+        "status": "partial",
+        "headline": "Lotus F1 encerra o Campeonato de Construtores de 2015 na 6ª posição com 78 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "Toro Rosso": {
+        "status": "partial",
+        "headline": "Toro Rosso encerra o Campeonato de Construtores de 2015 na 7ª posição com 67 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "Sauber": {
+        "status": "partial",
+        "headline": "Sauber encerra o Campeonato de Construtores de 2015 na 8ª posição com 36 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "McLaren": {
+        "status": "partial",
+        "headline": "McLaren encerra o Campeonato de Construtores de 2015 na 9ª posição com 27 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      },
+      "Manor Marussia": {
+        "status": "partial",
+        "headline": "Manor Marussia encerra o Campeonato de Construtores de 2015 na 10ª posição com 0 ponto(s).",
+        "photo_count": 0,
+        "source_count": 4
+      }
+    }
   }
 }

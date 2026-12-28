@@ -1,0 +1,630 @@
+{
+  "season": 2010,
+  "updated_at": "2026-12-28",
+  "teams": {
+    "Red Bull Racing": {
+      "team_key": "Red Bull Racing",
+      "season": 2010,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Red Bull Racing",
+        "base": "Milton Keynes, Reino Unido",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Red Bull Racing conquista o Campeonato de Construtores de 2010 com 498 ponto(s) e 9 vitória(s).",
+      "sections": {
+        "context": "Temporada de 19 etapa(s) do Campeonato de Construtores da Fórmula 1 em 2010. Red Bull Racing integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 2010 (19 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 2010 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 2010 destacaram-se Sebastian Vettel (256 pts, 5 vitória(s)), Mark Webber (242 pts, 4 vitória(s)). No balanço oficial da equipe em 2010, somou 498 ponto(s), 9 vitória(s) e 20 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 2010",
+            "summary": "1º lugar com 498 ponto(s), 9 vitória(s) e 20 pódio(s) na temporada (19 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "Red Bull Racing finalizou a temporada de 2010 na 1ª colocação do Campeonato de Construtores com 498 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (1º), pontos (498), vitórias (9) e pódios (20) em 2010 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "2010 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2010/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2010 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2010/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2010 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2010/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2010 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/2010-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "McLaren": {
+      "team_key": "McLaren",
+      "season": 2010,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "McLaren",
+        "base": "Woking, Reino Unido",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "McLaren encerra o Campeonato de Construtores de 2010 na 2ª posição com 454 ponto(s).",
+      "sections": {
+        "context": "Temporada de 19 etapa(s) do Campeonato de Construtores da Fórmula 1 em 2010. McLaren integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 2010 (19 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 2010 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 2010 destacaram-se Lewis Hamilton (240 pts, 3 vitória(s)), Jenson Button (214 pts, 2 vitória(s)). No balanço oficial da equipe em 2010, somou 454 ponto(s), 5 vitória(s) e 16 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 2010",
+            "summary": "2º lugar com 454 ponto(s), 5 vitória(s) e 16 pódio(s) na temporada (19 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "McLaren finalizou a temporada de 2010 na 2ª colocação do Campeonato de Construtores com 454 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (2º), pontos (454), vitórias (5) e pódios (16) em 2010 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "2010 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2010/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2010 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2010/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2010 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2010/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2010 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/2010-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Ferrari": {
+      "team_key": "Ferrari",
+      "season": 2010,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Ferrari",
+        "base": "Maranello, Itália",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Ferrari encerra o Campeonato de Construtores de 2010 na 3ª posição com 396 ponto(s).",
+      "sections": {
+        "context": "Temporada de 19 etapa(s) do Campeonato de Construtores da Fórmula 1 em 2010. Ferrari integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 2010 (19 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 2010 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 2010 destacaram-se Fernando Alonso (252 pts, 5 vitória(s)), Felipe Massa (144 pts, 0 vitória(s)). No balanço oficial da equipe em 2010, somou 396 ponto(s), 5 vitória(s) e 15 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 2010",
+            "summary": "3º lugar com 396 ponto(s), 5 vitória(s) e 15 pódio(s) na temporada (19 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "Ferrari finalizou a temporada de 2010 na 3ª colocação do Campeonato de Construtores com 396 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (3º), pontos (396), vitórias (5) e pódios (15) em 2010 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "2010 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2010/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2010 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2010/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2010 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2010/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2010 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/2010-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Mercedes": {
+      "team_key": "Mercedes",
+      "season": 2010,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Mercedes",
+        "base": "Brackley, Alemanha",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Mercedes encerra o Campeonato de Construtores de 2010 na 4ª posição com 214 ponto(s).",
+      "sections": {
+        "context": "Temporada de 19 etapa(s) do Campeonato de Construtores da Fórmula 1 em 2010. Mercedes integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 2010 (19 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 2010 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 2010 destacaram-se Nico Rosberg (142 pts, 0 vitória(s)), Michael Schumacher (72 pts, 0 vitória(s)). No balanço oficial da equipe em 2010, somou 214 ponto(s), 0 vitória(s) e 3 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 2010",
+            "summary": "4º lugar com 214 ponto(s), 0 vitória(s) e 3 pódio(s) na temporada (19 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "Mercedes finalizou a temporada de 2010 na 4ª colocação do Campeonato de Construtores com 214 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (4º), pontos (214), vitórias (0) e pódios (3) em 2010 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "2010 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2010/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2010 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2010/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2010 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2010/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2010 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/2010-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Renault": {
+      "team_key": "Renault",
+      "season": 2010,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Renault",
+        "base": "Enstone, França",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Renault encerra o Campeonato de Construtores de 2010 na 5ª posição com 163 ponto(s).",
+      "sections": {
+        "context": "Temporada de 19 etapa(s) do Campeonato de Construtores da Fórmula 1 em 2010. Renault integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 2010 (19 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 2010 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 2010 destacaram-se Robert Kubica (136 pts, 0 vitória(s)), Vitaly Petrov (27 pts, 0 vitória(s)). No balanço oficial da equipe em 2010, somou 163 ponto(s), 0 vitória(s) e 3 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 2010",
+            "summary": "5º lugar com 163 ponto(s), 0 vitória(s) e 3 pódio(s) na temporada (19 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "Renault finalizou a temporada de 2010 na 5ª colocação do Campeonato de Construtores com 163 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (5º), pontos (163), vitórias (0) e pódios (3) em 2010 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "2010 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2010/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2010 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2010/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2010 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2010/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2010 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/2010-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Williams": {
+      "team_key": "Williams",
+      "season": 2010,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Williams",
+        "base": "Grove, Reino Unido",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Williams encerra o Campeonato de Construtores de 2010 na 6ª posição com 69 ponto(s).",
+      "sections": {
+        "context": "Temporada de 19 etapa(s) do Campeonato de Construtores da Fórmula 1 em 2010. Williams integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 2010 (19 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 2010 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 2010 destacaram-se Rubens Barrichello (47 pts, 0 vitória(s)), Nico Hulkenberg (22 pts, 0 vitória(s)). No balanço oficial da equipe em 2010, somou 69 ponto(s), 0 vitória(s) e 0 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 2010",
+            "summary": "6º lugar com 69 ponto(s), 0 vitória(s) e 0 pódio(s) na temporada (19 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "Williams finalizou a temporada de 2010 na 6ª colocação do Campeonato de Construtores com 69 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (6º), pontos (69), vitórias (0) e pódios (0) em 2010 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "2010 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2010/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2010 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2010/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2010 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2010/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2010 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/2010-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Force India": {
+      "team_key": "Force India",
+      "season": 2010,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Force India",
+        "base": "Silverstone, Reino Unido",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Force India encerra o Campeonato de Construtores de 2010 na 7ª posição com 68 ponto(s).",
+      "sections": {
+        "context": "Temporada de 19 etapa(s) do Campeonato de Construtores da Fórmula 1 em 2010. Force India integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 2010 (19 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 2010 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 2010 destacaram-se Adrian Sutil (47 pts, 0 vitória(s)), Vitantonio Liuzzi (21 pts, 0 vitória(s)). No balanço oficial da equipe em 2010, somou 68 ponto(s), 0 vitória(s) e 0 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 2010",
+            "summary": "7º lugar com 68 ponto(s), 0 vitória(s) e 0 pódio(s) na temporada (19 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "Force India finalizou a temporada de 2010 na 7ª colocação do Campeonato de Construtores com 68 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (7º), pontos (68), vitórias (0) e pódios (0) em 2010 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "2010 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2010/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2010 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2010/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2010 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2010/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2010 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/2010-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Sauber": {
+      "team_key": "Sauber",
+      "season": 2010,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Sauber",
+        "base": "Hinwil, Suíça",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Sauber encerra o Campeonato de Construtores de 2010 na 8ª posição com 44 ponto(s).",
+      "sections": {
+        "context": "Temporada de 19 etapa(s) do Campeonato de Construtores da Fórmula 1 em 2010. Sauber integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 2010 (19 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 2010 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 2010 destacaram-se Kamui Kobayashi (32 pts, 0 vitória(s)), Pedro de la Rosa (6 pts, 0 vitória(s)), Nick Heidfeld (6 pts, 0 vitória(s)). No balanço oficial da equipe em 2010, somou 44 ponto(s), 0 vitória(s) e 0 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 2010",
+            "summary": "8º lugar com 44 ponto(s), 0 vitória(s) e 0 pódio(s) na temporada (19 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "Sauber finalizou a temporada de 2010 na 8ª colocação do Campeonato de Construtores com 44 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (8º), pontos (44), vitórias (0) e pódios (0) em 2010 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "2010 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2010/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2010 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2010/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2010 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2010/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2010 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/2010-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Toro Rosso": {
+      "team_key": "Toro Rosso",
+      "season": 2010,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Toro Rosso",
+        "base": "Faenza, Itália",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Toro Rosso encerra o Campeonato de Construtores de 2010 na 9ª posição com 13 ponto(s).",
+      "sections": {
+        "context": "Temporada de 19 etapa(s) do Campeonato de Construtores da Fórmula 1 em 2010. Toro Rosso integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 2010 (19 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 2010 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 2010 destacaram-se Sébastien Buemi (8 pts, 0 vitória(s)), Jaime Alguersuari (5 pts, 0 vitória(s)). No balanço oficial da equipe em 2010, somou 13 ponto(s), 0 vitória(s) e 0 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 2010",
+            "summary": "9º lugar com 13 ponto(s), 0 vitória(s) e 0 pódio(s) na temporada (19 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "Toro Rosso finalizou a temporada de 2010 na 9ª colocação do Campeonato de Construtores com 13 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (9º), pontos (13), vitórias (0) e pódios (0) em 2010 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "2010 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2010/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2010 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2010/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2010 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2010/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2010 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/2010-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Lotus": {
+      "team_key": "Lotus",
+      "season": 2010,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Lotus",
+        "base": "Hethel, Reino Unido",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Lotus encerra o Campeonato de Construtores de 2010 na 10ª posição com 0 ponto(s).",
+      "sections": {
+        "context": "Temporada de 19 etapa(s) do Campeonato de Construtores da Fórmula 1 em 2010. Lotus integrou a classificação oficial de construtores da temporada sem pontuar na classificação oficial (0 ponto(s)).",
+        "preparation": "A equipe disputou a temporada de 2010 (19 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 2010 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 2010 destacaram-se Heikki Kovalainen (0 pts, 0 vitória(s)), Jarno Trulli (0 pts, 0 vitória(s)). No balanço oficial da equipe em 2010, somou 0 ponto(s), 0 vitória(s) e 0 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 2010",
+            "summary": "10º lugar com 0 ponto(s), 0 vitória(s) e 0 pódio(s) na temporada (19 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "Lotus finalizou a temporada de 2010 na 10ª colocação do Campeonato de Construtores com 0 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (10º), pontos (0), vitórias (0) e pódios (0) em 2010 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "2010 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2010/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2010 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2010/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2010 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2010/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2010 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/2010-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "HRT": {
+      "team_key": "HRT",
+      "season": 2010,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "HRT",
+        "base": "Madrid, Espanha",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "HRT encerra o Campeonato de Construtores de 2010 na 11ª posição com 0 ponto(s).",
+      "sections": {
+        "context": "Temporada de 19 etapa(s) do Campeonato de Construtores da Fórmula 1 em 2010. HRT integrou a classificação oficial de construtores da temporada sem pontuar na classificação oficial (0 ponto(s)).",
+        "preparation": "A equipe disputou a temporada de 2010 (19 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 2010 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 2010 destacaram-se Karun Chandhok (0 pts, 0 vitória(s)), Bruno Senna (0 pts, 0 vitória(s)), Sakon Yamamoto (0 pts, 0 vitória(s)), Christian Klien (0 pts, 0 vitória(s)). No balanço oficial da equipe em 2010, somou 0 ponto(s), 0 vitória(s) e 0 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 2010",
+            "summary": "11º lugar com 0 ponto(s), 0 vitória(s) e 0 pódio(s) na temporada (19 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "HRT finalizou a temporada de 2010 na 11ª colocação do Campeonato de Construtores com 0 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (11º), pontos (0), vitórias (0) e pódios (0) em 2010 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "2010 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2010/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2010 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2010/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2010 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2010/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2010 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/2010-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Virgin": {
+      "team_key": "Virgin",
+      "season": 2010,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Virgin",
+        "base": "Dinnington, Reino Unido",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Virgin encerra o Campeonato de Construtores de 2010 na 12ª posição com 0 ponto(s).",
+      "sections": {
+        "context": "Temporada de 19 etapa(s) do Campeonato de Construtores da Fórmula 1 em 2010. Virgin integrou a classificação oficial de construtores da temporada sem pontuar na classificação oficial (0 ponto(s)).",
+        "preparation": "A equipe disputou a temporada de 2010 (19 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 2010 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 2010 destacaram-se Timo Glock (0 pts, 0 vitória(s)), Lucas di Grassi (0 pts, 0 vitória(s)). No balanço oficial da equipe em 2010, somou 0 ponto(s), 0 vitória(s) e 0 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 2010",
+            "summary": "12º lugar com 0 ponto(s), 0 vitória(s) e 0 pódio(s) na temporada (19 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "Virgin finalizou a temporada de 2010 na 12ª colocação do Campeonato de Construtores com 0 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (12º), pontos (0), vitórias (0) e pódios (0) em 2010 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "2010 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2010/team",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2010 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2010/races",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2010 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2010/drivers",
+          "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "2010 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/2010-f1-world-championship/",
+          "accessed_at": "2026-12-28"
+        }
+      ]
+    }
+  }
+}
