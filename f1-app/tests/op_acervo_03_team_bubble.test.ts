@@ -46,7 +46,7 @@ const STANDINGS_1950: TeamStanding[] = [
   { position: 9, team_id: 178, team_name: "Milano", points: 0, wins: 0, podiums: 0, races: 1 },
 ]
 
-test("filterTeamsWithPositivePoints exibe as 9 equipes classificadas de 1950 (incluindo 0 pontos) e exclui fora da classificação", () => {
+test("filterTeamsWithPositivePoints preserva as 9 equipes de 1950 e exclui fora da classificação", () => {
   const filtered = filterTeamsWithPositivePoints(TEAMS, STANDINGS_1950, 1950)
   assert.equal(filtered.length, 9)
   assert.deepEqual(
@@ -55,6 +55,74 @@ test("filterTeamsWithPositivePoints exibe as 9 equipes classificadas de 1950 (in
   )
   assert.ok(!filtered.some((t) => t.name === "Kurtis Kraft" || t.name === "Deidt" || t.name === "Team Sem Classificação"))
   assert.deepEqual(filterTeamsWithPositivePoints(TEAMS, [], 1950), [])
+  assert.deepEqual(filterTeamsWithPositivePoints(TEAMS, null, 1950), [])
+})
+
+test("filterTeamsWithPositivePoints exige points > 0 em 1952-2026 e exclui 0, null e sem classificação", () => {
+  const teams1954: Team[] = [
+    { id: 2, name: "Ferrari" },
+    { id: 131, name: "Mercedes" },
+    { id: 123, name: "Maserati" },
+    { id: 155, name: "Gordini" },
+    { id: 160, name: "Vanwall" },
+    { id: 100, name: "Cooper" },
+    { id: 130, name: "Kurtis Kraft" },
+    { id: 999, name: "Team Null" },
+  ]
+  const standings1954: TeamStanding[] = [
+    { position: 1, team_id: 2, team_name: "Ferrari", points: 45, wins: 2, podiums: 7, races: 8 },
+    { position: 2, team_id: 131, team_name: "Mercedes", points: 39, wins: 4, podiums: 7, races: 6 },
+    { position: 3, team_id: 123, team_name: "Maserati", points: 35, wins: 2, podiums: 6, races: 8 },
+    { position: 4, team_id: 155, team_name: "Gordini", points: 4, wins: 0, podiums: 0, races: 8 },
+    { position: 5, team_id: 160, team_name: "Vanwall", points: 0, wins: 0, podiums: 0, races: 3 },
+    { position: 6, team_id: 100, team_name: "Cooper", points: 0, wins: 0, podiums: 0, races: 1 },
+    { position: 7, team_id: 999, team_name: "Team Null", points: null as unknown as number, wins: 0, podiums: 0, races: 1 },
+  ]
+
+  const filtered1954 = filterTeamsWithPositivePoints(teams1954, standings1954, 1954)
+  assert.deepEqual(
+    filtered1954.map((t) => t.name),
+    ["Ferrari", "Mercedes", "Maserati", "Gordini"],
+  )
+
+  const teams2026: Team[] = [
+    { id: 1, name: "McLaren" },
+    { id: 11, name: "Cadillac" },
+  ]
+  const standings2026: TeamStanding[] = [
+    { position: 1, team_id: 1, team_name: "McLaren", points: 500, wins: 8, podiums: 20, races: 24 },
+    { position: 11, team_id: 11, team_name: "Cadillac", points: 0, wins: 0, podiums: 0, races: 24 },
+  ]
+  assert.deepEqual(
+    filterTeamsWithPositivePoints(teams2026, standings2026, 2026).map((t) => t.name),
+    ["McLaren"],
+  )
+  assert.deepEqual(filterTeamsWithPositivePoints(teams2026, [], 2026), [])
+  assert.deepEqual(filterTeamsWithPositivePoints(teams2026, undefined, 2026), [])
+})
+
+test("Auditoria 1951: 4 equipes com pontuação positiva e 7 com zero pontos na API", () => {
+  const teams1951: Team[] = [
+    { id: 2, name: "Ferrari" },
+    { id: 13, name: "Alfa Romeo" },
+    { id: 169, name: "Talbot-Lago" },
+    { id: 81, name: "BRM" },
+    { id: 155, name: "Simca" },
+    { id: 123, name: "Maserati" },
+    { id: 130, name: "Kurtis Kraft" },
+  ]
+  const standings1951: TeamStanding[] = [
+    { position: 1, team_id: 2, team_name: "Ferrari", points: 46, wins: 3, podiums: 8, races: 7 },
+    { position: 2, team_id: 13, team_name: "Alfa Romeo", points: 44, wins: 5, podiums: 8, races: 7 },
+    { position: 3, team_id: 169, team_name: "Talbot-Lago", points: 3, wins: 0, podiums: 0, races: 7 },
+    { position: 4, team_id: 81, team_name: "BRM", points: 2, wins: 0, podiums: 0, races: 2 },
+    { position: 5, team_id: 155, team_name: "Simca", points: 0, wins: 0, podiums: 0, races: 4 },
+    { position: 6, team_id: 123, team_name: "Maserati", points: 0, wins: 0, podiums: 0, races: 6 },
+  ]
+  assert.deepEqual(
+    filterTeamsWithPositivePoints(teams1951, standings1951, 1951).map((t) => t.name),
+    ["Ferrari", "Alfa Romeo", "Talbot-Lago", "BRM"],
+  )
 })
 
 test("Regras históricas: 1950-1957 = Classificação Operacional F1APP; 1958+ = Campeonato de Construtores", () => {
