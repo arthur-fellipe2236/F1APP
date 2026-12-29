@@ -215,15 +215,65 @@ class TeamSeasonLogo(db.Model):
 class DriverSeasonPhoto(db.Model):
     __tablename__ = "driver_season_photos"
     __table_args__ = (
-        db.UniqueConstraint("driver_id", "season", name="uq_driver_season_photo"),
+        db.Index(
+            "uq_driver_primary_portrait_ctx",
+            "driver_id",
+            db.text("COALESCE(season, 0)"),
+            "series",
+            unique=True,
+            sqlite_where=db.text("is_primary"),
+            postgresql_where=db.text("is_primary"),
+        ),
     )
-    
+
     id = db.Column(db.Integer, primary_key=True)
-    driver_id = db.Column(db.Integer, db.ForeignKey("drivers.id"), nullable=False)
-    season = db.Column(db.Integer, nullable=False, index=True)
-    photo_url = db.Column(db.String(300), nullable=False)
-    
+    driver_id = db.Column(db.Integer, db.ForeignKey("drivers.id"), nullable=False, index=True)
+    season = db.Column(db.Integer, nullable=True, index=True)
+    series = db.Column(db.String(10), nullable=False, default="f1", server_default="f1")
+    photo_url = db.Column(db.String(500), nullable=False)
+    is_primary = db.Column(db.Boolean, nullable=False, default=True, server_default=db.text("true"))
+    status = db.Column(
+        db.String(32), nullable=False, default="approved", server_default="approved", index=True
+    )
+    team_name = db.Column(db.String(120), nullable=True)
+    source_url = db.Column(db.String(500), nullable=True)
+    author = db.Column(db.String(200), nullable=True)
+    license = db.Column(db.String(120), nullable=True)
+    license_url = db.Column(db.String(500), nullable=True)
+    attribution_required = db.Column(
+        db.Boolean, nullable=False, default=False, server_default=db.text("false")
+    )
+    width = db.Column(db.Integer, nullable=True)
+    height = db.Column(db.Integer, nullable=True)
+    adaptation_notes = db.Column(db.String(500), nullable=True)
+    sha256 = db.Column(db.String(64), nullable=True, index=True)
+    created_at = db.Column(db.DateTime, nullable=False, server_default=db.func.now())
+    updated_at = db.Column(
+        db.DateTime, nullable=False, server_default=db.func.now(), onupdate=db.func.now()
+    )
+
     driver = db.relationship("Driver")
+
+    def to_dict(self):
+        return {
+            "id": self.id,
+            "driver_id": self.driver_id,
+            "season": self.season,
+            "series": self.series,
+            "photo_url": self.photo_url,
+            "is_primary": self.is_primary,
+            "status": self.status,
+            "team_name": self.team_name,
+            "source_url": self.source_url,
+            "author": self.author,
+            "license": self.license,
+            "license_url": self.license_url,
+            "attribution_required": self.attribution_required,
+            "width": self.width,
+            "height": self.height,
+            "adaptation_notes": self.adaptation_notes,
+            "sha256": self.sha256,
+        }
 
 from .user import User
 from .fantasy import Prediction

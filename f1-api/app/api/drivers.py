@@ -251,6 +251,7 @@ def list_drivers():
         resolved_photos = resolve_driver_season_photos(
             [(row["id"], row.get("name", ""), row.get("headshot_url")) for row in result["data"]],
             season,
+            series=series,
         )
         for row in result["data"]:
             if row["id"] in resolved_photos:
@@ -497,7 +498,8 @@ def get_driver_stats(driver_id):
     from sqlalchemy import func, case
     from ..models import RaceResult
     driver = get_or_404(Driver, driver_id, 'Piloto nao encontrado')
-    
+    season = request.args.get('season', type=int)
+
     stats = db.session.query(
         func.count(RaceResult.id).label('total_races'),
         func.sum(RaceResult.points + func.coalesce(RaceResult.sprint_points, 0)).label('total_points'),
@@ -505,9 +507,17 @@ def get_driver_stats(driver_id):
         func.sum(case((RaceResult.position <= 3, 1), else_=0)).label('total_podiums'),
         func.sum(case((RaceResult.grid == 1, 1), else_=0)).label('total_poles')
     ).filter(RaceResult.driver_id == driver_id, RaceResult.status != 'Dummy').first()
-    
+
+    driver_payload = driver.to_dict()
+    resolved_photos = resolve_driver_season_photos(
+        [(driver.id, driver.full_name, driver.headshot_url)],
+        season,
+        series=driver.series or 'f1',
+    )
+    driver_payload['headshot_url'] = resolved_photos.get(driver.id, driver.headshot_url)
+
     return jsonify({
-        'driver': driver.to_dict(),
+        'driver': driver_payload,
         'total_races': int(stats.total_races or 0),
         'total_points': float(stats.total_points or 0),
         'total_wins': int(stats.total_wins or 0),

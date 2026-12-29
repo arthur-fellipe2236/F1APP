@@ -155,3 +155,10 @@ test("Cobertura dos 14 pilotos pontuadores de 1950 com foto e Bonetto/Manzon sem
   assert.equal(fs.existsSync(path.join(publicDir, "drivers/bonetto.jpg")), false)
   assert.equal(fs.existsSync(path.join(publicDir, "drivers/ATTRIBUTION_1950.md")), true)
 })
+
+test("compare.tsx usa driverPhoto centralizado sem bypass direto de headshot_url", () => {
+  const compareSrc = fs.readFileSync(path.join(srcDir, "pages/compare.tsx"), "utf8")
+  assert.match(compareSrc, /driverPhoto\(/)
+  assert.match(compareSrc, /getDriverInitials\(/)
+  assert.doesNotMatch(compareSrc, /src=\{stats[AB]\.driver\.headshot_url/)
+})

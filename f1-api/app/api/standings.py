@@ -314,6 +314,7 @@ def driver_standings():
     resolved_photos = resolve_driver_season_photos(
         [(driver.id, driver.full_name, driver.headshot_url) for driver, *_ in rows],
         season,
+        series=series,
     )
     standing = []
     for driver, points, wins, podiums, races_count, team_at_time in rows:
