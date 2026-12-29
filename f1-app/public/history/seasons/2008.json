@@ -1,6 +1,6 @@
 {
   "season": 2008,
-  "updated_at": "2026-12-28",
+  "updated_at": "2026-12-29",
   "teams": {
     "Ferrari": {
       "team_key": "Ferrari",
@@ -12,6 +12,12 @@
         "preparation": "A campanha de 2008 foi disputada ao longo de 18 Grandes Prêmios registrados na classificação de construtores. O calendário e os resultados oficiais são a referência numérica desta ficha.",
         "technical": "A ficha técnica específica da temporada 2008 — chassi, motor, projetistas e evolução aerodinâmica — permanece pendente de curadoria documental individual. Nenhuma especificação atual da equipe é aplicada retroativamente.",
         "drivers_and_episodes": "A relação nominal de pilotos, mudanças de formação e episódios decisivos da campanha 2008 será completada em uma revisão editorial dedicada. Esta versão limita-se aos resultados consolidados da classificação oficial.",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 2008",
+            "summary": "1º lugar com 172 ponto(s), 8 vitória(s) e 19 pódio(s) na temporada (18 etapa(s) registrada(s))."
+          }
+        ],
         "legacy": "O registro de Ferrari em 2008 preserva sua posição histórica no Campeonato de Construtores e os números oficiais da campanha. A interpretação esportiva detalhada e o contexto técnico permanecem em curadoria."
       },
       "editorial_notes": "Ficha editorial parcial. Posição, pontos, vitórias, pódios e etapas foram confrontados com a classificação oficial da temporada. Especificações técnicas, elenco nominal e episódios de pista aguardam curadoria individual.",
@@ -29,7 +35,10 @@
           "url": "https://www.formula1.com/en/results/2008/races",
           "accessed_at": "2026-12-28"
         }
-      ]
+      ],
+      "identity_override": {
+        "official_name": "Ferrari"
+      }
     },
     "McLaren": {
       "team_key": "McLaren",
@@ -41,6 +50,12 @@
         "preparation": "A campanha de 2008 foi disputada ao longo de 18 Grandes Prêmios registrados na classificação de construtores. O calendário e os resultados oficiais são a referência numérica desta ficha.",
         "technical": "A ficha técnica específica da temporada 2008 — chassi, motor, projetistas e evolução aerodinâmica — permanece pendente de curadoria documental individual. Nenhuma especificação atual da equipe é aplicada retroativamente.",
         "drivers_and_episodes": "A relação nominal de pilotos, mudanças de formação e episódios decisivos da campanha 2008 será completada em uma revisão editorial dedicada. Esta versão limita-se aos resultados consolidados da classificação oficial.",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 2008",
+            "summary": "2º lugar com 151 ponto(s), 6 vitória(s) e 13 pódio(s) na temporada (18 etapa(s) registrada(s))."
+          }
+        ],
         "legacy": "O registro de McLaren em 2008 preserva sua posição histórica no Campeonato de Construtores e os números oficiais da campanha. A interpretação esportiva detalhada e o contexto técnico permanecem em curadoria."
       },
       "editorial_notes": "Ficha editorial parcial. Posição, pontos, vitórias, pódios e etapas foram confrontados com a classificação oficial da temporada. Especificações técnicas, elenco nominal e episódios de pista aguardam curadoria individual.",
@@ -58,7 +73,10 @@
           "url": "https://www.formula1.com/en/results/2008/races",
           "accessed_at": "2026-12-28"
         }
-      ]
+      ],
+      "identity_override": {
+        "official_name": "McLaren"
+      }
     },
     "BMW Sauber": {
       "team_key": "BMW Sauber",
@@ -70,6 +88,12 @@
         "preparation": "A campanha de 2008 foi disputada ao longo de 18 Grandes Prêmios registrados na classificação de construtores. O calendário e os resultados oficiais são a referência numérica desta ficha.",
         "technical": "A ficha técnica específica da temporada 2008 — chassi, motor, projetistas e evolução aerodinâmica — permanece pendente de curadoria documental individual. Nenhuma especificação atual da equipe é aplicada retroativamente.",
         "drivers_and_episodes": "A relação nominal de pilotos, mudanças de formação e episódios decisivos da campanha 2008 será completada em uma revisão editorial dedicada. Esta versão limita-se aos resultados consolidados da classificação oficial.",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 2008",
+            "summary": "3º lugar com 135 ponto(s), 1 vitória(s) e 11 pódio(s) na temporada (18 etapa(s) registrada(s))."
+          }
+        ],
         "legacy": "O registro de BMW Sauber em 2008 preserva sua posição histórica no Campeonato de Construtores e os números oficiais da campanha. A interpretação esportiva detalhada e o contexto técnico permanecem em curadoria."
       },
       "editorial_notes": "Ficha editorial parcial. Posição, pontos, vitórias, pódios e etapas foram confrontados com a classificação oficial da temporada. Especificações técnicas, elenco nominal e episódios de pista aguardam curadoria individual.",
@@ -87,7 +111,10 @@
           "url": "https://www.formula1.com/en/results/2008/races",
           "accessed_at": "2026-12-28"
         }
-      ]
+      ],
+      "identity_override": {
+        "official_name": "BMW Sauber"
+      }
     },
     "Renault": {
       "team_key": "Renault",
@@ -99,6 +126,12 @@
         "preparation": "A campanha de 2008 foi disputada ao longo de 18 Grandes Prêmios registrados na classificação de construtores. O calendário e os resultados oficiais são a referência numérica desta ficha.",
         "technical": "A ficha técnica específica da temporada 2008 — chassi, motor, projetistas e evolução aerodinâmica — permanece pendente de curadoria documental individual. Nenhuma especificação atual da equipe é aplicada retroativamente.",
         "drivers_and_episodes": "A relação nominal de pilotos, mudanças de formação e episódios decisivos da campanha 2008 será completada em uma revisão editorial dedicada. Esta versão limita-se aos resultados consolidados da classificação oficial.",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 2008",
+            "summary": "4º lugar com 80 ponto(s), 2 vitória(s) e 4 pódio(s) na temporada (18 etapa(s) registrada(s))."
+          }
+        ],
         "legacy": "O registro de Renault em 2008 preserva sua posição histórica no Campeonato de Construtores e os números oficiais da campanha. A interpretação esportiva detalhada e o contexto técnico permanecem em curadoria."
       },
       "editorial_notes": "Ficha editorial parcial. Posição, pontos, vitórias, pódios e etapas foram confrontados com a classificação oficial da temporada. Especificações técnicas, elenco nominal e episódios de pista aguardam curadoria individual.",
@@ -116,7 +149,10 @@
           "url": "https://www.formula1.com/en/results/2008/races",
           "accessed_at": "2026-12-28"
         }
-      ]
+      ],
+      "identity_override": {
+        "official_name": "Renault"
+      }
     },
     "Toyota": {
       "team_key": "Toyota",
@@ -128,6 +164,12 @@
         "preparation": "A campanha de 2008 foi disputada ao longo de 18 Grandes Prêmios registrados na classificação de construtores. O calendário e os resultados oficiais são a referência numérica desta ficha.",
         "technical": "A ficha técnica específica da temporada 2008 — chassi, motor, projetistas e evolução aerodinâmica — permanece pendente de curadoria documental individual. Nenhuma especificação atual da equipe é aplicada retroativamente.",
         "drivers_and_episodes": "A relação nominal de pilotos, mudanças de formação e episódios decisivos da campanha 2008 será completada em uma revisão editorial dedicada. Esta versão limita-se aos resultados consolidados da classificação oficial.",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 2008",
+            "summary": "5º lugar com 56 ponto(s), 0 vitória(s) e 2 pódio(s) na temporada (18 etapa(s) registrada(s))."
+          }
+        ],
         "legacy": "O registro de Toyota em 2008 preserva sua posição histórica no Campeonato de Construtores e os números oficiais da campanha. A interpretação esportiva detalhada e o contexto técnico permanecem em curadoria."
       },
       "editorial_notes": "Ficha editorial parcial. Posição, pontos, vitórias, pódios e etapas foram confrontados com a classificação oficial da temporada. Especificações técnicas, elenco nominal e episódios de pista aguardam curadoria individual.",
@@ -145,7 +187,10 @@
           "url": "https://www.formula1.com/en/results/2008/races",
           "accessed_at": "2026-12-28"
         }
-      ]
+      ],
+      "identity_override": {
+        "official_name": "Toyota"
+      }
     },
     "Toro Rosso": {
       "team_key": "Toro Rosso",
@@ -157,6 +202,12 @@
         "preparation": "A campanha de 2008 foi disputada ao longo de 18 Grandes Prêmios registrados na classificação de construtores. O calendário e os resultados oficiais são a referência numérica desta ficha.",
         "technical": "A ficha técnica específica da temporada 2008 — chassi, motor, projetistas e evolução aerodinâmica — permanece pendente de curadoria documental individual. Nenhuma especificação atual da equipe é aplicada retroativamente.",
         "drivers_and_episodes": "A relação nominal de pilotos, mudanças de formação e episódios decisivos da campanha 2008 será completada em uma revisão editorial dedicada. Esta versão limita-se aos resultados consolidados da classificação oficial.",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 2008",
+            "summary": "6º lugar com 39 ponto(s), 1 vitória(s) e 1 pódio(s) na temporada (18 etapa(s) registrada(s))."
+          }
+        ],
         "legacy": "O registro de Toro Rosso em 2008 preserva sua posição histórica no Campeonato de Construtores e os números oficiais da campanha. A interpretação esportiva detalhada e o contexto técnico permanecem em curadoria."
       },
       "editorial_notes": "Ficha editorial parcial. Posição, pontos, vitórias, pódios e etapas foram confrontados com a classificação oficial da temporada. Especificações técnicas, elenco nominal e episódios de pista aguardam curadoria individual.",
@@ -174,7 +225,10 @@
           "url": "https://www.formula1.com/en/results/2008/races",
           "accessed_at": "2026-12-28"
         }
-      ]
+      ],
+      "identity_override": {
+        "official_name": "Toro Rosso"
+      }
     },
     "Red Bull Racing": {
       "team_key": "Red Bull Racing",
@@ -186,6 +240,12 @@
         "preparation": "A campanha de 2008 foi disputada ao longo de 18 Grandes Prêmios registrados na classificação de construtores. O calendário e os resultados oficiais são a referência numérica desta ficha.",
         "technical": "A ficha técnica específica da temporada 2008 — chassi, motor, projetistas e evolução aerodinâmica — permanece pendente de curadoria documental individual. Nenhuma especificação atual da equipe é aplicada retroativamente.",
         "drivers_and_episodes": "A relação nominal de pilotos, mudanças de formação e episódios decisivos da campanha 2008 será completada em uma revisão editorial dedicada. Esta versão limita-se aos resultados consolidados da classificação oficial.",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 2008",
+            "summary": "7º lugar com 29 ponto(s), 0 vitória(s) e 1 pódio(s) na temporada (18 etapa(s) registrada(s))."
+          }
+        ],
         "legacy": "O registro de Red Bull Racing em 2008 preserva sua posição histórica no Campeonato de Construtores e os números oficiais da campanha. A interpretação esportiva detalhada e o contexto técnico permanecem em curadoria."
       },
       "editorial_notes": "Ficha editorial parcial. Posição, pontos, vitórias, pódios e etapas foram confrontados com a classificação oficial da temporada. Especificações técnicas, elenco nominal e episódios de pista aguardam curadoria individual.",
@@ -203,7 +263,10 @@
           "url": "https://www.formula1.com/en/results/2008/races",
           "accessed_at": "2026-12-28"
         }
-      ]
+      ],
+      "identity_override": {
+        "official_name": "Red Bull Racing"
+      }
     },
     "Williams": {
       "team_key": "Williams",
@@ -215,6 +278,12 @@
         "preparation": "A campanha de 2008 foi disputada ao longo de 18 Grandes Prêmios registrados na classificação de construtores. O calendário e os resultados oficiais são a referência numérica desta ficha.",
         "technical": "A ficha técnica específica da temporada 2008 — chassi, motor, projetistas e evolução aerodinâmica — permanece pendente de curadoria documental individual. Nenhuma especificação atual da equipe é aplicada retroativamente.",
         "drivers_and_episodes": "A relação nominal de pilotos, mudanças de formação e episódios decisivos da campanha 2008 será completada em uma revisão editorial dedicada. Esta versão limita-se aos resultados consolidados da classificação oficial.",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 2008",
+            "summary": "8º lugar com 26 ponto(s), 0 vitória(s) e 2 pódio(s) na temporada (18 etapa(s) registrada(s))."
+          }
+        ],
         "legacy": "O registro de Williams em 2008 preserva sua posição histórica no Campeonato de Construtores e os números oficiais da campanha. A interpretação esportiva detalhada e o contexto técnico permanecem em curadoria."
       },
       "editorial_notes": "Ficha editorial parcial. Posição, pontos, vitórias, pódios e etapas foram confrontados com a classificação oficial da temporada. Especificações técnicas, elenco nominal e episódios de pista aguardam curadoria individual.",
@@ -232,7 +301,10 @@
           "url": "https://www.formula1.com/en/results/2008/races",
           "accessed_at": "2026-12-28"
         }
-      ]
+      ],
+      "identity_override": {
+        "official_name": "Williams"
+      }
     },
     "Honda": {
       "team_key": "Honda",
@@ -244,6 +316,12 @@
         "preparation": "A campanha de 2008 foi disputada ao longo de 18 Grandes Prêmios registrados na classificação de construtores. O calendário e os resultados oficiais são a referência numérica desta ficha.",
         "technical": "A ficha técnica específica da temporada 2008 — chassi, motor, projetistas e evolução aerodinâmica — permanece pendente de curadoria documental individual. Nenhuma especificação atual da equipe é aplicada retroativamente.",
         "drivers_and_episodes": "A relação nominal de pilotos, mudanças de formação e episódios decisivos da campanha 2008 será completada em uma revisão editorial dedicada. Esta versão limita-se aos resultados consolidados da classificação oficial.",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 2008",
+            "summary": "9º lugar com 14 ponto(s), 0 vitória(s) e 1 pódio(s) na temporada (18 etapa(s) registrada(s))."
+          }
+        ],
         "legacy": "O registro de Honda em 2008 preserva sua posição histórica no Campeonato de Construtores e os números oficiais da campanha. A interpretação esportiva detalhada e o contexto técnico permanecem em curadoria."
       },
       "editorial_notes": "Ficha editorial parcial. Posição, pontos, vitórias, pódios e etapas foram confrontados com a classificação oficial da temporada. Especificações técnicas, elenco nominal e episódios de pista aguardam curadoria individual.",
@@ -261,7 +339,10 @@
           "url": "https://www.formula1.com/en/results/2008/races",
           "accessed_at": "2026-12-28"
         }
-      ]
+      ],
+      "identity_override": {
+        "official_name": "Honda"
+      }
     },
     "Force India": {
       "team_key": "Force India",
@@ -273,6 +354,12 @@
         "preparation": "A campanha de 2008 foi disputada ao longo de 18 Grandes Prêmios registrados na classificação de construtores. O calendário e os resultados oficiais são a referência numérica desta ficha.",
         "technical": "A ficha técnica específica da temporada 2008 — chassi, motor, projetistas e evolução aerodinâmica — permanece pendente de curadoria documental individual. Nenhuma especificação atual da equipe é aplicada retroativamente.",
         "drivers_and_episodes": "A relação nominal de pilotos, mudanças de formação e episódios decisivos da campanha 2008 será completada em uma revisão editorial dedicada. Esta versão limita-se aos resultados consolidados da classificação oficial.",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 2008",
+            "summary": "10º lugar com 0 ponto(s), 0 vitória(s) e 0 pódio(s) na temporada (18 etapa(s) registrada(s))."
+          }
+        ],
         "legacy": "O registro de Force India em 2008 preserva sua posição histórica no Campeonato de Construtores e os números oficiais da campanha. A interpretação esportiva detalhada e o contexto técnico permanecem em curadoria."
       },
       "editorial_notes": "Ficha editorial parcial. Posição, pontos, vitórias, pódios e etapas foram confrontados com a classificação oficial da temporada. Especificações técnicas, elenco nominal e episódios de pista aguardam curadoria individual.",
@@ -290,7 +377,10 @@
           "url": "https://www.formula1.com/en/results/2008/races",
           "accessed_at": "2026-12-28"
         }
-      ]
+      ],
+      "identity_override": {
+        "official_name": "Force India"
+      }
     },
     "Super Aguri": {
       "team_key": "Super Aguri",
@@ -302,6 +392,12 @@
         "preparation": "A campanha de 2008 foi disputada ao longo de 4 Grandes Prêmios registrados na classificação de construtores. O calendário e os resultados oficiais são a referência numérica desta ficha.",
         "technical": "A ficha técnica específica da temporada 2008 — chassi, motor, projetistas e evolução aerodinâmica — permanece pendente de curadoria documental individual. Nenhuma especificação atual da equipe é aplicada retroativamente.",
         "drivers_and_episodes": "A relação nominal de pilotos, mudanças de formação e episódios decisivos da campanha 2008 será completada em uma revisão editorial dedicada. Esta versão limita-se aos resultados consolidados da classificação oficial.",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 2008",
+            "summary": "11º lugar com 0 ponto(s), 0 vitória(s) e 0 pódio(s) na temporada (4 etapa(s) registrada(s))."
+          }
+        ],
         "legacy": "O registro de Super Aguri em 2008 preserva sua posição histórica no Campeonato de Construtores e os números oficiais da campanha. A interpretação esportiva detalhada e o contexto técnico permanecem em curadoria."
       },
       "editorial_notes": "Ficha editorial parcial. Posição, pontos, vitórias, pódios e etapas foram confrontados com a classificação oficial da temporada. Especificações técnicas, elenco nominal e episódios de pista aguardam curadoria individual.",
@@ -319,7 +415,10 @@
           "url": "https://www.formula1.com/en/results/2008/races",
           "accessed_at": "2026-12-28"
         }
-      ]
+      ],
+      "identity_override": {
+        "official_name": "Super Aguri"
+      }
     }
   }
 }
