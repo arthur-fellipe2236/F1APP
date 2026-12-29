@@ -1,6 +1,6 @@
 {
   "season": 1982,
-  "updated_at": "2026-12-28",
+  "updated_at": "2026-12-29",
   "teams": {
     "Ferrari": {
       "team_key": "Ferrari",
@@ -9,48 +9,65 @@
       "identity_override": {
         "official_name": "Scuderia Ferrari",
         "base": "Maranello, Itália",
-        "engine": "Aguardando ficha técnica primária acessível"
+        "engine": "Ferrari (especificação detalhada pendente de ficha técnica)"
       },
       "headline": "Scuderia Ferrari conquista o Campeonato de Construtores de 1982 com 74 ponto(s) e 3 vitória(s).",
       "sections": {
-        "context": "Temporada de 16 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1982. Scuderia Ferrari integrou a classificação oficial de construtores da temporada com pontuação positiva.",
-        "preparation": "A equipe disputou a temporada de 1982 (16 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
-        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1982 aguardam vinculação a ficha técnica primária acessível.",
-        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1982 destacaram-se Didier Pironi (39 pts, 2 vitória(s)), Patrick Tambay (25 pts, 1 vitória(s)), Gilles Villeneuve (6 pts, 0 vitória(s)), Mario Andretti (4 pts, 0 vitória(s)). No balanço oficial da equipe em 1982, somou 74 ponto(s), 3 vitória(s) e 11 pódio(s).",
+        "context": "Na temporada de 1982 (16 etapa(s) no calendário), Scuderia Ferrari (sediada em Maranello, Itália) conquistou o Campeonato Mundial de Construtores com propulsores Ferrari, somando 74 ponto(s), 3 vitória(s) e 11 pódio(s).",
+        "preparation": "A campanha campeã de 1982 abrangeu 16 etapa(s) oficial(is) em um calendário de 16 Grandes Prêmios, operando com fornecimento de motores Ferrari.",
+        "technical": "Fornecedor de motor registrado para 1982: Ferrari. Especificações detalhadas de chassi, projetistas e evolução aerodinâmica permanecem pendentes de vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "A formação campeã de Scuderia Ferrari em 1982 contou com Didier Pironi (39 pts, 2 vitória(s)); Gilles Villeneuve (6 pts, 0 vitória(s)); Patrick Tambay (25 pts, 1 vitória(s)); Mario Andretti (4 pts, 0 vitória(s)). Etapa 4 (Autodromo Enzo e Dino Ferrari): vitória de Didier Pironi (9 ponto(s)). No balanço consolidado da temporada, a equipe alcançou 3 vitória(s), 11 pódio(s) e 74 ponto(s).",
         "campaign_highlights": [
           {
-            "gp": "Campeonato de Construtores de 1982",
-            "summary": "1º lugar com 74 ponto(s), 3 vitória(s) e 11 pódio(s) na temporada (16 etapa(s) no calendário)."
+            "round": 4,
+            "gp": "San Marino Grand Prix",
+            "summary": "Etapa 4 (Autodromo Enzo e Dino Ferrari): vitória de Didier Pironi (9 ponto(s))."
+          },
+          {
+            "round": 9,
+            "gp": "Dutch Grand Prix",
+            "summary": "Etapa 9 (Circuit Park Zandvoort): vitória de Didier Pironi (9 ponto(s))."
+          },
+          {
+            "round": 12,
+            "gp": "German Grand Prix",
+            "summary": "Etapa 12 (Hockenheimring): vitória de Patrick Tambay (9 ponto(s))."
           }
         ],
-        "legacy": "Scuderia Ferrari finalizou a temporada de 1982 na 1ª colocação do Campeonato de Construtores com 74 ponto(s)."
+        "legacy": "O título do Campeonato Mundial de Construtores de 1982 consolidou a temporada vitoriosa de Scuderia Ferrari (74 ponto(s), 3 vitória(s) e 11 pódio(s) em 16 etapa(s)), permanecendo como marco central da equipe na história da Fórmula 1."
       },
-      "editorial_notes": "Registro em status partial: posição (1º), pontos (74), vitórias (3) e pódios (11) em 1982 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "editorial_notes": "Registro em status partial (campeã de construtores de 1982): título mundial (1º), pontos (74), vitórias (3), pódios (11), pilotos, sede, motorização e destaques de GP são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
       "photos": [],
       "sources": [
         {
           "title": "1982 Constructor Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1982/team",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1982 Race Results",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1982/races",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1982 Driver Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1982/drivers",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1982 F1 World Championship",
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/1982-f1-world-championship/",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1982 F1 Results & Entries",
+          "publisher": "OldRacingCars",
+          "url": "https://www.oldracingcars.com/f1/results/1982/",
+          "accessed_at": "2026-12-29"
         }
       ]
     },

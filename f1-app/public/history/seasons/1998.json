@@ -9,48 +9,59 @@
       "identity_override": {
         "official_name": "McLaren",
         "base": "Woking, Reino Unido",
-        "engine": "Aguardando ficha técnica primária acessível"
+        "engine": "Mercedes (especificação detalhada pendente de ficha técnica)"
       },
       "headline": "McLaren conquista o Campeonato de Construtores de 1998 com 156 ponto(s) e 9 vitória(s).",
       "sections": {
-        "context": "Temporada de 16 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1998. McLaren integrou a classificação oficial de construtores da temporada com pontuação positiva.",
-        "preparation": "A equipe disputou a temporada de 1998 (16 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
-        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1998 aguardam vinculação a ficha técnica primária acessível.",
-        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1998 destacaram-se Mika Häkkinen (100 pts, 8 vitória(s)), David Coulthard (56 pts, 1 vitória(s)). No balanço oficial da equipe em 1998, somou 156 ponto(s), 9 vitória(s) e 20 pódio(s).",
+        "context": "Na temporada de 1998 (16 etapa(s) no calendário), McLaren (sediada em Woking, Reino Unido) conquistou o Campeonato Mundial de Construtores com propulsores Mercedes, somando 156 ponto(s), 9 vitória(s) e 20 pódio(s).",
+        "preparation": "A campanha campeã de 1998 abrangeu 16 etapa(s) oficial(is) em um calendário de 16 Grandes Prêmios, operando com fornecimento de motores Mercedes.",
+        "technical": "Fornecedor de motor registrado para 1998: Mercedes. Especificações detalhadas de chassi, projetistas e evolução aerodinâmica permanecem pendentes de vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "A formação campeã de McLaren em 1998 contou com Mika Häkkinen (100 pts, 8 vitória(s)); David Coulthard (56 pts, 1 vitória(s)). Etapa 1 (Albert Park Grand Prix Circuit): vitória de Mika Häkkinen (10 ponto(s)). No balanço consolidado da temporada, a equipe alcançou 9 vitória(s), 20 pódio(s) e 156 ponto(s).",
         "campaign_highlights": [
           {
-            "gp": "Campeonato de Construtores de 1998",
-            "summary": "1º lugar com 156 ponto(s), 9 vitória(s) e 20 pódio(s) na temporada (16 etapa(s) no calendário)."
+            "round": 1,
+            "gp": "Australian Grand Prix",
+            "summary": "Etapa 1 (Albert Park Grand Prix Circuit): vitória de Mika Häkkinen (10 ponto(s))."
+          },
+          {
+            "round": 2,
+            "gp": "Brazilian Grand Prix",
+            "summary": "Etapa 2 (Autódromo José Carlos Pace): vitória de Mika Häkkinen (10 ponto(s))."
+          },
+          {
+            "round": 4,
+            "gp": "San Marino Grand Prix",
+            "summary": "Etapa 4 (Autodromo Enzo e Dino Ferrari): vitória de David Coulthard (10 ponto(s))."
           }
         ],
-        "legacy": "McLaren finalizou a temporada de 1998 na 1ª colocação do Campeonato de Construtores com 156 ponto(s)."
+        "legacy": "O título do Campeonato Mundial de Construtores de 1998 consolidou a temporada vitoriosa de McLaren (156 ponto(s), 9 vitória(s) e 20 pódio(s) em 16 etapa(s)), permanecendo como marco central da equipe na história da Fórmula 1."
       },
-      "editorial_notes": "Registro em status partial: posição (1º), pontos (156), vitórias (9) e pódios (20) em 1998 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "editorial_notes": "Registro em status partial (campeã de construtores de 1998): título mundial (1º), pontos (156), vitórias (9), pódios (20), pilotos, sede, motorização e destaques de GP são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
       "photos": [],
       "sources": [
         {
           "title": "1998 Constructor Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1998/team",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1998 Race Results",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1998/races",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1998 Driver Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1998/drivers",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1998 F1 World Championship",
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/1998-f1-world-championship/",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         }
       ]
     },

@@ -1,6 +1,6 @@
 {
   "season": 2013,
-  "updated_at": "2026-12-28",
+  "updated_at": "2026-12-29",
   "teams": {
     "Red Bull Racing": {
       "team_key": "Red Bull Racing",
@@ -9,48 +9,59 @@
       "identity_override": {
         "official_name": "Red Bull Racing",
         "base": "Milton Keynes, Reino Unido",
-        "engine": "Aguardando ficha técnica primária acessível"
+        "engine": "Renault (especificação detalhada pendente de ficha técnica)"
       },
       "headline": "Red Bull Racing conquista o Campeonato de Construtores de 2013 com 596 ponto(s) e 13 vitória(s).",
       "sections": {
-        "context": "Temporada de 19 etapa(s) do Campeonato de Construtores da Fórmula 1 em 2013. Red Bull Racing integrou a classificação oficial de construtores da temporada com pontuação positiva.",
-        "preparation": "A equipe disputou a temporada de 2013 (19 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
-        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 2013 aguardam vinculação a ficha técnica primária acessível.",
-        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 2013 destacaram-se Sebastian Vettel (397 pts, 13 vitória(s)), Mark Webber (199 pts, 0 vitória(s)). No balanço oficial da equipe em 2013, somou 596 ponto(s), 13 vitória(s) e 24 pódio(s).",
+        "context": "Na temporada de 2013 (19 etapa(s) no calendário), Red Bull Racing (sediada em Milton Keynes, Reino Unido) conquistou o Campeonato Mundial de Construtores com propulsores Renault, somando 596 ponto(s), 13 vitória(s) e 24 pódio(s).",
+        "preparation": "A campanha campeã de 2013 abrangeu 19 etapa(s) oficial(is) em um calendário de 19 Grandes Prêmios, operando com fornecimento de motores Renault.",
+        "technical": "Fornecedor de motor registrado para 2013: Renault. Especificações detalhadas de chassi, projetistas e evolução aerodinâmica permanecem pendentes de vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "A formação campeã de Red Bull Racing em 2013 contou com Sebastian Vettel (397 pts, 13 vitória(s)); Mark Webber (199 pts, 0 vitória(s)). Etapa 2 (Sepang International Circuit): vitória de Sebastian Vettel (25 ponto(s)). No balanço consolidado da temporada, a equipe alcançou 13 vitória(s), 24 pódio(s) e 596 ponto(s).",
         "campaign_highlights": [
           {
-            "gp": "Campeonato de Construtores de 2013",
-            "summary": "1º lugar com 596 ponto(s), 13 vitória(s) e 24 pódio(s) na temporada (19 etapa(s) no calendário)."
+            "round": 2,
+            "gp": "Malaysian Grand Prix",
+            "summary": "Etapa 2 (Sepang International Circuit): vitória de Sebastian Vettel (25 ponto(s))."
+          },
+          {
+            "round": 4,
+            "gp": "Bahrain Grand Prix",
+            "summary": "Etapa 4 (Bahrain International Circuit): vitória de Sebastian Vettel (25 ponto(s))."
+          },
+          {
+            "round": 7,
+            "gp": "Canadian Grand Prix",
+            "summary": "Etapa 7 (Circuit Gilles Villeneuve): vitória de Sebastian Vettel (25 ponto(s))."
           }
         ],
-        "legacy": "Red Bull Racing finalizou a temporada de 2013 na 1ª colocação do Campeonato de Construtores com 596 ponto(s)."
+        "legacy": "O título do Campeonato Mundial de Construtores de 2013 consolidou a temporada vitoriosa de Red Bull Racing (596 ponto(s), 13 vitória(s) e 24 pódio(s) em 19 etapa(s)), permanecendo como marco central da equipe na história da Fórmula 1."
       },
-      "editorial_notes": "Registro em status partial: posição (1º), pontos (596), vitórias (13) e pódios (24) em 2013 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "editorial_notes": "Registro em status partial (campeã de construtores de 2013): título mundial (1º), pontos (596), vitórias (13), pódios (24), pilotos, sede, motorização e destaques de GP são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
       "photos": [],
       "sources": [
         {
           "title": "2013 Constructor Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/2013/team",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "2013 Race Results",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/2013/races",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "2013 Driver Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/2013/drivers",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "2013 F1 World Championship",
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/2013-f1-world-championship/",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         }
       ]
     },

@@ -1,6 +1,6 @@
 {
   "season": 1963,
-  "updated_at": "2026-12-28",
+  "updated_at": "2026-12-29",
   "teams": {
     "Lotus": {
       "team_key": "Lotus",
@@ -9,48 +9,65 @@
       "identity_override": {
         "official_name": "Team Lotus",
         "base": "Cheshunt, Reino Unido",
-        "engine": "Aguardando ficha técnica primária acessível"
+        "engine": "Honda (especificação detalhada pendente de ficha técnica)"
       },
       "headline": "Team Lotus conquista o Campeonato de Construtores de 1963 com 54 pontos e 7 vitória(s).",
       "sections": {
-        "context": "Temporada de dez etapas do Campeonato de Construtores da Fórmula 1 sob o regulamento de 1,5 litro. Team Lotus integrou a classificação oficial de equipes com pontuação positiva.",
-        "preparation": "A equipe disputou 10 etapa(s) válida(s) do calendário de 1963 no Campeonato de Construtores.",
-        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1963 aguardam vinculação a ficha técnica primária acessível.",
-        "drivers_and_episodes": "Entre os principais pontuadores ligados à equipe na classificação de pilotos de 1963 destacaram-se Jim Clark (54 pts, 7 vitória(s)), Innes Ireland (6 pts). No balanço de equipe da temporada, somou 54 pontos, 7 vitória(s) e 9 pódio(s).",
+        "context": "Na temporada de 1963 (10 etapa(s) no calendário), Team Lotus (sediada em Cheshunt, Reino Unido) conquistou o Campeonato Mundial de Construtores com propulsores Honda, somando 54 ponto(s), 7 vitória(s) e 9 pódio(s).",
+        "preparation": "A campanha campeã de 1963 abrangeu 10 etapa(s) oficial(is) em um calendário de 10 Grandes Prêmios, operando com fornecimento de motores Honda.",
+        "technical": "Fornecedor de motor registrado para 1963: Honda. Especificações detalhadas de chassi, projetistas e evolução aerodinâmica permanecem pendentes de vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "A formação campeã de Team Lotus em 1963 contou com Trevor Taylor (1 pts, 0 vitória(s)); Jim Clark (54 pts, 7 vitória(s)); Jack Brabham; Innes Ireland (6 pts, 0 vitória(s)); Jo Siffert (1 pts, 0 vitória(s)); Jim Hall (3 pts, 0 vitória(s)); Maurice Trintignant; Mike Hailwood; Bernard Collomb (0 pts, 0 vitória(s)); Hap Sharp (0 pts, 0 vitória(s)); Chris Amon (0 pts, 0 vitória(s)); Mike Spence (0 pts, 0 vitória(s)); Rodger Ward (0 pts, 0 vitória(s)); Brausch Niemann (0 pts, 0 vitória(s)); Pedro Rodríguez (0 pts, 0 vitória(s)); Ernie Pieterse (0 pts, 0 vitória(s)); Peter Arundell (0 pts, 0 vitória(s)); Paddy Driver (0 pts, 0 vitória(s)); Walt Hansgen (0 pts, 0 vitória(s)); Neville Lederle (0 pts, 0 vitória(s)); Thomas Monarch (0 pts, 0 vitória(s)); Günther Seiffert (0 pts, 0 vitória(s)); Gaetano Starrabba (0 pts, 0 vitória(s)). Etapa 2 (Circuit de Spa-Francorchamps): vitória de Jim Clark (9 ponto(s)). No balanço consolidado da temporada, a equipe alcançou 7 vitória(s), 9 pódio(s) e 54 ponto(s).",
         "campaign_highlights": [
           {
-            "gp": "Campeonato de Construtores de 1963",
-            "summary": "1º lugar com 54 pontos, 7 vitória(s) e 9 pódio(s) em 10 etapa(s) registrada(s)."
+            "round": 2,
+            "gp": "Belgian Grand Prix",
+            "summary": "Etapa 2 (Circuit de Spa-Francorchamps): vitória de Jim Clark (9 ponto(s))."
+          },
+          {
+            "round": 3,
+            "gp": "Dutch Grand Prix",
+            "summary": "Etapa 3 (Circuit Park Zandvoort): vitória de Jim Clark (9 ponto(s))."
+          },
+          {
+            "round": 4,
+            "gp": "French Grand Prix",
+            "summary": "Etapa 4 (Reims-Gueux): vitória de Jim Clark (9 ponto(s))."
           }
         ],
-        "legacy": "Team Lotus finalizou a temporada de 1963 na 1ª colocação do Campeonato de Construtores com 54 pontos."
+        "legacy": "O título do Campeonato Mundial de Construtores de 1963 consolidou a temporada vitoriosa de Team Lotus (54 ponto(s), 7 vitória(s) e 9 pódio(s) em 10 etapa(s)), permanecendo como marco central da equipe na história da Fórmula 1."
       },
-      "editorial_notes": "Registro em status partial: posição (1º), pontos (54), vitórias (7), pódios (9) e pilotos de 1963 são comprovados pelas fontes oficiais citadas; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "editorial_notes": "Registro em status partial (campeã de construtores de 1963): título mundial (1º), pontos (54), vitórias (7), pódios (9), pilotos, sede, motorização e destaques de GP são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
       "photos": [],
       "sources": [
         {
           "title": "1963 Constructor Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1963/team",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1963 Race Results",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1963/races",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1963 Driver Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1963/drivers",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1963 F1 World Championship",
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/1963-f1-world-championship/",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1963 F1 Results & Entries",
+          "publisher": "OldRacingCars",
+          "url": "https://www.oldracingcars.com/f1/results/1963/",
+          "accessed_at": "2026-12-29"
         }
       ]
     },

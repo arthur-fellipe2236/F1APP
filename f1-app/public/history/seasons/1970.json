@@ -1,6 +1,6 @@
 {
   "season": 1970,
-  "updated_at": "2026-12-28",
+  "updated_at": "2026-12-29",
   "teams": {
     "Lotus": {
       "team_key": "Lotus",
@@ -9,48 +9,65 @@
       "identity_override": {
         "official_name": "Team Lotus",
         "base": "Hethel, Reino Unido",
-        "engine": "Aguardando ficha técnica primária acessível"
+        "engine": "Honda (especificação detalhada pendente de ficha técnica)"
       },
       "headline": "Team Lotus conquista o Campeonato de Construtores de 1970 com 59 ponto(s) e 6 vitória(s).",
       "sections": {
-        "context": "Temporada de 13 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1970. Team Lotus integrou a classificação oficial de construtores da temporada com pontuação positiva.",
-        "preparation": "A equipe disputou a temporada de 1970 (13 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
-        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1970 aguardam vinculação a ficha técnica primária acessível.",
-        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1970 destacaram-se Jochen Rindt (45 pts, 5 vitória(s)), Emerson Fittipaldi (12 pts, 1 vitória(s)), Graham Hill (7 pts, 0 vitória(s)), Reine Wisell (4 pts, 0 vitória(s)). No balanço oficial da equipe em 1970, somou 59 ponto(s), 6 vitória(s) e 7 pódio(s).",
+        "context": "Na temporada de 1970 (13 etapa(s) no calendário), Team Lotus (sediada em Hethel, Reino Unido) conquistou o Campeonato Mundial de Construtores com propulsores Honda, somando 59 ponto(s), 6 vitória(s) e 7 pódio(s).",
+        "preparation": "A campanha campeã de 1970 abrangeu 13 etapa(s) oficial(is) em um calendário de 13 Grandes Prêmios, operando com fornecimento de motores Honda.",
+        "technical": "Fornecedor de motor registrado para 1970: Honda. Especificações detalhadas de chassi, projetistas e evolução aerodinâmica permanecem pendentes de vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "A formação campeã de Team Lotus em 1970 contou com John Miles (2 pts, 0 vitória(s)); Graham Hill (7 pts, 0 vitória(s)); John Love (0 pts, 0 vitória(s)); Jochen Rindt (45 pts, 5 vitória(s)); Emerson Fittipaldi (12 pts, 1 vitória(s)); Pete Lovely (0 pts, 0 vitória(s)); Reine Wisell (4 pts, 0 vitória(s)); Dave Charlton (0 pts, 0 vitória(s)). Etapa 3 (Circuit de Monaco): vitória de Jochen Rindt (9 ponto(s)). No balanço consolidado da temporada, a equipe alcançou 6 vitória(s), 7 pódio(s) e 59 ponto(s).",
         "campaign_highlights": [
           {
-            "gp": "Campeonato de Construtores de 1970",
-            "summary": "1º lugar com 59 ponto(s), 6 vitória(s) e 7 pódio(s) na temporada (13 etapa(s) no calendário)."
+            "round": 3,
+            "gp": "Monaco Grand Prix",
+            "summary": "Etapa 3 (Circuit de Monaco): vitória de Jochen Rindt (9 ponto(s))."
+          },
+          {
+            "round": 5,
+            "gp": "Dutch Grand Prix",
+            "summary": "Etapa 5 (Circuit Park Zandvoort): vitória de Jochen Rindt (9 ponto(s))."
+          },
+          {
+            "round": 6,
+            "gp": "French Grand Prix",
+            "summary": "Etapa 6 (Charade Circuit): vitória de Jochen Rindt (9 ponto(s))."
           }
         ],
-        "legacy": "Team Lotus finalizou a temporada de 1970 na 1ª colocação do Campeonato de Construtores com 59 ponto(s)."
+        "legacy": "O título do Campeonato Mundial de Construtores de 1970 consolidou a temporada vitoriosa de Team Lotus (59 ponto(s), 6 vitória(s) e 7 pódio(s) em 13 etapa(s)), permanecendo como marco central da equipe na história da Fórmula 1."
       },
-      "editorial_notes": "Registro em status partial: posição (1º), pontos (59), vitórias (6) e pódios (7) em 1970 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "editorial_notes": "Registro em status partial (campeã de construtores de 1970): título mundial (1º), pontos (59), vitórias (6), pódios (7), pilotos, sede, motorização e destaques de GP são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
       "photos": [],
       "sources": [
         {
           "title": "1970 Constructor Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1970/team",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1970 Race Results",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1970/races",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1970 Driver Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1970/drivers",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1970 F1 World Championship",
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/1970-f1-world-championship/",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1970 F1 Results & Entries",
+          "publisher": "OldRacingCars",
+          "url": "https://www.oldracingcars.com/f1/results/1970/",
+          "accessed_at": "2026-12-29"
         }
       ]
     },

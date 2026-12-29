@@ -1,6 +1,6 @@
 {
   "season": 1975,
-  "updated_at": "2026-12-28",
+  "updated_at": "2026-12-29",
   "teams": {
     "Ferrari": {
       "team_key": "Ferrari",
@@ -9,48 +9,65 @@
       "identity_override": {
         "official_name": "Scuderia Ferrari",
         "base": "Maranello, Itália",
-        "engine": "Aguardando ficha técnica primária acessível"
+        "engine": "Ferrari (especificação detalhada pendente de ficha técnica)"
       },
       "headline": "Scuderia Ferrari conquista o Campeonato de Construtores de 1975 com 72.5 ponto(s) e 6 vitória(s).",
       "sections": {
-        "context": "Temporada de 14 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1975. Scuderia Ferrari integrou a classificação oficial de construtores da temporada com pontuação positiva.",
-        "preparation": "A equipe disputou a temporada de 1975 (14 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
-        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1975 aguardam vinculação a ficha técnica primária acessível.",
-        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1975 destacaram-se Niki Lauda (64.5 pts, 5 vitória(s)), Clay Regazzoni (25 pts, 1 vitória(s)). No balanço oficial da equipe em 1975, somou 72.5 ponto(s), 6 vitória(s) e 11 pódio(s).",
+        "context": "Na temporada de 1975 (14 etapa(s) no calendário), Scuderia Ferrari (sediada em Maranello, Itália) conquistou o Campeonato Mundial de Construtores com propulsores Ferrari, somando 72.5 ponto(s), 6 vitória(s) e 11 pódio(s).",
+        "preparation": "A campanha campeã de 1975 abrangeu 14 etapa(s) oficial(is) em um calendário de 14 Grandes Prêmios, operando com fornecimento de motores Ferrari.",
+        "technical": "Fornecedor de motor registrado para 1975: Ferrari. Especificações detalhadas de chassi, projetistas e evolução aerodinâmica permanecem pendentes de vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "A formação campeã de Scuderia Ferrari em 1975 contou com Clay Regazzoni (25 pts, 1 vitória(s)); Niki Lauda (64.5 pts, 5 vitória(s)). Etapa 5 (Circuit de Monaco): vitória de Niki Lauda (9 ponto(s)). No balanço consolidado da temporada, a equipe alcançou 6 vitória(s), 11 pódio(s) e 72.5 ponto(s).",
         "campaign_highlights": [
           {
-            "gp": "Campeonato de Construtores de 1975",
-            "summary": "1º lugar com 72.5 ponto(s), 6 vitória(s) e 11 pódio(s) na temporada (14 etapa(s) no calendário)."
+            "round": 5,
+            "gp": "Monaco Grand Prix",
+            "summary": "Etapa 5 (Circuit de Monaco): vitória de Niki Lauda (9 ponto(s))."
+          },
+          {
+            "round": 6,
+            "gp": "Belgian Grand Prix",
+            "summary": "Etapa 6 (Zolder): vitória de Niki Lauda (9 ponto(s))."
+          },
+          {
+            "round": 7,
+            "gp": "Swedish Grand Prix",
+            "summary": "Etapa 7 (Scandinavian Raceway): vitória de Niki Lauda (9 ponto(s))."
           }
         ],
-        "legacy": "Scuderia Ferrari finalizou a temporada de 1975 na 1ª colocação do Campeonato de Construtores com 72.5 ponto(s)."
+        "legacy": "O título do Campeonato Mundial de Construtores de 1975 consolidou a temporada vitoriosa de Scuderia Ferrari (72.5 ponto(s), 6 vitória(s) e 11 pódio(s) em 14 etapa(s)), permanecendo como marco central da equipe na história da Fórmula 1."
       },
-      "editorial_notes": "Registro em status partial: posição (1º), pontos (72.5), vitórias (6) e pódios (11) em 1975 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "editorial_notes": "Registro em status partial (campeã de construtores de 1975): título mundial (1º), pontos (72.5), vitórias (6), pódios (11), pilotos, sede, motorização e destaques de GP são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
       "photos": [],
       "sources": [
         {
           "title": "1975 Constructor Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1975/team",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1975 Race Results",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1975/races",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1975 Driver Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1975/drivers",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1975 F1 World Championship",
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/1975-f1-world-championship/",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1975 F1 Results & Entries",
+          "publisher": "OldRacingCars",
+          "url": "https://www.oldracingcars.com/f1/results/1975/",
+          "accessed_at": "2026-12-29"
         }
       ]
     },

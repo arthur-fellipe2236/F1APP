@@ -1,6 +1,6 @@
 {
   "season": 2025,
-  "updated_at": "2026-12-28",
+  "updated_at": "2026-12-29",
   "teams": {
     "McLaren": {
       "team_key": "McLaren",
@@ -9,48 +9,59 @@
       "identity_override": {
         "official_name": "McLaren",
         "base": "Woking, Reino Unido",
-        "engine": "Aguardando ficha técnica primária acessível"
+        "engine": "Mercedes (especificação detalhada pendente de ficha técnica)"
       },
       "headline": "McLaren conquista o Campeonato de Construtores de 2025 com 833 ponto(s) e 14 vitória(s).",
       "sections": {
-        "context": "Temporada de 24 etapa(s) do Campeonato de Construtores da Fórmula 1 em 2025. McLaren integrou a classificação oficial de construtores da temporada com pontuação positiva.",
-        "preparation": "A equipe disputou a temporada de 2025 (24 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
-        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 2025 aguardam vinculação a ficha técnica primária acessível.",
-        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 2025 destacaram-se Lando Norris (423 pts, 7 vitória(s)), Oscar Piastri (410 pts, 7 vitória(s)). No balanço oficial da equipe em 2025, somou 833 ponto(s), 14 vitória(s) e 34 pódio(s).",
+        "context": "Na temporada de 2025 (24 etapa(s) no calendário), McLaren (sediada em Woking, Reino Unido) conquistou o Campeonato Mundial de Construtores com propulsores Mercedes, somando 833 ponto(s), 14 vitória(s) e 34 pódio(s).",
+        "preparation": "A campanha campeã de 2025 abrangeu 24 etapa(s) oficial(is) em um calendário de 24 Grandes Prêmios, operando com fornecimento de motores Mercedes.",
+        "technical": "Fornecedor de motor registrado para 2025: Mercedes. Especificações detalhadas de chassi, projetistas e evolução aerodinâmica permanecem pendentes de vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "A formação campeã de McLaren em 2025 contou com Lando Norris (423 pts, 7 vitória(s)); Oscar Piastri (410 pts, 7 vitória(s)). Etapa 1 (Albert Park Grand Prix Circuit): vitória de Lando Norris (25 ponto(s)). No balanço consolidado da temporada, a equipe alcançou 14 vitória(s), 34 pódio(s) e 833 ponto(s).",
         "campaign_highlights": [
           {
-            "gp": "Campeonato de Construtores de 2025",
-            "summary": "1º lugar com 833 ponto(s), 14 vitória(s) e 34 pódio(s) na temporada (24 etapa(s) no calendário)."
+            "round": 1,
+            "gp": "Australian Grand Prix",
+            "summary": "Etapa 1 (Albert Park Grand Prix Circuit): vitória de Lando Norris (25 ponto(s))."
+          },
+          {
+            "round": 2,
+            "gp": "Chinese Grand Prix",
+            "summary": "Etapa 2 (Shanghai International Circuit): vitória de Oscar Piastri (25 ponto(s))."
+          },
+          {
+            "round": 4,
+            "gp": "Bahrain Grand Prix",
+            "summary": "Etapa 4 (Bahrain International Circuit): vitória de Oscar Piastri (25 ponto(s))."
           }
         ],
-        "legacy": "McLaren finalizou a temporada de 2025 na 1ª colocação do Campeonato de Construtores com 833 ponto(s)."
+        "legacy": "O título do Campeonato Mundial de Construtores de 2025 consolidou a temporada vitoriosa de McLaren (833 ponto(s), 14 vitória(s) e 34 pódio(s) em 24 etapa(s)), permanecendo como marco central da equipe na história da Fórmula 1."
       },
-      "editorial_notes": "Registro em status partial: posição (1º), pontos (833), vitórias (14) e pódios (34) em 2025 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "editorial_notes": "Registro em status partial (campeã de construtores de 2025): título mundial (1º), pontos (833), vitórias (14), pódios (34), pilotos, sede, motorização e destaques de GP são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
       "photos": [],
       "sources": [
         {
           "title": "2025 Constructor Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/2025/team",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "2025 Race Results",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/2025/races",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "2025 Driver Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/2025/drivers",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "2025 F1 World Championship",
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/2025-f1-world-championship/",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         }
       ]
     },

@@ -1,6 +1,6 @@
 {
   "season": 1977,
-  "updated_at": "2026-12-28",
+  "updated_at": "2026-12-29",
   "teams": {
     "Ferrari": {
       "team_key": "Ferrari",
@@ -9,48 +9,65 @@
       "identity_override": {
         "official_name": "Scuderia Ferrari",
         "base": "Maranello, Itália",
-        "engine": "Aguardando ficha técnica primária acessível"
+        "engine": "Ferrari (especificação detalhada pendente de ficha técnica)"
       },
       "headline": "Scuderia Ferrari conquista o Campeonato de Construtores de 1977 com 95 ponto(s) e 4 vitória(s).",
       "sections": {
-        "context": "Temporada de 17 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1977. Scuderia Ferrari integrou a classificação oficial de construtores da temporada com pontuação positiva.",
-        "preparation": "A equipe disputou a temporada de 1977 (17 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
-        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1977 aguardam vinculação a ficha técnica primária acessível.",
-        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1977 destacaram-se Niki Lauda (72 pts, 3 vitória(s)), Carlos Reutemann (42 pts, 1 vitória(s)), Gilles Villeneuve (0 pts, 0 vitória(s)). No balanço oficial da equipe em 1977, somou 95 ponto(s), 4 vitória(s) e 16 pódio(s).",
+        "context": "Na temporada de 1977 (17 etapa(s) no calendário), Scuderia Ferrari (sediada em Maranello, Itália) conquistou o Campeonato Mundial de Construtores com propulsores Ferrari, somando 95 ponto(s), 4 vitória(s) e 16 pódio(s).",
+        "preparation": "A campanha campeã de 1977 abrangeu 17 etapa(s) oficial(is) em um calendário de 17 Grandes Prêmios, operando com fornecimento de motores Ferrari.",
+        "technical": "Fornecedor de motor registrado para 1977: Ferrari. Especificações detalhadas de chassi, projetistas e evolução aerodinâmica permanecem pendentes de vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "A formação campeã de Scuderia Ferrari em 1977 contou com Carlos Reutemann (42 pts, 1 vitória(s)); Niki Lauda (72 pts, 3 vitória(s)); Gilles Villeneuve (0 pts, 0 vitória(s)). Etapa 2 (Autódromo José Carlos Pace): vitória de Carlos Reutemann (9 ponto(s)). No balanço consolidado da temporada, a equipe alcançou 4 vitória(s), 16 pódio(s) e 95 ponto(s).",
         "campaign_highlights": [
           {
-            "gp": "Campeonato de Construtores de 1977",
-            "summary": "1º lugar com 95 ponto(s), 4 vitória(s) e 16 pódio(s) na temporada (17 etapa(s) no calendário)."
+            "round": 2,
+            "gp": "Brazilian Grand Prix",
+            "summary": "Etapa 2 (Autódromo José Carlos Pace): vitória de Carlos Reutemann (9 ponto(s))."
+          },
+          {
+            "round": 3,
+            "gp": "South African Grand Prix",
+            "summary": "Etapa 3 (Kyalami): vitória de Niki Lauda (9 ponto(s))."
+          },
+          {
+            "round": 11,
+            "gp": "German Grand Prix",
+            "summary": "Etapa 11 (Hockenheimring): vitória de Niki Lauda (9 ponto(s))."
           }
         ],
-        "legacy": "Scuderia Ferrari finalizou a temporada de 1977 na 1ª colocação do Campeonato de Construtores com 95 ponto(s)."
+        "legacy": "O título do Campeonato Mundial de Construtores de 1977 consolidou a temporada vitoriosa de Scuderia Ferrari (95 ponto(s), 4 vitória(s) e 16 pódio(s) em 17 etapa(s)), permanecendo como marco central da equipe na história da Fórmula 1."
       },
-      "editorial_notes": "Registro em status partial: posição (1º), pontos (95), vitórias (4) e pódios (16) em 1977 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "editorial_notes": "Registro em status partial (campeã de construtores de 1977): título mundial (1º), pontos (95), vitórias (4), pódios (16), pilotos, sede, motorização e destaques de GP são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
       "photos": [],
       "sources": [
         {
           "title": "1977 Constructor Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1977/team",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1977 Race Results",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1977/races",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1977 Driver Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1977/drivers",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1977 F1 World Championship",
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/1977-f1-world-championship/",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1977 F1 Results & Entries",
+          "publisher": "OldRacingCars",
+          "url": "https://www.oldracingcars.com/f1/results/1977/",
+          "accessed_at": "2026-12-29"
         }
       ]
     },

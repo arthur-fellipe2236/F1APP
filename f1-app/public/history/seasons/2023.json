@@ -1,6 +1,6 @@
 {
   "season": 2023,
-  "updated_at": "2026-12-28",
+  "updated_at": "2026-12-29",
   "teams": {
     "Red Bull Racing": {
       "team_key": "Red Bull Racing",
@@ -9,48 +9,59 @@
       "identity_override": {
         "official_name": "Red Bull Racing",
         "base": "Milton Keynes, Reino Unido",
-        "engine": "Aguardando ficha técnica primária acessível"
+        "engine": "Honda RBPT (especificação detalhada pendente de ficha técnica)"
       },
       "headline": "Red Bull Racing conquista o Campeonato de Construtores de 2023 com 860 ponto(s) e 21 vitória(s).",
       "sections": {
-        "context": "Temporada de 22 etapa(s) do Campeonato de Construtores da Fórmula 1 em 2023. Red Bull Racing integrou a classificação oficial de construtores da temporada com pontuação positiva.",
-        "preparation": "A equipe disputou a temporada de 2023 (22 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
-        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 2023 aguardam vinculação a ficha técnica primária acessível.",
-        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 2023 destacaram-se Max Verstappen (575 pts, 19 vitória(s)), Sergio Perez (285 pts, 2 vitória(s)). No balanço oficial da equipe em 2023, somou 860 ponto(s), 21 vitória(s) e 30 pódio(s).",
+        "context": "Na temporada de 2023 (22 etapa(s) no calendário), Red Bull Racing (sediada em Milton Keynes, Reino Unido) conquistou o Campeonato Mundial de Construtores com propulsores Honda RBPT, somando 860 ponto(s), 21 vitória(s) e 30 pódio(s).",
+        "preparation": "A campanha campeã de 2023 abrangeu 22 etapa(s) oficial(is) em um calendário de 22 Grandes Prêmios, operando com fornecimento de motores Honda RBPT.",
+        "technical": "Fornecedor de motor registrado para 2023: Honda RBPT. Especificações detalhadas de chassi, projetistas e evolução aerodinâmica permanecem pendentes de vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "A formação campeã de Red Bull Racing em 2023 contou com Max Verstappen (575 pts, 19 vitória(s)); Sergio Perez (285 pts, 2 vitória(s)). Etapa 1 (Bahrain International Circuit): vitória de Max Verstappen (25 ponto(s)). No balanço consolidado da temporada, a equipe alcançou 21 vitória(s), 30 pódio(s) e 860 ponto(s).",
         "campaign_highlights": [
           {
-            "gp": "Campeonato de Construtores de 2023",
-            "summary": "1º lugar com 860 ponto(s), 21 vitória(s) e 30 pódio(s) na temporada (22 etapa(s) no calendário)."
+            "round": 1,
+            "gp": "Bahrain Grand Prix",
+            "summary": "Etapa 1 (Bahrain International Circuit): vitória de Max Verstappen (25 ponto(s))."
+          },
+          {
+            "round": 2,
+            "gp": "Saudi Arabian Grand Prix",
+            "summary": "Etapa 2 (Jeddah Corniche Circuit): vitória de Sergio Perez (25 ponto(s))."
+          },
+          {
+            "round": 3,
+            "gp": "Australian Grand Prix",
+            "summary": "Etapa 3 (Albert Park Grand Prix Circuit): vitória de Max Verstappen (25 ponto(s))."
           }
         ],
-        "legacy": "Red Bull Racing finalizou a temporada de 2023 na 1ª colocação do Campeonato de Construtores com 860 ponto(s)."
+        "legacy": "O título do Campeonato Mundial de Construtores de 2023 consolidou a temporada vitoriosa de Red Bull Racing (860 ponto(s), 21 vitória(s) e 30 pódio(s) em 22 etapa(s)), permanecendo como marco central da equipe na história da Fórmula 1."
       },
-      "editorial_notes": "Registro em status partial: posição (1º), pontos (860), vitórias (21) e pódios (30) em 2023 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "editorial_notes": "Registro em status partial (campeã de construtores de 2023): título mundial (1º), pontos (860), vitórias (21), pódios (30), pilotos, sede, motorização e destaques de GP são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
       "photos": [],
       "sources": [
         {
           "title": "2023 Constructor Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/2023/team",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "2023 Race Results",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/2023/races",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "2023 Driver Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/2023/drivers",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "2023 F1 World Championship",
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/2023-f1-world-championship/",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         }
       ]
     },

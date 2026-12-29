@@ -1,6 +1,6 @@
 {
   "season": 1961,
-  "updated_at": "2026-12-28",
+  "updated_at": "2026-12-29",
   "teams": {
     "Ferrari": {
       "team_key": "Ferrari",
@@ -9,48 +9,65 @@
       "identity_override": {
         "official_name": "Scuderia Ferrari",
         "base": "Maranello, Itália",
-        "engine": "Aguardando ficha técnica primária acessível"
+        "engine": "Ferrari (especificação detalhada pendente de ficha técnica)"
       },
       "headline": "Scuderia Ferrari conquista o Campeonato de Construtores de 1961 com 45 pontos e 5 vitória(s).",
       "sections": {
-        "context": "Estreia do novo regulamento técnico de 1,5 litro no Campeonato de Construtores da Fórmula 1. Scuderia Ferrari integrou a classificação oficial de equipes com pontuação positiva.",
-        "preparation": "A equipe disputou 7 etapa(s) válida(s) do calendário de 1961 no Campeonato de Construtores.",
-        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1961 aguardam vinculação a ficha técnica primária acessível.",
-        "drivers_and_episodes": "Entre os principais pontuadores ligados à equipe na classificação de pilotos de 1961 destacaram-se Phil Hill (34 pts, 2 vitória(s)), Wolfgang von Trips (33 pts, 2 vitória(s)), Richie Ginther (16 pts). No balanço de equipe da temporada, somou 45 pontos, 5 vitória(s) e 14 pódio(s).",
+        "context": "Na temporada de 1961 (8 etapa(s) no calendário), Scuderia Ferrari (sediada em Maranello, Itália) conquistou o Campeonato Mundial de Construtores com propulsores Ferrari, somando 45 ponto(s), 5 vitória(s) e 14 pódio(s).",
+        "preparation": "A campanha campeã de 1961 abrangeu 7 etapa(s) oficial(is) em um calendário de 8 Grandes Prêmios, operando com fornecimento de motores Ferrari.",
+        "technical": "Fornecedor de motor registrado para 1961: Ferrari. Especificações detalhadas de chassi, projetistas e evolução aerodinâmica permanecem pendentes de vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "A formação campeã de Scuderia Ferrari em 1961 contou com Richie Ginther (16 pts, 0 vitória(s)); Phil Hill (34 pts, 2 vitória(s)); Wolfgang von Trips (33 pts, 2 vitória(s)); Olivier Gendebien; Giancarlo Baghetti (9 pts, 1 vitória(s)); Willy Mairesse (0 pts, 0 vitória(s)); Ricardo Rodríguez (0 pts, 0 vitória(s)). Etapa 2 (Circuit Park Zandvoort): vitória de Wolfgang von Trips (9 ponto(s)). No balanço consolidado da temporada, a equipe alcançou 5 vitória(s), 14 pódio(s) e 45 ponto(s).",
         "campaign_highlights": [
           {
-            "gp": "Campeonato de Construtores de 1961",
-            "summary": "1º lugar com 45 pontos, 5 vitória(s) e 14 pódio(s) em 7 etapa(s) registrada(s)."
+            "round": 2,
+            "gp": "Dutch Grand Prix",
+            "summary": "Etapa 2 (Circuit Park Zandvoort): vitória de Wolfgang von Trips (9 ponto(s))."
+          },
+          {
+            "round": 3,
+            "gp": "Belgian Grand Prix",
+            "summary": "Etapa 3 (Circuit de Spa-Francorchamps): vitória de Phil Hill (9 ponto(s))."
+          },
+          {
+            "round": 4,
+            "gp": "French Grand Prix",
+            "summary": "Etapa 4 (Reims-Gueux): vitória de Giancarlo Baghetti (9 ponto(s))."
           }
         ],
-        "legacy": "Scuderia Ferrari finalizou a temporada de 1961 na 1ª colocação do Campeonato de Construtores com 45 pontos."
+        "legacy": "O título do Campeonato Mundial de Construtores de 1961 consolidou a temporada vitoriosa de Scuderia Ferrari (45 ponto(s), 5 vitória(s) e 14 pódio(s) em 7 etapa(s)), permanecendo como marco central da equipe na história da Fórmula 1."
       },
-      "editorial_notes": "Registro em status partial: posição (1º), pontos (45), vitórias (5), pódios (14) e pilotos de 1961 são comprovados pelas fontes oficiais citadas; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "editorial_notes": "Registro em status partial (campeã de construtores de 1961): título mundial (1º), pontos (45), vitórias (5), pódios (14), pilotos, sede, motorização e destaques de GP são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
       "photos": [],
       "sources": [
         {
           "title": "1961 Constructor Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1961/team",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1961 Race Results",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1961/races",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1961 Driver Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1961/drivers",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1961 F1 World Championship",
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/1961-f1-world-championship/",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1961 F1 Results & Entries",
+          "publisher": "OldRacingCars",
+          "url": "https://www.oldracingcars.com/f1/results/1961/",
+          "accessed_at": "2026-12-29"
         }
       ]
     },

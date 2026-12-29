@@ -9,48 +9,59 @@
       "identity_override": {
         "official_name": "Ferrari",
         "base": "Maranello, Itália",
-        "engine": "Aguardando ficha técnica primária acessível"
+        "engine": "Ferrari (especificação detalhada pendente de ficha técnica)"
       },
       "headline": "Ferrari conquista o Campeonato de Construtores de 2000 com 170 ponto(s) e 10 vitória(s).",
       "sections": {
-        "context": "Temporada de 17 etapa(s) do Campeonato de Construtores da Fórmula 1 em 2000. Ferrari integrou a classificação oficial de construtores da temporada com pontuação positiva.",
-        "preparation": "A equipe disputou a temporada de 2000 (17 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
-        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 2000 aguardam vinculação a ficha técnica primária acessível.",
-        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 2000 destacaram-se Michael Schumacher (108 pts, 9 vitória(s)), Rubens Barrichello (62 pts, 1 vitória(s)). No balanço oficial da equipe em 2000, somou 170 ponto(s), 10 vitória(s) e 21 pódio(s).",
+        "context": "Na temporada de 2000 (17 etapa(s) no calendário), Ferrari (sediada em Maranello, Itália) conquistou o Campeonato Mundial de Construtores com propulsores Ferrari, somando 170 ponto(s), 10 vitória(s) e 21 pódio(s).",
+        "preparation": "A campanha campeã de 2000 abrangeu 17 etapa(s) oficial(is) em um calendário de 17 Grandes Prêmios, operando com fornecimento de motores Ferrari.",
+        "technical": "Fornecedor de motor registrado para 2000: Ferrari. Especificações detalhadas de chassi, projetistas e evolução aerodinâmica permanecem pendentes de vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "A formação campeã de Ferrari em 2000 contou com Michael Schumacher (108 pts, 9 vitória(s)); Rubens Barrichello (62 pts, 1 vitória(s)). Etapa 1 (Albert Park Grand Prix Circuit): vitória de Michael Schumacher (10 ponto(s)). No balanço consolidado da temporada, a equipe alcançou 10 vitória(s), 21 pódio(s) e 170 ponto(s).",
         "campaign_highlights": [
           {
-            "gp": "Campeonato de Construtores de 2000",
-            "summary": "1º lugar com 170 ponto(s), 10 vitória(s) e 21 pódio(s) na temporada (17 etapa(s) no calendário)."
+            "round": 1,
+            "gp": "Australian Grand Prix",
+            "summary": "Etapa 1 (Albert Park Grand Prix Circuit): vitória de Michael Schumacher (10 ponto(s))."
+          },
+          {
+            "round": 2,
+            "gp": "Brazilian Grand Prix",
+            "summary": "Etapa 2 (Autódromo José Carlos Pace): vitória de Michael Schumacher (10 ponto(s))."
+          },
+          {
+            "round": 3,
+            "gp": "San Marino Grand Prix",
+            "summary": "Etapa 3 (Autodromo Enzo e Dino Ferrari): vitória de Michael Schumacher (10 ponto(s))."
           }
         ],
-        "legacy": "Ferrari finalizou a temporada de 2000 na 1ª colocação do Campeonato de Construtores com 170 ponto(s)."
+        "legacy": "O título do Campeonato Mundial de Construtores de 2000 consolidou a temporada vitoriosa de Ferrari (170 ponto(s), 10 vitória(s) e 21 pódio(s) em 17 etapa(s)), permanecendo como marco central da equipe na história da Fórmula 1."
       },
-      "editorial_notes": "Registro em status partial: posição (1º), pontos (170), vitórias (10) e pódios (21) em 2000 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "editorial_notes": "Registro em status partial (campeã de construtores de 2000): título mundial (1º), pontos (170), vitórias (10), pódios (21), pilotos, sede, motorização e destaques de GP são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
       "photos": [],
       "sources": [
         {
           "title": "2000 Constructor Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/2000/team",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "2000 Race Results",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/2000/races",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "2000 Driver Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/2000/drivers",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "2000 F1 World Championship",
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/2000-f1-world-championship/",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         }
       ]
     },

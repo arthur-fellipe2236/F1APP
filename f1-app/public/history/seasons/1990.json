@@ -9,48 +9,59 @@
       "identity_override": {
         "official_name": "McLaren International",
         "base": "Woking, Reino Unido",
-        "engine": "Aguardando ficha técnica primária acessível"
+        "engine": "Honda (especificação detalhada pendente de ficha técnica)"
       },
       "headline": "McLaren International conquista o Campeonato de Construtores de 1990 com 121 ponto(s) e 6 vitória(s).",
       "sections": {
-        "context": "Temporada de 16 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1990. McLaren International integrou a classificação oficial de construtores da temporada com pontuação positiva.",
-        "preparation": "A equipe disputou a temporada de 1990 (16 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
-        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1990 aguardam vinculação a ficha técnica primária acessível.",
-        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1990 destacaram-se Ayrton Senna (78 pts, 6 vitória(s)), Gerhard Berger (43 pts, 0 vitória(s)). No balanço oficial da equipe em 1990, somou 121 ponto(s), 6 vitória(s) e 18 pódio(s).",
+        "context": "Na temporada de 1990 (16 etapa(s) no calendário), McLaren International (sediada em Woking, Reino Unido) conquistou o Campeonato Mundial de Construtores com propulsores Honda, somando 121 ponto(s), 6 vitória(s) e 18 pódio(s).",
+        "preparation": "A campanha campeã de 1990 abrangeu 16 etapa(s) oficial(is) em um calendário de 16 Grandes Prêmios, operando com fornecimento de motores Honda.",
+        "technical": "Fornecedor de motor registrado para 1990: Honda. Especificações detalhadas de chassi, projetistas e evolução aerodinâmica permanecem pendentes de vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "A formação campeã de McLaren International em 1990 contou com Ayrton Senna (78 pts, 6 vitória(s)); Gerhard Berger (43 pts, 0 vitória(s)). Etapa 1 (Phoenix street circuit): vitória de Ayrton Senna (9 ponto(s)). No balanço consolidado da temporada, a equipe alcançou 6 vitória(s), 18 pódio(s) e 121 ponto(s).",
         "campaign_highlights": [
           {
-            "gp": "Campeonato de Construtores de 1990",
-            "summary": "1º lugar com 121 ponto(s), 6 vitória(s) e 18 pódio(s) na temporada (16 etapa(s) no calendário)."
+            "round": 1,
+            "gp": "United States Grand Prix",
+            "summary": "Etapa 1 (Phoenix street circuit): vitória de Ayrton Senna (9 ponto(s))."
+          },
+          {
+            "round": 4,
+            "gp": "Monaco Grand Prix",
+            "summary": "Etapa 4 (Circuit de Monaco): vitória de Ayrton Senna (9 ponto(s))."
+          },
+          {
+            "round": 5,
+            "gp": "Canadian Grand Prix",
+            "summary": "Etapa 5 (Circuit Gilles Villeneuve): vitória de Ayrton Senna (9 ponto(s))."
           }
         ],
-        "legacy": "McLaren International finalizou a temporada de 1990 na 1ª colocação do Campeonato de Construtores com 121 ponto(s)."
+        "legacy": "O título do Campeonato Mundial de Construtores de 1990 consolidou a temporada vitoriosa de McLaren International (121 ponto(s), 6 vitória(s) e 18 pódio(s) em 16 etapa(s)), permanecendo como marco central da equipe na história da Fórmula 1."
       },
-      "editorial_notes": "Registro em status partial: posição (1º), pontos (121), vitórias (6) e pódios (18) em 1990 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "editorial_notes": "Registro em status partial (campeã de construtores de 1990): título mundial (1º), pontos (121), vitórias (6), pódios (18), pilotos, sede, motorização e destaques de GP são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
       "photos": [],
       "sources": [
         {
           "title": "1990 Constructor Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1990/team",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1990 Race Results",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1990/races",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1990 Driver Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1990/drivers",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1990 F1 World Championship",
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/1990-f1-world-championship/",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         }
       ]
     },

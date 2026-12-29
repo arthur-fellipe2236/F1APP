@@ -1,6 +1,6 @@
 {
   "season": 2022,
-  "updated_at": "2026-12-28",
+  "updated_at": "2026-12-29",
   "teams": {
     "Red Bull Racing": {
       "team_key": "Red Bull Racing",
@@ -9,48 +9,59 @@
       "identity_override": {
         "official_name": "Red Bull Racing",
         "base": "Milton Keynes, Reino Unido",
-        "engine": "Aguardando ficha técnica primária acessível"
+        "engine": "Honda RBPT (especificação detalhada pendente de ficha técnica)"
       },
       "headline": "Red Bull Racing conquista o Campeonato de Construtores de 2022 com 759 ponto(s) e 17 vitória(s).",
       "sections": {
-        "context": "Temporada de 22 etapa(s) do Campeonato de Construtores da Fórmula 1 em 2022. Red Bull Racing integrou a classificação oficial de construtores da temporada com pontuação positiva.",
-        "preparation": "A equipe disputou a temporada de 2022 (22 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
-        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 2022 aguardam vinculação a ficha técnica primária acessível.",
-        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 2022 destacaram-se Max Verstappen (454 pts, 15 vitória(s)), Sergio Perez (305 pts, 2 vitória(s)). No balanço oficial da equipe em 2022, somou 759 ponto(s), 17 vitória(s) e 28 pódio(s).",
+        "context": "Na temporada de 2022 (22 etapa(s) no calendário), Red Bull Racing (sediada em Milton Keynes, Reino Unido) conquistou o Campeonato Mundial de Construtores com propulsores Honda RBPT, somando 759 ponto(s), 17 vitória(s) e 28 pódio(s).",
+        "preparation": "A campanha campeã de 2022 abrangeu 22 etapa(s) oficial(is) em um calendário de 22 Grandes Prêmios, operando com fornecimento de motores Honda RBPT.",
+        "technical": "Fornecedor de motor registrado para 2022: Honda RBPT. Especificações detalhadas de chassi, projetistas e evolução aerodinâmica permanecem pendentes de vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "A formação campeã de Red Bull Racing em 2022 contou com Max Verstappen (454 pts, 15 vitória(s)); Sergio Perez (305 pts, 2 vitória(s)). Etapa 2 (Jeddah Corniche Circuit): vitória de Max Verstappen (25 ponto(s)). No balanço consolidado da temporada, a equipe alcançou 17 vitória(s), 28 pódio(s) e 759 ponto(s).",
         "campaign_highlights": [
           {
-            "gp": "Campeonato de Construtores de 2022",
-            "summary": "1º lugar com 759 ponto(s), 17 vitória(s) e 28 pódio(s) na temporada (22 etapa(s) no calendário)."
+            "round": 2,
+            "gp": "Saudi Arabian Grand Prix",
+            "summary": "Etapa 2 (Jeddah Corniche Circuit): vitória de Max Verstappen (25 ponto(s))."
+          },
+          {
+            "round": 4,
+            "gp": "Emilia Romagna Grand Prix",
+            "summary": "Etapa 4 (Autodromo Enzo e Dino Ferrari): vitória de Max Verstappen (26 ponto(s))."
+          },
+          {
+            "round": 5,
+            "gp": "Miami Grand Prix",
+            "summary": "Etapa 5 (Miami): vitória de Max Verstappen (26 ponto(s))."
           }
         ],
-        "legacy": "Red Bull Racing finalizou a temporada de 2022 na 1ª colocação do Campeonato de Construtores com 759 ponto(s)."
+        "legacy": "O título do Campeonato Mundial de Construtores de 2022 consolidou a temporada vitoriosa de Red Bull Racing (759 ponto(s), 17 vitória(s) e 28 pódio(s) em 22 etapa(s)), permanecendo como marco central da equipe na história da Fórmula 1."
       },
-      "editorial_notes": "Registro em status partial: posição (1º), pontos (759), vitórias (17) e pódios (28) em 2022 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "editorial_notes": "Registro em status partial (campeã de construtores de 2022): título mundial (1º), pontos (759), vitórias (17), pódios (28), pilotos, sede, motorização e destaques de GP são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
       "photos": [],
       "sources": [
         {
           "title": "2022 Constructor Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/2022/team",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "2022 Race Results",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/2022/races",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "2022 Driver Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/2022/drivers",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "2022 F1 World Championship",
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/2022-f1-world-championship/",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         }
       ]
     },

@@ -1,6 +1,6 @@
 {
   "season": 1979,
-  "updated_at": "2026-12-28",
+  "updated_at": "2026-12-29",
   "teams": {
     "Ferrari": {
       "team_key": "Ferrari",
@@ -9,48 +9,65 @@
       "identity_override": {
         "official_name": "Scuderia Ferrari",
         "base": "Maranello, Itália",
-        "engine": "Aguardando ficha técnica primária acessível"
+        "engine": "Ferrari (especificação detalhada pendente de ficha técnica)"
       },
       "headline": "Scuderia Ferrari conquista o Campeonato de Construtores de 1979 com 113 ponto(s) e 6 vitória(s).",
       "sections": {
-        "context": "Temporada de 15 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1979. Scuderia Ferrari integrou a classificação oficial de construtores da temporada com pontuação positiva.",
-        "preparation": "A equipe disputou a temporada de 1979 (15 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
-        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1979 aguardam vinculação a ficha técnica primária acessível.",
-        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1979 destacaram-se Jody Scheckter (51 pts, 3 vitória(s)), Gilles Villeneuve (47 pts, 3 vitória(s)). No balanço oficial da equipe em 1979, somou 113 ponto(s), 6 vitória(s) e 13 pódio(s).",
+        "context": "Na temporada de 1979 (15 etapa(s) no calendário), Scuderia Ferrari (sediada em Maranello, Itália) conquistou o Campeonato Mundial de Construtores com propulsores Ferrari, somando 113 ponto(s), 6 vitória(s) e 13 pódio(s).",
+        "preparation": "A campanha campeã de 1979 abrangeu 15 etapa(s) oficial(is) em um calendário de 15 Grandes Prêmios, operando com fornecimento de motores Ferrari.",
+        "technical": "Fornecedor de motor registrado para 1979: Ferrari. Especificações detalhadas de chassi, projetistas e evolução aerodinâmica permanecem pendentes de vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "A formação campeã de Scuderia Ferrari em 1979 contou com Gilles Villeneuve (47 pts, 3 vitória(s)); Jody Scheckter (51 pts, 3 vitória(s)). Etapa 3 (Kyalami): vitória de Gilles Villeneuve (9 ponto(s)). No balanço consolidado da temporada, a equipe alcançou 6 vitória(s), 13 pódio(s) e 113 ponto(s).",
         "campaign_highlights": [
           {
-            "gp": "Campeonato de Construtores de 1979",
-            "summary": "1º lugar com 113 ponto(s), 6 vitória(s) e 13 pódio(s) na temporada (15 etapa(s) no calendário)."
+            "round": 3,
+            "gp": "South African Grand Prix",
+            "summary": "Etapa 3 (Kyalami): vitória de Gilles Villeneuve (9 ponto(s))."
+          },
+          {
+            "round": 4,
+            "gp": "United States Grand Prix West",
+            "summary": "Etapa 4 (Long Beach): vitória de Gilles Villeneuve (9 ponto(s))."
+          },
+          {
+            "round": 6,
+            "gp": "Belgian Grand Prix",
+            "summary": "Etapa 6 (Zolder): vitória de Jody Scheckter (9 ponto(s))."
           }
         ],
-        "legacy": "Scuderia Ferrari finalizou a temporada de 1979 na 1ª colocação do Campeonato de Construtores com 113 ponto(s)."
+        "legacy": "O título do Campeonato Mundial de Construtores de 1979 consolidou a temporada vitoriosa de Scuderia Ferrari (113 ponto(s), 6 vitória(s) e 13 pódio(s) em 15 etapa(s)), permanecendo como marco central da equipe na história da Fórmula 1."
       },
-      "editorial_notes": "Registro em status partial: posição (1º), pontos (113), vitórias (6) e pódios (13) em 1979 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "editorial_notes": "Registro em status partial (campeã de construtores de 1979): título mundial (1º), pontos (113), vitórias (6), pódios (13), pilotos, sede, motorização e destaques de GP são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
       "photos": [],
       "sources": [
         {
           "title": "1979 Constructor Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1979/team",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1979 Race Results",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1979/races",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1979 Driver Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1979/drivers",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1979 F1 World Championship",
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/1979-f1-world-championship/",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1979 F1 Results & Entries",
+          "publisher": "OldRacingCars",
+          "url": "https://www.oldracingcars.com/f1/results/1979/",
+          "accessed_at": "2026-12-29"
         }
       ]
     },

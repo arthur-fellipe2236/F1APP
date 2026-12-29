@@ -1,6 +1,6 @@
 {
   "season": 1983,
-  "updated_at": "2026-12-28",
+  "updated_at": "2026-12-29",
   "teams": {
     "Ferrari": {
       "team_key": "Ferrari",
@@ -9,48 +9,65 @@
       "identity_override": {
         "official_name": "Scuderia Ferrari",
         "base": "Maranello, Itália",
-        "engine": "Aguardando ficha técnica primária acessível"
+        "engine": "Ferrari (especificação detalhada pendente de ficha técnica)"
       },
       "headline": "Scuderia Ferrari conquista o Campeonato de Construtores de 1983 com 89 ponto(s) e 4 vitória(s).",
       "sections": {
-        "context": "Temporada de 15 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1983. Scuderia Ferrari integrou a classificação oficial de construtores da temporada com pontuação positiva.",
-        "preparation": "A equipe disputou a temporada de 1983 (15 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
-        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1983 aguardam vinculação a ficha técnica primária acessível.",
-        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1983 destacaram-se René Arnoux (49 pts, 3 vitória(s)), Patrick Tambay (40 pts, 1 vitória(s)). No balanço oficial da equipe em 1983, somou 89 ponto(s), 4 vitória(s) e 12 pódio(s).",
+        "context": "Na temporada de 1983 (15 etapa(s) no calendário), Scuderia Ferrari (sediada em Maranello, Itália) conquistou o Campeonato Mundial de Construtores com propulsores Ferrari, somando 89 ponto(s), 4 vitória(s) e 12 pódio(s).",
+        "preparation": "A campanha campeã de 1983 abrangeu 15 etapa(s) oficial(is) em um calendário de 15 Grandes Prêmios, operando com fornecimento de motores Ferrari.",
+        "technical": "Fornecedor de motor registrado para 1983: Ferrari. Especificações detalhadas de chassi, projetistas e evolução aerodinâmica permanecem pendentes de vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "A formação campeã de Scuderia Ferrari em 1983 contou com Patrick Tambay (40 pts, 1 vitória(s)); René Arnoux (49 pts, 3 vitória(s)). Etapa 4 (Autodromo Enzo e Dino Ferrari): vitória de Patrick Tambay (9 ponto(s)). No balanço consolidado da temporada, a equipe alcançou 4 vitória(s), 12 pódio(s) e 89 ponto(s).",
         "campaign_highlights": [
           {
-            "gp": "Campeonato de Construtores de 1983",
-            "summary": "1º lugar com 89 ponto(s), 4 vitória(s) e 12 pódio(s) na temporada (15 etapa(s) no calendário)."
+            "round": 4,
+            "gp": "San Marino Grand Prix",
+            "summary": "Etapa 4 (Autodromo Enzo e Dino Ferrari): vitória de Patrick Tambay (9 ponto(s))."
+          },
+          {
+            "round": 8,
+            "gp": "Canadian Grand Prix",
+            "summary": "Etapa 8 (Circuit Gilles Villeneuve): vitória de René Arnoux (9 ponto(s))."
+          },
+          {
+            "round": 10,
+            "gp": "German Grand Prix",
+            "summary": "Etapa 10 (Hockenheimring): vitória de René Arnoux (9 ponto(s))."
           }
         ],
-        "legacy": "Scuderia Ferrari finalizou a temporada de 1983 na 1ª colocação do Campeonato de Construtores com 89 ponto(s)."
+        "legacy": "O título do Campeonato Mundial de Construtores de 1983 consolidou a temporada vitoriosa de Scuderia Ferrari (89 ponto(s), 4 vitória(s) e 12 pódio(s) em 15 etapa(s)), permanecendo como marco central da equipe na história da Fórmula 1."
       },
-      "editorial_notes": "Registro em status partial: posição (1º), pontos (89), vitórias (4) e pódios (12) em 1983 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "editorial_notes": "Registro em status partial (campeã de construtores de 1983): título mundial (1º), pontos (89), vitórias (4), pódios (12), pilotos, sede, motorização e destaques de GP são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
       "photos": [],
       "sources": [
         {
           "title": "1983 Constructor Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1983/team",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1983 Race Results",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1983/races",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1983 Driver Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1983/drivers",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1983 F1 World Championship",
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/1983-f1-world-championship/",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1983 F1 Results & Entries",
+          "publisher": "OldRacingCars",
+          "url": "https://www.oldracingcars.com/f1/results/1983/",
+          "accessed_at": "2026-12-29"
         }
       ]
     },

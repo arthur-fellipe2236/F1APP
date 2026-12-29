@@ -1,6 +1,6 @@
 {
   "season": 1980,
-  "updated_at": "2026-12-28",
+  "updated_at": "2026-12-29",
   "teams": {
     "Williams": {
       "team_key": "Williams",
@@ -9,48 +9,65 @@
       "identity_override": {
         "official_name": "Williams Grand Prix Engineering",
         "base": "Didcot, Reino Unido",
-        "engine": "Aguardando ficha técnica primária acessível"
+        "engine": "Ford Cosworth (especificação detalhada pendente de ficha técnica)"
       },
       "headline": "Williams Grand Prix Engineering conquista o Campeonato de Construtores de 1980 com 120 ponto(s) e 6 vitória(s).",
       "sections": {
-        "context": "Temporada de 14 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1980. Williams Grand Prix Engineering integrou a classificação oficial de construtores da temporada com pontuação positiva.",
-        "preparation": "A equipe disputou a temporada de 1980 (14 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
-        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1980 aguardam vinculação a ficha técnica primária acessível.",
-        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1980 destacaram-se Alan Jones (67 pts, 5 vitória(s)), Carlos Reutemann (42 pts, 1 vitória(s)), Rupert Keegan (0 pts, 0 vitória(s)). No balanço oficial da equipe em 1980, somou 120 ponto(s), 6 vitória(s) e 18 pódio(s).",
+        "context": "Na temporada de 1980 (14 etapa(s) no calendário), Williams Grand Prix Engineering (sediada em Didcot, Reino Unido) conquistou o Campeonato Mundial de Construtores com propulsores Ford Cosworth, somando 120 ponto(s), 6 vitória(s) e 18 pódio(s).",
+        "preparation": "A campanha campeã de 1980 abrangeu 14 etapa(s) oficial(is) em um calendário de 14 Grandes Prêmios, operando com fornecimento de motores Ford Cosworth.",
+        "technical": "Fornecedor de motor registrado para 1980: Ford Cosworth. Especificações detalhadas de chassi, projetistas e evolução aerodinâmica permanecem pendentes de vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "A formação campeã de Williams Grand Prix Engineering em 1980 contou com Alan Jones (67 pts, 5 vitória(s)); Carlos Reutemann (42 pts, 1 vitória(s)); Rupert Keegan (0 pts, 0 vitória(s)). Etapa 1 (Autódromo Juan y Oscar Gálvez): vitória de Alan Jones (9 ponto(s)). No balanço consolidado da temporada, a equipe alcançou 6 vitória(s), 18 pódio(s) e 120 ponto(s).",
         "campaign_highlights": [
           {
-            "gp": "Campeonato de Construtores de 1980",
-            "summary": "1º lugar com 120 ponto(s), 6 vitória(s) e 18 pódio(s) na temporada (14 etapa(s) no calendário)."
+            "round": 1,
+            "gp": "Argentine Grand Prix",
+            "summary": "Etapa 1 (Autódromo Juan y Oscar Gálvez): vitória de Alan Jones (9 ponto(s))."
+          },
+          {
+            "round": 6,
+            "gp": "Monaco Grand Prix",
+            "summary": "Etapa 6 (Circuit de Monaco): vitória de Carlos Reutemann (9 ponto(s))."
+          },
+          {
+            "round": 7,
+            "gp": "French Grand Prix",
+            "summary": "Etapa 7 (Circuit Paul Ricard): vitória de Alan Jones (9 ponto(s))."
           }
         ],
-        "legacy": "Williams Grand Prix Engineering finalizou a temporada de 1980 na 1ª colocação do Campeonato de Construtores com 120 ponto(s)."
+        "legacy": "O título do Campeonato Mundial de Construtores de 1980 consolidou a temporada vitoriosa de Williams Grand Prix Engineering (120 ponto(s), 6 vitória(s) e 18 pódio(s) em 14 etapa(s)), permanecendo como marco central da equipe na história da Fórmula 1."
       },
-      "editorial_notes": "Registro em status partial: posição (1º), pontos (120), vitórias (6) e pódios (18) em 1980 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "editorial_notes": "Registro em status partial (campeã de construtores de 1980): título mundial (1º), pontos (120), vitórias (6), pódios (18), pilotos, sede, motorização e destaques de GP são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
       "photos": [],
       "sources": [
         {
           "title": "1980 Constructor Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1980/team",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1980 Race Results",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1980/races",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1980 Driver Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1980/drivers",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1980 F1 World Championship",
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/1980-f1-world-championship/",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1980 F1 Results & Entries",
+          "publisher": "OldRacingCars",
+          "url": "https://www.oldracingcars.com/f1/results/1980/",
+          "accessed_at": "2026-12-29"
         }
       ]
     },

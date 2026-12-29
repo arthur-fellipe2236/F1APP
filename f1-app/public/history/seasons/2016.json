@@ -1,6 +1,6 @@
 {
   "season": 2016,
-  "updated_at": "2026-12-28",
+  "updated_at": "2026-12-29",
   "teams": {
     "Mercedes": {
       "team_key": "Mercedes",
@@ -9,48 +9,59 @@
       "identity_override": {
         "official_name": "Mercedes",
         "base": "Brackley, Alemanha",
-        "engine": "Aguardando ficha técnica primária acessível"
+        "engine": "Mercedes (especificação detalhada pendente de ficha técnica)"
       },
       "headline": "Mercedes conquista o Campeonato de Construtores de 2016 com 765 ponto(s) e 19 vitória(s).",
       "sections": {
-        "context": "Temporada de 21 etapa(s) do Campeonato de Construtores da Fórmula 1 em 2016. Mercedes integrou a classificação oficial de construtores da temporada com pontuação positiva.",
-        "preparation": "A equipe disputou a temporada de 2016 (21 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
-        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 2016 aguardam vinculação a ficha técnica primária acessível.",
-        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 2016 destacaram-se Nico Rosberg (385 pts, 9 vitória(s)), Lewis Hamilton (380 pts, 10 vitória(s)). No balanço oficial da equipe em 2016, somou 765 ponto(s), 19 vitória(s) e 33 pódio(s).",
+        "context": "Na temporada de 2016 (21 etapa(s) no calendário), Mercedes (sediada em Brackley, Alemanha) conquistou o Campeonato Mundial de Construtores com propulsores Mercedes, somando 765 ponto(s), 19 vitória(s) e 33 pódio(s).",
+        "preparation": "A campanha campeã de 2016 abrangeu 21 etapa(s) oficial(is) em um calendário de 21 Grandes Prêmios, operando com fornecimento de motores Mercedes.",
+        "technical": "Fornecedor de motor registrado para 2016: Mercedes. Especificações detalhadas de chassi, projetistas e evolução aerodinâmica permanecem pendentes de vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "A formação campeã de Mercedes em 2016 contou com Nico Rosberg (385 pts, 9 vitória(s)); Lewis Hamilton (380 pts, 10 vitória(s)). Etapa 1 (Albert Park Grand Prix Circuit): vitória de Nico Rosberg (25 ponto(s)). No balanço consolidado da temporada, a equipe alcançou 19 vitória(s), 33 pódio(s) e 765 ponto(s).",
         "campaign_highlights": [
           {
-            "gp": "Campeonato de Construtores de 2016",
-            "summary": "1º lugar com 765 ponto(s), 19 vitória(s) e 33 pódio(s) na temporada (21 etapa(s) no calendário)."
+            "round": 1,
+            "gp": "Australian Grand Prix",
+            "summary": "Etapa 1 (Albert Park Grand Prix Circuit): vitória de Nico Rosberg (25 ponto(s))."
+          },
+          {
+            "round": 2,
+            "gp": "Bahrain Grand Prix",
+            "summary": "Etapa 2 (Bahrain International Circuit): vitória de Nico Rosberg (25 ponto(s))."
+          },
+          {
+            "round": 3,
+            "gp": "Chinese Grand Prix",
+            "summary": "Etapa 3 (Shanghai International Circuit): vitória de Nico Rosberg (25 ponto(s))."
           }
         ],
-        "legacy": "Mercedes finalizou a temporada de 2016 na 1ª colocação do Campeonato de Construtores com 765 ponto(s)."
+        "legacy": "O título do Campeonato Mundial de Construtores de 2016 consolidou a temporada vitoriosa de Mercedes (765 ponto(s), 19 vitória(s) e 33 pódio(s) em 21 etapa(s)), permanecendo como marco central da equipe na história da Fórmula 1."
       },
-      "editorial_notes": "Registro em status partial: posição (1º), pontos (765), vitórias (19) e pódios (33) em 2016 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "editorial_notes": "Registro em status partial (campeã de construtores de 2016): título mundial (1º), pontos (765), vitórias (19), pódios (33), pilotos, sede, motorização e destaques de GP são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
       "photos": [],
       "sources": [
         {
           "title": "2016 Constructor Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/2016/team",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "2016 Race Results",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/2016/races",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "2016 Driver Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/2016/drivers",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "2016 F1 World Championship",
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/2016-f1-world-championship/",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         }
       ]
     },

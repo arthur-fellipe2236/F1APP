@@ -9,48 +9,59 @@
       "identity_override": {
         "official_name": "Williams",
         "base": "Grove, Reino Unido",
-        "engine": "Aguardando ficha técnica primária acessível"
+        "engine": "Renault (especificação detalhada pendente de ficha técnica)"
       },
       "headline": "Williams conquista o Campeonato de Construtores de 1996 com 175 ponto(s) e 12 vitória(s).",
       "sections": {
-        "context": "Temporada de 16 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1996. Williams integrou a classificação oficial de construtores da temporada com pontuação positiva.",
-        "preparation": "A equipe disputou a temporada de 1996 (16 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
-        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1996 aguardam vinculação a ficha técnica primária acessível.",
-        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1996 destacaram-se Damon Hill (97 pts, 8 vitória(s)), Jacques Villeneuve (78 pts, 4 vitória(s)). No balanço oficial da equipe em 1996, somou 175 ponto(s), 12 vitória(s) e 21 pódio(s).",
+        "context": "Na temporada de 1996 (16 etapa(s) no calendário), Williams (sediada em Grove, Reino Unido) conquistou o Campeonato Mundial de Construtores com propulsores Renault, somando 175 ponto(s), 12 vitória(s) e 21 pódio(s).",
+        "preparation": "A campanha campeã de 1996 abrangeu 16 etapa(s) oficial(is) em um calendário de 16 Grandes Prêmios, operando com fornecimento de motores Renault.",
+        "technical": "Fornecedor de motor registrado para 1996: Renault. Especificações detalhadas de chassi, projetistas e evolução aerodinâmica permanecem pendentes de vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "A formação campeã de Williams em 1996 contou com Damon Hill (97 pts, 8 vitória(s)); Jacques Villeneuve (78 pts, 4 vitória(s)). Etapa 1 (Albert Park Grand Prix Circuit): vitória de Damon Hill (10 ponto(s)). No balanço consolidado da temporada, a equipe alcançou 12 vitória(s), 21 pódio(s) e 175 ponto(s).",
         "campaign_highlights": [
           {
-            "gp": "Campeonato de Construtores de 1996",
-            "summary": "1º lugar com 175 ponto(s), 12 vitória(s) e 21 pódio(s) na temporada (16 etapa(s) no calendário)."
+            "round": 1,
+            "gp": "Australian Grand Prix",
+            "summary": "Etapa 1 (Albert Park Grand Prix Circuit): vitória de Damon Hill (10 ponto(s))."
+          },
+          {
+            "round": 2,
+            "gp": "Brazilian Grand Prix",
+            "summary": "Etapa 2 (Autódromo José Carlos Pace): vitória de Damon Hill (10 ponto(s))."
+          },
+          {
+            "round": 3,
+            "gp": "Argentine Grand Prix",
+            "summary": "Etapa 3 (Autódromo Juan y Oscar Gálvez): vitória de Damon Hill (10 ponto(s))."
           }
         ],
-        "legacy": "Williams finalizou a temporada de 1996 na 1ª colocação do Campeonato de Construtores com 175 ponto(s)."
+        "legacy": "O título do Campeonato Mundial de Construtores de 1996 consolidou a temporada vitoriosa de Williams (175 ponto(s), 12 vitória(s) e 21 pódio(s) em 16 etapa(s)), permanecendo como marco central da equipe na história da Fórmula 1."
       },
-      "editorial_notes": "Registro em status partial: posição (1º), pontos (175), vitórias (12) e pódios (21) em 1996 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "editorial_notes": "Registro em status partial (campeã de construtores de 1996): título mundial (1º), pontos (175), vitórias (12), pódios (21), pilotos, sede, motorização e destaques de GP são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
       "photos": [],
       "sources": [
         {
           "title": "1996 Constructor Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1996/team",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1996 Race Results",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1996/races",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1996 Driver Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1996/drivers",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1996 F1 World Championship",
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/1996-f1-world-championship/",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         }
       ]
     },

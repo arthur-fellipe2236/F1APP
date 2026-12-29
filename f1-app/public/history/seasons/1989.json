@@ -9,48 +9,59 @@
       "identity_override": {
         "official_name": "McLaren International",
         "base": "Woking, Reino Unido",
-        "engine": "Aguardando ficha técnica primária acessível"
+        "engine": "Honda (especificação detalhada pendente de ficha técnica)"
       },
       "headline": "McLaren International conquista o Campeonato de Construtores de 1989 com 141 ponto(s) e 10 vitória(s).",
       "sections": {
-        "context": "Temporada de 16 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1989. McLaren International integrou a classificação oficial de construtores da temporada com pontuação positiva.",
-        "preparation": "A equipe disputou a temporada de 1989 (16 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
-        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1989 aguardam vinculação a ficha técnica primária acessível.",
-        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1989 destacaram-se Alain Prost (76 pts, 4 vitória(s)), Ayrton Senna (60 pts, 6 vitória(s)). No balanço oficial da equipe em 1989, somou 141 ponto(s), 10 vitória(s) e 18 pódio(s).",
+        "context": "Na temporada de 1989 (16 etapa(s) no calendário), McLaren International (sediada em Woking, Reino Unido) conquistou o Campeonato Mundial de Construtores com propulsores Honda, somando 141 ponto(s), 10 vitória(s) e 18 pódio(s).",
+        "preparation": "A campanha campeã de 1989 abrangeu 16 etapa(s) oficial(is) em um calendário de 16 Grandes Prêmios, operando com fornecimento de motores Honda.",
+        "technical": "Fornecedor de motor registrado para 1989: Honda. Especificações detalhadas de chassi, projetistas e evolução aerodinâmica permanecem pendentes de vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "A formação campeã de McLaren International em 1989 contou com Alain Prost (76 pts, 4 vitória(s)); Ayrton Senna (60 pts, 6 vitória(s)). Etapa 2 (Autodromo Enzo e Dino Ferrari): vitória de Ayrton Senna (9 ponto(s)). No balanço consolidado da temporada, a equipe alcançou 10 vitória(s), 18 pódio(s) e 141 ponto(s).",
         "campaign_highlights": [
           {
-            "gp": "Campeonato de Construtores de 1989",
-            "summary": "1º lugar com 141 ponto(s), 10 vitória(s) e 18 pódio(s) na temporada (16 etapa(s) no calendário)."
+            "round": 2,
+            "gp": "San Marino Grand Prix",
+            "summary": "Etapa 2 (Autodromo Enzo e Dino Ferrari): vitória de Ayrton Senna (9 ponto(s))."
+          },
+          {
+            "round": 3,
+            "gp": "Monaco Grand Prix",
+            "summary": "Etapa 3 (Circuit de Monaco): vitória de Ayrton Senna (9 ponto(s))."
+          },
+          {
+            "round": 4,
+            "gp": "Mexican Grand Prix",
+            "summary": "Etapa 4 (Autódromo Hermanos Rodríguez): vitória de Ayrton Senna (9 ponto(s))."
           }
         ],
-        "legacy": "McLaren International finalizou a temporada de 1989 na 1ª colocação do Campeonato de Construtores com 141 ponto(s)."
+        "legacy": "O título do Campeonato Mundial de Construtores de 1989 consolidou a temporada vitoriosa de McLaren International (141 ponto(s), 10 vitória(s) e 18 pódio(s) em 16 etapa(s)), permanecendo como marco central da equipe na história da Fórmula 1."
       },
-      "editorial_notes": "Registro em status partial: posição (1º), pontos (141), vitórias (10) e pódios (18) em 1989 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "editorial_notes": "Registro em status partial (campeã de construtores de 1989): título mundial (1º), pontos (141), vitórias (10), pódios (18), pilotos, sede, motorização e destaques de GP são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
       "photos": [],
       "sources": [
         {
           "title": "1989 Constructor Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1989/team",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1989 Race Results",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1989/races",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1989 Driver Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1989/drivers",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1989 F1 World Championship",
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/1989-f1-world-championship/",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         }
       ]
     },

@@ -1,6 +1,6 @@
 {
   "season": 1960,
-  "updated_at": "2026-12-28",
+  "updated_at": "2026-12-29",
   "teams": {
     "Cooper": {
       "team_key": "Cooper",
@@ -13,44 +13,61 @@
       },
       "headline": "Cooper Car Company conquista o Campeonato de Construtores de 1960 com 48 pontos e 6 vitória(s).",
       "sections": {
-        "context": "Última temporada do regulamento de motores aspirados de 2,5 litros no Campeonato de Construtores da Fórmula 1. Cooper Car Company integrou a classificação oficial de equipes com pontuação positiva.",
-        "preparation": "A equipe disputou 9 etapa(s) válida(s) do calendário de 1960 no Campeonato de Construtores.",
-        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1960 aguardam vinculação a ficha técnica primária acessível.",
-        "drivers_and_episodes": "Entre os principais pontuadores ligados à equipe na classificação de pilotos de 1960 destacaram-se Jack Brabham (43 pts, 5 vitória(s)), Bruce McLaren (34 pts, 1 vitória(s)), Phil Hill (16 pts, 1 vitória(s)). No balanço de equipe da temporada, somou 48 pontos, 6 vitória(s) e 15 pódio(s).",
+        "context": "Na temporada de 1960 (10 etapa(s) no calendário), Cooper Car Company (sediada em Surbiton, Reino Unido) conquistou o Campeonato Mundial de Construtores, somando 48 ponto(s), 6 vitória(s) e 15 pódio(s).",
+        "preparation": "A campanha campeã de 1960 abrangeu 9 etapa(s) oficial(is) em um calendário de 10 Grandes Prêmios.",
+        "technical": "Fornecedor de motor registrado para 1960: não informado. Especificações detalhadas de chassi, projetistas e evolução aerodinâmica permanecem pendentes de vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "A formação campeã de Cooper Car Company em 1960 contou com Bruce McLaren (34 pts, 1 vitória(s)); Stirling Moss; Maurice Trintignant (0 pts, 0 vitória(s)); Carlos Menditeguy (3 pts, 0 vitória(s)); Tony Brooks (7 pts, 0 vitória(s)); Jack Brabham (43 pts, 5 vitória(s)); Henry Taylor (3 pts, 0 vitória(s)); Carel Godin de Beaufort (0 pts, 0 vitória(s)); Olivier Gendebien (10 pts, 0 vitória(s)); Lucien Bianchi (1 pts, 0 vitória(s)); Bruce Halford (0 pts, 0 vitória(s)); Masten Gregory (0 pts, 0 vitória(s)); Ian Burgess (0 pts, 0 vitória(s)); Mário de Araújo Cabral (0 pts, 0 vitória(s)); Giulio Cabianca (3 pts, 0 vitória(s)); Piero Drogo (0 pts, 0 vitória(s)); Wolfgang Seidel (0 pts, 0 vitória(s)); Phil Hill (16 pts, 1 vitória(s)); Roy Salvadori (0 pts, 0 vitória(s)); Wolfgang von Trips (10 pts, 0 vitória(s)); Ron Flockhart (1 pts, 0 vitória(s)); Brian Naylor (0 pts, 0 vitória(s)); Chris Bristow (0 pts, 0 vitória(s)); Pete Lovely (0 pts, 0 vitória(s)); Roberto Bonomi (0 pts, 0 vitória(s)); Alfonso Thiele (0 pts, 0 vitória(s)); Gino Munaron (0 pts, 0 vitória(s)); Giorgio Scarlatti (0 pts, 0 vitória(s)); Vic Wilson (0 pts, 0 vitória(s)); Harry Schell (0 pts, 0 vitória(s)); Arthur Owen (0 pts, 0 vitória(s)); Lance Reventlow (0 pts, 0 vitória(s)); Jack Fairman (0 pts, 0 vitória(s)); Keith Greene (0 pts, 0 vitória(s)). Etapa 1 (Autódromo Juan y Oscar Gálvez): vitória de Bruce McLaren (8 ponto(s)). No balanço consolidado da temporada, a equipe alcançou 6 vitória(s), 15 pódio(s) e 48 ponto(s).",
         "campaign_highlights": [
           {
-            "gp": "Campeonato de Construtores de 1960",
-            "summary": "1º lugar com 48 pontos, 6 vitória(s) e 15 pódio(s) em 9 etapa(s) registrada(s)."
+            "round": 1,
+            "gp": "Argentine Grand Prix",
+            "summary": "Etapa 1 (Autódromo Juan y Oscar Gálvez): vitória de Bruce McLaren (8 ponto(s))."
+          },
+          {
+            "round": 4,
+            "gp": "Dutch Grand Prix",
+            "summary": "Etapa 4 (Circuit Park Zandvoort): vitória de Jack Brabham (8 ponto(s))."
+          },
+          {
+            "round": 5,
+            "gp": "Belgian Grand Prix",
+            "summary": "Etapa 5 (Circuit de Spa-Francorchamps): vitória de Jack Brabham (8 ponto(s))."
           }
         ],
-        "legacy": "Cooper Car Company finalizou a temporada de 1960 na 1ª colocação do Campeonato de Construtores com 48 pontos."
+        "legacy": "O título do Campeonato Mundial de Construtores de 1960 consolidou a temporada vitoriosa de Cooper Car Company (48 ponto(s), 6 vitória(s) e 15 pódio(s) em 9 etapa(s)), permanecendo como marco central da equipe na história da Fórmula 1."
       },
-      "editorial_notes": "Registro em status partial: posição (1º), pontos (48), vitórias (6), pódios (15) e pilotos de 1960 são comprovados pelas fontes oficiais citadas; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "editorial_notes": "Registro em status partial (campeã de construtores de 1960): título mundial (1º), pontos (48), vitórias (6), pódios (15), pilotos, sede e destaques de GP são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
       "photos": [],
       "sources": [
         {
           "title": "1960 Constructor Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1960/team",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1960 Race Results",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1960/races",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1960 Driver Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1960/drivers",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1960 F1 World Championship",
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/1960-f1-world-championship/",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1960 F1 Results & Entries",
+          "publisher": "OldRacingCars",
+          "url": "https://www.oldracingcars.com/f1/results/1960/",
+          "accessed_at": "2026-12-29"
         }
       ]
     },

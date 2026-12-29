@@ -1,6 +1,6 @@
 {
   "season": 2012,
-  "updated_at": "2026-12-28",
+  "updated_at": "2026-12-29",
   "teams": {
     "Red Bull Racing": {
       "team_key": "Red Bull Racing",
@@ -9,48 +9,59 @@
       "identity_override": {
         "official_name": "Red Bull Racing",
         "base": "Milton Keynes, Reino Unido",
-        "engine": "Aguardando ficha técnica primária acessível"
+        "engine": "Renault (especificação detalhada pendente de ficha técnica)"
       },
       "headline": "Red Bull Racing conquista o Campeonato de Construtores de 2012 com 460 ponto(s) e 7 vitória(s).",
       "sections": {
-        "context": "Temporada de 20 etapa(s) do Campeonato de Construtores da Fórmula 1 em 2012. Red Bull Racing integrou a classificação oficial de construtores da temporada com pontuação positiva.",
-        "preparation": "A equipe disputou a temporada de 2012 (20 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
-        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 2012 aguardam vinculação a ficha técnica primária acessível.",
-        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 2012 destacaram-se Sebastian Vettel (281 pts, 5 vitória(s)), Mark Webber (179 pts, 2 vitória(s)). No balanço oficial da equipe em 2012, somou 460 ponto(s), 7 vitória(s) e 14 pódio(s).",
+        "context": "Na temporada de 2012 (20 etapa(s) no calendário), Red Bull Racing (sediada em Milton Keynes, Reino Unido) conquistou o Campeonato Mundial de Construtores com propulsores Renault, somando 460 ponto(s), 7 vitória(s) e 14 pódio(s).",
+        "preparation": "A campanha campeã de 2012 abrangeu 20 etapa(s) oficial(is) em um calendário de 20 Grandes Prêmios, operando com fornecimento de motores Renault.",
+        "technical": "Fornecedor de motor registrado para 2012: Renault. Especificações detalhadas de chassi, projetistas e evolução aerodinâmica permanecem pendentes de vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "A formação campeã de Red Bull Racing em 2012 contou com Sebastian Vettel (281 pts, 5 vitória(s)); Mark Webber (179 pts, 2 vitória(s)). Etapa 4 (Bahrain International Circuit): vitória de Sebastian Vettel (25 ponto(s)). No balanço consolidado da temporada, a equipe alcançou 7 vitória(s), 14 pódio(s) e 460 ponto(s).",
         "campaign_highlights": [
           {
-            "gp": "Campeonato de Construtores de 2012",
-            "summary": "1º lugar com 460 ponto(s), 7 vitória(s) e 14 pódio(s) na temporada (20 etapa(s) no calendário)."
+            "round": 4,
+            "gp": "Bahrain Grand Prix",
+            "summary": "Etapa 4 (Bahrain International Circuit): vitória de Sebastian Vettel (25 ponto(s))."
+          },
+          {
+            "round": 6,
+            "gp": "Monaco Grand Prix",
+            "summary": "Etapa 6 (Circuit de Monaco): vitória de Mark Webber (25 ponto(s))."
+          },
+          {
+            "round": 9,
+            "gp": "British Grand Prix",
+            "summary": "Etapa 9 (Silverstone Circuit): vitória de Mark Webber (25 ponto(s))."
           }
         ],
-        "legacy": "Red Bull Racing finalizou a temporada de 2012 na 1ª colocação do Campeonato de Construtores com 460 ponto(s)."
+        "legacy": "O título do Campeonato Mundial de Construtores de 2012 consolidou a temporada vitoriosa de Red Bull Racing (460 ponto(s), 7 vitória(s) e 14 pódio(s) em 20 etapa(s)), permanecendo como marco central da equipe na história da Fórmula 1."
       },
-      "editorial_notes": "Registro em status partial: posição (1º), pontos (460), vitórias (7) e pódios (14) em 2012 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "editorial_notes": "Registro em status partial (campeã de construtores de 2012): título mundial (1º), pontos (460), vitórias (7), pódios (14), pilotos, sede, motorização e destaques de GP são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
       "photos": [],
       "sources": [
         {
           "title": "2012 Constructor Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/2012/team",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "2012 Race Results",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/2012/races",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "2012 Driver Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/2012/drivers",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "2012 F1 World Championship",
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/2012-f1-world-championship/",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         }
       ]
     },

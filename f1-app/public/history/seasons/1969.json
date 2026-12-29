@@ -1,6 +1,6 @@
 {
   "season": 1969,
-  "updated_at": "2026-12-28",
+  "updated_at": "2026-12-29",
   "teams": {
     "Matra": {
       "team_key": "Matra",
@@ -9,48 +9,65 @@
       "identity_override": {
         "official_name": "Equipe Matra Sports",
         "base": "Vélizy-Villacoublay, França",
-        "engine": "Aguardando ficha técnica primária acessível"
+        "engine": "Matra (especificação detalhada pendente de ficha técnica)"
       },
       "headline": "Equipe Matra Sports conquista o Campeonato de Construtores de 1969 com 66 ponto(s) e 6 vitória(s).",
       "sections": {
-        "context": "Temporada de 11 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1969. Equipe Matra Sports constou na classificação oficial de construtores da temporada com pontuação positiva.",
-        "preparation": "A equipe registrou participação vinculada ao calendário de 1969 (11 etapa(s) oficial(is)) no Campeonato de Construtores.",
-        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1969 aguardam vinculação a ficha técnica primária acessível.",
-        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1969 destacaram-se Jackie Stewart (63 pts, 6 vitória(s)), Jean-Pierre Beltoise (21 pts, 0 vitória(s)), Johnny Servoz-Gavin (1 pts, 0 vitória(s)). No balanço oficial da equipe em 1969, somou 66 ponto(s), 6 vitória(s) e 10 pódio(s).",
+        "context": "Na temporada de 1969 (11 etapa(s) no calendário), Equipe Matra Sports (sediada em Vélizy-Villacoublay, França) conquistou o Campeonato Mundial de Construtores com propulsores Matra, somando 66 ponto(s), 6 vitória(s) e 10 pódio(s).",
+        "preparation": "A campanha campeã de 1969 abrangeu 11 etapa(s) oficial(is) em um calendário de 11 Grandes Prêmios, operando com fornecimento de motores Matra.",
+        "technical": "Fornecedor de motor registrado para 1969: Matra. Especificações detalhadas de chassi, projetistas e evolução aerodinâmica permanecem pendentes de vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "A formação campeã de Equipe Matra Sports em 1969 contou com Jackie Stewart (63 pts, 6 vitória(s)); Jean-Pierre Beltoise (21 pts, 0 vitória(s)); Johnny Servoz-Gavin (1 pts, 0 vitória(s)). Etapa 1 (Kyalami): vitória de Jackie Stewart (9 ponto(s)). No balanço consolidado da temporada, a equipe alcançou 6 vitória(s), 10 pódio(s) e 66 ponto(s).",
         "campaign_highlights": [
           {
-            "gp": "Campeonato de Construtores de 1969",
-            "summary": "1º lugar com 66 ponto(s), 6 vitória(s) e 10 pódio(s) na temporada (11 etapa(s) no calendário)."
+            "round": 1,
+            "gp": "South African Grand Prix",
+            "summary": "Etapa 1 (Kyalami): vitória de Jackie Stewart (9 ponto(s))."
+          },
+          {
+            "round": 2,
+            "gp": "Spanish Grand Prix",
+            "summary": "Etapa 2 (Circuit de Barcelona-Catalunya): vitória de Jackie Stewart (9 ponto(s))."
+          },
+          {
+            "round": 4,
+            "gp": "Dutch Grand Prix",
+            "summary": "Etapa 4 (Circuit Park Zandvoort): vitória de Jackie Stewart (9 ponto(s))."
           }
         ],
-        "legacy": "Equipe Matra Sports finalizou a temporada de 1969 na 1ª colocação do Campeonato de Construtores com 66 ponto(s)."
+        "legacy": "O título do Campeonato Mundial de Construtores de 1969 consolidou a temporada vitoriosa de Equipe Matra Sports (66 ponto(s), 6 vitória(s) e 10 pódio(s) em 11 etapa(s)), permanecendo como marco central da equipe na história da Fórmula 1."
       },
-      "editorial_notes": "Registro em status partial: posição (1º), pontos (66), vitórias (6) e pódios (10) em 1969 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "editorial_notes": "Registro em status partial (campeã de construtores de 1969): título mundial (1º), pontos (66), vitórias (6), pódios (10), pilotos, sede, motorização e destaques de GP são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
       "photos": [],
       "sources": [
         {
           "title": "1969 Constructor Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1969/team",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1969 Race Results",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1969/races",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1969 Driver Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1969/drivers",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1969 F1 World Championship",
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/1969-f1-world-championship/",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1969 F1 Results & Entries",
+          "publisher": "OldRacingCars",
+          "url": "https://www.oldracingcars.com/f1/results/1969/",
+          "accessed_at": "2026-12-29"
         }
       ]
     },

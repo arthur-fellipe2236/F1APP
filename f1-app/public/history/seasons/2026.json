@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "updated_at": "2026-12-28",
+  "updated_at": "2026-12-29",
   "teams": {
     "Mercedes": {
       "team_key": "Mercedes",
@@ -9,48 +9,59 @@
       "identity_override": {
         "official_name": "Mercedes",
         "base": "Brackley, Alemanha",
-        "engine": "Aguardando ficha técnica primária acessível"
+        "engine": "Mercedes (especificação detalhada pendente de ficha técnica)"
       },
       "headline": "Mercedes conquista o Campeonato de Construtores de 2026 com 734 ponto(s) e 13 vitória(s).",
       "sections": {
-        "context": "Temporada de 23 etapa(s) do Campeonato de Construtores da Fórmula 1 em 2026. Mercedes integrou a classificação oficial de construtores da temporada com pontuação positiva.",
-        "preparation": "A equipe disputou a temporada de 2026 (23 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
-        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 2026 aguardam vinculação a ficha técnica primária acessível.",
-        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 2026 destacaram-se Andrea Kimi Antonelli (442 pts, 10 vitória(s)), George Russell (292 pts, 3 vitória(s)). No balanço oficial da equipe em 2026, somou 734 ponto(s), 13 vitória(s) e 27 pódio(s).",
+        "context": "Na temporada de 2026 (23 etapa(s) no calendário), Mercedes (sediada em Brackley, Alemanha) conquistou o Campeonato Mundial de Construtores com propulsores Mercedes, somando 734 ponto(s), 13 vitória(s) e 27 pódio(s).",
+        "preparation": "A campanha campeã de 2026 abrangeu 23 etapa(s) oficial(is) em um calendário de 23 Grandes Prêmios, operando com fornecimento de motores Mercedes.",
+        "technical": "Fornecedor de motor registrado para 2026: Mercedes. Especificações detalhadas de chassi, projetistas e evolução aerodinâmica permanecem pendentes de vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "A formação campeã de Mercedes em 2026 contou com George Russell (292 pts, 3 vitória(s)); Andrea Kimi Antonelli (442 pts, 10 vitória(s)). Etapa 1 (Albert Park Grand Prix Circuit): vitória de George Russell (25 ponto(s)). No balanço consolidado da temporada, a equipe alcançou 13 vitória(s), 27 pódio(s) e 734 ponto(s).",
         "campaign_highlights": [
           {
-            "gp": "Campeonato de Construtores de 2026",
-            "summary": "1º lugar com 734 ponto(s), 13 vitória(s) e 27 pódio(s) na temporada (23 etapa(s) no calendário)."
+            "round": 1,
+            "gp": "Australian Grand Prix",
+            "summary": "Etapa 1 (Albert Park Grand Prix Circuit): vitória de George Russell (25 ponto(s))."
+          },
+          {
+            "round": 2,
+            "gp": "Chinese Grand Prix",
+            "summary": "Etapa 2 (Shanghai International Circuit): vitória de Andrea Kimi Antonelli (25 ponto(s))."
+          },
+          {
+            "round": 3,
+            "gp": "Japanese Grand Prix",
+            "summary": "Etapa 3 (Suzuka Circuit): vitória de Andrea Kimi Antonelli (25 ponto(s))."
           }
         ],
-        "legacy": "Mercedes finalizou a temporada de 2026 na 1ª colocação do Campeonato de Construtores com 734 ponto(s)."
+        "legacy": "O título do Campeonato Mundial de Construtores de 2026 consolidou a temporada vitoriosa de Mercedes (734 ponto(s), 13 vitória(s) e 27 pódio(s) em 23 etapa(s)), permanecendo como marco central da equipe na história da Fórmula 1."
       },
-      "editorial_notes": "Registro em status partial: posição (1º), pontos (734), vitórias (13) e pódios (27) em 2026 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "editorial_notes": "Registro em status partial (campeã de construtores de 2026): título mundial (1º), pontos (734), vitórias (13), pódios (27), pilotos, sede, motorização e destaques de GP são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
       "photos": [],
       "sources": [
         {
           "title": "2026 Constructor Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/2026/team",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "2026 Race Results",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/2026/races",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "2026 Driver Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/2026/drivers",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "2026 F1 World Championship",
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/2026-f1-world-championship/",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         }
       ]
     },

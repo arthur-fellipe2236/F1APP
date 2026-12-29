@@ -9,48 +9,59 @@
       "identity_override": {
         "official_name": "Ferrari",
         "base": "Maranello, Itália",
-        "engine": "Aguardando ficha técnica primária acessível"
+        "engine": "Ferrari (especificação detalhada pendente de ficha técnica)"
       },
       "headline": "Ferrari conquista o Campeonato de Construtores de 2003 com 158 ponto(s) e 8 vitória(s).",
       "sections": {
-        "context": "Temporada de 16 etapa(s) do Campeonato de Construtores da Fórmula 1 em 2003. Ferrari integrou a classificação oficial de construtores da temporada com pontuação positiva.",
-        "preparation": "A equipe disputou a temporada de 2003 (16 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
-        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 2003 aguardam vinculação a ficha técnica primária acessível.",
-        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 2003 destacaram-se Michael Schumacher (93 pts, 6 vitória(s)), Rubens Barrichello (65 pts, 2 vitória(s)). No balanço oficial da equipe em 2003, somou 158 ponto(s), 8 vitória(s) e 16 pódio(s).",
+        "context": "Na temporada de 2003 (16 etapa(s) no calendário), Ferrari (sediada em Maranello, Itália) conquistou o Campeonato Mundial de Construtores com propulsores Ferrari, somando 158 ponto(s), 8 vitória(s) e 16 pódio(s).",
+        "preparation": "A campanha campeã de 2003 abrangeu 16 etapa(s) oficial(is) em um calendário de 16 Grandes Prêmios, operando com fornecimento de motores Ferrari.",
+        "technical": "Fornecedor de motor registrado para 2003: Ferrari. Especificações detalhadas de chassi, projetistas e evolução aerodinâmica permanecem pendentes de vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "A formação campeã de Ferrari em 2003 contou com Michael Schumacher (93 pts, 6 vitória(s)); Rubens Barrichello (65 pts, 2 vitória(s)). Etapa 4 (Autodromo Enzo e Dino Ferrari): vitória de Michael Schumacher (10 ponto(s)). No balanço consolidado da temporada, a equipe alcançou 8 vitória(s), 16 pódio(s) e 158 ponto(s).",
         "campaign_highlights": [
           {
-            "gp": "Campeonato de Construtores de 2003",
-            "summary": "1º lugar com 158 ponto(s), 8 vitória(s) e 16 pódio(s) na temporada (16 etapa(s) no calendário)."
+            "round": 4,
+            "gp": "San Marino Grand Prix",
+            "summary": "Etapa 4 (Autodromo Enzo e Dino Ferrari): vitória de Michael Schumacher (10 ponto(s))."
+          },
+          {
+            "round": 5,
+            "gp": "Spanish Grand Prix",
+            "summary": "Etapa 5 (Circuit de Barcelona-Catalunya): vitória de Michael Schumacher (10 ponto(s))."
+          },
+          {
+            "round": 6,
+            "gp": "Austrian Grand Prix",
+            "summary": "Etapa 6 (Red Bull Ring): vitória de Michael Schumacher (10 ponto(s))."
           }
         ],
-        "legacy": "Ferrari finalizou a temporada de 2003 na 1ª colocação do Campeonato de Construtores com 158 ponto(s)."
+        "legacy": "O título do Campeonato Mundial de Construtores de 2003 consolidou a temporada vitoriosa de Ferrari (158 ponto(s), 8 vitória(s) e 16 pódio(s) em 16 etapa(s)), permanecendo como marco central da equipe na história da Fórmula 1."
       },
-      "editorial_notes": "Registro em status partial: posição (1º), pontos (158), vitórias (8) e pódios (16) em 2003 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "editorial_notes": "Registro em status partial (campeã de construtores de 2003): título mundial (1º), pontos (158), vitórias (8), pódios (16), pilotos, sede, motorização e destaques de GP são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
       "photos": [],
       "sources": [
         {
           "title": "2003 Constructor Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/2003/team",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "2003 Race Results",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/2003/races",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "2003 Driver Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/2003/drivers",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "2003 F1 World Championship",
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/2003-f1-world-championship/",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         }
       ]
     },

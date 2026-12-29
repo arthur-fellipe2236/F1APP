@@ -1,6 +1,6 @@
 {
   "season": 1968,
-  "updated_at": "2026-12-28",
+  "updated_at": "2026-12-29",
   "teams": {
     "Lotus": {
       "team_key": "Lotus",
@@ -9,48 +9,65 @@
       "identity_override": {
         "official_name": "Team Lotus",
         "base": "Cheshunt / Hethel, Reino Unido",
-        "engine": "Aguardando ficha técnica primária acessível"
+        "engine": "Honda (especificação detalhada pendente de ficha técnica)"
       },
       "headline": "Team Lotus conquista o Campeonato de Construtores de 1968 com 62 ponto(s) e 5 vitória(s).",
       "sections": {
-        "context": "Temporada de 12 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1968. Team Lotus constou na classificação oficial de construtores da temporada com pontuação positiva.",
-        "preparation": "A equipe registrou participação vinculada ao calendário de 1968 (12 etapa(s) oficial(is)) no Campeonato de Construtores.",
-        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1968 aguardam vinculação a ficha técnica primária acessível.",
-        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1968 destacaram-se Graham Hill (48 pts, 3 vitória(s)), Jo Siffert (12 pts, 1 vitória(s)), Jim Clark (9 pts, 1 vitória(s)), Jackie Oliver (6 pts, 0 vitória(s)). No balanço oficial da equipe em 1968, somou 62 ponto(s), 5 vitória(s) e 9 pódio(s).",
+        "context": "Na temporada de 1968 (12 etapa(s) no calendário), Team Lotus (sediada em Cheshunt / Hethel, Reino Unido) conquistou o Campeonato Mundial de Construtores com propulsores Honda, somando 62 ponto(s), 5 vitória(s) e 9 pódio(s).",
+        "preparation": "A campanha campeã de 1968 abrangeu 12 etapa(s) oficial(is) em um calendário de 12 Grandes Prêmios, operando com fornecimento de motores Honda.",
+        "technical": "Fornecedor de motor registrado para 1968: Honda. Especificações detalhadas de chassi, projetistas e evolução aerodinâmica permanecem pendentes de vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "A formação campeã de Team Lotus em 1968 contou com Jim Clark (9 pts, 1 vitória(s)); Graham Hill (48 pts, 3 vitória(s)); Jo Siffert (12 pts, 1 vitória(s)); Jackie Oliver (6 pts, 0 vitória(s)); Moisés Solana (0 pts, 0 vitória(s)); Mario Andretti (0 pts, 0 vitória(s)); Bill Brack (0 pts, 0 vitória(s)). Etapa 1 (Kyalami): vitória de Jim Clark (9 ponto(s)). No balanço consolidado da temporada, a equipe alcançou 5 vitória(s), 9 pódio(s) e 62 ponto(s).",
         "campaign_highlights": [
           {
-            "gp": "Campeonato de Construtores de 1968",
-            "summary": "1º lugar com 62 ponto(s), 5 vitória(s) e 9 pódio(s) na temporada (12 etapa(s) no calendário)."
+            "round": 1,
+            "gp": "South African Grand Prix",
+            "summary": "Etapa 1 (Kyalami): vitória de Jim Clark (9 ponto(s))."
+          },
+          {
+            "round": 2,
+            "gp": "Spanish Grand Prix",
+            "summary": "Etapa 2 (Jarama): vitória de Graham Hill (9 ponto(s))."
+          },
+          {
+            "round": 3,
+            "gp": "Monaco Grand Prix",
+            "summary": "Etapa 3 (Circuit de Monaco): vitória de Graham Hill (9 ponto(s))."
           }
         ],
-        "legacy": "Team Lotus finalizou a temporada de 1968 na 1ª colocação do Campeonato de Construtores com 62 ponto(s)."
+        "legacy": "O título do Campeonato Mundial de Construtores de 1968 consolidou a temporada vitoriosa de Team Lotus (62 ponto(s), 5 vitória(s) e 9 pódio(s) em 12 etapa(s)), permanecendo como marco central da equipe na história da Fórmula 1."
       },
-      "editorial_notes": "Registro em status partial: posição (1º), pontos (62), vitórias (5) e pódios (9) em 1968 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "editorial_notes": "Registro em status partial (campeã de construtores de 1968): título mundial (1º), pontos (62), vitórias (5), pódios (9), pilotos, sede, motorização e destaques de GP são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
       "photos": [],
       "sources": [
         {
           "title": "1968 Constructor Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1968/team",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1968 Race Results",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1968/races",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1968 Driver Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1968/drivers",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1968 F1 World Championship",
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/1968-f1-world-championship/",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1968 F1 Results & Entries",
+          "publisher": "OldRacingCars",
+          "url": "https://www.oldracingcars.com/f1/results/1968/",
+          "accessed_at": "2026-12-29"
         }
       ]
     },

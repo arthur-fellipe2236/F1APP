@@ -1,6 +1,6 @@
 {
   "season": 1985,
-  "updated_at": "2026-12-28",
+  "updated_at": "2026-12-29",
   "teams": {
     "McLaren": {
       "team_key": "McLaren",
@@ -9,48 +9,65 @@
       "identity_override": {
         "official_name": "McLaren International",
         "base": "Woking, Reino Unido",
-        "engine": "Aguardando ficha técnica primária acessível"
+        "engine": "TAG Porsche (especificação detalhada pendente de ficha técnica)"
       },
       "headline": "McLaren International conquista o Campeonato de Construtores de 1985 com 90 ponto(s) e 6 vitória(s).",
       "sections": {
-        "context": "Temporada de 16 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1985. McLaren International integrou a classificação oficial de construtores da temporada com pontuação positiva.",
-        "preparation": "A equipe disputou a temporada de 1985 (16 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
-        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1985 aguardam vinculação a ficha técnica primária acessível.",
-        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1985 destacaram-se Alain Prost (73 pts, 5 vitória(s)), Niki Lauda (14 pts, 1 vitória(s)), John Watson (0 pts, 0 vitória(s)). No balanço oficial da equipe em 1985, somou 90 ponto(s), 6 vitória(s) e 12 pódio(s).",
+        "context": "Na temporada de 1985 (16 etapa(s) no calendário), McLaren International (sediada em Woking, Reino Unido) conquistou o Campeonato Mundial de Construtores com propulsores TAG Porsche, somando 90 ponto(s), 6 vitória(s) e 12 pódio(s).",
+        "preparation": "A campanha campeã de 1985 abrangeu 16 etapa(s) oficial(is) em um calendário de 16 Grandes Prêmios, operando com fornecimento de motores TAG Porsche.",
+        "technical": "Fornecedor de motor registrado para 1985: TAG Porsche. Especificações detalhadas de chassi, projetistas e evolução aerodinâmica permanecem pendentes de vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "A formação campeã de McLaren International em 1985 contou com Alain Prost (73 pts, 5 vitória(s)); Niki Lauda (14 pts, 1 vitória(s)); John Watson (0 pts, 0 vitória(s)). Etapa 1 (Autódromo Internacional Nelson Piquet): vitória de Alain Prost (9 ponto(s)). No balanço consolidado da temporada, a equipe alcançou 6 vitória(s), 12 pódio(s) e 90 ponto(s).",
         "campaign_highlights": [
           {
-            "gp": "Campeonato de Construtores de 1985",
-            "summary": "1º lugar com 90 ponto(s), 6 vitória(s) e 12 pódio(s) na temporada (16 etapa(s) no calendário)."
+            "round": 1,
+            "gp": "Brazilian Grand Prix",
+            "summary": "Etapa 1 (Autódromo Internacional Nelson Piquet): vitória de Alain Prost (9 ponto(s))."
+          },
+          {
+            "round": 4,
+            "gp": "Monaco Grand Prix",
+            "summary": "Etapa 4 (Circuit de Monaco): vitória de Alain Prost (9 ponto(s))."
+          },
+          {
+            "round": 8,
+            "gp": "British Grand Prix",
+            "summary": "Etapa 8 (Silverstone Circuit): vitória de Alain Prost (9 ponto(s))."
           }
         ],
-        "legacy": "McLaren International finalizou a temporada de 1985 na 1ª colocação do Campeonato de Construtores com 90 ponto(s)."
+        "legacy": "O título do Campeonato Mundial de Construtores de 1985 consolidou a temporada vitoriosa de McLaren International (90 ponto(s), 6 vitória(s) e 12 pódio(s) em 16 etapa(s)), permanecendo como marco central da equipe na história da Fórmula 1."
       },
-      "editorial_notes": "Registro em status partial: posição (1º), pontos (90), vitórias (6) e pódios (12) em 1985 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "editorial_notes": "Registro em status partial (campeã de construtores de 1985): título mundial (1º), pontos (90), vitórias (6), pódios (12), pilotos, sede, motorização e destaques de GP são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
       "photos": [],
       "sources": [
         {
           "title": "1985 Constructor Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1985/team",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1985 Race Results",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1985/races",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1985 Driver Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1985/drivers",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1985 F1 World Championship",
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/1985-f1-world-championship/",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1985 F1 Results & Entries",
+          "publisher": "OldRacingCars",
+          "url": "https://www.oldracingcars.com/f1/results/1985/",
+          "accessed_at": "2026-12-29"
         }
       ]
     },
