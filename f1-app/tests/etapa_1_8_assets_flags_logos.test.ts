@@ -121,3 +121,37 @@ test("Todos os caminhos locais referenciados em assets.ts existem em public/", (
 
   assert.equal(teamLogo("Gordini")?.url, "/teams/gordini.svg")
 })
+
+test("Cobertura dos 14 pilotos pontuadores de 1950 com foto e Bonetto/Manzon sem imagem", () => {
+  const expected1950: Array<[string, string]> = [
+    ["Giuseppe Farina", "/drivers/farina.jpg"],
+    ["Nino Farina", "/drivers/farina.jpg"],
+    ["Juan Manuel Fangio", "/drivers/fangio.jpg"],
+    ["Juan Fangio", "/drivers/fangio.jpg"],
+    ["Alberto Ascari", "/drivers/ascari.jpg"],
+    ["Luigi Fagioli", "/drivers/fagioli.jpg"],
+    ["Louis Rosier", "/drivers/rosier.jpg"],
+    ["Reg Parnell", "/drivers/parnell.jpg"],
+    ["Dorino Serafini", "/drivers/serafini.jpg"],
+    ["Peter Whitehead", "/drivers/whitehead.jpg"],
+    ["Prince Bira", "/drivers/bira.jpg"],
+    ["Louis Chiron", "/drivers/chiron.jpg"],
+    ["Raymond Sommer", "/drivers/sommer.jpg"],
+    ["Philippe Étancelin", "/drivers/etancelin.jpg"],
+    ["Philippe Etancelin", "/drivers/etancelin.jpg"],
+    ["Yves Giraud-Cabantous", "/drivers/cabantous.jpg"],
+    ["Yves Cabantous", "/drivers/cabantous.jpg"],
+    ["Eugène Chaboud", "/drivers/chaboud.jpg"],
+    ["Eugene Chaboud", "/drivers/chaboud.jpg"],
+  ]
+
+  for (const [name, expectedPath] of expected1950) {
+    assert.equal(driverPhoto(name, 1950, null, "f1"), expectedPath)
+    assert.equal(fs.existsSync(path.join(publicDir, expectedPath)), true, `${expectedPath} deve existir`)
+  }
+
+  assert.equal(driverPhoto("Felice Bonetto", 1950, null, "f1"), null)
+  assert.equal(driverPhoto("Robert Manzon", 1950, null, "f1"), null)
+  assert.equal(fs.existsSync(path.join(publicDir, "drivers/bonetto.jpg")), false)
+  assert.equal(fs.existsSync(path.join(publicDir, "drivers/ATTRIBUTION_1950.md")), true)
+})
