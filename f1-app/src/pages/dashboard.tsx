@@ -5,8 +5,12 @@ import type { TableColumn } from "react-data-table-component"
 import { Flag, Shield, Trophy, Clock, RefreshCw } from "lucide-react"
 import {
   buildRacesCardMetadata,
-  isConfirmedOfficialChampion,
 } from "@/lib/home-cards"
+import {
+  isDriverSeasonChampion,
+  isTeamSeasonChampion,
+  resolveConfirmedChampionsForSeason,
+} from "@/lib/champions"
 
 import { CodeBadge } from "@/components/driver-code"
 import {
@@ -444,6 +448,7 @@ function SummaryCard({
   apexEdition,
   apexBezelGradient,
   apexAccentColor,
+  apexIsChampion,
   apexArtworkPreserveAspectRatio,
   apexArtworkClassName,
   className,
@@ -457,6 +462,7 @@ function SummaryCard({
   apexEdition?: TeamEditionKey
   apexBezelGradient?: string
   apexAccentColor?: string
+  apexIsChampion?: boolean
   apexArtworkPreserveAspectRatio?: string
   apexArtworkClassName?: string
   className?: string
@@ -507,6 +513,7 @@ function SummaryCard({
         edition={apexEdition}
         bezelGradient={apexBezelGradient}
         accentColor={apexAccentColor}
+        isChampion={apexIsChampion}
         artworkPreserveAspectRatio={apexArtworkPreserveAspectRatio}
         artworkClassName={apexArtworkClassName}
         className="h-full"
@@ -774,6 +781,30 @@ export function DashboardPage() {
   const editorialSeries: SeriesCategory =
     series === "f2" || series === "f3" ? series : "f1"
 
+  const confirmedChampions = useMemo(
+    () =>
+      resolveConfirmedChampionsForSeason({
+        series,
+        season: seasonParam,
+        driverStandings: driverStandings.data
+          ? { ...driverStandings.data, data: officialDriverStandingsData }
+          : undefined,
+        teamStandings: teamStandings.data
+          ? { ...teamStandings.data, data: officialTeamStandingsData }
+          : undefined,
+        currentSeason: currentYear,
+      }),
+    [
+      series,
+      seasonParam,
+      driverStandings.data,
+      officialDriverStandingsData,
+      teamStandings.data,
+      officialTeamStandingsData,
+      currentYear,
+    ],
+  )
+
   const maxDriverPoints = useMemo(
     () =>
       driverStandingsData.reduce(
@@ -925,6 +956,11 @@ export function DashboardPage() {
           const driverEdition = topDriver
             ? resolveTeamEdition(topDriver.driver_name, topDriver.team_name, editorialSeries, driverAccent)
             : { key: "steel" as const, bezelGradient: APEX_STEEL_BEZEL }
+          const showChampionTag = isDriverSeasonChampion(
+            topDriver?.driver_name,
+            topDriver,
+            confirmedChampions.driverChampionName,
+          )
 
           return (
             <SummaryCard
@@ -934,6 +970,7 @@ export function DashboardPage() {
               apexEdition={driverEdition.key}
               apexBezelGradient={driverEdition.bezelGradient}
               apexAccentColor={driverAccent}
+              apexIsChampion={showChampionTag}
               apexArtworkPreserveAspectRatio="xMidYMid slice"
               apexArtworkClassName="opacity-55 dark:opacity-75"
             >
@@ -943,39 +980,31 @@ export function DashboardPage() {
                   onRetry={driverStandings.reload}
                 />
               ) : topDriver ? (
-                (() => {
-                  const showChampionTag = isConfirmedOfficialChampion(
-                    driverStandings.data?.official,
-                  )
-
-                  return (
-                    <div className="flex h-full flex-col justify-center">
-                      <div className="flex items-center gap-3.5">
-                        <div className="shrink-0">
-                          <LeaderAvatar driver={topDriver} season={seasonParam} />
+                <div className="flex h-full flex-col justify-center">
+                  <div className="flex items-center gap-3.5">
+                    <div className="shrink-0">
+                      <LeaderAvatar driver={topDriver} season={seasonParam} />
+                    </div>
+                    <div className="min-w-0 flex-1 space-y-1">
+                      <div className="flex flex-wrap items-center gap-1.5">
+                        <div
+                          title={topDriver.driver_name}
+                          className="editorial-title-serif text-xl sm:text-2xl font-normal tracking-tight leading-tight break-words"
+                        >
+                          {topDriver.driver_name}
                         </div>
-                        <div className="min-w-0 flex-1 space-y-1">
-                          <div className="flex flex-wrap items-center gap-1.5">
-                            <div
-                              title={topDriver.driver_name}
-                              className="editorial-title-serif text-xl sm:text-2xl font-normal tracking-tight leading-tight break-words"
-                            >
-                              {topDriver.driver_name}
-                            </div>
-                            {showChampionTag ? (
-                              <span className="border border-amber-500/40 px-1.5 py-0.5 font-mono text-[10.5px] font-bold uppercase tracking-[0.06em] text-amber-700 dark:text-amber-300">
-                                Campeão
-                              </span>
-                            ) : null}
-                          </div>
-                          <div className="text-xs text-[var(--text-muted)]">
-                            <TeamInline name={topDriver.team_name} season={seasonParam} />
-                          </div>
-                        </div>
+                        {showChampionTag ? (
+                          <span className="border border-amber-500/40 px-1.5 py-0.5 font-mono text-[10.5px] font-bold uppercase tracking-[0.06em] text-amber-700 dark:text-amber-300">
+                            Campeão
+                          </span>
+                        ) : null}
+                      </div>
+                      <div className="text-xs text-[var(--text-muted)]">
+                        <TeamInline name={topDriver.team_name} season={seasonParam} />
                       </div>
                     </div>
-                  )
-                })()
+                  </div>
+                </div>
               ) : (
                 <p className="text-sm text-[var(--text-muted)]">Sem dados</p>
               )}
@@ -989,6 +1018,14 @@ export function DashboardPage() {
           const constructorEdition = topTeam
             ? resolveTeamEdition("", topTeam.team_name, editorialSeries, constructorAccent)
             : { key: "steel" as const, bezelGradient: APEX_STEEL_BEZEL }
+          const isPre1958F1 = editorialSeries === "f1" && seasonParam != null && seasonParam < 1958
+          const showTeamChampionTag =
+            !isPre1958F1 &&
+            isTeamSeasonChampion(
+              topTeam?.team_name,
+              topTeam,
+              confirmedChampions.constructorChampionName,
+            )
 
           return (
             <SummaryCard
@@ -998,12 +1035,11 @@ export function DashboardPage() {
               apexEdition={constructorEdition.key}
               apexBezelGradient={constructorEdition.bezelGradient}
               apexAccentColor={constructorAccent}
+              apexIsChampion={showTeamChampionTag}
               apexArtworkPreserveAspectRatio="xMidYMid slice"
               apexArtworkClassName="opacity-55 dark:opacity-75"
             >
               {(() => {
-                const isPre1958F1 = editorialSeries === "f1" && seasonParam != null && seasonParam < 1958
-
                 if (teamStandings.error) {
                   return (
                     <SummaryCardError
@@ -1014,10 +1050,6 @@ export function DashboardPage() {
                 }
 
                 if (topTeam) {
-                  const showTeamChampionTag =
-                    !isPre1958F1 &&
-                    isConfirmedOfficialChampion(teamStandings.data?.official)
-
                   return (
                     <div className="flex h-full flex-col justify-center gap-2.5">
                       <div className="flex items-center gap-3.5">

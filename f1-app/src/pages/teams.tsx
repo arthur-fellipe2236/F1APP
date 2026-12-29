@@ -15,7 +15,8 @@ import { Skeleton } from "@/components/ui/skeleton"
 import { useApi } from "@/hooks/use-api"
 import { useSeasonsState } from "@/hooks/use-seasons"
 import { resolveSeasonReset } from "@/lib/season-utils"
-import { api, fetchAll, type Team } from "@/lib/api"
+import { isTeamSeasonChampion, resolveConfirmedChampionsForSeason } from "@/lib/champions"
+import { api, fetchAll, type Team, type TeamStanding } from "@/lib/api"
 import { engineLogo, flagFromCountry, formatCountry, getTeamEngine, getTeamMetadata, getTeamStandingsOrder, teamLogo } from "@/lib/assets"
 
 const getColumns = (seasonParam?: number): TableColumn<Team>[] => [
@@ -137,6 +138,31 @@ export function TeamsPage() {
     [seasonParam, series],
   )
 
+  const teamStandings = useApi(
+    () => api.teamStandings(seasonParam, series),
+    [seasonParam, series],
+  )
+
+  const standingsByTeamName = useMemo(() => {
+    const map = new Map<string, TeamStanding>()
+    for (const row of teamStandings.data?.data ?? []) {
+      if (row.team_name) {
+        map.set(row.team_name.trim().toLowerCase(), row)
+      }
+    }
+    return map
+  }, [teamStandings.data])
+
+  const confirmedConstructorChampionName = useMemo(
+    () =>
+      resolveConfirmedChampionsForSeason({
+        series,
+        season: seasonParam,
+        teamStandings: teamStandings.data,
+      }).constructorChampionName,
+    [series, seasonParam, teamStandings.data],
+  )
+
   const sortedTeams = useMemo(() => {
     const list = teams.data ?? []
     if (series === "f1") {
@@ -225,6 +251,11 @@ export function TeamsPage() {
                 team={team}
                 season={seasonParam}
                 series={series}
+                isChampion={isTeamSeasonChampion(
+                  team.name,
+                  standingsByTeamName.get(team.name.trim().toLowerCase()) ?? null,
+                  confirmedConstructorChampionName,
+                )}
               />
             ))}
           </div>

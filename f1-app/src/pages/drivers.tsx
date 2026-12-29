@@ -22,6 +22,7 @@ import { Skeleton } from "@/components/ui/skeleton"
 import { useApi } from "@/hooks/use-api"
 import { useSeasonsState } from "@/hooks/use-seasons"
 import { resolveSeasonReset } from "@/lib/season-utils"
+import { isDriverSeasonChampion, resolveConfirmedChampionsForSeason } from "@/lib/champions"
 import { displayTeamName } from "@/lib/assets"
 import { api, type Driver, type DriverStanding } from "@/lib/api"
 import { flagFromNationality, formatNationality, getTeamStandingsOrder, teamLogo } from "@/lib/assets"
@@ -121,6 +122,16 @@ export function DriversPage() {
     }
     return map
   }, [driverStandings.data])
+
+  const confirmedDriverChampionName = useMemo(
+    () =>
+      resolveConfirmedChampionsForSeason({
+        series,
+        season: seasonParam,
+        driverStandings: driverStandings.data,
+      }).driverChampionName,
+    [series, seasonParam, driverStandings.data],
+  )
 
   const teamNames = useMemo(() => {
     const map = new Map<number, string>()
@@ -326,14 +337,20 @@ export function DriversPage() {
             {driversData.map((driver) => {
               const resolvedTeamName =
                 driver.team_name ?? (driver.team_id ? (teamNames.get(driver.team_id) ?? null) : null)
+              const driverStanding = standingsByDriverId.get(driver.id) ?? null
               return (
                 <DriverCollectibleCard
                   key={driver.id}
                   driver={driver}
-                  standing={standingsByDriverId.get(driver.id) ?? null}
+                  standing={driverStanding}
                   teamName={resolvedTeamName}
                   season={seasonParam}
                   seriesLabel={series.toUpperCase()}
+                  isChampion={isDriverSeasonChampion(
+                    driver.name,
+                    driverStanding,
+                    confirmedDriverChampionName,
+                  )}
                 />
               )
             })}

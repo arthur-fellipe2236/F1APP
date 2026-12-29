@@ -14,6 +14,7 @@ export interface DriverCollectibleCardProps {
   teamName?: string | null
   season?: number
   seriesLabel?: string
+  isChampion?: boolean
   className?: string
 }
 
@@ -28,6 +29,7 @@ export function DriverCollectibleCard({
   teamName,
   season,
   seriesLabel = "F1",
+  isChampion = false,
   className,
 }: DriverCollectibleCardProps) {
   const [broken, setBroken] = useState(false)
@@ -74,6 +76,7 @@ export function DriverCollectibleCard({
         edition={edition.key}
         bezelGradient={edition.bezelGradient}
         accentColor={accentColor}
+        isChampion={isChampion}
         dataEdition={edition.key}
         className="flex-1 p-[9px]"
       >
