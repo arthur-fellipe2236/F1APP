@@ -156,10 +156,11 @@ export function TeamsPage() {
   const confirmedConstructorChampionName = useMemo(
     () =>
       resolveConfirmedChampionsForSeason({
+        series,
         season: seasonParam,
         teamStandings: teamStandings.data,
       }).constructorChampionName,
-    [seasonParam, teamStandings.data],
+    [series, seasonParam, teamStandings.data],
   )
 
   const sortedTeams = useMemo(() => {

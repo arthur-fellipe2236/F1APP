@@ -126,10 +126,11 @@ export function DriversPage() {
   const confirmedDriverChampionName = useMemo(
     () =>
       resolveConfirmedChampionsForSeason({
+        series,
         season: seasonParam,
         driverStandings: driverStandings.data,
       }).driverChampionName,
-    [seasonParam, driverStandings.data],
+    [series, seasonParam, driverStandings.data],
   )
 
   const teamNames = useMemo(() => {

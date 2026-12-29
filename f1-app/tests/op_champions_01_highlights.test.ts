@@ -256,6 +256,37 @@ test("6. Home sem destaque antes do encerramento + contrato dos componentes", ()
   assert.match(teamsPageSrc, /resolveConfirmedChampionsForSeason/)
 })
 
+test("7. Escopo exclusivo F1: vencedores de F2 e F3 não recebem destaque de campeões mundiais", () => {
+  const f2Drivers = makeDriversStandings(
+    [{ position: 1, driver_id: 501, driver_name: "Gabriel Bortoleto", driver_code: "BOR", nationality: "Brazilian", team_name: "Invicta Racing", points: 214, wins: 2, podiums: 8, races: 14 }],
+    { total_races: 14, completed_races: 14, pending_results: false, official: true },
+  )
+  const f2Teams = makeTeamsStandings(
+    [{ position: 1, team_id: 601, team_name: "Invicta Racing", points: 288, wins: 3, podiums: 10, races: 14 }],
+    { total_races: 14, completed_races: 14, pending_results: false, official: true },
+  )
+
+  for (const s of ["f2", "F2", "f3", "F3"]) {
+    const res = resolveConfirmedChampionsForSeason({
+      series: s,
+      season: 2024,
+      driverStandings: f2Drivers,
+      teamStandings: f2Teams,
+      currentSeason: 2026,
+    })
+    assert.equal(res.isSeasonEnded, false)
+    assert.equal(res.driverChampionName, null)
+    assert.equal(res.constructorChampionName, null)
+  }
+
+  const dashSrc = fs.readFileSync(path.resolve(__dirname, "../src/pages/dashboard.tsx"), "utf8")
+  const driversPageSrc = fs.readFileSync(path.resolve(__dirname, "../src/pages/drivers.tsx"), "utf8")
+  const teamsPageSrc = fs.readFileSync(path.resolve(__dirname, "../src/pages/teams.tsx"), "utf8")
+  assert.match(dashSrc, /resolveConfirmedChampionsForSeason\(\{\s*series,/)
+  assert.match(driversPageSrc, /resolveConfirmedChampionsForSeason\(\{\s*series,/)
+  assert.match(teamsPageSrc, /resolveConfirmedChampionsForSeason\(\{\s*series,/)
+})
+
 console.log(`op_champions_01_highlights.test.ts: ${passed}/${passed + failed} PASS`)
 if (failed > 0) {
   process.exit(1)

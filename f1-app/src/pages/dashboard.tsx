@@ -784,6 +784,7 @@ export function DashboardPage() {
   const confirmedChampions = useMemo(
     () =>
       resolveConfirmedChampionsForSeason({
+        series,
         season: seasonParam,
         driverStandings: driverStandings.data
           ? { ...driverStandings.data, data: officialDriverStandingsData }
@@ -794,6 +795,7 @@ export function DashboardPage() {
         currentSeason: currentYear,
       }),
     [
+      series,
       seasonParam,
       driverStandings.data,
       officialDriverStandingsData,

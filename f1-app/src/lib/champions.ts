@@ -623,16 +623,27 @@ function resolveSeasonCompletionFlag(
  * oficialmente encerrada e sem pendências de resultados.
  */
 export function resolveConfirmedChampionsForSeason({
+  series = "f1",
   season,
   driverStandings,
   teamStandings,
   currentSeason = new Date().getUTCFullYear(),
 }: {
+  series?: string | null
   season: number | null | undefined
   driverStandings?: Standings<DriverStanding> | null
   teamStandings?: Standings<TeamStanding> | null
   currentSeason?: number
 }): ConfirmedSeasonChampions {
+  const normalizedSeries = (series ?? "f1").trim().toLowerCase()
+  if (normalizedSeries !== "f1") {
+    return {
+      isSeasonEnded: false,
+      driverChampionName: null,
+      constructorChampionName: null,
+    }
+  }
+
   if (typeof season !== "number" || !Number.isInteger(season) || season < 1950) {
     return {
       isSeasonEnded: false,
