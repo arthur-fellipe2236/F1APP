@@ -840,23 +840,24 @@
       "status": "partial",
       "identity_override": {
         "official_name": "Euro Brun",
-        "engine": "Aguardando ficha técnica primária acessível"
+        "base": "Senago, Itália",
+        "engine": "Judd (especificação detalhada pendente de ficha técnica)"
       },
       "headline": "Euro Brun participa do Campeonato de Construtores de 1988 com 12 etapa(s) registrada(s) e 0 pontos.",
       "sections": {
-        "context": "Integrante da classificação do Campeonato de Construtores de 1988, Euro Brun figurou entre os construtores registrados na temporada sem somar pontos no campeonato.",
-        "preparation": "A equipe registrou participação em 12 etapa(s) do calendário de 1988.",
-        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1988 aguardam vinculação a ficha técnica primária acessível.",
-        "drivers_and_episodes": "Entre os pilotos associados à equipe na temporada de 1988 constam Stefano Modena, Oscar Larrauri. No balanço oficial de equipes de 1988, encerrou na 17ª posição com 0 pontos, 0 vitória(s) e 0 pódio(s).",
+        "context": "Na temporada de 1988 (16 etapa(s) no calendário), Euro Brun sediada em Senago, Itália figurou na classificação oficial de construtores com propulsores Judd, concluindo a campanha na 17ª posição sem somar pontos.",
+        "preparation": "A operação de 1988 concentrou-se nas 12 etapa(s) disputadas pela equipe ao longo de um campeonato de 16 Grandes Prêmios, utilizando fornecimento de motores Judd.",
+        "technical": "Fornecedor de motor registrado para 1988: Judd. Especificações detalhadas de chassi, projetistas e evolução aerodinâmica permanecem pendentes de vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "A formação de pilotos da Euro Brun em 1988 contou com Stefano Modena (0 pts, 0 vitória(s)); Oscar Larrauri (0 pts, 0 vitória(s)). 17º lugar na classificação oficial de construtores de 1988 (0 ponto(s) em 12 etapa(s)). No balanço consolidado da temporada, a equipe registrou 0 vitória(s), 0 pódio(s) e 0 ponto(s).",
         "campaign_highlights": [
           {
-            "gp": "Campeonato de Construtores de 1988",
-            "summary": "17º lugar na classificação da temporada com 0 pontos em 12 etapa(s) registrada(s)."
+            "gp": "Calendário oficial de 1988",
+            "summary": "17º lugar na classificação oficial de construtores de 1988 (0 ponto(s) em 12 etapa(s))."
           }
         ],
-        "legacy": "Participação registrada na tabela de classificação de construtores de 1988 sem pontuação positiva."
+        "legacy": "Embora sem pontuação positiva em 1988 (17º lugar em 12 etapa(s)), a participação de Euro Brun permanece documentada na tabela oficial de construtores da temporada."
       },
-      "editorial_notes": "Registro em status partial (0 pontos): posição (17º), participação em 12 etapa(s) e presença na tabela de classificação de 1988 são comprovadas pelas fontes citadas; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "editorial_notes": "Registro em status partial: posição (17º), pontos (0), vitórias (0), pódios (0), pilotos, sede, fornecedor de motor e destaques de GP em 1988 são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
       "photos": [],
       "sources": [
         {

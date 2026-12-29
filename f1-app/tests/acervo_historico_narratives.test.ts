@@ -60,7 +60,7 @@ async function runTests() {
     for (const name of names) {
       assert.ok(file.teams[name], `${season}/${name} narrative must exist`)
       assert.equal(file.teams[name].status, "partial")
-      assert.equal(file.teams[name].sources.length, 2)
+      assert.ok(file.teams[name].sources.length >= 2)
     }
   }
   const mclaren2007 = JSON.parse(

@@ -684,23 +684,25 @@
       "status": "partial",
       "identity_override": {
         "official_name": "Fondmetal",
-        "engine": "Aguardando ficha técnica primária acessível"
+        "base": "Palosco, Itália",
+        "engine": "Ford Cosworth (especificação detalhada pendente de ficha técnica)"
       },
       "headline": "Fondmetal participa do Campeonato de Construtores de 1992 com 13 etapa(s) registrada(s) e 0 pontos.",
       "sections": {
-        "context": "Integrante da classificação do Campeonato de Construtores de 1992, Fondmetal figurou entre os construtores registrados na temporada sem somar pontos no campeonato.",
-        "preparation": "A equipe registrou participação em 13 etapa(s) do calendário de 1992.",
-        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1992 aguardam vinculação a ficha técnica primária acessível.",
-        "drivers_and_episodes": "Entre os pilotos associados à equipe na temporada de 1992 constam Eric van de Poele, Gabriele Tarquini, Andrea Chiesa. No balanço oficial de equipes de 1992, encerrou na 14ª posição com 0 pontos, 0 vitória(s) e 0 pódio(s).",
+        "context": "Na temporada de 1992 (16 etapa(s) no calendário), Fondmetal sediada em Palosco, Itália figurou na classificação oficial de construtores com propulsores Ford Cosworth, concluindo a campanha na 14ª posição sem somar pontos.",
+        "preparation": "A operação de 1992 concentrou-se nas 13 etapa(s) disputadas pela equipe ao longo de um campeonato de 16 Grandes Prêmios, utilizando fornecimento de motores Ford Cosworth.",
+        "technical": "Fornecedor de motor registrado para 1992: Ford Cosworth. Especificações detalhadas de chassi, projetistas e evolução aerodinâmica permanecem pendentes de vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "A formação de pilotos da Fondmetal em 1992 contou com Eric van de Poele (0 pts, 0 vitória(s)); Gabriele Tarquini (0 pts, 0 vitória(s)); Andrea Chiesa (0 pts, 0 vitória(s)). Etapa 12 (Circuit de Spa-Francorchamps): melhor resultado na etapa com Eric van de Poele em 10º lugar. No balanço consolidado da temporada, a equipe registrou 0 vitória(s), 0 pódio(s) e 0 ponto(s).",
         "campaign_highlights": [
           {
-            "gp": "Campeonato de Construtores de 1992",
-            "summary": "14º lugar na classificação da temporada com 0 pontos em 13 etapa(s) registrada(s)."
+            "round": 12,
+            "gp": "Belgian Grand Prix",
+            "summary": "Etapa 12 (Circuit de Spa-Francorchamps): melhor resultado na etapa com Eric van de Poele em 10º lugar."
           }
         ],
-        "legacy": "Participação registrada na tabela de classificação de construtores de 1992 sem pontuação positiva."
+        "legacy": "Embora sem pontuação positiva em 1992 (14º lugar em 13 etapa(s)), a participação de Fondmetal permanece documentada na tabela oficial de construtores da temporada."
       },
-      "editorial_notes": "Registro em status partial (0 pontos): posição (14º), participação em 13 etapa(s) e presença na tabela de classificação de 1992 são comprovadas pelas fontes citadas; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "editorial_notes": "Registro em status partial: posição (14º), pontos (0), vitórias (0), pódios (0), pilotos, sede, fornecedor de motor e destaques de GP em 1992 são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
       "photos": [],
       "sources": [
         {
@@ -787,23 +789,24 @@
       "status": "partial",
       "identity_override": {
         "official_name": "Andrea Moda",
-        "engine": "Aguardando ficha técnica primária acessível"
+        "base": "Civitanova Marche, Itália",
+        "engine": "Judd (especificação detalhada pendente de ficha técnica)"
       },
       "headline": "Andrea Moda participa do Campeonato de Construtores de 1992 com 2 etapa(s) registrada(s) e 0 pontos.",
       "sections": {
-        "context": "Integrante da classificação do Campeonato de Construtores de 1992, Andrea Moda figurou entre os construtores registrados na temporada sem somar pontos no campeonato.",
-        "preparation": "A equipe registrou participação em 2 etapa(s) do calendário de 1992.",
-        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1992 aguardam vinculação a ficha técnica primária acessível.",
-        "drivers_and_episodes": "Entre os pilotos associados à equipe na temporada de 1992 constam Roberto Moreno, Perry McCarthy. No balanço oficial de equipes de 1992, encerrou na 16ª posição com 0 pontos, 0 vitória(s) e 0 pódio(s).",
+        "context": "Na temporada de 1992 (16 etapa(s) no calendário), Andrea Moda sediada em Civitanova Marche, Itália figurou na classificação oficial de construtores com propulsores Judd, concluindo a campanha na 16ª posição sem somar pontos.",
+        "preparation": "A operação de 1992 concentrou-se nas 2 etapa(s) disputadas pela equipe ao longo de um campeonato de 16 Grandes Prêmios, utilizando fornecimento de motores Judd.",
+        "technical": "Fornecedor de motor registrado para 1992: Judd. Especificações detalhadas de chassi, projetistas e evolução aerodinâmica permanecem pendentes de vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "A formação de pilotos da Andrea Moda em 1992 contou com Roberto Moreno (0 pts, 0 vitória(s)); Perry McCarthy (0 pts, 0 vitória(s)). 16º lugar na classificação oficial de construtores de 1992 (0 ponto(s) em 2 etapa(s)). No balanço consolidado da temporada, a equipe registrou 0 vitória(s), 0 pódio(s) e 0 ponto(s).",
         "campaign_highlights": [
           {
-            "gp": "Campeonato de Construtores de 1992",
-            "summary": "16º lugar na classificação da temporada com 0 pontos em 2 etapa(s) registrada(s)."
+            "gp": "Calendário oficial de 1992",
+            "summary": "16º lugar na classificação oficial de construtores de 1992 (0 ponto(s) em 2 etapa(s))."
           }
         ],
-        "legacy": "Participação registrada na tabela de classificação de construtores de 1992 sem pontuação positiva."
+        "legacy": "Embora sem pontuação positiva em 1992 (16º lugar em 2 etapa(s)), a participação de Andrea Moda permanece documentada na tabela oficial de construtores da temporada."
       },
-      "editorial_notes": "Registro em status partial (0 pontos): posição (16º), participação em 2 etapa(s) e presença na tabela de classificação de 1992 são comprovadas pelas fontes citadas; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "editorial_notes": "Registro em status partial: posição (16º), pontos (0), vitórias (0), pódios (0), pilotos, sede, fornecedor de motor e destaques de GP em 1992 são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
       "photos": [],
       "sources": [
         {

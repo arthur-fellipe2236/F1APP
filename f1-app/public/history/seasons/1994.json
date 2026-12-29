@@ -632,23 +632,35 @@
       "status": "partial",
       "identity_override": {
         "official_name": "Simtek",
-        "engine": "Aguardando ficha técnica primária acessível"
+        "base": "Banbury, Reino Unido",
+        "engine": "Ford Cosworth (especificação detalhada pendente de ficha técnica)"
       },
       "headline": "Simtek participa do Campeonato de Construtores de 1994 com 16 etapa(s) registrada(s) e 0 pontos.",
       "sections": {
-        "context": "Integrante da classificação do Campeonato de Construtores de 1994, Simtek figurou entre os construtores registrados na temporada sem somar pontos no campeonato.",
-        "preparation": "A equipe registrou participação em 16 etapa(s) do calendário de 1994.",
-        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1994 aguardam vinculação a ficha técnica primária acessível.",
-        "drivers_and_episodes": "Entre os pilotos associados à equipe na temporada de 1994 constam Jean-Marc Gounon, David Brabham, Roland Ratzenberger, Domenico Schiattarella, Taki Inoue, Andrea Montermini. No balanço oficial de equipes de 1994, encerrou na 13ª posição com 0 pontos, 0 vitória(s) e 0 pódio(s).",
+        "context": "Na temporada de 1994 (16 etapa(s) no calendário), Simtek sediada em Banbury, Reino Unido figurou na classificação oficial de construtores com propulsores Ford Cosworth, concluindo a campanha na 13ª posição sem somar pontos.",
+        "preparation": "A operação de 1994 concentrou-se nas 16 etapa(s) disputadas pela equipe ao longo de um campeonato de 16 Grandes Prêmios, utilizando fornecimento de motores Ford Cosworth.",
+        "technical": "Fornecedor de motor registrado para 1994: Ford Cosworth. Especificações detalhadas de chassi, projetistas e evolução aerodinâmica permanecem pendentes de vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "A formação de pilotos da Simtek em 1994 contou com David Brabham (0 pts, 0 vitória(s)); Jean-Marc Gounon (0 pts, 0 vitória(s)); Roland Ratzenberger (0 pts, 0 vitória(s)); Domenico Schiattarella (0 pts, 0 vitória(s)); Taki Inoue (0 pts, 0 vitória(s)); Andrea Montermini (0 pts, 0 vitória(s)). Etapa 7 (Circuit de Nevers Magny-Cours): melhor resultado na etapa com Jean-Marc Gounon em 9º lugar. No balanço consolidado da temporada, a equipe registrou 0 vitória(s), 0 pódio(s) e 0 ponto(s).",
         "campaign_highlights": [
           {
-            "gp": "Campeonato de Construtores de 1994",
-            "summary": "13º lugar na classificação da temporada com 0 pontos em 16 etapa(s) registrada(s)."
+            "round": 7,
+            "gp": "French Grand Prix",
+            "summary": "Etapa 7 (Circuit de Nevers Magny-Cours): melhor resultado na etapa com Jean-Marc Gounon em 9º lugar."
+          },
+          {
+            "round": 9,
+            "gp": "German Grand Prix",
+            "summary": "Etapa 9 (Hockenheimring): melhor resultado na etapa com Jean-Marc Gounon em 9º lugar."
+          },
+          {
+            "round": 5,
+            "gp": "Spanish Grand Prix",
+            "summary": "Etapa 5 (Circuit de Barcelona-Catalunya): melhor resultado na etapa com David Brabham em 10º lugar."
           }
         ],
-        "legacy": "Participação registrada na tabela de classificação de construtores de 1994 sem pontuação positiva."
+        "legacy": "Embora sem pontuação positiva em 1994 (13º lugar em 16 etapa(s)), a participação de Simtek permanece documentada na tabela oficial de construtores da temporada."
       },
-      "editorial_notes": "Registro em status partial (0 pontos): posição (13º), participação em 16 etapa(s) e presença na tabela de classificação de 1994 são comprovadas pelas fontes citadas; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "editorial_notes": "Registro em status partial: posição (13º), pontos (0), vitórias (0), pódios (0), pilotos, sede, fornecedor de motor e destaques de GP em 1994 são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
       "photos": [],
       "sources": [
         {
@@ -683,23 +695,24 @@
       "status": "partial",
       "identity_override": {
         "official_name": "Pacific",
-        "engine": "Aguardando ficha técnica primária acessível"
+        "base": "Thetford, Reino Unido",
+        "engine": "Ilmor (especificação detalhada pendente de ficha técnica)"
       },
       "headline": "Pacific participa do Campeonato de Construtores de 1994 com 5 etapa(s) registrada(s) e 0 pontos.",
       "sections": {
-        "context": "Integrante da classificação do Campeonato de Construtores de 1994, Pacific figurou entre os construtores registrados na temporada sem somar pontos no campeonato.",
-        "preparation": "A equipe registrou participação em 5 etapa(s) do calendário de 1994.",
-        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1994 aguardam vinculação a ficha técnica primária acessível.",
-        "drivers_and_episodes": "Entre os pilotos associados à equipe na temporada de 1994 constam Paul Belmondo, Bertrand Gachot. No balanço oficial de equipes de 1994, encerrou na 14ª posição com 0 pontos, 0 vitória(s) e 0 pódio(s).",
+        "context": "Na temporada de 1994 (16 etapa(s) no calendário), Pacific sediada em Thetford, Reino Unido figurou na classificação oficial de construtores com propulsores Ilmor, concluindo a campanha na 14ª posição sem somar pontos.",
+        "preparation": "A operação de 1994 concentrou-se nas 5 etapa(s) disputadas pela equipe ao longo de um campeonato de 16 Grandes Prêmios, utilizando fornecimento de motores Ilmor.",
+        "technical": "Fornecedor de motor registrado para 1994: Ilmor. Especificações detalhadas de chassi, projetistas e evolução aerodinâmica permanecem pendentes de vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "A formação de pilotos da Pacific em 1994 contou com Paul Belmondo (0 pts, 0 vitória(s)); Bertrand Gachot (0 pts, 0 vitória(s)). 14º lugar na classificação oficial de construtores de 1994 (0 ponto(s) em 5 etapa(s)). No balanço consolidado da temporada, a equipe registrou 0 vitória(s), 0 pódio(s) e 0 ponto(s).",
         "campaign_highlights": [
           {
-            "gp": "Campeonato de Construtores de 1994",
-            "summary": "14º lugar na classificação da temporada com 0 pontos em 5 etapa(s) registrada(s)."
+            "gp": "Calendário oficial de 1994",
+            "summary": "14º lugar na classificação oficial de construtores de 1994 (0 ponto(s) em 5 etapa(s))."
           }
         ],
-        "legacy": "Participação registrada na tabela de classificação de construtores de 1994 sem pontuação positiva."
+        "legacy": "Embora sem pontuação positiva em 1994 (14º lugar em 5 etapa(s)), a participação de Pacific permanece documentada na tabela oficial de construtores da temporada."
       },
-      "editorial_notes": "Registro em status partial (0 pontos): posição (14º), participação em 5 etapa(s) e presença na tabela de classificação de 1994 são comprovadas pelas fontes citadas; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "editorial_notes": "Registro em status partial: posição (14º), pontos (0), vitórias (0), pódios (0), pilotos, sede, fornecedor de motor e destaques de GP em 1994 são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
       "photos": [],
       "sources": [
         {
