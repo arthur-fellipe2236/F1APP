@@ -1,6 +1,6 @@
 {
   "season": 1955,
-  "updated_at": "2026-12-28",
+  "updated_at": "2026-12-29",
   "teams": {
     "Mercedes": {
       "team_key": "Mercedes",
@@ -16,7 +16,7 @@
       "sections": {
         "context": "Em sua temporada completa com o W196, a Daimler-Benz dominou o campeonato de 1955 sob comando de Alfred Neubauer, em ano marcado pelo cancelamento de várias etapas após a tragédia de Le Mans.",
         "preparation": "Além de Fangio, Karl Kling e Hans Herrmann, a Mercedes contratou Stirling Moss e contou com Piero Taruffi em provas selecionadas.",
-        "technical": "A equipe oficial da Mercedes-Benz competiu em 1955 com o modelo W196 nas etapas disputadas do campeonato. Especificações de código de motor, comando de válvulas, injeção de combustível e variações de carroceria aguardam vinculação a ficha técnica primária acessível.",
+        "technical": "Chassi documentado: Mercedes-Benz W196. Especificações detalhadas de motorização e projetistas da campanha de 1955 aguardam vinculação a ficha técnica primária acessível.",
         "drivers_and_episodes": "Fangio venceu na Argentina, Bélgica, Holanda e Itália para chegar ao tricampeonato com 40 pontos. Stirling Moss conquistou sua primeira vitória na F1 no GP da Grã-Bretanha (Aintree), liderando um 1-2-3-4 histórico da Mercedes (23 pontos, vice-campeão).",
         "campaign_highlights": [
           {
@@ -75,6 +75,12 @@
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/drivers/hall-of-fame/Juan_Manuel_Fangio.html",
           "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1955 F1 Results & Entries",
+          "publisher": "OldRacingCars",
+          "url": "https://www.oldracingcars.com/f1/results/1955/",
+          "accessed_at": "2026-12-29"
         }
       ]
     },
@@ -92,7 +98,7 @@
       "sections": {
         "context": "Superada em ritmo puro pela Mercedes-Benz em 1955, a Scuderia Ferrari aproveitou a resistência mecânica para conquistar a etapa de Mônaco.",
         "preparation": "Maurice Trintignant, Nino Farina e Eugenio Castellotti (após a incorporação dos carros Lancia) lideraram a campanha de Maranello.",
-        "technical": "A Scuderia Ferrari alinhou os modelos 625 e 555 ao longo da temporada de 1955. Especificações detalhadas de motorização e detalhes da transição para o projeto D50 aguardam vinculação a ficha técnica primária acessível.",
+        "technical": "Chassi documentado: Ferrari 625 / 555. Especificações detalhadas de motorização e projetistas da campanha de 1955 aguardam vinculação a ficha técnica primária acessível.",
         "drivers_and_episodes": "No GP de Mônaco, após os abandonos de Mercedes e Lancia, Maurice Trintignant venceu de forma consistente (10 pontos no ano), enquanto Castellotti somou 12 pontos e Farina 9.",
         "campaign_highlights": [
           {
@@ -129,6 +135,12 @@
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/teams/ferrari/",
           "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1955 F1 Results & Entries",
+          "publisher": "OldRacingCars",
+          "url": "https://www.oldracingcars.com/f1/results/1955/",
+          "accessed_at": "2026-12-29"
         }
       ]
     },
@@ -146,7 +158,7 @@
       "sections": {
         "context": "Diante do domínio da Mercedes-Benz em 1955, a Maserati manteve o 250F competitivo na briga por pódios e pontos constantes.",
         "preparation": "Jean Behra, Roberto Mieres, Luigi Musso e Cesare Perdisa integraram o elenco principal da casa de Modena.",
-        "technical": "A Maserati manteve o modelo 250F em atividade nas seis etapas europeias de 1955. Detalhes de evolução de motorização e conjunto de suspensão aguardam vinculação a ficha técnica primária acessível.",
+        "technical": "Chassi documentado: Maserati 250F. Especificações detalhadas de motorização e projetistas da campanha de 1955 aguardam vinculação a ficha técnica primária acessível.",
         "drivers_and_episodes": "Perdisa (com Behra) foi 3º em Mônaco, Musso alcançou o 3º lugar na Holanda e Behra/Mieres mantiveram presença regular na zona de pontos.",
         "campaign_highlights": [
           {
@@ -188,6 +200,12 @@
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/teams/maserati/",
           "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1955 F1 Results & Entries",
+          "publisher": "OldRacingCars",
+          "url": "https://www.oldracingcars.com/f1/results/1955/",
+          "accessed_at": "2026-12-29"
         }
       ]
     },
@@ -205,7 +223,7 @@
       "sections": {
         "context": "A Scuderia Lancia trouxe à Fórmula 1 de 1955 o vanguardista D50, projeto interrompido pela morte de Alberto Ascari e pela decisão da fabricante de encerrar sua equipe oficial.",
         "preparation": "Alberto Ascari, Luigi Villoresi e Eugenio Castellotti defenderam a equipe de Turim na primeira metade da temporada.",
-        "technical": "A Scuderia Lancia competiu no início de 1955 com o modelo D50 antes de encerrar suas atividades oficiais. Autoria do projeto, arquitetura de motor e soluções estruturais de chassi e tanques aguardam vinculação a ficha técnica primária acessível.",
+        "technical": "Chassi documentado: Lancia D50. Especificações detalhadas de motorização e projetistas da campanha de 1955 aguardam vinculação a ficha técnica primária acessível.",
         "drivers_and_episodes": "Em Mônaco, Ascari disputava a vitória antes de cair no porto, e Castellotti terminou em 2º lugar. Dias depois, Ascari faleceu em acidente de testes em Monza, levando a Lancia a ceder os carros e o projeto à Ferrari.",
         "campaign_highlights": [
           {
@@ -242,6 +260,12 @@
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/teams/lancia/",
           "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1955 F1 Results & Entries",
+          "publisher": "OldRacingCars",
+          "url": "https://www.oldracingcars.com/f1/results/1955/",
+          "accessed_at": "2026-12-29"
         }
       ]
     },
@@ -257,13 +281,24 @@
       "headline": "Equipe Gordini participa da temporada de 1955 na Classificação Operacional F1APP com 5 etapa(s) registrada(s) e 0 pontos.",
       "sections": {
         "context": "Integrante da Classificação Operacional F1APP de 1955 (era pré-Construtores, antes da criação oficial do Mundial de Construtores em 1958), Equipe Gordini figurou entre as equipes registradas na temporada sem somar pontos.",
-        "preparation": "A equipe registrou participação em 5 etapa(s) do calendário de 1955.",
+        "preparation": "Na temporada de 1955 (7 etapas no calendário, era pré-Construtores — Classificação Operacional F1APP), a Equipe Gordini (Paris, França) participou de 5 etapa(s).",
         "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1955 aguardam vinculação a ficha técnica primária acessível.",
-        "drivers_and_episodes": "Entre os pilotos associados à equipe na temporada de 1955 constam Jacques Pollet, Mike Sparken, Hernando da Silva Ramos. No balanço operacional de equipes de 1955, encerrou na 5ª posição com 0 pontos, 0 vitória(s) e 0 pódio(s).",
+        "drivers_and_episodes": "A formação da Equipe Gordini em 1955 incluiu Jacques Pollet (0 pts, 0 vitória(s)); Hernando da Silva Ramos (0 pts, 0 vitória(s)); Mike Sparken (0 pts, 0 vitória(s)); Jesús Iglesias (0 pts, 0 vitória(s)); Robert Manzon (0 pts, 0 vitória(s)); Élie Bayol (0 pts, 0 vitória(s)); Jean Lucas (0 pts, 0 vitória(s)); Pablo Birger (0 pts, 0 vitória(s)). Etapa 2 (Circuit de Monaco): melhor resultado na etapa com Jacques Pollet em 7º lugar. Na Classificação Operacional F1APP de 1955, a equipe somou 0 ponto(s), 0 vitória(s) e 0 pódio(s).",
         "campaign_highlights": [
           {
-            "gp": "Classificação Operacional F1APP de 1955",
-            "summary": "5º lugar na classificação da temporada com 0 pontos em 5 etapa(s) registrada(s)."
+            "round": 2,
+            "gp": "Monaco Grand Prix",
+            "summary": "Etapa 2 (Circuit de Monaco): melhor resultado na etapa com Jacques Pollet em 7º lugar."
+          },
+          {
+            "round": 6,
+            "gp": "British Grand Prix",
+            "summary": "Etapa 6 (Aintree): melhor resultado na etapa com Mike Sparken em 7º lugar."
+          },
+          {
+            "round": 5,
+            "gp": "Dutch Grand Prix",
+            "summary": "Etapa 5 (Circuit Park Zandvoort): melhor resultado na etapa com Hernando da Silva Ramos em 8º lugar."
           }
         ],
         "legacy": "Participação registrada na Classificação Operacional F1APP de 1955 sem pontuação positiva."
@@ -288,6 +323,12 @@
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/1955-f1-world-championship/",
           "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1955 F1 Results & Entries",
+          "publisher": "OldRacingCars",
+          "url": "https://www.oldracingcars.com/f1/results/1955/",
+          "accessed_at": "2026-12-29"
         }
       ]
     },
@@ -303,13 +344,14 @@
       "headline": "Vandervell Products Ltd. participa da temporada de 1955 na Classificação Operacional F1APP com 4 etapa(s) registrada(s) e 0 pontos.",
       "sections": {
         "context": "Integrante da Classificação Operacional F1APP de 1955 (era pré-Construtores, antes da criação oficial do Mundial de Construtores em 1958), Vandervell Products Ltd. figurou entre as equipes registradas na temporada sem somar pontos.",
-        "preparation": "A equipe registrou participação em 4 etapa(s) do calendário de 1955.",
+        "preparation": "Na temporada de 1955 (7 etapas no calendário, era pré-Construtores — Classificação Operacional F1APP), a Vandervell Products Ltd. (Acton, Londres, Reino Unido) participou de 4 etapa(s).",
         "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1955 aguardam vinculação a ficha técnica primária acessível.",
-        "drivers_and_episodes": "Entre os pilotos associados à equipe na temporada de 1955 constam Harry Schell, Ken Wharton. No balanço operacional de equipes de 1955, encerrou na 6ª posição com 0 pontos, 0 vitória(s) e 0 pódio(s).",
+        "drivers_and_episodes": "A formação da Vandervell Products Ltd. em 1955 incluiu Harry Schell (0 pts, 0 vitória(s)); Ken Wharton (0 pts, 0 vitória(s)). Etapa 6 (Aintree): melhor resultado na etapa com Harry Schell em 9º lugar. Na Classificação Operacional F1APP de 1955, a equipe somou 0 ponto(s), 0 vitória(s) e 0 pódio(s).",
         "campaign_highlights": [
           {
-            "gp": "Classificação Operacional F1APP de 1955",
-            "summary": "6º lugar na classificação da temporada com 0 pontos em 4 etapa(s) registrada(s)."
+            "round": 6,
+            "gp": "British Grand Prix",
+            "summary": "Etapa 6 (Aintree): melhor resultado na etapa com Harry Schell em 9º lugar."
           }
         ],
         "legacy": "Participação registrada na Classificação Operacional F1APP de 1955 sem pontuação positiva."
@@ -334,6 +376,12 @@
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/1955-f1-world-championship/",
           "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1955 F1 Results & Entries",
+          "publisher": "OldRacingCars",
+          "url": "https://www.oldracingcars.com/f1/results/1955/",
+          "accessed_at": "2026-12-29"
         }
       ]
     },
@@ -349,9 +397,9 @@
       "headline": "Cooper Car Company participa da temporada de 1955 na Classificação Operacional F1APP com 1 etapa(s) registrada(s) e 0 pontos.",
       "sections": {
         "context": "Integrante da Classificação Operacional F1APP de 1955 (era pré-Construtores, antes da criação oficial do Mundial de Construtores em 1958), Cooper Car Company figurou entre as equipes registradas na temporada sem somar pontos.",
-        "preparation": "A equipe registrou participação em 1 etapa(s) do calendário de 1955.",
+        "preparation": "Na temporada de 1955 (7 etapas no calendário, era pré-Construtores — Classificação Operacional F1APP), a Cooper Car Company (Surbiton, Reino Unido) participou de 1 etapa(s).",
         "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1955 aguardam vinculação a ficha técnica primária acessível.",
-        "drivers_and_episodes": "Entre os pilotos associados à equipe na temporada de 1955 constam Jack Brabham. No balanço operacional de equipes de 1955, encerrou na 7ª posição com 0 pontos, 0 vitória(s) e 0 pódio(s).",
+        "drivers_and_episodes": "A formação da Cooper Car Company em 1955 incluiu Jack Brabham (0 pts, 0 vitória(s)). 7º lugar na classificação da temporada com 0 pontos em 1 etapa(s) registrada(s). Na Classificação Operacional F1APP de 1955, a equipe somou 0 ponto(s), 0 vitória(s) e 0 pódio(s).",
         "campaign_highlights": [
           {
             "gp": "Classificação Operacional F1APP de 1955",
@@ -380,6 +428,12 @@
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/1955-f1-world-championship/",
           "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1955 F1 Results & Entries",
+          "publisher": "OldRacingCars",
+          "url": "https://www.oldracingcars.com/f1/results/1955/",
+          "accessed_at": "2026-12-29"
         }
       ]
     },
@@ -395,9 +449,9 @@
       "headline": "Connaught Engineering participa da temporada de 1955 na Classificação Operacional F1APP com 1 etapa(s) registrada(s) e 0 pontos.",
       "sections": {
         "context": "Integrante da Classificação Operacional F1APP de 1955 (era pré-Construtores, antes da criação oficial do Mundial de Construtores em 1958), Connaught Engineering figurou entre as equipes registradas na temporada sem somar pontos.",
-        "preparation": "A equipe registrou participação em 1 etapa(s) do calendário de 1955.",
+        "preparation": "Na temporada de 1955 (7 etapas no calendário, era pré-Construtores — Classificação Operacional F1APP), a Connaught Engineering (Send, Surrey, Reino Unido) participou de 1 etapa(s).",
         "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1955 aguardam vinculação a ficha técnica primária acessível.",
-        "drivers_and_episodes": "Entre os pilotos associados à equipe na temporada de 1955 constam Kenneth McAlpine, Peter Walker, Tony Rolt. No balanço operacional de equipes de 1955, encerrou na 8ª posição com 0 pontos, 0 vitória(s) e 0 pódio(s).",
+        "drivers_and_episodes": "A formação da Connaught Engineering em 1955 incluiu Kenneth McAlpine (0 pts, 0 vitória(s)); Peter Walker (0 pts, 0 vitória(s)); Tony Rolt (0 pts, 0 vitória(s)); Leslie Marr (0 pts, 0 vitória(s)); Jack Fairman (0 pts, 0 vitória(s)). 8º lugar na classificação da temporada com 0 pontos em 1 etapa(s) registrada(s). Na Classificação Operacional F1APP de 1955, a equipe somou 0 ponto(s), 0 vitória(s) e 0 pódio(s).",
         "campaign_highlights": [
           {
             "gp": "Classificação Operacional F1APP de 1955",
@@ -426,6 +480,12 @@
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/1955-f1-world-championship/",
           "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1955 F1 Results & Entries",
+          "publisher": "OldRacingCars",
+          "url": "https://www.oldracingcars.com/f1/results/1955/",
+          "accessed_at": "2026-12-29"
         }
       ]
     },
@@ -441,9 +501,9 @@
       "headline": "Scuderia Volpini (Arzani-Volpini) participa da temporada de 1955 na Classificação Operacional F1APP com 1 etapa(s) registrada(s) e 0 pontos.",
       "sections": {
         "context": "Integrante da Classificação Operacional F1APP de 1955 (era pré-Construtores, antes da criação oficial do Mundial de Construtores em 1958), Scuderia Volpini (Arzani-Volpini) figurou entre as equipes registradas na temporada sem somar pontos.",
-        "preparation": "A equipe registrou participação em 1 etapa(s) do calendário de 1955.",
+        "preparation": "Na temporada de 1955 (7 etapas no calendário, era pré-Construtores — Classificação Operacional F1APP), a Scuderia Volpini (Arzani-Volpini) (Itália) participou de 1 etapa(s).",
         "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1955 aguardam vinculação a ficha técnica primária acessível.",
-        "drivers_and_episodes": "Entre os pilotos associados à equipe na temporada de 1955 constam Luigi Piotti. No balanço operacional de equipes de 1955, encerrou na 9ª posição com 0 pontos, 0 vitória(s) e 0 pódio(s).",
+        "drivers_and_episodes": "A formação da Scuderia Volpini (Arzani-Volpini) em 1955 incluiu Luigi Piotti (0 pts, 0 vitória(s)). 9º lugar na classificação da temporada com 0 pontos em 1 etapa(s) registrada(s). Na Classificação Operacional F1APP de 1955, a equipe somou 0 ponto(s), 0 vitória(s) e 0 pódio(s).",
         "campaign_highlights": [
           {
             "gp": "Classificação Operacional F1APP de 1955",
@@ -472,6 +532,12 @@
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/1955-f1-world-championship/",
           "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1955 F1 Results & Entries",
+          "publisher": "OldRacingCars",
+          "url": "https://www.oldracingcars.com/f1/results/1955/",
+          "accessed_at": "2026-12-29"
         }
       ]
     }

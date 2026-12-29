@@ -1,6 +1,6 @@
 {
   "season": 1956,
-  "updated_at": "2026-12-28",
+  "updated_at": "2026-12-29",
   "teams": {
     "Ferrari": {
       "team_key": "Ferrari",
@@ -16,7 +16,7 @@
       "sections": {
         "context": "Com a retirada da Mercedes-Benz ao fim de 1955 e a incorporação dos Lancia D50, a Scuderia Ferrari atraiu Juan Manuel Fangio e retomou a ponta da Classificação Operacional F1APP.",
         "preparation": "Além de Fangio, Maranello contou com Peter Collins, Eugenio Castellotti, Luigi Musso e Paul Frère.",
-        "technical": "Em 1956, a Ferrari competiu com o conjunto D50 derivado do projeto Lancia. Especificações de motorização e modificações estruturais na carroceria e tanques laterais aguardam vinculação a ficha técnica primária acessível.",
+        "technical": "Chassi documentado: Lancia-Ferrari D50. Especificações detalhadas de motorização e projetistas da campanha de 1956 aguardam vinculação a ficha técnica primária acessível.",
         "drivers_and_episodes": "Fangio venceu na Argentina (com Musso), na Grã-Bretanha e na Alemanha; Collins venceu na Bélgica e na França e protagonizou o gesto histórico de ceder seu carro a Fangio em Monza, garantindo o 4º título do argentino (30 pontos contra 27 de Moss).",
         "campaign_highlights": [
           {
@@ -74,6 +74,12 @@
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/drivers/hall-of-fame/Juan_Manuel_Fangio.html",
           "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1956 F1 Results & Entries",
+          "publisher": "OldRacingCars",
+          "url": "https://www.oldracingcars.com/f1/results/1956/",
+          "accessed_at": "2026-12-29"
         }
       ]
     },
@@ -91,7 +97,7 @@
       "sections": {
         "context": "Em 1956, a Maserati contratou Stirling Moss e formou forte dupla com Jean Behra, levando a decisão do título contra a Ferrari até a última etapa.",
         "preparation": "A fábrica de Modena preparou versões revisadas do 250F para enfrentar os Lancia-Ferrari D50.",
-        "technical": "A Maserati disputou a temporada de 1956 com o modelo 250F nas etapas europeias. Especificações detalhadas de motorização e equilíbrio de chassi aguardam vinculação a ficha técnica primária acessível.",
+        "technical": "Chassi documentado: Maserati 250F. Especificações detalhadas de motorização e projetistas da campanha de 1956 aguardam vinculação a ficha técnica primária acessível.",
         "drivers_and_episodes": "Moss venceu em Mônaco e na Itália (Monza), encerrando como vice-campeão com 27 pontos (3 atrás de Fangio), enquanto Behra somou 5 pódios e 22 pontos.",
         "campaign_highlights": [
           {
@@ -133,6 +139,12 @@
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/teams/maserati/",
           "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1956 F1 Results & Entries",
+          "publisher": "OldRacingCars",
+          "url": "https://www.oldracingcars.com/f1/results/1956/",
+          "accessed_at": "2026-12-29"
         }
       ]
     },
@@ -186,6 +198,12 @@
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/1956-f1-world-championship/",
           "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1956 F1 Results & Entries",
+          "publisher": "OldRacingCars",
+          "url": "https://www.oldracingcars.com/f1/results/1956/",
+          "accessed_at": "2026-12-29"
         }
       ]
     },
@@ -203,7 +221,7 @@
       "sections": {
         "context": "Financiada pelo industrial Tony Vandervell, a Vanwall iniciou em 1956 a ascensão que a levaria a desafiar Ferrari e Maserati.",
         "preparation": "A equipe participou de cinco etapas do calendário de 1956 com os pilotos Harry Schell, Maurice Trintignant e José Froilán González.",
-        "technical": "A Vanwall competiu em cinco etapas de 1956 em fase de desenvolvimento técnico. Autoria de projeto de chassi, soluções aerodinâmicas, especificações de motorização e injeção aguardam vinculação a ficha técnica primária acessível.",
+        "technical": "Chassi documentado: Vanwall VW56. Especificações detalhadas de motorização e projetistas da campanha de 1956 aguardam vinculação a ficha técnica primária acessível.",
         "drivers_and_episodes": "Harry Schell alcançou o 4º lugar no GP da Bélgica em Spa-Francorchamps, somando os 3 pontos operacionais da Vanwall em 1956.",
         "campaign_highlights": [
           {
@@ -240,6 +258,12 @@
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/teams/vanwall/",
           "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1956 F1 Results & Entries",
+          "publisher": "OldRacingCars",
+          "url": "https://www.oldracingcars.com/f1/results/1956/",
+          "accessed_at": "2026-12-29"
         }
       ]
     },
@@ -288,6 +312,12 @@
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/1956-f1-world-championship/",
           "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1956 F1 Results & Entries",
+          "publisher": "OldRacingCars",
+          "url": "https://www.oldracingcars.com/f1/results/1956/",
+          "accessed_at": "2026-12-29"
         }
       ]
     },
@@ -303,9 +333,9 @@
       "headline": "Cooper Car Company participa da temporada de 1956 na Classificação Operacional F1APP com 1 etapa(s) registrada(s) e 0 pontos.",
       "sections": {
         "context": "Integrante da Classificação Operacional F1APP de 1956 (era pré-Construtores, antes da criação oficial do Mundial de Construtores em 1958), Cooper Car Company figurou entre as equipes registradas na temporada sem somar pontos.",
-        "preparation": "A equipe registrou participação em 1 etapa(s) do calendário de 1956.",
+        "preparation": "Na temporada de 1956 (8 etapas no calendário, era pré-Construtores — Classificação Operacional F1APP), a Cooper Car Company (Surbiton, Reino Unido) participou de 1 etapa(s).",
         "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1956 aguardam vinculação a ficha técnica primária acessível.",
-        "drivers_and_episodes": "Entre os pilotos associados à equipe na temporada de 1956 constam Bob Gerard. No balanço operacional de equipes de 1956, encerrou na 6ª posição com 0 pontos, 0 vitória(s) e 0 pódio(s).",
+        "drivers_and_episodes": "A formação da Cooper Car Company em 1956 incluiu Bob Gerard (0 pts, 0 vitória(s)). 6º lugar na classificação da temporada com 0 pontos em 1 etapa(s) registrada(s). Na Classificação Operacional F1APP de 1956, a equipe somou 0 ponto(s), 0 vitória(s) e 0 pódio(s).",
         "campaign_highlights": [
           {
             "gp": "Classificação Operacional F1APP de 1956",
@@ -334,6 +364,12 @@
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/1956-f1-world-championship/",
           "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1956 F1 Results & Entries",
+          "publisher": "OldRacingCars",
+          "url": "https://www.oldracingcars.com/f1/results/1956/",
+          "accessed_at": "2026-12-29"
         }
       ]
     },
@@ -349,9 +385,9 @@
       "headline": "British Racing Motors participa da temporada de 1956 na Classificação Operacional F1APP com 2 etapa(s) registrada(s) e 0 pontos.",
       "sections": {
         "context": "Integrante da Classificação Operacional F1APP de 1956 (era pré-Construtores, antes da criação oficial do Mundial de Construtores em 1958), British Racing Motors figurou entre as equipes registradas na temporada sem somar pontos.",
-        "preparation": "A equipe registrou participação em 2 etapa(s) do calendário de 1956.",
+        "preparation": "Na temporada de 1956 (8 etapas no calendário, era pré-Construtores — Classificação Operacional F1APP), a British Racing Motors (Bourne, Reino Unido) participou de 2 etapa(s).",
         "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1956 aguardam vinculação a ficha técnica primária acessível.",
-        "drivers_and_episodes": "Entre os pilotos associados à equipe na temporada de 1956 constam Mike Hawthorn, Tony Brooks. No balanço operacional de equipes de 1956, encerrou na 7ª posição com 0 pontos, 0 vitória(s) e 0 pódio(s).",
+        "drivers_and_episodes": "A formação da British Racing Motors em 1956 incluiu Mike Hawthorn (4 pts, 0 vitória(s)); Tony Brooks (0 pts, 0 vitória(s)). 7º lugar na classificação da temporada com 0 pontos em 2 etapa(s) registrada(s). Na Classificação Operacional F1APP de 1956, a equipe somou 0 ponto(s), 0 vitória(s) e 0 pódio(s).",
         "campaign_highlights": [
           {
             "gp": "Classificação Operacional F1APP de 1956",
@@ -380,6 +416,12 @@
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/1956-f1-world-championship/",
           "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1956 F1 Results & Entries",
+          "publisher": "OldRacingCars",
+          "url": "https://www.oldracingcars.com/f1/results/1956/",
+          "accessed_at": "2026-12-29"
         }
       ]
     },
@@ -395,7 +437,7 @@
       "headline": "Automobiles Ettore Bugatti participa da temporada de 1956 na Classificação Operacional F1APP com 1 etapa(s) registrada(s) e 0 pontos.",
       "sections": {
         "context": "Integrante da Classificação Operacional F1APP de 1956 (era pré-Construtores, antes da criação oficial do Mundial de Construtores em 1958), Automobiles Ettore Bugatti figurou entre as equipes registradas na temporada sem somar pontos.",
-        "preparation": "A equipe registrou participação em 1 etapa(s) do calendário de 1956.",
+        "preparation": "Na temporada de 1956 (8 etapas no calendário, era pré-Construtores — Classificação Operacional F1APP), a Automobiles Ettore Bugatti (Molsheim, França) participou de 1 etapa(s).",
         "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1956 aguardam vinculação a ficha técnica primária acessível.",
         "drivers_and_episodes": "A equipe consta na Classificação Operacional F1APP de 1956 sem pontuação positiva registrada. No balanço operacional de equipes de 1956, encerrou na 8ª posição com 0 pontos, 0 vitória(s) e 0 pódio(s).",
         "campaign_highlights": [
@@ -426,6 +468,12 @@
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/1956-f1-world-championship/",
           "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1956 F1 Results & Entries",
+          "publisher": "OldRacingCars",
+          "url": "https://www.oldracingcars.com/f1/results/1956/",
+          "accessed_at": "2026-12-29"
         }
       ]
     },
@@ -441,9 +489,9 @@
       "headline": "Emeryson Cars participa da temporada de 1956 na Classificação Operacional F1APP com 1 etapa(s) registrada(s) e 0 pontos.",
       "sections": {
         "context": "Integrante da Classificação Operacional F1APP de 1956 (era pré-Construtores, antes da criação oficial do Mundial de Construtores em 1958), Emeryson Cars figurou entre as equipes registradas na temporada sem somar pontos.",
-        "preparation": "A equipe registrou participação em 1 etapa(s) do calendário de 1956.",
+        "preparation": "Na temporada de 1956 (8 etapas no calendário, era pré-Construtores — Classificação Operacional F1APP), a Emeryson Cars (Reino Unido) participou de 1 etapa(s).",
         "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1956 aguardam vinculação a ficha técnica primária acessível.",
-        "drivers_and_episodes": "Entre os pilotos associados à equipe na temporada de 1956 constam Paul Emery. No balanço operacional de equipes de 1956, encerrou na 9ª posição com 0 pontos, 0 vitória(s) e 0 pódio(s).",
+        "drivers_and_episodes": "A formação da Emeryson Cars em 1956 incluiu Paul Emery (0 pts, 0 vitória(s)). 9º lugar na classificação da temporada com 0 pontos em 1 etapa(s) registrada(s). Na Classificação Operacional F1APP de 1956, a equipe somou 0 ponto(s), 0 vitória(s) e 0 pódio(s).",
         "campaign_highlights": [
           {
             "gp": "Classificação Operacional F1APP de 1956",
@@ -472,6 +520,12 @@
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/1956-f1-world-championship/",
           "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1956 F1 Results & Entries",
+          "publisher": "OldRacingCars",
+          "url": "https://www.oldracingcars.com/f1/results/1956/",
+          "accessed_at": "2026-12-29"
         }
       ]
     }
