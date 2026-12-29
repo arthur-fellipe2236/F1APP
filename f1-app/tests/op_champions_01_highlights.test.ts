@@ -18,11 +18,18 @@ const jiti = createJiti(__filename, {
 
 const {
   APEX_CHAMPION_BEZEL,
+  APEX_STEEL_BEZEL,
   ApexCardShell,
   resolveTeamEdition,
 } = await jiti.import<typeof import("../src/components/apex-card-shell")>(
   "../src/components/apex-card-shell.tsx",
 )
+const { DriverCollectibleCard } = await jiti.import<
+  typeof import("../src/components/driver-collectible-card")
+>("../src/components/driver-collectible-card.tsx")
+const { TeamCollectibleCard } = await jiti.import<
+  typeof import("../src/components/team-collectible-card")
+>("../src/components/team-collectible-card.tsx")
 import {
   isDriverSeasonChampion,
   isTeamSeasonChampion,
@@ -414,77 +421,128 @@ test("7. F2 e F3 2026: confirma campeões por progresso completo sem exigir offi
   assert.match(teamsPageSrc, /resolveConfirmedChampionsForSeason\(\{\s*series,/)
 })
 
-test("8. Separação visual: Mercedes usa prata/turquesa e dourado é exclusivo de campeões confirmados", () => {
+test("8. Borda padrão única em Pilotos e Equipes; dourado exclusivo para campeões confirmados", () => {
   const mercTeamEdition = resolveTeamEdition("", "Mercedes-AMG PETRONAS Formula One Team", "F1", "#00D2BE")
   const mercDriverEdition = resolveTeamEdition("Kimi Antonelli", "Mercedes", "F1", "#00D2BE")
+  const mclarenEdition = resolveTeamEdition("Lando Norris", "McLaren", "F1", "#FF8000")
+  const ferrariEdition = resolveTeamEdition("Charles Leclerc", "Ferrari", "F1", "#DC0000")
+  const redBullEdition = resolveTeamEdition("Max Verstappen", "Red Bull Racing", "F1", "#3671C6")
+  const audiEdition = resolveTeamEdition("Gabriel Bortoleto", "Audi", "F1", "#F50537")
+  const genericEdition = resolveTeamEdition("Pierre Gasly", "Alpine", "F1", "#0093CC")
 
-  for (const edition of [mercTeamEdition, mercDriverEdition]) {
-    assert.equal(edition.key, "mercedes")
-    assert.equal(edition.label, "Silver Arrows")
-    assert.match(edition.bezelGradient, /#00d2be/i)
-    assert.match(edition.bezelGradient, /#e2e8f0/i)
-    assert.doesNotMatch(edition.bezelGradient, /#faeaab|#9b7320|#f1d882|#5e440f/i)
+  // Todas as edições usam exatamente a mesma borda padrão APEX_STEEL_BEZEL (sem prata/turquesa na borda Mercedes)
+  for (const edition of [
+    mercTeamEdition,
+    mercDriverEdition,
+    mclarenEdition,
+    ferrariEdition,
+    redBullEdition,
+    audiEdition,
+    genericEdition,
+  ]) {
+    assert.equal(edition.bezelGradient, APEX_STEEL_BEZEL)
+    assert.doesNotMatch(edition.bezelGradient, /#00d2be|#faeaab|#9b7320|#f1d882|#5e440f/i)
     assert.notEqual(edition.bezelGradient, APEX_CHAMPION_BEZEL)
   }
 
-  // Mercedes não campeã: bezel prata/turquesa, sem data-champion e sem APEX_CHAMPION_BEZEL
+  // 1. Mercedes não campeã = borda padrão
   const mercNonChampionHtml = renderToStaticMarkup(
-    React.createElement(
-      ApexCardShell,
-      {
-        edition: mercTeamEdition.key,
-        bezelGradient: mercTeamEdition.bezelGradient,
-        accentColor: "#00D2BE",
-        isChampion: false,
-        dataEdition: mercTeamEdition.key,
+    React.createElement(TeamCollectibleCard, {
+      team: {
+        id: 1,
+        name: "Mercedes",
+        base_city: "Brackley",
+        base_country: "United Kingdom",
+        engine_manufacturer: "Mercedes",
+        founded_year: 1954,
       },
-      React.createElement("span", null, "Mercedes Non-Champion"),
-    ),
+      season: 2026,
+      series: "f1",
+      isChampion: false,
+    }),
   )
   assert.match(mercNonChampionHtml, /data-edition="mercedes"/)
   assert.doesNotMatch(mercNonChampionHtml, /data-champion="true"/)
-  assert.ok(mercNonChampionHtml.includes("#00d2be"))
+  assert.ok(mercNonChampionHtml.includes("#334155"))
   assert.ok(!mercNonChampionHtml.includes("#fef08a"))
 
-  // Mercedes campeã confirmada: preserva edition="mercedes" e aplica APEX_CHAMPION_BEZEL + data-champion="true"
-  const mercChampionHtml = renderToStaticMarkup(
+  // 2. Equipe não Mercedes não campeã = borda padrão
+  const mclarenNonChampionHtml = renderToStaticMarkup(
+    React.createElement(TeamCollectibleCard, {
+      team: {
+        id: 2,
+        name: "McLaren",
+        base_city: "Woking",
+        base_country: "United Kingdom",
+        engine_manufacturer: "Mercedes",
+        founded_year: 1966,
+      },
+      season: 2026,
+      series: "f1",
+      isChampion: false,
+    }),
+  )
+  assert.match(mclarenNonChampionHtml, /data-edition="mclaren"/)
+  assert.doesNotMatch(mclarenNonChampionHtml, /data-champion="true"/)
+  assert.ok(mclarenNonChampionHtml.includes("#334155"))
+  assert.ok(!mclarenNonChampionHtml.includes("#fef08a"))
+
+  // 3. Piloto campeão = dourado
+  const championDriverHtml = renderToStaticMarkup(
+    React.createElement(DriverCollectibleCard, {
+      driver: {
+        id: 4,
+        first_name: "Lando",
+        last_name: "Norris",
+        name: "Lando Norris",
+        code: "NOR",
+        permanent_number: 4,
+        nationality: "British",
+        team_id: 2,
+        team_name: "McLaren",
+      },
+      season: 2025,
+      seriesLabel: "F1",
+      isChampion: true,
+    }),
+  )
+  assert.match(championDriverHtml, /data-champion="true"/)
+  assert.ok(championDriverHtml.includes("#fef08a"))
+
+  // 4. Equipe campeã = dourado (inclusive Mercedes quando campeã confirmada)
+  const championTeamHtml = renderToStaticMarkup(
+    React.createElement(TeamCollectibleCard, {
+      team: {
+        id: 1,
+        name: "Mercedes",
+        base_city: "Brackley",
+        base_country: "United Kingdom",
+        engine_manufacturer: "Mercedes",
+        founded_year: 1954,
+      },
+      season: 2021,
+      series: "f1",
+      isChampion: true,
+    }),
+  )
+  assert.match(championTeamHtml, /data-edition="mercedes"/)
+  assert.match(championTeamHtml, /data-champion="true"/)
+  assert.ok(championTeamHtml.includes("#fef08a"))
+
+  // ApexCardShell preserva transição direta entre padrão e dourado
+  const shellStandard = renderToStaticMarkup(
     React.createElement(
       ApexCardShell,
       {
-        edition: mercTeamEdition.key,
+        edition: "mercedes",
         bezelGradient: mercTeamEdition.bezelGradient,
-        accentColor: "#00D2BE",
-        isChampion: true,
-        dataEdition: mercTeamEdition.key,
+        isChampion: false,
       },
-      React.createElement("span", null, "Mercedes Champion"),
+      React.createElement("span", null, "Standard"),
     ),
   )
-  assert.match(mercChampionHtml, /data-edition="mercedes"/)
-  assert.match(mercChampionHtml, /data-champion="true"/)
-  assert.ok(mercChampionHtml.includes("#fef08a"))
-
-  // Campeão não Mercedes (ex.: McLaren) recebe APEX_CHAMPION_BEZEL; demais não campeões preservam bezel próprio
-  const mclarenEdition = resolveTeamEdition("Lando Norris", "McLaren", "F1", "#FF8000")
-  assert.equal(mclarenEdition.key, "mclaren")
-  assert.match(mclarenEdition.bezelGradient, /#ff8000/i)
-
-  const mclarenChampionHtml = renderToStaticMarkup(
-    React.createElement(
-      ApexCardShell,
-      {
-        edition: mclarenEdition.key,
-        bezelGradient: mclarenEdition.bezelGradient,
-        accentColor: "#FF8000",
-        isChampion: true,
-        dataEdition: mclarenEdition.key,
-      },
-      React.createElement("span", null, "McLaren Champion"),
-    ),
-  )
-  assert.match(mclarenChampionHtml, /data-edition="mclaren"/)
-  assert.match(mclarenChampionHtml, /data-champion="true"/)
-  assert.ok(mclarenChampionHtml.includes("#fef08a"))
+  assert.ok(shellStandard.includes("#334155"))
+  assert.ok(!shellStandard.includes("#fef08a"))
 })
 
 console.log(`op_champions_01_highlights.test.ts: ${passed}/${passed + failed} PASS`)

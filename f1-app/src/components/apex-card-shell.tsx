@@ -33,6 +33,7 @@ export function resolveTeamEdition(
   seriesLabel: string,
   accentColor: string,
 ): TeamEditionConfig {
+  void accentColor
   const normalizedTeam = (teamName ?? "").toLowerCase()
   const normalizedDriver = driverName.toLowerCase()
 
@@ -40,7 +41,7 @@ export function resolveTeamEdition(
     return {
       key: "mercedes",
       label: "Silver Arrows",
-      bezelGradient: "linear-gradient(135deg, #e2e8f0 0%, #64748b 30%, #00d2be 52%, #cbd5e1 74%, #1e293b 100%)",
+      bezelGradient: APEX_STEEL_BEZEL,
     }
   }
   if (
@@ -50,22 +51,21 @@ export function resolveTeamEdition(
     return {
       key: "redbull",
       label: "Bull & Sun",
-      bezelGradient: "linear-gradient(138deg, #86ace8 0%, #1c283d 38%, #4776c2 72%, #0c121d 100%)",
+      bezelGradient: APEX_STEEL_BEZEL,
     }
   }
   if (normalizedTeam.includes("mclaren") || normalizedDriver.includes("norris")) {
     return {
       key: "mclaren",
       label: "Papaya Speed",
-      bezelGradient: "linear-gradient(142deg, #ffb866 0%, #8f4100 42%, #ff8000 76%, #491e00 100%)",
+      bezelGradient: APEX_STEEL_BEZEL,
     }
   }
   if (normalizedTeam.includes("ferrari") || normalizedDriver.includes("hamilton")) {
     return {
       key: "ferrari",
       label: "Rosso Corsa",
-      bezelGradient:
-        "linear-gradient(138deg, #ff6961 0%, #780000 36%, #e0ba4c 52%, #8c0000 72%, #380000 100%)",
+      bezelGradient: APEX_STEEL_BEZEL,
     }
   }
   if (
@@ -76,14 +76,14 @@ export function resolveTeamEdition(
     return {
       key: "audi",
       label: "Vorsprung",
-      bezelGradient: "linear-gradient(138deg, #e2e8f0 0%, #334155 38%, #f50537 72%, #1a2232 100%)",
+      bezelGradient: APEX_STEEL_BEZEL,
     }
   }
 
   return {
     key: "generic",
     label: seriesLabel.toUpperCase(),
-    bezelGradient: `linear-gradient(138deg, color-mix(in srgb, ${accentColor} 60%, #ffffff) 0%, #1e293b 38%, ${accentColor} 72%, #0f172a 100%)`,
+    bezelGradient: APEX_STEEL_BEZEL,
   }
 }
 
