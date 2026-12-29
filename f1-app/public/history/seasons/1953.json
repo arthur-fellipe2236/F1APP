@@ -1,6 +1,6 @@
 {
   "season": 1953,
-  "updated_at": "2026-12-28",
+  "updated_at": "2026-12-29",
   "teams": {
     "Ferrari": {
       "team_key": "Ferrari",
@@ -16,7 +16,7 @@
       "sections": {
         "context": "Mantendo o regulamento de Fórmula 2 em 1953, a Scuderia Ferrari estendeu a supremacia do modelo 500 na Classificação Operacional F1APP.",
         "preparation": "Alberto Ascari, Nino Farina, Luigi Villoresi e o jovem britânico Mike Hawthorn formaram o quarteto oficial da equipe.",
-        "technical": "A equipe manteve o Ferrari 500 como base da campanha de 1953 sob regulamento de Fórmula 2, com participação adicional do modelo 553. Especificações detalhadas de motor e evolução técnica entre os chassis aguardam vinculação a ficha técnica primária acessível.",
+        "technical": "Chassi documentado: Ferrari 500 / 553. Especificações detalhadas de motorização e projetistas da campanha de 1953 aguardam vinculação a ficha técnica primária acessível.",
         "drivers_and_episodes": "Ascari venceu cinco corridas (Argentina, Holanda, Bélgica, Grã-Bretanha e Suíça) para conquistar o bicampeonato com 34,5 pontos. Mike Hawthorn venceu na França após duelo histórico contra Fangio, e Farina venceu na Alemanha.",
         "campaign_highlights": [
           {
@@ -74,6 +74,12 @@
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/drivers/hall-of-fame/Alberto_Ascari.html",
           "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1953 F1 Results & Entries",
+          "publisher": "OldRacingCars",
+          "url": "https://www.oldracingcars.com/f1/results/1953/",
+          "accessed_at": "2026-12-29"
         }
       ]
     },
@@ -91,7 +97,7 @@
       "sections": {
         "context": "Em 1953, a Maserati consolidou o A6GCM como único rival capaz de quebrar a série invicta da Ferrari na era de Fórmula 2.",
         "preparation": "Recuperado do acidente de 1952, Juan Manuel Fangio assumiu a liderança técnica ao lado de José Froilán González, Felice Bonetto e Onofre Marimón.",
-        "technical": "A Maserati competiu em 1953 com o monoposto A6GCM nas provas europeias do calendário. Detalhes de revisão aerodinâmica e especificações de motorização aguardam vinculação a ficha técnica primária acessível.",
+        "technical": "Chassi documentado: Maserati A6GCM. Especificações detalhadas de motorização e projetistas da campanha de 1953 aguardam vinculação a ficha técnica primária acessível.",
         "drivers_and_episodes": "Fangio somou quatro pódios e conquistou a vitória da Maserati no encerramento em Monza (28 pontos, vice-campeão). González obteve três pódios (13,5 pontos), Bonetto 6,5 pontos e Marimón 4 pontos.",
         "campaign_highlights": [
           {
@@ -139,6 +145,12 @@
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/drivers/hall-of-fame/Juan_Manuel_Fangio.html",
           "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1953 F1 Results & Entries",
+          "publisher": "OldRacingCars",
+          "url": "https://www.oldracingcars.com/f1/results/1953/",
+          "accessed_at": "2026-12-29"
         }
       ]
     },
@@ -192,6 +204,12 @@
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/1953-f1-world-championship/",
           "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1953 F1 Results & Entries",
+          "publisher": "OldRacingCars",
+          "url": "https://www.oldracingcars.com/f1/results/1953/",
+          "accessed_at": "2026-12-29"
         }
       ]
     },
@@ -207,13 +225,24 @@
       "headline": "Cooper Car Company participa da temporada de 1953 na Classificação Operacional F1APP com 7 etapa(s) registrada(s) e 0 pontos.",
       "sections": {
         "context": "Integrante da Classificação Operacional F1APP de 1953 (era pré-Construtores, antes da criação oficial do Mundial de Construtores em 1958), Cooper Car Company figurou entre as equipes registradas na temporada sem somar pontos.",
-        "preparation": "A equipe registrou participação em 7 etapa(s) do calendário de 1953.",
+        "preparation": "Na temporada de 1953 (9 etapas no calendário, era pré-Construtores — Classificação Operacional F1APP), a Cooper Car Company (Surbiton, Reino Unido) participou de 7 etapa(s).",
         "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1953 aguardam vinculação a ficha técnica primária acessível.",
-        "drivers_and_episodes": "Entre os pilotos associados à equipe na temporada de 1953 constam Stirling Moss, Ken Wharton, John Barber. No balanço operacional de equipes de 1953, encerrou na 4ª posição com 0 pontos, 0 vitória(s) e 0 pódio(s).",
+        "drivers_and_episodes": "A formação da Cooper Car Company em 1953 incluiu John Barber (0 pts, 0 vitória(s)); Alan Brown (0 pts, 0 vitória(s)); Ken Wharton (0 pts, 0 vitória(s)); Peter Whitehead (0 pts, 0 vitória(s)); Stirling Moss (0 pts, 0 vitória(s)); Bob Gerard (0 pts, 0 vitória(s)); Rodney Nuckey (0 pts, 0 vitória(s)); Jimmy Stewart (0 pts, 0 vitória(s)); Adolfo Cruz (0 pts, 0 vitória(s)); Tony Crook (0 pts, 0 vitória(s)). Etapa 7 (Nürburgring): melhor resultado na etapa com Stirling Moss em 6º lugar. Na Classificação Operacional F1APP de 1953, a equipe somou 0 ponto(s), 0 vitória(s) e 0 pódio(s).",
         "campaign_highlights": [
           {
-            "gp": "Classificação Operacional F1APP de 1953",
-            "summary": "4º lugar na classificação da temporada com 0 pontos em 7 etapa(s) registrada(s)."
+            "round": 7,
+            "gp": "German Grand Prix",
+            "summary": "Etapa 7 (Nürburgring): melhor resultado na etapa com Stirling Moss em 6º lugar."
+          },
+          {
+            "round": 8,
+            "gp": "Swiss Grand Prix",
+            "summary": "Etapa 8 (Circuit Bremgarten): melhor resultado na etapa com Ken Wharton em 7º lugar."
+          },
+          {
+            "round": 1,
+            "gp": "Argentine Grand Prix",
+            "summary": "Etapa 1 (Autódromo Juan y Oscar Gálvez): melhor resultado na etapa com John Barber em 8º lugar."
           }
         ],
         "legacy": "Participação registrada na Classificação Operacional F1APP de 1953 sem pontuação positiva."
@@ -238,6 +267,12 @@
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/1953-f1-world-championship/",
           "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1953 F1 Results & Entries",
+          "publisher": "OldRacingCars",
+          "url": "https://www.oldracingcars.com/f1/results/1953/",
+          "accessed_at": "2026-12-29"
         }
       ]
     },
@@ -253,13 +288,19 @@
       "headline": "Connaught Engineering participa da temporada de 1953 na Classificação Operacional F1APP com 6 etapa(s) registrada(s) e 0 pontos.",
       "sections": {
         "context": "Integrante da Classificação Operacional F1APP de 1953 (era pré-Construtores, antes da criação oficial do Mundial de Construtores em 1958), Connaught Engineering figurou entre as equipes registradas na temporada sem somar pontos.",
-        "preparation": "A equipe registrou participação em 6 etapa(s) do calendário de 1953.",
+        "preparation": "Na temporada de 1953 (9 etapas no calendário, era pré-Construtores — Classificação Operacional F1APP), a Connaught Engineering (Send, Surrey, Reino Unido) participou de 6 etapa(s).",
         "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1953 aguardam vinculação a ficha técnica primária acessível.",
-        "drivers_and_episodes": "Entre os pilotos associados à equipe na temporada de 1953 constam Kenneth McAlpine, André Pilette, Johnny Claes. No balanço operacional de equipes de 1953, encerrou na 5ª posição com 0 pontos, 0 vitória(s) e 0 pódio(s).",
+        "drivers_and_episodes": "A formação da Connaught Engineering em 1953 incluiu Stirling Moss; Prince Bira; Kenneth McAlpine (0 pts, 0 vitória(s)); André Pilette (0 pts, 0 vitória(s)); Johnny Claes (0 pts, 0 vitória(s)); Tony Rolt (0 pts, 0 vitória(s)); Jack Fairman (0 pts, 0 vitória(s)); Roy Salvadori (0 pts, 0 vitória(s)); Ian Stewart (0 pts, 0 vitória(s)). Etapa 6 (Silverstone Circuit): melhor resultado na etapa com Prince Bira em 7º lugar. Na Classificação Operacional F1APP de 1953, a equipe somou 0 ponto(s), 0 vitória(s) e 0 pódio(s).",
         "campaign_highlights": [
           {
-            "gp": "Classificação Operacional F1APP de 1953",
-            "summary": "5º lugar na classificação da temporada com 0 pontos em 6 etapa(s) registrada(s)."
+            "round": 6,
+            "gp": "British Grand Prix",
+            "summary": "Etapa 6 (Silverstone Circuit): melhor resultado na etapa com Prince Bira em 7º lugar."
+          },
+          {
+            "round": 3,
+            "gp": "Dutch Grand Prix",
+            "summary": "Etapa 3 (Circuit Park Zandvoort): melhor resultado na etapa com Stirling Moss em 9º lugar."
           }
         ],
         "legacy": "Participação registrada na Classificação Operacional F1APP de 1953 sem pontuação positiva."
@@ -284,6 +325,12 @@
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/1953-f1-world-championship/",
           "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1953 F1 Results & Entries",
+          "publisher": "OldRacingCars",
+          "url": "https://www.oldracingcars.com/f1/results/1953/",
+          "accessed_at": "2026-12-29"
         }
       ]
     },
@@ -299,13 +346,24 @@
       "headline": "Hersham and Walton Motors participa da temporada de 1953 na Classificação Operacional F1APP com 6 etapa(s) registrada(s) e 0 pontos.",
       "sections": {
         "context": "Integrante da Classificação Operacional F1APP de 1953 (era pré-Construtores, antes da criação oficial do Mundial de Construtores em 1958), Hersham and Walton Motors figurou entre as equipes registradas na temporada sem somar pontos.",
-        "preparation": "A equipe registrou participação em 6 etapa(s) do calendário de 1953.",
+        "preparation": "Na temporada de 1953 (9 etapas no calendário, era pré-Construtores — Classificação Operacional F1APP), a Hersham and Walton Motors (Walton-on-Thames, Reino Unido) participou de 6 etapa(s).",
         "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1953 aguardam vinculação a ficha técnica primária acessível.",
-        "drivers_and_episodes": "Entre os pilotos associados à equipe na temporada de 1953 constam Peter Collins, Albert Scherrer, Paul Frère. No balanço operacional de equipes de 1953, encerrou na 6ª posição com 0 pontos, 0 vitória(s) e 0 pódio(s).",
+        "drivers_and_episodes": "A formação da Hersham and Walton Motors em 1953 incluiu Peter Collins (0 pts, 0 vitória(s)); Paul Frère (0 pts, 0 vitória(s)); Albert Scherrer (0 pts, 0 vitória(s)); Lance Macklin (0 pts, 0 vitória(s)); Yves Cabantous (0 pts, 0 vitória(s)); Duncan Hamilton (0 pts, 0 vitória(s)); John Fitch (0 pts, 0 vitória(s)). Etapa 3 (Circuit Park Zandvoort): melhor resultado na etapa com Peter Collins em 8º lugar. Na Classificação Operacional F1APP de 1953, a equipe somou 0 ponto(s), 0 vitória(s) e 0 pódio(s).",
         "campaign_highlights": [
           {
-            "gp": "Classificação Operacional F1APP de 1953",
-            "summary": "6º lugar na classificação da temporada com 0 pontos em 6 etapa(s) registrada(s)."
+            "round": 3,
+            "gp": "Dutch Grand Prix",
+            "summary": "Etapa 3 (Circuit Park Zandvoort): melhor resultado na etapa com Peter Collins em 8º lugar."
+          },
+          {
+            "round": 8,
+            "gp": "Swiss Grand Prix",
+            "summary": "Etapa 8 (Circuit Bremgarten): melhor resultado na etapa com Albert Scherrer em 9º lugar."
+          },
+          {
+            "round": 4,
+            "gp": "Belgian Grand Prix",
+            "summary": "Etapa 4 (Circuit de Spa-Francorchamps): melhor resultado na etapa com Paul Frère em 10º lugar."
           }
         ],
         "legacy": "Participação registrada na Classificação Operacional F1APP de 1953 sem pontuação positiva."
@@ -330,6 +388,12 @@
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/1953-f1-world-championship/",
           "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1953 F1 Results & Entries",
+          "publisher": "OldRacingCars",
+          "url": "https://www.oldracingcars.com/f1/results/1953/",
+          "accessed_at": "2026-12-29"
         }
       ]
     },
@@ -345,13 +409,14 @@
       "headline": "Veritas participa da temporada de 1953 na Classificação Operacional F1APP com 2 etapa(s) registrada(s) e 0 pontos.",
       "sections": {
         "context": "Integrante da Classificação Operacional F1APP de 1953 (era pré-Construtores, antes da criação oficial do Mundial de Construtores em 1958), Veritas figurou entre as equipes registradas na temporada sem somar pontos.",
-        "preparation": "A equipe registrou participação em 2 etapa(s) do calendário de 1953.",
+        "preparation": "Na temporada de 1953 (9 etapas no calendário, era pré-Construtores — Classificação Operacional F1APP), a Veritas (Alemanha) participou de 2 etapa(s).",
         "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1953 aguardam vinculação a ficha técnica primária acessível.",
-        "drivers_and_episodes": "Entre os pilotos associados à equipe na temporada de 1953 constam Hans Herrmann, Theo Helfrich, Wolfgang Seidel. No balanço operacional de equipes de 1953, encerrou na 7ª posição com 0 pontos, 0 vitória(s) e 0 pódio(s).",
+        "drivers_and_episodes": "A formação da Veritas em 1953 incluiu Hans Herrmann (0 pts, 0 vitória(s)); Theo Helfrich (0 pts, 0 vitória(s)); Wolfgang Seidel (0 pts, 0 vitória(s)); Arthur Legat (0 pts, 0 vitória(s)); Oswald Karch (0 pts, 0 vitória(s)); Willi Heeks (0 pts, 0 vitória(s)); Erwin Bauer (0 pts, 0 vitória(s)); Ernst Loof (0 pts, 0 vitória(s)). Etapa 7 (Nürburgring): melhor resultado na etapa com Hans Herrmann em 9º lugar. Na Classificação Operacional F1APP de 1953, a equipe somou 0 ponto(s), 0 vitória(s) e 0 pódio(s).",
         "campaign_highlights": [
           {
-            "gp": "Classificação Operacional F1APP de 1953",
-            "summary": "7º lugar na classificação da temporada com 0 pontos em 2 etapa(s) registrada(s)."
+            "round": 7,
+            "gp": "German Grand Prix",
+            "summary": "Etapa 7 (Nürburgring): melhor resultado na etapa com Hans Herrmann em 9º lugar."
           }
         ],
         "legacy": "Participação registrada na Classificação Operacional F1APP de 1953 sem pontuação positiva."
@@ -376,6 +441,12 @@
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/1953-f1-world-championship/",
           "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1953 F1 Results & Entries",
+          "publisher": "OldRacingCars",
+          "url": "https://www.oldracingcars.com/f1/results/1953/",
+          "accessed_at": "2026-12-29"
         }
       ]
     },
@@ -391,9 +462,9 @@
       "headline": "Officine Specializzate Costruzione Automobili (OSCA) participa da temporada de 1953 na Classificação Operacional F1APP com 2 etapa(s) registrada(s) e 0 pontos.",
       "sections": {
         "context": "Integrante da Classificação Operacional F1APP de 1953 (era pré-Construtores, antes da criação oficial do Mundial de Construtores em 1958), Officine Specializzate Costruzione Automobili (OSCA) figurou entre as equipes registradas na temporada sem somar pontos.",
-        "preparation": "A equipe registrou participação em 2 etapa(s) do calendário de 1953.",
+        "preparation": "Na temporada de 1953 (9 etapas no calendário, era pré-Construtores — Classificação Operacional F1APP), a Officine Specializzate Costruzione Automobili (OSCA) (Bolonha, Itália) participou de 2 etapa(s).",
         "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1953 aguardam vinculação a ficha técnica primária acessível.",
-        "drivers_and_episodes": "Entre os pilotos associados à equipe na temporada de 1953 constam Louis Chiron, Élie Bayol. No balanço operacional de equipes de 1953, encerrou na 8ª posição com 0 pontos, 0 vitória(s) e 0 pódio(s).",
+        "drivers_and_episodes": "A formação da Officine Specializzate Costruzione Automobili (OSCA) em 1953 incluiu Louis Chiron (0 pts, 0 vitória(s)); Élie Bayol (0 pts, 0 vitória(s)). 8º lugar na classificação da temporada com 0 pontos em 2 etapa(s) registrada(s). Na Classificação Operacional F1APP de 1953, a equipe somou 0 ponto(s), 0 vitória(s) e 0 pódio(s).",
         "campaign_highlights": [
           {
             "gp": "Classificação Operacional F1APP de 1953",
@@ -422,6 +493,12 @@
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/1953-f1-world-championship/",
           "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1953 F1 Results & Entries",
+          "publisher": "OldRacingCars",
+          "url": "https://www.oldracingcars.com/f1/results/1953/",
+          "accessed_at": "2026-12-29"
         }
       ]
     },
@@ -437,9 +514,9 @@
       "headline": "BMW participa da temporada de 1953 na Classificação Operacional F1APP com 1 etapa(s) registrada(s) e 0 pontos.",
       "sections": {
         "context": "Integrante da Classificação Operacional F1APP de 1953 (era pré-Construtores, antes da criação oficial do Mundial de Construtores em 1958), BMW figurou entre as equipes registradas na temporada sem somar pontos.",
-        "preparation": "A equipe registrou participação em 1 etapa(s) do calendário de 1953.",
+        "preparation": "Na temporada de 1953 (9 etapas no calendário, era pré-Construtores — Classificação Operacional F1APP), a BMW (Alemanha) participou de 1 etapa(s).",
         "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1953 aguardam vinculação a ficha técnica primária acessível.",
-        "drivers_and_episodes": "Entre os pilotos associados à equipe na temporada de 1953 constam Rudolf Krause, Ernst Klodwig. No balanço operacional de equipes de 1953, encerrou na 9ª posição com 0 pontos, 0 vitória(s) e 0 pódio(s).",
+        "drivers_and_episodes": "A formação da BMW em 1953 incluiu Rudolf Krause (0 pts, 0 vitória(s)); Ernst Klodwig (0 pts, 0 vitória(s)). 9º lugar na classificação da temporada com 0 pontos em 1 etapa(s) registrada(s). Na Classificação Operacional F1APP de 1953, a equipe somou 0 ponto(s), 0 vitória(s) e 0 pódio(s).",
         "campaign_highlights": [
           {
             "gp": "Classificação Operacional F1APP de 1953",
@@ -468,6 +545,12 @@
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/1953-f1-world-championship/",
           "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1953 F1 Results & Entries",
+          "publisher": "OldRacingCars",
+          "url": "https://www.oldracingcars.com/f1/results/1953/",
+          "accessed_at": "2026-12-29"
         }
       ]
     },
@@ -483,9 +566,9 @@
       "headline": "Alex von Falkenhausen Motorenbau (AFM) participa da temporada de 1953 na Classificação Operacional F1APP com 2 etapa(s) registrada(s) e 0 pontos.",
       "sections": {
         "context": "Integrante da Classificação Operacional F1APP de 1953 (era pré-Construtores, antes da criação oficial do Mundial de Construtores em 1958), Alex von Falkenhausen Motorenbau (AFM) figurou entre as equipes registradas na temporada sem somar pontos.",
-        "preparation": "A equipe registrou participação em 2 etapa(s) do calendário de 1953.",
+        "preparation": "Na temporada de 1953 (9 etapas no calendário, era pré-Construtores — Classificação Operacional F1APP), a Alex von Falkenhausen Motorenbau (AFM) (Munique, Alemanha) participou de 2 etapa(s).",
         "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1953 aguardam vinculação a ficha técnica primária acessível.",
-        "drivers_and_episodes": "Entre os pilotos associados à equipe na temporada de 1953 constam Hans von Stuck, Theo Fitzau, Günther Bechem. No balanço operacional de equipes de 1953, encerrou na 10ª posição com 0 pontos, 0 vitória(s) e 0 pódio(s).",
+        "drivers_and_episodes": "A formação da Alex von Falkenhausen Motorenbau (AFM) em 1953 incluiu Hans von Stuck (0 pts, 0 vitória(s)); Theo Fitzau (0 pts, 0 vitória(s)); Günther Bechem (0 pts, 0 vitória(s)). 10º lugar na classificação da temporada com 0 pontos em 2 etapa(s) registrada(s). Na Classificação Operacional F1APP de 1953, a equipe somou 0 ponto(s), 0 vitória(s) e 0 pódio(s).",
         "campaign_highlights": [
           {
             "gp": "Classificação Operacional F1APP de 1953",
@@ -514,6 +597,12 @@
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/1953-f1-world-championship/",
           "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1953 F1 Results & Entries",
+          "publisher": "OldRacingCars",
+          "url": "https://www.oldracingcars.com/f1/results/1953/",
+          "accessed_at": "2026-12-29"
         }
       ]
     },
@@ -529,9 +618,9 @@
       "headline": "Simca-Gordini participa da temporada de 1953 na Classificação Operacional F1APP com 2 etapa(s) registrada(s) e 0 pontos.",
       "sections": {
         "context": "Integrante da Classificação Operacional F1APP de 1953 (era pré-Construtores, antes da criação oficial do Mundial de Construtores em 1958), Simca-Gordini figurou entre as equipes registradas na temporada sem somar pontos.",
-        "preparation": "A equipe registrou participação em 2 etapa(s) do calendário de 1953.",
+        "preparation": "Na temporada de 1953 (9 etapas no calendário, era pré-Construtores — Classificação Operacional F1APP), a Simca-Gordini (Paris, França) participou de 2 etapa(s).",
         "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1953 aguardam vinculação a ficha técnica primária acessível.",
-        "drivers_and_episodes": "Entre os pilotos associados à equipe na temporada de 1953 constam Pablo Birger, Georges Berger. No balanço operacional de equipes de 1953, encerrou na 11ª posição com 0 pontos, 0 vitória(s) e 0 pódio(s).",
+        "drivers_and_episodes": "A formação da Simca-Gordini em 1953 incluiu Pablo Birger (0 pts, 0 vitória(s)); Georges Berger (0 pts, 0 vitória(s)). 11º lugar na classificação da temporada com 0 pontos em 2 etapa(s) registrada(s). Na Classificação Operacional F1APP de 1953, a equipe somou 0 ponto(s), 0 vitória(s) e 0 pódio(s).",
         "campaign_highlights": [
           {
             "gp": "Classificação Operacional F1APP de 1953",
@@ -560,6 +649,12 @@
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/1953-f1-world-championship/",
           "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1953 F1 Results & Entries",
+          "publisher": "OldRacingCars",
+          "url": "https://www.oldracingcars.com/f1/results/1953/",
+          "accessed_at": "2026-12-29"
         }
       ]
     },
@@ -575,9 +670,9 @@
       "headline": "Eisenacher Motorenwerk (EMW) participa da temporada de 1953 na Classificação Operacional F1APP com 1 etapa(s) registrada(s) e 0 pontos.",
       "sections": {
         "context": "Integrante da Classificação Operacional F1APP de 1953 (era pré-Construtores, antes da criação oficial do Mundial de Construtores em 1958), Eisenacher Motorenwerk (EMW) figurou entre as equipes registradas na temporada sem somar pontos.",
-        "preparation": "A equipe registrou participação em 1 etapa(s) do calendário de 1953.",
+        "preparation": "Na temporada de 1953 (9 etapas no calendário, era pré-Construtores — Classificação Operacional F1APP), a Eisenacher Motorenwerk (EMW) (Eisenach, Alemanha) participou de 1 etapa(s).",
         "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1953 aguardam vinculação a ficha técnica primária acessível.",
-        "drivers_and_episodes": "Entre os pilotos associados à equipe na temporada de 1953 constam Edgar Barth. No balanço operacional de equipes de 1953, encerrou na 12ª posição com 0 pontos, 0 vitória(s) e 0 pódio(s).",
+        "drivers_and_episodes": "A formação da Eisenacher Motorenwerk (EMW) em 1953 incluiu Edgar Barth (0 pts, 0 vitória(s)). 12º lugar na classificação da temporada com 0 pontos em 1 etapa(s) registrada(s). Na Classificação Operacional F1APP de 1953, a equipe somou 0 ponto(s), 0 vitória(s) e 0 pódio(s).",
         "campaign_highlights": [
           {
             "gp": "Classificação Operacional F1APP de 1953",
@@ -606,6 +701,12 @@
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/1953-f1-world-championship/",
           "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1953 F1 Results & Entries",
+          "publisher": "OldRacingCars",
+          "url": "https://www.oldracingcars.com/f1/results/1953/",
+          "accessed_at": "2026-12-29"
         }
       ]
     }

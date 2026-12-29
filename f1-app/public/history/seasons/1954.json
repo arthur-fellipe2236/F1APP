@@ -1,6 +1,6 @@
 {
   "season": 1954,
-  "updated_at": "2026-12-28",
+  "updated_at": "2026-12-29",
   "teams": {
     "Ferrari": {
       "team_key": "Ferrari",
@@ -16,7 +16,7 @@
       "sections": {
         "context": "Na estreia do regulamento de motores aspirados de 2,5 litros em 1954, a Ferrari enfrentou a chegada da Mercedes-Benz e a competitividade da Maserati na Classificação Operacional F1APP.",
         "preparation": "José Froilán González retornou a Maranello para liderar o time ao lado de Mike Hawthorn, Maurice Trintignant e Nino Farina.",
-        "technical": "Na transição regulamentar de 1954, a Ferrari utilizou os modelos 625 e 553 nas etapas europeias. Especificações de cilindrada, arquitetura de motor e comparativo de acerto entre os dois chassis aguardam vinculação a ficha técnica primária acessível.",
+        "technical": "Chassi documentado: Ferrari 625 / 553. Especificações detalhadas de motorização e projetistas da campanha de 1954 aguardam vinculação a ficha técnica primária acessível.",
         "drivers_and_episodes": "González venceu em Silverstone (25,14 pontos, vice-campeão) e Hawthorn venceu na Espanha (24,64 pontos, 3º lugar), garantindo regularidade com 14 pódios.",
         "campaign_highlights": [
           {
@@ -58,6 +58,12 @@
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/teams/ferrari/",
           "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1954 F1 Results & Entries",
+          "publisher": "OldRacingCars",
+          "url": "https://www.oldracingcars.com/f1/results/1954/",
+          "accessed_at": "2026-12-29"
         }
       ]
     },
@@ -134,7 +140,7 @@
       "sections": {
         "context": "Para o regulamento de 2,5 litros de 1954, a Maserati estreou o 250F, um dos monopostos mais longevos e celebrados da história da Fórmula 1.",
         "preparation": "Juan Manuel Fangio iniciou o campeonato pela Maserati enquanto aguardava a estreia da Mercedes-Benz, sendo sucedido por Onofre Marimón, Luigi Musso, Roberto Mieres e Stirling Moss (em inscrições privadas/oficiais).",
-        "technical": "Na temporada de 1954, a Maserati estreou o modelo 250F nas provas do Campeonato Mundial. Especificações de chassi tubular e motorização aguardam vinculação a ficha técnica primária acessível.",
+        "technical": "Chassi documentado: Maserati 250F. Especificações detalhadas de motorização e projetistas da campanha de 1954 aguardam vinculação a ficha técnica primária acessível.",
         "drivers_and_episodes": "Fangio venceu na Argentina e na Bélgica pelo time de Modena antes de transferir-se para a Mercedes. Musso (2º na Espanha), Marimón (3º na Grã-Bretanha) e Moss somaram novos pontos para a marca.",
         "campaign_highlights": [
           {
@@ -176,6 +182,12 @@
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/teams/maserati/",
           "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1954 F1 Results & Entries",
+          "publisher": "OldRacingCars",
+          "url": "https://www.oldracingcars.com/f1/results/1954/",
+          "accessed_at": "2026-12-29"
         }
       ]
     },
@@ -229,6 +241,12 @@
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/1954-f1-world-championship/",
           "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1954 F1 Results & Entries",
+          "publisher": "OldRacingCars",
+          "url": "https://www.oldracingcars.com/f1/results/1954/",
+          "accessed_at": "2026-12-29"
         }
       ]
     },
@@ -244,13 +262,14 @@
       "headline": "Vandervell Products Ltd. participa da temporada de 1954 na Classificação Operacional F1APP com 3 etapa(s) registrada(s) e 0 pontos.",
       "sections": {
         "context": "Integrante da Classificação Operacional F1APP de 1954 (era pré-Construtores, antes da criação oficial do Mundial de Construtores em 1958), Vandervell Products Ltd. figurou entre as equipes registradas na temporada sem somar pontos.",
-        "preparation": "A equipe registrou participação em 3 etapa(s) do calendário de 1954.",
+        "preparation": "Na temporada de 1954 (9 etapas no calendário, era pré-Construtores — Classificação Operacional F1APP), a Vandervell Products Ltd. (Acton, Londres, Reino Unido) participou de 3 etapa(s).",
         "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1954 aguardam vinculação a ficha técnica primária acessível.",
-        "drivers_and_episodes": "Entre os pilotos associados à equipe na temporada de 1954 constam Peter Collins. No balanço operacional de equipes de 1954, encerrou na 5ª posição com 0 pontos, 0 vitória(s) e 0 pódio(s).",
+        "drivers_and_episodes": "A formação da Vandervell Products Ltd. em 1954 incluiu Peter Collins (0 pts, 0 vitória(s)). Etapa 8 (Autodromo Nazionale di Monza): melhor resultado na etapa com Peter Collins em 7º lugar. Na Classificação Operacional F1APP de 1954, a equipe somou 0 ponto(s), 0 vitória(s) e 0 pódio(s).",
         "campaign_highlights": [
           {
-            "gp": "Classificação Operacional F1APP de 1954",
-            "summary": "5º lugar na classificação da temporada com 0 pontos em 3 etapa(s) registrada(s)."
+            "round": 8,
+            "gp": "Italian Grand Prix",
+            "summary": "Etapa 8 (Autodromo Nazionale di Monza): melhor resultado na etapa com Peter Collins em 7º lugar."
           }
         ],
         "legacy": "Participação registrada na Classificação Operacional F1APP de 1954 sem pontuação positiva."
@@ -275,6 +294,12 @@
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/1954-f1-world-championship/",
           "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1954 F1 Results & Entries",
+          "publisher": "OldRacingCars",
+          "url": "https://www.oldracingcars.com/f1/results/1954/",
+          "accessed_at": "2026-12-29"
         }
       ]
     },
@@ -290,13 +315,14 @@
       "headline": "Cooper Car Company participa da temporada de 1954 na Classificação Operacional F1APP com 1 etapa(s) registrada(s) e 0 pontos.",
       "sections": {
         "context": "Integrante da Classificação Operacional F1APP de 1954 (era pré-Construtores, antes da criação oficial do Mundial de Construtores em 1958), Cooper Car Company figurou entre as equipes registradas na temporada sem somar pontos.",
-        "preparation": "A equipe registrou participação em 1 etapa(s) do calendário de 1954.",
+        "preparation": "Na temporada de 1954 (9 etapas no calendário, era pré-Construtores — Classificação Operacional F1APP), a Cooper Car Company (Surbiton, Reino Unido) participou de 1 etapa(s).",
         "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1954 aguardam vinculação a ficha técnica primária acessível.",
-        "drivers_and_episodes": "Entre os pilotos associados à equipe na temporada de 1954 constam Bob Gerard, Horace Gould, Peter Whitehead. No balanço operacional de equipes de 1954, encerrou na 6ª posição com 0 pontos, 0 vitória(s) e 0 pódio(s).",
+        "drivers_and_episodes": "A formação da Cooper Car Company em 1954 incluiu Bob Gerard (0 pts, 0 vitória(s)); Horace Gould (0 pts, 0 vitória(s)); Peter Whitehead (0 pts, 0 vitória(s)); Eric Brandon (0 pts, 0 vitória(s)); Alan Brown (0 pts, 0 vitória(s)); Rodney Nuckey (0 pts, 0 vitória(s)). Etapa 5 (Silverstone Circuit): melhor resultado na etapa com Bob Gerard em 10º lugar. Na Classificação Operacional F1APP de 1954, a equipe somou 0 ponto(s), 0 vitória(s) e 0 pódio(s).",
         "campaign_highlights": [
           {
-            "gp": "Classificação Operacional F1APP de 1954",
-            "summary": "6º lugar na classificação da temporada com 0 pontos em 1 etapa(s) registrada(s)."
+            "round": 5,
+            "gp": "British Grand Prix",
+            "summary": "Etapa 5 (Silverstone Circuit): melhor resultado na etapa com Bob Gerard em 10º lugar."
           }
         ],
         "legacy": "Participação registrada na Classificação Operacional F1APP de 1954 sem pontuação positiva."
@@ -321,6 +347,12 @@
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/1954-f1-world-championship/",
           "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1954 F1 Results & Entries",
+          "publisher": "OldRacingCars",
+          "url": "https://www.oldracingcars.com/f1/results/1954/",
+          "accessed_at": "2026-12-29"
         }
       ]
     },
@@ -336,9 +368,9 @@
       "headline": "Connaught Engineering participa da temporada de 1954 na Classificação Operacional F1APP com 1 etapa(s) registrada(s) e 0 pontos.",
       "sections": {
         "context": "Integrante da Classificação Operacional F1APP de 1954 (era pré-Construtores, antes da criação oficial do Mundial de Construtores em 1958), Connaught Engineering figurou entre as equipes registradas na temporada sem somar pontos.",
-        "preparation": "A equipe registrou participação em 1 etapa(s) do calendário de 1954.",
+        "preparation": "Na temporada de 1954 (9 etapas no calendário, era pré-Construtores — Classificação Operacional F1APP), a Connaught Engineering (Send, Surrey, Reino Unido) participou de 1 etapa(s).",
         "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1954 aguardam vinculação a ficha técnica primária acessível.",
-        "drivers_and_episodes": "Entre os pilotos associados à equipe na temporada de 1954 constam Don Beauman, Leslie Marr, Leslie Thorne. No balanço operacional de equipes de 1954, encerrou na 7ª posição com 0 pontos, 0 vitória(s) e 0 pódio(s).",
+        "drivers_and_episodes": "A formação da Connaught Engineering em 1954 incluiu Don Beauman (0 pts, 0 vitória(s)); Leslie Marr (0 pts, 0 vitória(s)); Leslie Thorne (0 pts, 0 vitória(s)); Bill Whitehouse (0 pts, 0 vitória(s)); John Riseley-Prichard (0 pts, 0 vitória(s)). 7º lugar na classificação da temporada com 0 pontos em 1 etapa(s) registrada(s). Na Classificação Operacional F1APP de 1954, a equipe somou 0 ponto(s), 0 vitória(s) e 0 pódio(s).",
         "campaign_highlights": [
           {
             "gp": "Classificação Operacional F1APP de 1954",
@@ -367,6 +399,12 @@
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/1954-f1-world-championship/",
           "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1954 F1 Results & Entries",
+          "publisher": "OldRacingCars",
+          "url": "https://www.oldracingcars.com/f1/results/1954/",
+          "accessed_at": "2026-12-29"
         }
       ]
     },
@@ -382,9 +420,9 @@
       "headline": "Klenk participa da temporada de 1954 na Classificação Operacional F1APP com 1 etapa(s) registrada(s) e 0 pontos.",
       "sections": {
         "context": "Integrante da Classificação Operacional F1APP de 1954 (era pré-Construtores, antes da criação oficial do Mundial de Construtores em 1958), Klenk figurou entre as equipes registradas na temporada sem somar pontos.",
-        "preparation": "A equipe registrou participação em 1 etapa(s) do calendário de 1954.",
+        "preparation": "Na temporada de 1954 (9 etapas no calendário, era pré-Construtores — Classificação Operacional F1APP), a Klenk (Alemanha) participou de 1 etapa(s).",
         "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1954 aguardam vinculação a ficha técnica primária acessível.",
-        "drivers_and_episodes": "Entre os pilotos associados à equipe na temporada de 1954 constam Theo Helfrich. No balanço operacional de equipes de 1954, encerrou na 8ª posição com 0 pontos, 0 vitória(s) e 0 pódio(s).",
+        "drivers_and_episodes": "A formação da Klenk em 1954 incluiu Theo Helfrich (0 pts, 0 vitória(s)). 8º lugar na classificação da temporada com 0 pontos em 1 etapa(s) registrada(s). Na Classificação Operacional F1APP de 1954, a equipe somou 0 ponto(s), 0 vitória(s) e 0 pódio(s).",
         "campaign_highlights": [
           {
             "gp": "Classificação Operacional F1APP de 1954",
@@ -413,6 +451,12 @@
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/1954-f1-world-championship/",
           "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1954 F1 Results & Entries",
+          "publisher": "OldRacingCars",
+          "url": "https://www.oldracingcars.com/f1/results/1954/",
+          "accessed_at": "2026-12-29"
         }
       ]
     },
@@ -428,9 +472,9 @@
       "headline": "Hersham and Walton Motors participa da temporada de 1954 na Classificação Operacional F1APP com 1 etapa(s) registrada(s) e 0 pontos.",
       "sections": {
         "context": "Integrante da Classificação Operacional F1APP de 1954 (era pré-Construtores, antes da criação oficial do Mundial de Construtores em 1958), Hersham and Walton Motors figurou entre as equipes registradas na temporada sem somar pontos.",
-        "preparation": "A equipe registrou participação em 1 etapa(s) do calendário de 1954.",
+        "preparation": "Na temporada de 1954 (9 etapas no calendário, era pré-Construtores — Classificação Operacional F1APP), a Hersham and Walton Motors (Walton-on-Thames, Reino Unido) participou de 1 etapa(s).",
         "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1954 aguardam vinculação a ficha técnica primária acessível.",
-        "drivers_and_episodes": "Entre os pilotos associados à equipe na temporada de 1954 constam Lance Macklin. No balanço operacional de equipes de 1954, encerrou na 9ª posição com 0 pontos, 0 vitória(s) e 0 pódio(s).",
+        "drivers_and_episodes": "A formação da Hersham and Walton Motors em 1954 incluiu Lance Macklin (0 pts, 0 vitória(s)). 9º lugar na classificação da temporada com 0 pontos em 1 etapa(s) registrada(s). Na Classificação Operacional F1APP de 1954, a equipe somou 0 ponto(s), 0 vitória(s) e 0 pódio(s).",
         "campaign_highlights": [
           {
             "gp": "Classificação Operacional F1APP de 1954",
@@ -459,6 +503,12 @@
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/1954-f1-world-championship/",
           "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1954 F1 Results & Entries",
+          "publisher": "OldRacingCars",
+          "url": "https://www.oldracingcars.com/f1/results/1954/",
+          "accessed_at": "2026-12-29"
         }
       ]
     },
@@ -474,9 +524,9 @@
       "headline": "Scuderia Lancia participa da temporada de 1954 na Classificação Operacional F1APP com 1 etapa(s) registrada(s) e 0 pontos.",
       "sections": {
         "context": "Integrante da Classificação Operacional F1APP de 1954 (era pré-Construtores, antes da criação oficial do Mundial de Construtores em 1958), Scuderia Lancia figurou entre as equipes registradas na temporada sem somar pontos.",
-        "preparation": "A equipe registrou participação em 1 etapa(s) do calendário de 1954.",
+        "preparation": "Na temporada de 1954 (9 etapas no calendário, era pré-Construtores — Classificação Operacional F1APP), a Scuderia Lancia (Turim, Itália) participou de 1 etapa(s).",
         "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1954 aguardam vinculação a ficha técnica primária acessível.",
-        "drivers_and_episodes": "Entre os pilotos associados à equipe na temporada de 1954 constam Luigi Villoresi, Alberto Ascari. No balanço operacional de equipes de 1954, encerrou na 10ª posição com 0 pontos, 0 vitória(s) e 0 pódio(s).",
+        "drivers_and_episodes": "A formação da Scuderia Lancia em 1954 incluiu Luigi Villoresi (2 pts, 0 vitória(s)); Alberto Ascari (1 pts, 0 vitória(s)). 10º lugar na classificação da temporada com 0 pontos em 1 etapa(s) registrada(s). Na Classificação Operacional F1APP de 1954, a equipe somou 0 ponto(s), 0 vitória(s) e 0 pódio(s).",
         "campaign_highlights": [
           {
             "gp": "Classificação Operacional F1APP de 1954",
@@ -505,6 +555,12 @@
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/1954-f1-world-championship/",
           "accessed_at": "2026-12-28"
+        },
+        {
+          "title": "1954 F1 Results & Entries",
+          "publisher": "OldRacingCars",
+          "url": "https://www.oldracingcars.com/f1/results/1954/",
+          "accessed_at": "2026-12-29"
         }
       ]
     }
