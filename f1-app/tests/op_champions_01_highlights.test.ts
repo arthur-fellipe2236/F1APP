@@ -1,8 +1,28 @@
 import assert from "node:assert/strict"
 import fs from "node:fs"
 import path from "node:path"
+import { createJiti } from "jiti"
+import React from "react"
+import { renderToStaticMarkup } from "react-dom/server"
 
 import type { DriverStanding, Standings, TeamStanding } from "../src/lib/api"
+
+const jiti = createJiti(__filename, {
+  jsx: true,
+  alias: {
+    "@": path.resolve(__dirname, "../src"),
+  },
+})
+
+;(globalThis as { React?: typeof React }).React = React
+
+const {
+  APEX_CHAMPION_BEZEL,
+  ApexCardShell,
+  resolveTeamEdition,
+} = await jiti.import<typeof import("../src/components/apex-card-shell")>(
+  "../src/components/apex-card-shell.tsx",
+)
 import {
   isDriverSeasonChampion,
   isTeamSeasonChampion,
@@ -392,6 +412,79 @@ test("7. F2 e F3 2026: confirma campeões por progresso completo sem exigir offi
   assert.match(dashSrc, /series === "f1"\s*\?\s*resolveConfirmedChampionsForSeason/)
   assert.match(driversPageSrc, /resolveConfirmedChampionsForSeason\(\{\s*series,/)
   assert.match(teamsPageSrc, /resolveConfirmedChampionsForSeason\(\{\s*series,/)
+})
+
+test("8. Separação visual: Mercedes usa prata/turquesa e dourado é exclusivo de campeões confirmados", () => {
+  const mercTeamEdition = resolveTeamEdition("", "Mercedes-AMG PETRONAS Formula One Team", "F1", "#00D2BE")
+  const mercDriverEdition = resolveTeamEdition("Kimi Antonelli", "Mercedes", "F1", "#00D2BE")
+
+  for (const edition of [mercTeamEdition, mercDriverEdition]) {
+    assert.equal(edition.key, "mercedes")
+    assert.equal(edition.label, "Silver Arrows")
+    assert.match(edition.bezelGradient, /#00d2be/i)
+    assert.match(edition.bezelGradient, /#e2e8f0/i)
+    assert.doesNotMatch(edition.bezelGradient, /#faeaab|#9b7320|#f1d882|#5e440f/i)
+    assert.notEqual(edition.bezelGradient, APEX_CHAMPION_BEZEL)
+  }
+
+  // Mercedes não campeã: bezel prata/turquesa, sem data-champion e sem APEX_CHAMPION_BEZEL
+  const mercNonChampionHtml = renderToStaticMarkup(
+    React.createElement(
+      ApexCardShell,
+      {
+        edition: mercTeamEdition.key,
+        bezelGradient: mercTeamEdition.bezelGradient,
+        accentColor: "#00D2BE",
+        isChampion: false,
+        dataEdition: mercTeamEdition.key,
+      },
+      React.createElement("span", null, "Mercedes Non-Champion"),
+    ),
+  )
+  assert.match(mercNonChampionHtml, /data-edition="mercedes"/)
+  assert.doesNotMatch(mercNonChampionHtml, /data-champion="true"/)
+  assert.ok(mercNonChampionHtml.includes("#00d2be"))
+  assert.ok(!mercNonChampionHtml.includes("#fef08a"))
+
+  // Mercedes campeã confirmada: preserva edition="mercedes" e aplica APEX_CHAMPION_BEZEL + data-champion="true"
+  const mercChampionHtml = renderToStaticMarkup(
+    React.createElement(
+      ApexCardShell,
+      {
+        edition: mercTeamEdition.key,
+        bezelGradient: mercTeamEdition.bezelGradient,
+        accentColor: "#00D2BE",
+        isChampion: true,
+        dataEdition: mercTeamEdition.key,
+      },
+      React.createElement("span", null, "Mercedes Champion"),
+    ),
+  )
+  assert.match(mercChampionHtml, /data-edition="mercedes"/)
+  assert.match(mercChampionHtml, /data-champion="true"/)
+  assert.ok(mercChampionHtml.includes("#fef08a"))
+
+  // Campeão não Mercedes (ex.: McLaren) recebe APEX_CHAMPION_BEZEL; demais não campeões preservam bezel próprio
+  const mclarenEdition = resolveTeamEdition("Lando Norris", "McLaren", "F1", "#FF8000")
+  assert.equal(mclarenEdition.key, "mclaren")
+  assert.match(mclarenEdition.bezelGradient, /#ff8000/i)
+
+  const mclarenChampionHtml = renderToStaticMarkup(
+    React.createElement(
+      ApexCardShell,
+      {
+        edition: mclarenEdition.key,
+        bezelGradient: mclarenEdition.bezelGradient,
+        accentColor: "#FF8000",
+        isChampion: true,
+        dataEdition: mclarenEdition.key,
+      },
+      React.createElement("span", null, "McLaren Champion"),
+    ),
+  )
+  assert.match(mclarenChampionHtml, /data-edition="mclaren"/)
+  assert.match(mclarenChampionHtml, /data-champion="true"/)
+  assert.ok(mclarenChampionHtml.includes("#fef08a"))
 })
 
 console.log(`op_champions_01_highlights.test.ts: ${passed}/${passed + failed} PASS`)

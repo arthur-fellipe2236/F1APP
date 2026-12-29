@@ -40,7 +40,7 @@ export function resolveTeamEdition(
     return {
       key: "mercedes",
       label: "Silver Arrows",
-      bezelGradient: "linear-gradient(135deg, #faeaab 0%, #9b7320 32%, #f1d882 64%, #5e440f 100%)",
+      bezelGradient: "linear-gradient(135deg, #e2e8f0 0%, #64748b 30%, #00d2be 52%, #cbd5e1 74%, #1e293b 100%)",
     }
   }
   if (
