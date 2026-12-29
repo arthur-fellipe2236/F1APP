@@ -1,6 +1,6 @@
 {
   "season": 2009,
-  "updated_at": "2026-12-22",
+  "updated_at": "2026-12-29",
   "teams": {
     "Brawn": {
       "team_key": "Brawn",
@@ -87,6 +87,465 @@
           "publisher": "Goodwood Road & Racing",
           "url": "https://www.goodwood.com/grr/f1/10-years-on-the-miracle-of-brawn-gp/",
           "accessed_at": "2026-12-22"
+        }
+      ]
+    },
+    "Red Bull Racing": {
+      "team_key": "Red Bull Racing",
+      "season": 2009,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Red Bull Racing",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Red Bull Racing encerra o Campeonato de Construtores de 2009 na 2ª posição com 153.5 ponto(s).",
+      "sections": {
+        "context": "Temporada de 17 etapa(s) do Campeonato de Construtores da Fórmula 1 em 2009. Red Bull Racing integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 2009 (17 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 2009 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 2009 destacaram-se Sebastian Vettel (84 pts, 4 vitória(s)), Mark Webber (69.5 pts, 2 vitória(s)). No balanço oficial da equipe em 2009, somou 153.5 ponto(s), 6 vitória(s) e 16 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 2009",
+            "summary": "2º lugar com 153.5 ponto(s), 6 vitória(s) e 16 pódio(s) na temporada (17 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "Red Bull Racing finalizou a temporada de 2009 na 2ª colocação do Campeonato de Construtores com 153.5 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (2º), pontos (153.5), vitórias (6) e pódios (16) em 2009 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "2009 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2009/team",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "2009 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2009/races",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "2009 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2009/drivers",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "2009 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/2009-f1-world-championship/",
+          "accessed_at": "2026-12-29"
+        }
+      ]
+    },
+    "McLaren": {
+      "team_key": "McLaren",
+      "season": 2009,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "McLaren",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "McLaren encerra o Campeonato de Construtores de 2009 na 3ª posição com 71 ponto(s).",
+      "sections": {
+        "context": "Temporada de 17 etapa(s) do Campeonato de Construtores da Fórmula 1 em 2009. McLaren integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 2009 (17 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 2009 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 2009 destacaram-se Lewis Hamilton (49 pts, 2 vitória(s)), Heikki Kovalainen (22 pts, 0 vitória(s)). No balanço oficial da equipe em 2009, somou 71 ponto(s), 2 vitória(s) e 5 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 2009",
+            "summary": "3º lugar com 71 ponto(s), 2 vitória(s) e 5 pódio(s) na temporada (17 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "McLaren finalizou a temporada de 2009 na 3ª colocação do Campeonato de Construtores com 71 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (3º), pontos (71), vitórias (2) e pódios (5) em 2009 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "2009 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2009/team",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "2009 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2009/races",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "2009 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2009/drivers",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "2009 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/2009-f1-world-championship/",
+          "accessed_at": "2026-12-29"
+        }
+      ]
+    },
+    "Ferrari": {
+      "team_key": "Ferrari",
+      "season": 2009,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Ferrari",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Ferrari encerra o Campeonato de Construtores de 2009 na 4ª posição com 70 ponto(s).",
+      "sections": {
+        "context": "Temporada de 17 etapa(s) do Campeonato de Construtores da Fórmula 1 em 2009. Ferrari integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 2009 (17 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 2009 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 2009 destacaram-se Kimi Räikkönen (48 pts, 1 vitória(s)), Felipe Massa (22 pts, 0 vitória(s)), Giancarlo Fisichella (8 pts, 0 vitória(s)), Luca Badoer (0 pts, 0 vitória(s)). No balanço oficial da equipe em 2009, somou 70 ponto(s), 1 vitória(s) e 6 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 2009",
+            "summary": "4º lugar com 70 ponto(s), 1 vitória(s) e 6 pódio(s) na temporada (17 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "Ferrari finalizou a temporada de 2009 na 4ª colocação do Campeonato de Construtores com 70 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (4º), pontos (70), vitórias (1) e pódios (6) em 2009 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "2009 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2009/team",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "2009 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2009/races",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "2009 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2009/drivers",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "2009 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/2009-f1-world-championship/",
+          "accessed_at": "2026-12-29"
+        }
+      ]
+    },
+    "Toyota": {
+      "team_key": "Toyota",
+      "season": 2009,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Toyota",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Toyota encerra o Campeonato de Construtores de 2009 na 5ª posição com 59.5 ponto(s).",
+      "sections": {
+        "context": "Temporada de 17 etapa(s) do Campeonato de Construtores da Fórmula 1 em 2009. Toyota integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 2009 (17 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 2009 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 2009 destacaram-se Jarno Trulli (32.5 pts, 0 vitória(s)), Timo Glock (24 pts, 0 vitória(s)), Kamui Kobayashi (3 pts, 0 vitória(s)). No balanço oficial da equipe em 2009, somou 59.5 ponto(s), 0 vitória(s) e 5 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 2009",
+            "summary": "5º lugar com 59.5 ponto(s), 0 vitória(s) e 5 pódio(s) na temporada (17 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "Toyota finalizou a temporada de 2009 na 5ª colocação do Campeonato de Construtores com 59.5 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (5º), pontos (59.5), vitórias (0) e pódios (5) em 2009 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "2009 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2009/team",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "2009 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2009/races",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "2009 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2009/drivers",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "2009 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/2009-f1-world-championship/",
+          "accessed_at": "2026-12-29"
+        }
+      ]
+    },
+    "BMW Sauber": {
+      "team_key": "BMW Sauber",
+      "season": 2009,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "BMW Sauber",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "BMW Sauber encerra o Campeonato de Construtores de 2009 na 6ª posição com 36 ponto(s).",
+      "sections": {
+        "context": "Temporada de 17 etapa(s) do Campeonato de Construtores da Fórmula 1 em 2009. BMW Sauber integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 2009 (17 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 2009 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 2009 destacaram-se Nick Heidfeld (19 pts, 0 vitória(s)), Robert Kubica (17 pts, 0 vitória(s)). No balanço oficial da equipe em 2009, somou 36 ponto(s), 0 vitória(s) e 2 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 2009",
+            "summary": "6º lugar com 36 ponto(s), 0 vitória(s) e 2 pódio(s) na temporada (17 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "BMW Sauber finalizou a temporada de 2009 na 6ª colocação do Campeonato de Construtores com 36 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (6º), pontos (36), vitórias (0) e pódios (2) em 2009 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "2009 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2009/team",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "2009 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2009/races",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "2009 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2009/drivers",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "2009 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/2009-f1-world-championship/",
+          "accessed_at": "2026-12-29"
+        }
+      ]
+    },
+    "Williams": {
+      "team_key": "Williams",
+      "season": 2009,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Williams",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Williams encerra o Campeonato de Construtores de 2009 na 7ª posição com 34.5 ponto(s).",
+      "sections": {
+        "context": "Temporada de 17 etapa(s) do Campeonato de Construtores da Fórmula 1 em 2009. Williams integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 2009 (17 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 2009 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 2009 destacaram-se Nico Rosberg (34.5 pts, 0 vitória(s)), Kazuki Nakajima (0 pts, 0 vitória(s)). No balanço oficial da equipe em 2009, somou 34.5 ponto(s), 0 vitória(s) e 0 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 2009",
+            "summary": "7º lugar com 34.5 ponto(s), 0 vitória(s) e 0 pódio(s) na temporada (17 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "Williams finalizou a temporada de 2009 na 7ª colocação do Campeonato de Construtores com 34.5 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (7º), pontos (34.5), vitórias (0) e pódios (0) em 2009 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "2009 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2009/team",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "2009 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2009/races",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "2009 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2009/drivers",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "2009 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/2009-f1-world-championship/",
+          "accessed_at": "2026-12-29"
+        }
+      ]
+    },
+    "Renault": {
+      "team_key": "Renault",
+      "season": 2009,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Renault",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Renault encerra o Campeonato de Construtores de 2009 na 8ª posição com 26 ponto(s).",
+      "sections": {
+        "context": "Temporada de 17 etapa(s) do Campeonato de Construtores da Fórmula 1 em 2009. Renault integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 2009 (17 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 2009 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 2009 destacaram-se Fernando Alonso (26 pts, 0 vitória(s)), Nelson Piquet Jr. (0 pts, 0 vitória(s)), Romain Grosjean (0 pts, 0 vitória(s)). No balanço oficial da equipe em 2009, somou 26 ponto(s), 0 vitória(s) e 1 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 2009",
+            "summary": "8º lugar com 26 ponto(s), 0 vitória(s) e 1 pódio(s) na temporada (17 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "Renault finalizou a temporada de 2009 na 8ª colocação do Campeonato de Construtores com 26 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (8º), pontos (26), vitórias (0) e pódios (1) em 2009 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "2009 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2009/team",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "2009 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2009/races",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "2009 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2009/drivers",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "2009 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/2009-f1-world-championship/",
+          "accessed_at": "2026-12-29"
+        }
+      ]
+    },
+    "Force India": {
+      "team_key": "Force India",
+      "season": 2009,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Force India",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Force India encerra o Campeonato de Construtores de 2009 na 9ª posição com 13 ponto(s).",
+      "sections": {
+        "context": "Temporada de 17 etapa(s) do Campeonato de Construtores da Fórmula 1 em 2009. Force India integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 2009 (17 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 2009 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 2009 destacaram-se Adrian Sutil (5 pts, 0 vitória(s)), Vitantonio Liuzzi (0 pts, 0 vitória(s)). No balanço oficial da equipe em 2009, somou 13 ponto(s), 0 vitória(s) e 1 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 2009",
+            "summary": "9º lugar com 13 ponto(s), 0 vitória(s) e 1 pódio(s) na temporada (17 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "Force India finalizou a temporada de 2009 na 9ª colocação do Campeonato de Construtores com 13 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (9º), pontos (13), vitórias (0) e pódios (1) em 2009 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "2009 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2009/team",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "2009 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2009/races",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "2009 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2009/drivers",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "2009 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/2009-f1-world-championship/",
+          "accessed_at": "2026-12-29"
+        }
+      ]
+    },
+    "Toro Rosso": {
+      "team_key": "Toro Rosso",
+      "season": 2009,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Toro Rosso",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Toro Rosso encerra o Campeonato de Construtores de 2009 na 10ª posição com 8 ponto(s).",
+      "sections": {
+        "context": "Temporada de 17 etapa(s) do Campeonato de Construtores da Fórmula 1 em 2009. Toro Rosso integrou a classificação oficial de construtores da temporada com pontuação positiva.",
+        "preparation": "A equipe disputou a temporada de 2009 (17 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 2009 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 2009 destacaram-se Sébastien Buemi (6 pts, 0 vitória(s)), Sébastien Bourdais (2 pts, 0 vitória(s)), Jaime Alguersuari (0 pts, 0 vitória(s)). No balanço oficial da equipe em 2009, somou 8 ponto(s), 0 vitória(s) e 0 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 2009",
+            "summary": "10º lugar com 8 ponto(s), 0 vitória(s) e 0 pódio(s) na temporada (17 etapa(s) no calendário)."
+          }
+        ],
+        "legacy": "Toro Rosso finalizou a temporada de 2009 na 10ª colocação do Campeonato de Construtores com 8 ponto(s)."
+      },
+      "editorial_notes": "Registro em status partial: posição (10º), pontos (8), vitórias (0) e pódios (0) em 2009 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "2009 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2009/team",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "2009 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2009/races",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "2009 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2009/drivers",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "2009 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/2009-f1-world-championship/",
+          "accessed_at": "2026-12-29"
         }
       ]
     }
