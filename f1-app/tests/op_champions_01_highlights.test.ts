@@ -190,16 +190,16 @@ test("3. Temporada em andamento não gera destaque (provisório não é título)
   assert.equal(res.driverChampionName, null)
   assert.equal(res.constructorChampionName, null)
 
-  // OP-30.40: Mesmo com 23/23 corridas, sem official=true explícito não destaca em 2026
-  const unconfirmed2026 = resolveConfirmedChampionsForSeason({
-    season: 2026,
-    driverStandings: makeDriversStandings(inProgressDrivers.data, { total_races: 23, completed_races: 23, pending_results: false }),
-    teamStandings: makeTeamsStandings(inProgressTeams.data, { total_races: 23, completed_races: 23, pending_results: false }),
-    currentSeason: 2026,
+  // Temporada futura/não catalogada (2027) com 24/24 corridas sem official=true não destaca
+  const unconfirmed2027 = resolveConfirmedChampionsForSeason({
+    season: 2027,
+    driverStandings: makeDriversStandings(inProgressDrivers.data, { total_races: 24, completed_races: 24, pending_results: false }),
+    teamStandings: makeTeamsStandings(inProgressTeams.data, { total_races: 24, completed_races: 24, pending_results: false }),
+    currentSeason: 2027,
   })
-  assert.equal(unconfirmed2026.isSeasonEnded, false)
-  assert.equal(unconfirmed2026.driverChampionName, null)
-  assert.equal(unconfirmed2026.constructorChampionName, null)
+  assert.equal(unconfirmed2027.isSeasonEnded, false)
+  assert.equal(unconfirmed2027.driverChampionName, null)
+  assert.equal(unconfirmed2027.constructorChampionName, null)
 
   // Mesmo com official=true no outro campo, se pending_results: true ou official: false, não destaca
   const pendingRes = resolveConfirmedChampionsForSeason({
@@ -543,6 +543,95 @@ test("8. Borda padrão única em Pilotos e Equipes; dourado exclusivo para campe
   )
   assert.ok(shellStandard.includes("#334155"))
   assert.ok(!shellStandard.includes("#fef08a"))
+})
+
+test("9. OP-CHAMPIONS-2026-FIX.01: 2026 destaca somente Andrea Kimi Antonelli e Mercedes com borda dourada", () => {
+  const drivers2026 = makeDriversStandings(
+    [
+      { position: 1, driver_id: 238, driver_name: "Andrea Kimi Antonelli", driver_code: "ANT", nationality: "Italian", team_name: "Mercedes", points: 442, wins: 8, podiums: 16, races: 23 },
+      { position: 2, driver_id: 13, driver_name: "Max Verstappen", driver_code: "VER", nationality: "Dutch", team_name: "Red Bull Racing", points: 341, wins: 5, podiums: 12, races: 23 },
+      { position: 3, driver_id: 36, driver_name: "George Russell", driver_code: "RUS", nationality: "British", team_name: "Mercedes", points: 292, wins: 3, podiums: 10, races: 23 },
+    ],
+    { season: 2026, total_races: 23, completed_races: 23, pending_results: false },
+  )
+  const teams2026 = makeTeamsStandings(
+    [
+      { position: 1, team_id: 3, team_name: "Mercedes", points: 734, wins: 13, podiums: 27, races: 23 },
+      { position: 2, team_id: 2, team_name: "Ferrari", points: 545, wins: 5, podiums: 18, races: 23 },
+      { position: 3, team_id: 8, team_name: "McLaren", points: 486, wins: 4, podiums: 15, races: 23 },
+    ],
+    { season: 2026, total_races: 23, completed_races: 23, pending_results: false },
+  )
+
+  const resolvedDrivers = resolveConfirmedChampionsForSeason({
+    series: "f1",
+    season: 2026,
+    driverStandings: drivers2026,
+    currentSeason: 2026,
+  })
+  assert.equal(resolvedDrivers.driverChampionName, "Andrea Kimi Antonelli")
+  assert.equal(isDriverSeasonChampion("Andrea Kimi Antonelli", drivers2026.data[0], resolvedDrivers.driverChampionName), true)
+  assert.equal(isDriverSeasonChampion("Max Verstappen", drivers2026.data[1], resolvedDrivers.driverChampionName), false)
+  assert.equal(isDriverSeasonChampion("George Russell", drivers2026.data[2], resolvedDrivers.driverChampionName), false)
+
+  const resolvedTeams = resolveConfirmedChampionsForSeason({
+    series: "f1",
+    season: 2026,
+    teamStandings: teams2026,
+    currentSeason: 2026,
+  })
+  assert.equal(resolvedTeams.constructorChampionName, "Mercedes")
+  assert.equal(isTeamSeasonChampion("Mercedes", teams2026.data[0], resolvedTeams.constructorChampionName), true)
+  assert.equal(isTeamSeasonChampion("Ferrari", teams2026.data[1], resolvedTeams.constructorChampionName), false)
+  assert.equal(isTeamSeasonChampion("McLaren", teams2026.data[2], resolvedTeams.constructorChampionName), false)
+
+  const antonelliHtml = renderToStaticMarkup(
+    React.createElement(DriverCollectibleCard, {
+      driver: {
+        id: 238,
+        first_name: "Andrea Kimi",
+        last_name: "Antonelli",
+        name: "Andrea Kimi Antonelli",
+        code: "ANT",
+        permanent_number: 12,
+        nationality: "Italian",
+        team_id: 3,
+        team_name: "Mercedes",
+      },
+      standing: drivers2026.data[0],
+      teamName: "Mercedes",
+      season: 2026,
+      seriesLabel: "F1",
+      isChampion: true,
+    }),
+  )
+  assert.match(antonelliHtml, /data-champion="true"/)
+  assert.ok(antonelliHtml.includes("#fef08a"))
+
+  const russellHtml = renderToStaticMarkup(
+    React.createElement(DriverCollectibleCard, {
+      driver: {
+        id: 36,
+        first_name: "George",
+        last_name: "Russell",
+        name: "George Russell",
+        code: "RUS",
+        permanent_number: 63,
+        nationality: "British",
+        team_id: 3,
+        team_name: "Mercedes",
+      },
+      standing: drivers2026.data[2],
+      teamName: "Mercedes",
+      season: 2026,
+      seriesLabel: "F1",
+      isChampion: false,
+    }),
+  )
+  assert.doesNotMatch(russellHtml, /data-champion="true"/)
+  assert.ok(russellHtml.includes("#334155"))
+  assert.ok(!russellHtml.includes("#fef08a"))
+  assert.ok(!russellHtml.includes("#00d2be"))
 })
 
 console.log(`op_champions_01_highlights.test.ts: ${passed}/${passed + failed} PASS`)
