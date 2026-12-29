@@ -1,6 +1,6 @@
 {
   "season": 1988,
-  "updated_at": "2026-12-28",
+  "updated_at": "2026-12-29",
   "teams": {
     "McLaren": {
       "team_key": "McLaren",
@@ -519,6 +519,421 @@
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/1988-f1-world-championship/",
           "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Larrousse": {
+      "team_key": "Larrousse",
+      "season": 1988,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Larrousse & Calmels",
+        "base": "Antony, França",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Larrousse & Calmels participa do Campeonato de Construtores de 1988 com 16 etapa(s) registrada(s) e 0 pontos.",
+      "sections": {
+        "context": "Integrante da classificação do Campeonato de Construtores de 1988, Larrousse & Calmels figurou entre os construtores registrados na temporada sem somar pontos no campeonato.",
+        "preparation": "A equipe registrou participação em 16 etapa(s) do calendário de 1988.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1988 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos associados à equipe na temporada de 1988 constam Yannick Dalmas, Philippe Alliot, Aguri Suzuki. No balanço oficial de equipes de 1988, encerrou na 11ª posição com 0 pontos, 0 vitória(s) e 0 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 1988",
+            "summary": "11º lugar na classificação da temporada com 0 pontos em 16 etapa(s) registrada(s)."
+          }
+        ],
+        "legacy": "Participação registrada na tabela de classificação de construtores de 1988 sem pontuação positiva."
+      },
+      "editorial_notes": "Registro em status partial (0 pontos): posição (11º), participação em 16 etapa(s) e presença na tabela de classificação de 1988 são comprovadas pelas fontes citadas; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1988 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1988/team",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1988 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1988/races",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1988 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1988/drivers",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1988 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1988-f1-world-championship/",
+          "accessed_at": "2026-12-29"
+        }
+      ]
+    },
+    "Dallara": {
+      "team_key": "Dallara",
+      "season": 1988,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "BMS Scuderia Italia (Dallara)",
+        "base": "Brescia, Itália",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "BMS Scuderia Italia (Dallara) participa do Campeonato de Construtores de 1988 com 14 etapa(s) registrada(s) e 0 pontos.",
+      "sections": {
+        "context": "Integrante da classificação do Campeonato de Construtores de 1988, BMS Scuderia Italia (Dallara) figurou entre os construtores registrados na temporada sem somar pontos no campeonato.",
+        "preparation": "A equipe registrou participação em 14 etapa(s) do calendário de 1988.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1988 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos associados à equipe na temporada de 1988 constam Alex Caffi. No balanço oficial de equipes de 1988, encerrou na 12ª posição com 0 pontos, 0 vitória(s) e 0 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 1988",
+            "summary": "12º lugar na classificação da temporada com 0 pontos em 14 etapa(s) registrada(s)."
+          }
+        ],
+        "legacy": "Participação registrada na tabela de classificação de construtores de 1988 sem pontuação positiva."
+      },
+      "editorial_notes": "Registro em status partial (0 pontos): posição (12º), participação em 14 etapa(s) e presença na tabela de classificação de 1988 são comprovadas pelas fontes citadas; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1988 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1988/team",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1988 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1988/races",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1988 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1988/drivers",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1988 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1988-f1-world-championship/",
+          "accessed_at": "2026-12-29"
+        }
+      ]
+    },
+    "AGS": {
+      "team_key": "AGS",
+      "season": 1988,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Automobiles Gonfaronnaises Sportives",
+        "base": "Gonfaron, França",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Automobiles Gonfaronnaises Sportives participa do Campeonato de Construtores de 1988 com 16 etapa(s) registrada(s) e 0 pontos.",
+      "sections": {
+        "context": "Integrante da classificação do Campeonato de Construtores de 1988, Automobiles Gonfaronnaises Sportives figurou entre os construtores registrados na temporada sem somar pontos no campeonato.",
+        "preparation": "A equipe registrou participação em 16 etapa(s) do calendário de 1988.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1988 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos associados à equipe na temporada de 1988 constam Philippe Streiff. No balanço oficial de equipes de 1988, encerrou na 13ª posição com 0 pontos, 0 vitória(s) e 0 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 1988",
+            "summary": "13º lugar na classificação da temporada com 0 pontos em 16 etapa(s) registrada(s)."
+          }
+        ],
+        "legacy": "Participação registrada na tabela de classificação de construtores de 1988 sem pontuação positiva."
+      },
+      "editorial_notes": "Registro em status partial (0 pontos): posição (13º), participação em 16 etapa(s) e presença na tabela de classificação de 1988 são comprovadas pelas fontes citadas; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1988 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1988/team",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1988 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1988/races",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1988 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1988/drivers",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1988 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1988-f1-world-championship/",
+          "accessed_at": "2026-12-29"
+        }
+      ]
+    },
+    "Coloni": {
+      "team_key": "Coloni",
+      "season": 1988,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Coloni Racing",
+        "base": "Passignano sul Trasimeno, Itália",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Coloni Racing participa do Campeonato de Construtores de 1988 com 8 etapa(s) registrada(s) e 0 pontos.",
+      "sections": {
+        "context": "Integrante da classificação do Campeonato de Construtores de 1988, Coloni Racing figurou entre os construtores registrados na temporada sem somar pontos no campeonato.",
+        "preparation": "A equipe registrou participação em 8 etapa(s) do calendário de 1988.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1988 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos associados à equipe na temporada de 1988 constam Gabriele Tarquini. No balanço oficial de equipes de 1988, encerrou na 14ª posição com 0 pontos, 0 vitória(s) e 0 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 1988",
+            "summary": "14º lugar na classificação da temporada com 0 pontos em 8 etapa(s) registrada(s)."
+          }
+        ],
+        "legacy": "Participação registrada na tabela de classificação de construtores de 1988 sem pontuação positiva."
+      },
+      "editorial_notes": "Registro em status partial (0 pontos): posição (14º), participação em 8 etapa(s) e presença na tabela de classificação de 1988 são comprovadas pelas fontes citadas; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1988 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1988/team",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1988 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1988/races",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1988 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1988/drivers",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1988 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1988-f1-world-championship/",
+          "accessed_at": "2026-12-29"
+        }
+      ]
+    },
+    "Ligier": {
+      "team_key": "Ligier",
+      "season": 1988,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Equipe Ligier",
+        "base": "Vichy, França",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Equipe Ligier participa do Campeonato de Construtores de 1988 com 14 etapa(s) registrada(s) e 0 pontos.",
+      "sections": {
+        "context": "Integrante da classificação do Campeonato de Construtores de 1988, Equipe Ligier figurou entre os construtores registrados na temporada sem somar pontos no campeonato.",
+        "preparation": "A equipe registrou participação em 14 etapa(s) do calendário de 1988.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1988 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos associados à equipe na temporada de 1988 constam Stefan Johansson, René Arnoux. No balanço oficial de equipes de 1988, encerrou na 15ª posição com 0 pontos, 0 vitória(s) e 0 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 1988",
+            "summary": "15º lugar na classificação da temporada com 0 pontos em 14 etapa(s) registrada(s)."
+          }
+        ],
+        "legacy": "Participação registrada na tabela de classificação de construtores de 1988 sem pontuação positiva."
+      },
+      "editorial_notes": "Registro em status partial (0 pontos): posição (15º), participação em 14 etapa(s) e presença na tabela de classificação de 1988 são comprovadas pelas fontes citadas; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1988 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1988/team",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1988 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1988/races",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1988 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1988/drivers",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1988 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1988-f1-world-championship/",
+          "accessed_at": "2026-12-29"
+        }
+      ]
+    },
+    "Osella": {
+      "team_key": "Osella",
+      "season": 1988,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Osella Squadra Corse",
+        "base": "Volpiano, Itália",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Osella Squadra Corse participa do Campeonato de Construtores de 1988 com 11 etapa(s) registrada(s) e 0 pontos.",
+      "sections": {
+        "context": "Integrante da classificação do Campeonato de Construtores de 1988, Osella Squadra Corse figurou entre os construtores registrados na temporada sem somar pontos no campeonato.",
+        "preparation": "A equipe registrou participação em 11 etapa(s) do calendário de 1988.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1988 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos associados à equipe na temporada de 1988 constam Nicola Larini. No balanço oficial de equipes de 1988, encerrou na 16ª posição com 0 pontos, 0 vitória(s) e 0 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 1988",
+            "summary": "16º lugar na classificação da temporada com 0 pontos em 11 etapa(s) registrada(s)."
+          }
+        ],
+        "legacy": "Participação registrada na tabela de classificação de construtores de 1988 sem pontuação positiva."
+      },
+      "editorial_notes": "Registro em status partial (0 pontos): posição (16º), participação em 11 etapa(s) e presença na tabela de classificação de 1988 são comprovadas pelas fontes citadas; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1988 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1988/team",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1988 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1988/races",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1988 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1988/drivers",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1988 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1988-f1-world-championship/",
+          "accessed_at": "2026-12-29"
+        }
+      ]
+    },
+    "Euro Brun": {
+      "team_key": "Euro Brun",
+      "season": 1988,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Euro Brun",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Euro Brun participa do Campeonato de Construtores de 1988 com 12 etapa(s) registrada(s) e 0 pontos.",
+      "sections": {
+        "context": "Integrante da classificação do Campeonato de Construtores de 1988, Euro Brun figurou entre os construtores registrados na temporada sem somar pontos no campeonato.",
+        "preparation": "A equipe registrou participação em 12 etapa(s) do calendário de 1988.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1988 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos associados à equipe na temporada de 1988 constam Stefano Modena, Oscar Larrauri. No balanço oficial de equipes de 1988, encerrou na 17ª posição com 0 pontos, 0 vitória(s) e 0 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 1988",
+            "summary": "17º lugar na classificação da temporada com 0 pontos em 12 etapa(s) registrada(s)."
+          }
+        ],
+        "legacy": "Participação registrada na tabela de classificação de construtores de 1988 sem pontuação positiva."
+      },
+      "editorial_notes": "Registro em status partial (0 pontos): posição (17º), participação em 12 etapa(s) e presença na tabela de classificação de 1988 são comprovadas pelas fontes citadas; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1988 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1988/team",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1988 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1988/races",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1988 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1988/drivers",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1988 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1988-f1-world-championship/",
+          "accessed_at": "2026-12-29"
+        }
+      ]
+    },
+    "Zakspeed": {
+      "team_key": "Zakspeed",
+      "season": 1988,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "West Zakspeed Racing",
+        "base": "Niederzissen, Alemanha",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "West Zakspeed Racing participa do Campeonato de Construtores de 1988 com 10 etapa(s) registrada(s) e 0 pontos.",
+      "sections": {
+        "context": "Integrante da classificação do Campeonato de Construtores de 1988, West Zakspeed Racing figurou entre os construtores registrados na temporada sem somar pontos no campeonato.",
+        "preparation": "A equipe registrou participação em 10 etapa(s) do calendário de 1988.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1988 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos associados à equipe na temporada de 1988 constam Bernd Schneider, Piercarlo Ghinzani. No balanço oficial de equipes de 1988, encerrou na 18ª posição com 0 pontos, 0 vitória(s) e 0 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 1988",
+            "summary": "18º lugar na classificação da temporada com 0 pontos em 10 etapa(s) registrada(s)."
+          }
+        ],
+        "legacy": "Participação registrada na tabela de classificação de construtores de 1988 sem pontuação positiva."
+      },
+      "editorial_notes": "Registro em status partial (0 pontos): posição (18º), participação em 10 etapa(s) e presença na tabela de classificação de 1988 são comprovadas pelas fontes citadas; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1988 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1988/team",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1988 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1988/races",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1988 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1988/drivers",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1988 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1988-f1-world-championship/",
+          "accessed_at": "2026-12-29"
         }
       ]
     }

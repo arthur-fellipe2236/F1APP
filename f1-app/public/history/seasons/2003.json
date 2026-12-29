@@ -1,6 +1,6 @@
 {
   "season": 2003,
-  "updated_at": "2026-12-28",
+  "updated_at": "2026-12-29",
   "teams": {
     "Ferrari": {
       "team_key": "Ferrari",
@@ -467,6 +467,58 @@
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/2003-f1-world-championship/",
           "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Minardi": {
+      "team_key": "Minardi",
+      "season": 2003,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Minardi F1 Team",
+        "base": "Faenza, Itália",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Minardi F1 Team participa do Campeonato de Construtores de 2003 com 16 etapa(s) registrada(s) e 0 pontos.",
+      "sections": {
+        "context": "Integrante da classificação do Campeonato de Construtores de 2003, Minardi F1 Team figurou entre os construtores registrados na temporada sem somar pontos no campeonato.",
+        "preparation": "A equipe registrou participação em 16 etapa(s) do calendário de 2003.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 2003 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos associados à equipe na temporada de 2003 constam Jos Verstappen, Nicolas Kiesa. No balanço oficial de equipes de 2003, encerrou na 10ª posição com 0 pontos, 0 vitória(s) e 0 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 2003",
+            "summary": "10º lugar na classificação da temporada com 0 pontos em 16 etapa(s) registrada(s)."
+          }
+        ],
+        "legacy": "Participação registrada na tabela de classificação de construtores de 2003 sem pontuação positiva."
+      },
+      "editorial_notes": "Registro em status partial (0 pontos): posição (10º), participação em 16 etapa(s) e presença na tabela de classificação de 2003 são comprovadas pelas fontes citadas; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "2003 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2003/team",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "2003 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2003/races",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "2003 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/2003/drivers",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "2003 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/2003-f1-world-championship/",
+          "accessed_at": "2026-12-29"
         }
       ]
     }

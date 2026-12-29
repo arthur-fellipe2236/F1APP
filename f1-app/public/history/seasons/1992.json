@@ -1,6 +1,6 @@
 {
   "season": 1992,
-  "updated_at": "2026-12-28",
+  "updated_at": "2026-12-29",
   "teams": {
     "Williams": {
       "team_key": "Williams",
@@ -675,6 +675,160 @@
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/1992-f1-world-championship/",
           "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Fondmetal": {
+      "team_key": "Fondmetal",
+      "season": 1992,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Fondmetal",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Fondmetal participa do Campeonato de Construtores de 1992 com 13 etapa(s) registrada(s) e 0 pontos.",
+      "sections": {
+        "context": "Integrante da classificação do Campeonato de Construtores de 1992, Fondmetal figurou entre os construtores registrados na temporada sem somar pontos no campeonato.",
+        "preparation": "A equipe registrou participação em 13 etapa(s) do calendário de 1992.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1992 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos associados à equipe na temporada de 1992 constam Eric van de Poele, Gabriele Tarquini, Andrea Chiesa. No balanço oficial de equipes de 1992, encerrou na 14ª posição com 0 pontos, 0 vitória(s) e 0 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 1992",
+            "summary": "14º lugar na classificação da temporada com 0 pontos em 13 etapa(s) registrada(s)."
+          }
+        ],
+        "legacy": "Participação registrada na tabela de classificação de construtores de 1992 sem pontuação positiva."
+      },
+      "editorial_notes": "Registro em status partial (0 pontos): posição (14º), participação em 13 etapa(s) e presença na tabela de classificação de 1992 são comprovadas pelas fontes citadas; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1992 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1992/team",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1992 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1992/races",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1992 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1992/drivers",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1992 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1992-f1-world-championship/",
+          "accessed_at": "2026-12-29"
+        }
+      ]
+    },
+    "Brabham": {
+      "team_key": "Brabham",
+      "season": 1992,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Motor Racing Developments (Brabham)",
+        "base": "Chessington, Reino Unido",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Motor Racing Developments (Brabham) participa do Campeonato de Construtores de 1992 com 3 etapa(s) registrada(s) e 0 pontos.",
+      "sections": {
+        "context": "Integrante da classificação do Campeonato de Construtores de 1992, Motor Racing Developments (Brabham) figurou entre os construtores registrados na temporada sem somar pontos no campeonato.",
+        "preparation": "A equipe registrou participação em 3 etapa(s) do calendário de 1992.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1992 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos associados à equipe na temporada de 1992 constam Damon Hill. No balanço oficial de equipes de 1992, encerrou na 15ª posição com 0 pontos, 0 vitória(s) e 0 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 1992",
+            "summary": "15º lugar na classificação da temporada com 0 pontos em 3 etapa(s) registrada(s)."
+          }
+        ],
+        "legacy": "Participação registrada na tabela de classificação de construtores de 1992 sem pontuação positiva."
+      },
+      "editorial_notes": "Registro em status partial (0 pontos): posição (15º), participação em 3 etapa(s) e presença na tabela de classificação de 1992 são comprovadas pelas fontes citadas; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1992 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1992/team",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1992 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1992/races",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1992 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1992/drivers",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1992 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1992-f1-world-championship/",
+          "accessed_at": "2026-12-29"
+        }
+      ]
+    },
+    "Andrea Moda": {
+      "team_key": "Andrea Moda",
+      "season": 1992,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Andrea Moda",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Andrea Moda participa do Campeonato de Construtores de 1992 com 2 etapa(s) registrada(s) e 0 pontos.",
+      "sections": {
+        "context": "Integrante da classificação do Campeonato de Construtores de 1992, Andrea Moda figurou entre os construtores registrados na temporada sem somar pontos no campeonato.",
+        "preparation": "A equipe registrou participação em 2 etapa(s) do calendário de 1992.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1992 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos associados à equipe na temporada de 1992 constam Roberto Moreno, Perry McCarthy. No balanço oficial de equipes de 1992, encerrou na 16ª posição com 0 pontos, 0 vitória(s) e 0 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 1992",
+            "summary": "16º lugar na classificação da temporada com 0 pontos em 2 etapa(s) registrada(s)."
+          }
+        ],
+        "legacy": "Participação registrada na tabela de classificação de construtores de 1992 sem pontuação positiva."
+      },
+      "editorial_notes": "Registro em status partial (0 pontos): posição (16º), participação em 2 etapa(s) e presença na tabela de classificação de 1992 são comprovadas pelas fontes citadas; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1992 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1992/team",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1992 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1992/races",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1992 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1992/drivers",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1992 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1992-f1-world-championship/",
+          "accessed_at": "2026-12-29"
         }
       ]
     }

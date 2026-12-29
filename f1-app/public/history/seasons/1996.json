@@ -1,6 +1,6 @@
 {
   "season": 1996,
-  "updated_at": "2026-12-28",
+  "updated_at": "2026-12-29",
   "teams": {
     "Williams": {
       "team_key": "Williams",
@@ -467,6 +467,109 @@
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/1996-f1-world-championship/",
           "accessed_at": "2026-12-28"
+        }
+      ]
+    },
+    "Minardi": {
+      "team_key": "Minardi",
+      "season": 1996,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Minardi F1 Team",
+        "base": "Faenza, Itália",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Minardi F1 Team participa do Campeonato de Construtores de 1996 com 16 etapa(s) registrada(s) e 0 pontos.",
+      "sections": {
+        "context": "Integrante da classificação do Campeonato de Construtores de 1996, Minardi F1 Team figurou entre os construtores registrados na temporada sem somar pontos no campeonato.",
+        "preparation": "A equipe registrou participação em 16 etapa(s) do calendário de 1996.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1996 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos associados à equipe na temporada de 1996 constam Giancarlo Fisichella, Pedro Lamy, Giovanni Lavaggi, Tarso Marques. No balanço oficial de equipes de 1996, encerrou na 10ª posição com 0 pontos, 0 vitória(s) e 0 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 1996",
+            "summary": "10º lugar na classificação da temporada com 0 pontos em 16 etapa(s) registrada(s)."
+          }
+        ],
+        "legacy": "Participação registrada na tabela de classificação de construtores de 1996 sem pontuação positiva."
+      },
+      "editorial_notes": "Registro em status partial (0 pontos): posição (10º), participação em 16 etapa(s) e presença na tabela de classificação de 1996 são comprovadas pelas fontes citadas; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1996 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1996/team",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1996 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1996/races",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1996 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1996/drivers",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1996 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1996-f1-world-championship/",
+          "accessed_at": "2026-12-29"
+        }
+      ]
+    },
+    "Forti": {
+      "team_key": "Forti",
+      "season": 1996,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Forti",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Forti participa do Campeonato de Construtores de 1996 com 6 etapa(s) registrada(s) e 0 pontos.",
+      "sections": {
+        "context": "Integrante da classificação do Campeonato de Construtores de 1996, Forti figurou entre os construtores registrados na temporada sem somar pontos no campeonato.",
+        "preparation": "A equipe registrou participação em 6 etapa(s) do calendário de 1996.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1996 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos associados à equipe na temporada de 1996 constam Luca Badoer, Andrea Montermini. No balanço oficial de equipes de 1996, encerrou na 11ª posição com 0 pontos, 0 vitória(s) e 0 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 1996",
+            "summary": "11º lugar na classificação da temporada com 0 pontos em 6 etapa(s) registrada(s)."
+          }
+        ],
+        "legacy": "Participação registrada na tabela de classificação de construtores de 1996 sem pontuação positiva."
+      },
+      "editorial_notes": "Registro em status partial (0 pontos): posição (11º), participação em 6 etapa(s) e presença na tabela de classificação de 1996 são comprovadas pelas fontes citadas; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1996 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1996/team",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1996 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1996/races",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1996 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1996/drivers",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1996 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1996-f1-world-championship/",
+          "accessed_at": "2026-12-29"
         }
       ]
     }
