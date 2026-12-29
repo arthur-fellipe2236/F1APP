@@ -8,9 +8,9 @@
       "status": "partial",
       "headline": "Ferrari conquista o Campeonato de Construtores de 2008 com 172 pontos e 8 vitórias.",
       "sections": {
-        "context": "Na temporada de 2008 (18 etapa(s) no calendário), Ferrari (sediada em Maranello, Itália) integrou o Campeonato Mundial de Construtores com propulsores Ferrari (especificação detalhada pendente de ficha técnica), encerrando na 1ª colocação com 172 ponto(s).",
-        "preparation": "A operação de 2008 concentrou-se nas 18 etapa(s) disputadas pela equipe ao longo de um campeonato de 18 Grandes Prêmios, utilizando fornecimento de motores Ferrari (especificação detalhada pendente de ficha técnica).",
-        "technical": "Motorização documentada: Ferrari (especificação detalhada pendente de ficha técnica). Especificações complementares de chassi, projetistas e evolução técnica aguardam vinculação a ficha técnica primária adicional.",
+        "context": "Na temporada de 2008 (18 etapa(s) no calendário), Ferrari (sediada em Maranello, Itália) integrou o Campeonato Mundial de Construtores, encerrando na 1ª colocação com 172 ponto(s).",
+        "preparation": "A operação de 2008 concentrou-se nas 18 etapa(s) disputadas pela equipe ao longo de um campeonato de 18 Grandes Prêmios.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 2008 aguardam vinculação a ficha técnica primária acessível. Nenhuma especificação de outra temporada é aplicada retroativamente.",
         "drivers_and_episodes": "A formação de pilotos da Ferrari em 2008 contou com Kimi Räikkönen (75 pts, 2 vitória(s)); Felipe Massa (97 pts, 6 vitória(s)). Etapa 2 (Sepang International Circuit): vitória de Kimi Räikkönen (10 ponto(s)). No balanço consolidado da temporada, a equipe registrou 8 vitória(s), 19 pódio(s) e 172 ponto(s).",
         "campaign_highlights": [
           {
@@ -31,7 +31,7 @@
         ],
         "legacy": "A campanha de 2008 consolidou a 1ª posição de Ferrari entre os construtores (172 ponto(s), 8 vitória(s) e 19 pódio(s)), servindo de referência estatística para a trajetória da equipe na década."
       },
-      "editorial_notes": "Registro em status partial: posição (1º), pontos (172), vitórias (8), pódios (19), pilotos, sede, fornecedor de motor e destaques de GP em 2008 são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "editorial_notes": "Registro em status partial: posição (1º), pontos (172), vitórias (8), pódios (19), pilotos, sede e destaques de GP em 2008 são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
       "photos": [],
       "sources": [
         {
@@ -62,7 +62,7 @@
       "identity_override": {
         "official_name": "Ferrari",
         "base": "Maranello, Itália",
-        "engine": "Ferrari (especificação detalhada pendente de ficha técnica)"
+        "engine": "Aguardando ficha técnica primária acessível"
       }
     },
     "McLaren": {
@@ -71,9 +71,9 @@
       "status": "partial",
       "headline": "McLaren encerra o Campeonato de Construtores de 2008 na 2ª posição com 151 ponto(s).",
       "sections": {
-        "context": "Na temporada de 2008 (18 etapa(s) no calendário), McLaren sediada em Woking, Reino Unido integrou o Campeonato Mundial de Construtores com propulsores Mercedes, encerrando na 2ª colocação com 151 ponto(s).",
-        "preparation": "A operação de 2008 concentrou-se nas 18 etapa(s) disputadas pela equipe ao longo de um campeonato de 18 Grandes Prêmios, utilizando fornecimento de motores Mercedes.",
-        "technical": "Fornecedor de motor registrado para 2008: Mercedes. Especificações detalhadas de chassi, projetistas e evolução aerodinâmica permanecem pendentes de vinculação a ficha técnica primária acessível.",
+        "context": "Na temporada de 2008 (18 etapa(s) no calendário), McLaren sediada em Woking, Reino Unido integrou o Campeonato Mundial de Construtores, encerrando na 2ª colocação com 151 ponto(s).",
+        "preparation": "A operação de 2008 concentrou-se nas 18 etapa(s) disputadas pela equipe ao longo de um campeonato de 18 Grandes Prêmios.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 2008 aguardam vinculação a ficha técnica primária acessível. Nenhuma especificação de outra temporada é aplicada retroativamente.",
         "drivers_and_episodes": "A formação de pilotos da McLaren em 2008 contou com Lewis Hamilton (98 pts, 5 vitória(s)); Heikki Kovalainen (53 pts, 1 vitória(s)). Etapa 1 (Albert Park Grand Prix Circuit): vitória de Lewis Hamilton (10 ponto(s)). No balanço consolidado da temporada, a equipe registrou 6 vitória(s), 13 pódio(s) e 151 ponto(s).",
         "campaign_highlights": [
           {
@@ -94,7 +94,7 @@
         ],
         "legacy": "A campanha de 2008 consolidou a 2ª posição de McLaren entre os construtores (151 ponto(s), 6 vitória(s) e 13 pódio(s)), servindo de referência estatística para a trajetória da equipe na década."
       },
-      "editorial_notes": "Registro em status partial: posição (2º), pontos (151), vitórias (6), pódios (13), pilotos, sede, fornecedor de motor e destaques de GP em 2008 são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "editorial_notes": "Registro em status partial: posição (2º), pontos (151), vitórias (6), pódios (13), pilotos, sede e destaques de GP em 2008 são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
       "photos": [],
       "sources": [
         {
@@ -125,7 +125,7 @@
       "identity_override": {
         "official_name": "McLaren",
         "base": "Woking, Reino Unido",
-        "engine": "Mercedes (especificação detalhada pendente de ficha técnica)"
+        "engine": "Aguardando ficha técnica primária acessível"
       }
     },
     "BMW Sauber": {
@@ -134,9 +134,9 @@
       "status": "partial",
       "headline": "BMW Sauber encerra o Campeonato de Construtores de 2008 na 3ª posição com 135 ponto(s).",
       "sections": {
-        "context": "Na temporada de 2008 (18 etapa(s) no calendário), BMW Sauber sediada em Hinwil, Suíça integrou o Campeonato Mundial de Construtores com propulsores BMW, encerrando na 3ª colocação com 135 ponto(s).",
-        "preparation": "A operação de 2008 concentrou-se nas 18 etapa(s) disputadas pela equipe ao longo de um campeonato de 18 Grandes Prêmios, utilizando fornecimento de motores BMW.",
-        "technical": "Fornecedor de motor registrado para 2008: BMW. Especificações detalhadas de chassi, projetistas e evolução aerodinâmica permanecem pendentes de vinculação a ficha técnica primária acessível.",
+        "context": "Na temporada de 2008 (18 etapa(s) no calendário), BMW Sauber sediada em Hinwil, Suíça integrou o Campeonato Mundial de Construtores, encerrando na 3ª colocação com 135 ponto(s).",
+        "preparation": "A operação de 2008 concentrou-se nas 18 etapa(s) disputadas pela equipe ao longo de um campeonato de 18 Grandes Prêmios.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 2008 aguardam vinculação a ficha técnica primária acessível. Nenhuma especificação de outra temporada é aplicada retroativamente.",
         "drivers_and_episodes": "A formação de pilotos da BMW Sauber em 2008 contou com Nick Heidfeld (60 pts, 0 vitória(s)); Robert Kubica (75 pts, 1 vitória(s)). Etapa 7 (Circuit Gilles Villeneuve): vitória de Robert Kubica (10 ponto(s)). No balanço consolidado da temporada, a equipe registrou 1 vitória(s), 11 pódio(s) e 135 ponto(s).",
         "campaign_highlights": [
           {
@@ -157,7 +157,7 @@
         ],
         "legacy": "A campanha de 2008 consolidou a 3ª posição de BMW Sauber entre os construtores (135 ponto(s), 1 vitória(s) e 11 pódio(s)), servindo de referência estatística para a trajetória da equipe na década."
       },
-      "editorial_notes": "Registro em status partial: posição (3º), pontos (135), vitórias (1), pódios (11), pilotos, sede, fornecedor de motor e destaques de GP em 2008 são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "editorial_notes": "Registro em status partial: posição (3º), pontos (135), vitórias (1), pódios (11), pilotos, sede e destaques de GP em 2008 são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
       "photos": [],
       "sources": [
         {
@@ -188,7 +188,7 @@
       "identity_override": {
         "official_name": "BMW Sauber",
         "base": "Hinwil, Suíça",
-        "engine": "BMW (especificação detalhada pendente de ficha técnica)"
+        "engine": "Aguardando ficha técnica primária acessível"
       }
     },
     "Renault": {
@@ -197,9 +197,9 @@
       "status": "partial",
       "headline": "Renault encerra o Campeonato de Construtores de 2008 na 4ª posição com 80 ponto(s).",
       "sections": {
-        "context": "Na temporada de 2008 (18 etapa(s) no calendário), Renault sediada em Enstone, Reino Unido integrou o Campeonato Mundial de Construtores com propulsores Renault, encerrando na 4ª colocação com 80 ponto(s).",
-        "preparation": "A operação de 2008 concentrou-se nas 18 etapa(s) disputadas pela equipe ao longo de um campeonato de 18 Grandes Prêmios, utilizando fornecimento de motores Renault.",
-        "technical": "Fornecedor de motor registrado para 2008: Renault. Especificações detalhadas de chassi, projetistas e evolução aerodinâmica permanecem pendentes de vinculação a ficha técnica primária acessível.",
+        "context": "Na temporada de 2008 (18 etapa(s) no calendário), Renault sediada em Enstone, Reino Unido integrou o Campeonato Mundial de Construtores, encerrando na 4ª colocação com 80 ponto(s).",
+        "preparation": "A operação de 2008 concentrou-se nas 18 etapa(s) disputadas pela equipe ao longo de um campeonato de 18 Grandes Prêmios.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 2008 aguardam vinculação a ficha técnica primária acessível. Nenhuma especificação de outra temporada é aplicada retroativamente.",
         "drivers_and_episodes": "A formação de pilotos da Renault em 2008 contou com Fernando Alonso (61 pts, 2 vitória(s)); Nelson Piquet Jr. (19 pts, 0 vitória(s)). Etapa 15 (Marina Bay Street Circuit): vitória de Fernando Alonso (10 ponto(s)). No balanço consolidado da temporada, a equipe registrou 2 vitória(s), 4 pódio(s) e 80 ponto(s).",
         "campaign_highlights": [
           {
@@ -220,7 +220,7 @@
         ],
         "legacy": "A campanha de 2008 consolidou a 4ª posição de Renault entre os construtores (80 ponto(s), 2 vitória(s) e 4 pódio(s)), servindo de referência estatística para a trajetória da equipe na década."
       },
-      "editorial_notes": "Registro em status partial: posição (4º), pontos (80), vitórias (2), pódios (4), pilotos, sede, fornecedor de motor e destaques de GP em 2008 são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "editorial_notes": "Registro em status partial: posição (4º), pontos (80), vitórias (2), pódios (4), pilotos, sede e destaques de GP em 2008 são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
       "photos": [],
       "sources": [
         {
@@ -251,7 +251,7 @@
       "identity_override": {
         "official_name": "Renault",
         "base": "Enstone, Reino Unido",
-        "engine": "Renault (especificação detalhada pendente de ficha técnica)"
+        "engine": "Aguardando ficha técnica primária acessível"
       }
     },
     "Toyota": {
@@ -260,9 +260,9 @@
       "status": "partial",
       "headline": "Toyota encerra o Campeonato de Construtores de 2008 na 5ª posição com 56 ponto(s).",
       "sections": {
-        "context": "Na temporada de 2008 (18 etapa(s) no calendário), Toyota sediada em Colônia, Alemanha integrou o Campeonato Mundial de Construtores com propulsores Toyota, encerrando na 5ª colocação com 56 ponto(s).",
-        "preparation": "A operação de 2008 concentrou-se nas 18 etapa(s) disputadas pela equipe ao longo de um campeonato de 18 Grandes Prêmios, utilizando fornecimento de motores Toyota.",
-        "technical": "Fornecedor de motor registrado para 2008: Toyota. Especificações detalhadas de chassi, projetistas e evolução aerodinâmica permanecem pendentes de vinculação a ficha técnica primária acessível.",
+        "context": "Na temporada de 2008 (18 etapa(s) no calendário), Toyota sediada em Colônia, Alemanha integrou o Campeonato Mundial de Construtores, encerrando na 5ª colocação com 56 ponto(s).",
+        "preparation": "A operação de 2008 concentrou-se nas 18 etapa(s) disputadas pela equipe ao longo de um campeonato de 18 Grandes Prêmios.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 2008 aguardam vinculação a ficha técnica primária acessível. Nenhuma especificação de outra temporada é aplicada retroativamente.",
         "drivers_and_episodes": "A formação de pilotos da Toyota em 2008 contou com Timo Glock (25 pts, 0 vitória(s)); Jarno Trulli (31 pts, 0 vitória(s)). Etapa 11 (Hungaroring): pódio em 2º lugar com Timo Glock (8 ponto(s)). No balanço consolidado da temporada, a equipe registrou 0 vitória(s), 2 pódio(s) e 56 ponto(s).",
         "campaign_highlights": [
           {
@@ -283,7 +283,7 @@
         ],
         "legacy": "A campanha de 2008 consolidou a 5ª posição de Toyota entre os construtores (56 ponto(s), 0 vitória(s) e 2 pódio(s)), servindo de referência estatística para a trajetória da equipe na década."
       },
-      "editorial_notes": "Registro em status partial: posição (5º), pontos (56), vitórias (0), pódios (2), pilotos, sede, fornecedor de motor e destaques de GP em 2008 são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "editorial_notes": "Registro em status partial: posição (5º), pontos (56), vitórias (0), pódios (2), pilotos, sede e destaques de GP em 2008 são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
       "photos": [],
       "sources": [
         {
@@ -314,7 +314,7 @@
       "identity_override": {
         "official_name": "Toyota",
         "base": "Colônia, Alemanha",
-        "engine": "Toyota (especificação detalhada pendente de ficha técnica)"
+        "engine": "Aguardando ficha técnica primária acessível"
       }
     },
     "Toro Rosso": {
@@ -323,9 +323,9 @@
       "status": "partial",
       "headline": "Toro Rosso encerra o Campeonato de Construtores de 2008 na 6ª posição com 39 ponto(s).",
       "sections": {
-        "context": "Na temporada de 2008 (18 etapa(s) no calendário), Toro Rosso sediada em Faenza, Itália integrou o Campeonato Mundial de Construtores com propulsores Ferrari, encerrando na 6ª colocação com 39 ponto(s).",
-        "preparation": "A operação de 2008 concentrou-se nas 18 etapa(s) disputadas pela equipe ao longo de um campeonato de 18 Grandes Prêmios, utilizando fornecimento de motores Ferrari.",
-        "technical": "Fornecedor de motor registrado para 2008: Ferrari. Especificações detalhadas de chassi, projetistas e evolução aerodinâmica permanecem pendentes de vinculação a ficha técnica primária acessível.",
+        "context": "Na temporada de 2008 (18 etapa(s) no calendário), Toro Rosso sediada em Faenza, Itália integrou o Campeonato Mundial de Construtores, encerrando na 6ª colocação com 39 ponto(s).",
+        "preparation": "A operação de 2008 concentrou-se nas 18 etapa(s) disputadas pela equipe ao longo de um campeonato de 18 Grandes Prêmios.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 2008 aguardam vinculação a ficha técnica primária acessível. Nenhuma especificação de outra temporada é aplicada retroativamente.",
         "drivers_and_episodes": "A formação de pilotos da Toro Rosso em 2008 contou com Sébastien Bourdais (4 pts, 0 vitória(s)); Sebastian Vettel (35 pts, 1 vitória(s)). Etapa 14 (Autodromo Nazionale di Monza): vitória de Sebastian Vettel (10 ponto(s)). No balanço consolidado da temporada, a equipe registrou 1 vitória(s), 1 pódio(s) e 39 ponto(s).",
         "campaign_highlights": [
           {
@@ -346,7 +346,7 @@
         ],
         "legacy": "A campanha de 2008 consolidou a 6ª posição de Toro Rosso entre os construtores (39 ponto(s), 1 vitória(s) e 1 pódio(s)), servindo de referência estatística para a trajetória da equipe na década."
       },
-      "editorial_notes": "Registro em status partial: posição (6º), pontos (39), vitórias (1), pódios (1), pilotos, sede, fornecedor de motor e destaques de GP em 2008 são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "editorial_notes": "Registro em status partial: posição (6º), pontos (39), vitórias (1), pódios (1), pilotos, sede e destaques de GP em 2008 são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
       "photos": [],
       "sources": [
         {
@@ -377,7 +377,7 @@
       "identity_override": {
         "official_name": "Toro Rosso",
         "base": "Faenza, Itália",
-        "engine": "Ferrari (especificação detalhada pendente de ficha técnica)"
+        "engine": "Aguardando ficha técnica primária acessível"
       }
     },
     "Red Bull Racing": {
@@ -386,9 +386,9 @@
       "status": "partial",
       "headline": "Red Bull Racing encerra o Campeonato de Construtores de 2008 na 7ª posição com 29 ponto(s).",
       "sections": {
-        "context": "Na temporada de 2008 (18 etapa(s) no calendário), Red Bull Racing sediada em Milton Keynes, Reino Unido integrou o Campeonato Mundial de Construtores com propulsores Renault, encerrando na 7ª colocação com 29 ponto(s).",
-        "preparation": "A operação de 2008 concentrou-se nas 18 etapa(s) disputadas pela equipe ao longo de um campeonato de 18 Grandes Prêmios, utilizando fornecimento de motores Renault.",
-        "technical": "Fornecedor de motor registrado para 2008: Renault. Especificações detalhadas de chassi, projetistas e evolução aerodinâmica permanecem pendentes de vinculação a ficha técnica primária acessível.",
+        "context": "Na temporada de 2008 (18 etapa(s) no calendário), Red Bull Racing sediada em Milton Keynes, Reino Unido integrou o Campeonato Mundial de Construtores, encerrando na 7ª colocação com 29 ponto(s).",
+        "preparation": "A operação de 2008 concentrou-se nas 18 etapa(s) disputadas pela equipe ao longo de um campeonato de 18 Grandes Prêmios.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 2008 aguardam vinculação a ficha técnica primária acessível. Nenhuma especificação de outra temporada é aplicada retroativamente.",
         "drivers_and_episodes": "A formação de pilotos da Red Bull Racing em 2008 contou com Mark Webber (21 pts, 0 vitória(s)); David Coulthard (8 pts, 0 vitória(s)). Etapa 7 (Circuit Gilles Villeneuve): pódio em 3º lugar com David Coulthard (6 ponto(s)). No balanço consolidado da temporada, a equipe registrou 0 vitória(s), 1 pódio(s) e 29 ponto(s).",
         "campaign_highlights": [
           {
@@ -409,7 +409,7 @@
         ],
         "legacy": "A campanha de 2008 consolidou a 7ª posição de Red Bull Racing entre os construtores (29 ponto(s), 0 vitória(s) e 1 pódio(s)), servindo de referência estatística para a trajetória da equipe na década."
       },
-      "editorial_notes": "Registro em status partial: posição (7º), pontos (29), vitórias (0), pódios (1), pilotos, sede, fornecedor de motor e destaques de GP em 2008 são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "editorial_notes": "Registro em status partial: posição (7º), pontos (29), vitórias (0), pódios (1), pilotos, sede e destaques de GP em 2008 são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
       "photos": [],
       "sources": [
         {
@@ -440,7 +440,7 @@
       "identity_override": {
         "official_name": "Red Bull Racing",
         "base": "Milton Keynes, Reino Unido",
-        "engine": "Renault (especificação detalhada pendente de ficha técnica)"
+        "engine": "Aguardando ficha técnica primária acessível"
       }
     },
     "Williams": {
@@ -449,9 +449,9 @@
       "status": "partial",
       "headline": "Williams encerra o Campeonato de Construtores de 2008 na 8ª posição com 26 ponto(s).",
       "sections": {
-        "context": "Na temporada de 2008 (18 etapa(s) no calendário), Williams sediada em Grove, Reino Unido integrou o Campeonato Mundial de Construtores com propulsores Toyota, encerrando na 8ª colocação com 26 ponto(s).",
-        "preparation": "A operação de 2008 concentrou-se nas 18 etapa(s) disputadas pela equipe ao longo de um campeonato de 18 Grandes Prêmios, utilizando fornecimento de motores Toyota.",
-        "technical": "Fornecedor de motor registrado para 2008: Toyota. Especificações detalhadas de chassi, projetistas e evolução aerodinâmica permanecem pendentes de vinculação a ficha técnica primária acessível.",
+        "context": "Na temporada de 2008 (18 etapa(s) no calendário), Williams sediada em Grove, Reino Unido integrou o Campeonato Mundial de Construtores, encerrando na 8ª colocação com 26 ponto(s).",
+        "preparation": "A operação de 2008 concentrou-se nas 18 etapa(s) disputadas pela equipe ao longo de um campeonato de 18 Grandes Prêmios.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 2008 aguardam vinculação a ficha técnica primária acessível. Nenhuma especificação de outra temporada é aplicada retroativamente.",
         "drivers_and_episodes": "A formação de pilotos da Williams em 2008 contou com Nico Rosberg (17 pts, 0 vitória(s)); Kazuki Nakajima (9 pts, 0 vitória(s)). Etapa 15 (Marina Bay Street Circuit): pódio em 2º lugar com Nico Rosberg (8 ponto(s)). No balanço consolidado da temporada, a equipe registrou 0 vitória(s), 2 pódio(s) e 26 ponto(s).",
         "campaign_highlights": [
           {
@@ -472,7 +472,7 @@
         ],
         "legacy": "A campanha de 2008 consolidou a 8ª posição de Williams entre os construtores (26 ponto(s), 0 vitória(s) e 2 pódio(s)), servindo de referência estatística para a trajetória da equipe na década."
       },
-      "editorial_notes": "Registro em status partial: posição (8º), pontos (26), vitórias (0), pódios (2), pilotos, sede, fornecedor de motor e destaques de GP em 2008 são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "editorial_notes": "Registro em status partial: posição (8º), pontos (26), vitórias (0), pódios (2), pilotos, sede e destaques de GP em 2008 são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
       "photos": [],
       "sources": [
         {
@@ -503,7 +503,7 @@
       "identity_override": {
         "official_name": "Williams",
         "base": "Grove, Reino Unido",
-        "engine": "Toyota (especificação detalhada pendente de ficha técnica)"
+        "engine": "Aguardando ficha técnica primária acessível"
       }
     },
     "Honda": {
@@ -512,9 +512,9 @@
       "status": "partial",
       "headline": "Honda encerra o Campeonato de Construtores de 2008 na 9ª posição com 14 ponto(s).",
       "sections": {
-        "context": "Na temporada de 2008 (18 etapa(s) no calendário), Honda sediada em Brackley, Reino Unido integrou o Campeonato Mundial de Construtores com propulsores Honda, encerrando na 9ª colocação com 14 ponto(s).",
-        "preparation": "A operação de 2008 concentrou-se nas 18 etapa(s) disputadas pela equipe ao longo de um campeonato de 18 Grandes Prêmios, utilizando fornecimento de motores Honda.",
-        "technical": "Fornecedor de motor registrado para 2008: Honda. Especificações detalhadas de chassi, projetistas e evolução aerodinâmica permanecem pendentes de vinculação a ficha técnica primária acessível.",
+        "context": "Na temporada de 2008 (18 etapa(s) no calendário), Honda sediada em Brackley, Reino Unido integrou o Campeonato Mundial de Construtores, encerrando na 9ª colocação com 14 ponto(s).",
+        "preparation": "A operação de 2008 concentrou-se nas 18 etapa(s) disputadas pela equipe ao longo de um campeonato de 18 Grandes Prêmios.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 2008 aguardam vinculação a ficha técnica primária acessível. Nenhuma especificação de outra temporada é aplicada retroativamente.",
         "drivers_and_episodes": "A formação de pilotos da Honda em 2008 contou com Jenson Button (3 pts, 0 vitória(s)); Rubens Barrichello (11 pts, 0 vitória(s)). Etapa 9 (Silverstone Circuit): pódio em 3º lugar com Rubens Barrichello (6 ponto(s)). No balanço consolidado da temporada, a equipe registrou 0 vitória(s), 1 pódio(s) e 14 ponto(s).",
         "campaign_highlights": [
           {
@@ -535,7 +535,7 @@
         ],
         "legacy": "A campanha de 2008 consolidou a 9ª posição de Honda entre os construtores (14 ponto(s), 0 vitória(s) e 1 pódio(s)), servindo de referência estatística para a trajetória da equipe na década."
       },
-      "editorial_notes": "Registro em status partial: posição (9º), pontos (14), vitórias (0), pódios (1), pilotos, sede, fornecedor de motor e destaques de GP em 2008 são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "editorial_notes": "Registro em status partial: posição (9º), pontos (14), vitórias (0), pódios (1), pilotos, sede e destaques de GP em 2008 são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
       "photos": [],
       "sources": [
         {
@@ -566,7 +566,7 @@
       "identity_override": {
         "official_name": "Honda",
         "base": "Brackley, Reino Unido",
-        "engine": "Honda (especificação detalhada pendente de ficha técnica)"
+        "engine": "Aguardando ficha técnica primária acessível"
       }
     },
     "Force India": {
@@ -575,9 +575,9 @@
       "status": "partial",
       "headline": "Force India encerra o Campeonato de Construtores de 2008 na 10ª posição com 0 ponto(s).",
       "sections": {
-        "context": "Na temporada de 2008 (18 etapa(s) no calendário), Force India sediada em Silverstone, Reino Unido figurou na classificação oficial de construtores com propulsores Ferrari, concluindo a campanha na 10ª posição sem somar pontos.",
-        "preparation": "A operação de 2008 concentrou-se nas 18 etapa(s) disputadas pela equipe ao longo de um campeonato de 18 Grandes Prêmios, utilizando fornecimento de motores Ferrari.",
-        "technical": "Fornecedor de motor registrado para 2008: Ferrari. Especificações detalhadas de chassi, projetistas e evolução aerodinâmica permanecem pendentes de vinculação a ficha técnica primária acessível.",
+        "context": "Na temporada de 2008 (18 etapa(s) no calendário), Force India sediada em Silverstone, Reino Unido figurou na classificação oficial de construtores, concluindo a campanha na 10ª posição sem somar pontos.",
+        "preparation": "A operação de 2008 concentrou-se nas 18 etapa(s) disputadas pela equipe ao longo de um campeonato de 18 Grandes Prêmios.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 2008 aguardam vinculação a ficha técnica primária acessível. Nenhuma especificação de outra temporada é aplicada retroativamente.",
         "drivers_and_episodes": "A formação de pilotos da Force India em 2008 contou com Giancarlo Fisichella (0 pts, 0 vitória(s)); Adrian Sutil (0 pts, 0 vitória(s)). Etapa 4 (Circuit de Barcelona-Catalunya): melhor resultado na etapa com Giancarlo Fisichella em 10º lugar. No balanço consolidado da temporada, a equipe registrou 0 vitória(s), 0 pódio(s) e 0 ponto(s).",
         "campaign_highlights": [
           {
@@ -588,7 +588,7 @@
         ],
         "legacy": "Embora sem pontuação positiva em 2008 (10º lugar em 18 etapa(s)), a participação de Force India permanece documentada na tabela oficial de construtores da temporada."
       },
-      "editorial_notes": "Registro em status partial: posição (10º), pontos (0), vitórias (0), pódios (0), pilotos, sede, fornecedor de motor e destaques de GP em 2008 são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "editorial_notes": "Registro em status partial: posição (10º), pontos (0), vitórias (0), pódios (0), pilotos, sede e destaques de GP em 2008 são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
       "photos": [],
       "sources": [
         {
@@ -619,7 +619,7 @@
       "identity_override": {
         "official_name": "Force India",
         "base": "Silverstone, Reino Unido",
-        "engine": "Ferrari (especificação detalhada pendente de ficha técnica)"
+        "engine": "Aguardando ficha técnica primária acessível"
       }
     },
     "Super Aguri": {
@@ -628,9 +628,9 @@
       "status": "partial",
       "headline": "Super Aguri encerra o Campeonato de Construtores de 2008 na 11ª posição com 0 ponto(s).",
       "sections": {
-        "context": "Na temporada de 2008 (18 etapa(s) no calendário), Super Aguri (sediada em Leafield, Reino Unido) figurou na tabela oficial de construtores com propulsores Honda (especificação detalhada pendente de ficha técnica), concluindo a campanha na 11ª posição sem somar pontos.",
-        "preparation": "A operação de 2008 concentrou-se nas 4 etapa(s) disputadas pela equipe ao longo de um campeonato de 18 Grandes Prêmios, utilizando fornecimento de motores Honda (especificação detalhada pendente de ficha técnica).",
-        "technical": "Motorização documentada: Honda (especificação detalhada pendente de ficha técnica). Especificações complementares de chassi, projetistas e evolução técnica aguardam vinculação a ficha técnica primária adicional.",
+        "context": "Na temporada de 2008 (18 etapa(s) no calendário), Super Aguri (sediada em Leafield, Reino Unido) figurou na tabela oficial de construtores, concluindo a campanha na 11ª posição sem somar pontos.",
+        "preparation": "A operação de 2008 concentrou-se nas 4 etapa(s) disputadas pela equipe ao longo de um campeonato de 18 Grandes Prêmios.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 2008 aguardam vinculação a ficha técnica primária acessível. Nenhuma especificação de outra temporada é aplicada retroativamente.",
         "drivers_and_episodes": "A formação de pilotos da Super Aguri em 2008 contou com Takuma Sato (0 pts, 0 vitória(s)); Anthony Davidson (0 pts, 0 vitória(s)). 11º lugar na classificação oficial de construtores de 2008 (0 ponto(s) em 4 etapa(s)). No balanço consolidado da temporada, a equipe registrou 0 vitória(s), 0 pódio(s) e 0 ponto(s).",
         "campaign_highlights": [
           {
@@ -640,7 +640,7 @@
         ],
         "legacy": "Embora sem pontuação positiva em 2008 (11º em 4 etapa(s)), a participação de Super Aguri permanece documentada na tabela oficial de construtores da temporada."
       },
-      "editorial_notes": "Registro em status partial: posição (11º), pontos (0), vitórias (0), pódios (0), pilotos, sede, fornecedor de motor e destaques de GP em 2008 são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "editorial_notes": "Registro em status partial: posição (11º), pontos (0), vitórias (0), pódios (0), pilotos, sede e destaques de GP em 2008 são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
       "photos": [],
       "sources": [
         {
@@ -671,7 +671,7 @@
       "identity_override": {
         "official_name": "Super Aguri",
         "base": "Leafield, Reino Unido",
-        "engine": "Honda (especificação detalhada pendente de ficha técnica)"
+        "engine": "Aguardando ficha técnica primária acessível"
       }
     }
   }

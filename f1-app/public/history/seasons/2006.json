@@ -8,9 +8,9 @@
       "status": "partial",
       "headline": "Renault conquista o Campeonato de Construtores de 2006 com 206 pontos e 8 vitórias.",
       "sections": {
-        "context": "Na temporada de 2006 (18 etapa(s) no calendário), Renault (sediada em Enstone, Reino Unido) integrou o Campeonato Mundial de Construtores com propulsores Renault (especificação detalhada pendente de ficha técnica), encerrando na 1ª colocação com 206 ponto(s).",
-        "preparation": "A operação de 2006 concentrou-se nas 18 etapa(s) disputadas pela equipe ao longo de um campeonato de 18 Grandes Prêmios, utilizando fornecimento de motores Renault (especificação detalhada pendente de ficha técnica).",
-        "technical": "Motorização documentada: Renault (especificação detalhada pendente de ficha técnica). Especificações complementares de chassi, projetistas e evolução técnica aguardam vinculação a ficha técnica primária adicional.",
+        "context": "Na temporada de 2006 (18 etapa(s) no calendário), Renault (sediada em Enstone, Reino Unido) integrou o Campeonato Mundial de Construtores, encerrando na 1ª colocação com 206 ponto(s).",
+        "preparation": "A operação de 2006 concentrou-se nas 18 etapa(s) disputadas pela equipe ao longo de um campeonato de 18 Grandes Prêmios.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 2006 aguardam vinculação a ficha técnica primária acessível. Nenhuma especificação de outra temporada é aplicada retroativamente.",
         "drivers_and_episodes": "A formação de pilotos da Renault em 2006 contou com Fernando Alonso (134 pts, 7 vitória(s)); Giancarlo Fisichella (72 pts, 1 vitória(s)). Etapa 1 (Bahrain International Circuit): vitória de Fernando Alonso (10 ponto(s)). No balanço consolidado da temporada, a equipe registrou 8 vitória(s), 19 pódio(s) e 206 ponto(s).",
         "campaign_highlights": [
           {
@@ -31,7 +31,7 @@
         ],
         "legacy": "A campanha de 2006 consolidou a 1ª posição de Renault entre os construtores (206 ponto(s), 8 vitória(s) e 19 pódio(s)), servindo de referência estatística para a trajetória da equipe na década."
       },
-      "editorial_notes": "Registro em status partial: posição (1º), pontos (206), vitórias (8), pódios (19), pilotos, sede, fornecedor de motor e destaques de GP em 2006 são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "editorial_notes": "Registro em status partial: posição (1º), pontos (206), vitórias (8), pódios (19), pilotos, sede e destaques de GP em 2006 são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
       "photos": [],
       "sources": [
         {
@@ -62,7 +62,7 @@
       "identity_override": {
         "official_name": "Renault",
         "base": "Enstone, Reino Unido",
-        "engine": "Renault (especificação detalhada pendente de ficha técnica)"
+        "engine": "Aguardando ficha técnica primária acessível"
       }
     },
     "Ferrari": {
@@ -71,9 +71,9 @@
       "status": "partial",
       "headline": "Ferrari encerra o Campeonato de Construtores de 2006 na 2ª posição com 201 ponto(s).",
       "sections": {
-        "context": "Na temporada de 2006 (18 etapa(s) no calendário), Ferrari sediada em Maranello, Itália integrou o Campeonato Mundial de Construtores com propulsores Ferrari, encerrando na 2ª colocação com 201 ponto(s).",
-        "preparation": "A operação de 2006 concentrou-se nas 18 etapa(s) disputadas pela equipe ao longo de um campeonato de 18 Grandes Prêmios, utilizando fornecimento de motores Ferrari.",
-        "technical": "Fornecedor de motor registrado para 2006: Ferrari. Especificações detalhadas de chassi, projetistas e evolução aerodinâmica permanecem pendentes de vinculação a ficha técnica primária acessível.",
+        "context": "Na temporada de 2006 (18 etapa(s) no calendário), Ferrari sediada em Maranello, Itália integrou o Campeonato Mundial de Construtores, encerrando na 2ª colocação com 201 ponto(s).",
+        "preparation": "A operação de 2006 concentrou-se nas 18 etapa(s) disputadas pela equipe ao longo de um campeonato de 18 Grandes Prêmios.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 2006 aguardam vinculação a ficha técnica primária acessível. Nenhuma especificação de outra temporada é aplicada retroativamente.",
         "drivers_and_episodes": "A formação de pilotos da Ferrari em 2006 contou com Michael Schumacher (121 pts, 7 vitória(s)); Felipe Massa (80 pts, 2 vitória(s)). Etapa 4 (Autodromo Enzo e Dino Ferrari): vitória de Michael Schumacher (10 ponto(s)). No balanço consolidado da temporada, a equipe registrou 9 vitória(s), 19 pódio(s) e 201 ponto(s).",
         "campaign_highlights": [
           {
@@ -94,7 +94,7 @@
         ],
         "legacy": "A campanha de 2006 consolidou a 2ª posição de Ferrari entre os construtores (201 ponto(s), 9 vitória(s) e 19 pódio(s)), servindo de referência estatística para a trajetória da equipe na década."
       },
-      "editorial_notes": "Registro em status partial: posição (2º), pontos (201), vitórias (9), pódios (19), pilotos, sede, fornecedor de motor e destaques de GP em 2006 são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "editorial_notes": "Registro em status partial: posição (2º), pontos (201), vitórias (9), pódios (19), pilotos, sede e destaques de GP em 2006 são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
       "photos": [],
       "sources": [
         {
@@ -125,7 +125,7 @@
       "identity_override": {
         "official_name": "Ferrari",
         "base": "Maranello, Itália",
-        "engine": "Ferrari (especificação detalhada pendente de ficha técnica)"
+        "engine": "Aguardando ficha técnica primária acessível"
       }
     },
     "McLaren": {
@@ -134,9 +134,9 @@
       "status": "partial",
       "headline": "McLaren encerra o Campeonato de Construtores de 2006 na 3ª posição com 110 ponto(s).",
       "sections": {
-        "context": "Na temporada de 2006 (18 etapa(s) no calendário), McLaren sediada em Woking, Reino Unido integrou o Campeonato Mundial de Construtores com propulsores Mercedes, encerrando na 3ª colocação com 110 ponto(s).",
-        "preparation": "A operação de 2006 concentrou-se nas 18 etapa(s) disputadas pela equipe ao longo de um campeonato de 18 Grandes Prêmios, utilizando fornecimento de motores Mercedes.",
-        "technical": "Fornecedor de motor registrado para 2006: Mercedes. Especificações detalhadas de chassi, projetistas e evolução aerodinâmica permanecem pendentes de vinculação a ficha técnica primária acessível.",
+        "context": "Na temporada de 2006 (18 etapa(s) no calendário), McLaren sediada em Woking, Reino Unido integrou o Campeonato Mundial de Construtores, encerrando na 3ª colocação com 110 ponto(s).",
+        "preparation": "A operação de 2006 concentrou-se nas 18 etapa(s) disputadas pela equipe ao longo de um campeonato de 18 Grandes Prêmios.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 2006 aguardam vinculação a ficha técnica primária acessível. Nenhuma especificação de outra temporada é aplicada retroativamente.",
         "drivers_and_episodes": "A formação de pilotos da McLaren em 2006 contou com Kimi Räikkönen (65 pts, 0 vitória(s)); Juan Pablo Montoya (26 pts, 0 vitória(s)); Pedro de la Rosa (19 pts, 0 vitória(s)). Etapa 3 (Albert Park Grand Prix Circuit): pódio em 2º lugar com Kimi Räikkönen (8 ponto(s)). No balanço consolidado da temporada, a equipe registrou 0 vitória(s), 9 pódio(s) e 110 ponto(s).",
         "campaign_highlights": [
           {
@@ -157,7 +157,7 @@
         ],
         "legacy": "A campanha de 2006 consolidou a 3ª posição de McLaren entre os construtores (110 ponto(s), 0 vitória(s) e 9 pódio(s)), servindo de referência estatística para a trajetória da equipe na década."
       },
-      "editorial_notes": "Registro em status partial: posição (3º), pontos (110), vitórias (0), pódios (9), pilotos, sede, fornecedor de motor e destaques de GP em 2006 são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "editorial_notes": "Registro em status partial: posição (3º), pontos (110), vitórias (0), pódios (9), pilotos, sede e destaques de GP em 2006 são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
       "photos": [],
       "sources": [
         {
@@ -188,7 +188,7 @@
       "identity_override": {
         "official_name": "McLaren",
         "base": "Woking, Reino Unido",
-        "engine": "Mercedes (especificação detalhada pendente de ficha técnica)"
+        "engine": "Aguardando ficha técnica primária acessível"
       }
     },
     "Honda": {
@@ -197,9 +197,9 @@
       "status": "partial",
       "headline": "Honda encerra o Campeonato de Construtores de 2006 na 4ª posição com 86 ponto(s).",
       "sections": {
-        "context": "Na temporada de 2006 (18 etapa(s) no calendário), Honda sediada em Brackley, Reino Unido integrou o Campeonato Mundial de Construtores com propulsores Honda, encerrando na 4ª colocação com 86 ponto(s).",
-        "preparation": "A operação de 2006 concentrou-se nas 18 etapa(s) disputadas pela equipe ao longo de um campeonato de 18 Grandes Prêmios, utilizando fornecimento de motores Honda.",
-        "technical": "Fornecedor de motor registrado para 2006: Honda. Especificações detalhadas de chassi, projetistas e evolução aerodinâmica permanecem pendentes de vinculação a ficha técnica primária acessível.",
+        "context": "Na temporada de 2006 (18 etapa(s) no calendário), Honda sediada em Brackley, Reino Unido integrou o Campeonato Mundial de Construtores, encerrando na 4ª colocação com 86 ponto(s).",
+        "preparation": "A operação de 2006 concentrou-se nas 18 etapa(s) disputadas pela equipe ao longo de um campeonato de 18 Grandes Prêmios.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 2006 aguardam vinculação a ficha técnica primária acessível. Nenhuma especificação de outra temporada é aplicada retroativamente.",
         "drivers_and_episodes": "A formação de pilotos da Honda em 2006 contou com Jenson Button (56 pts, 1 vitória(s)); Rubens Barrichello (30 pts, 0 vitória(s)). Etapa 13 (Hungaroring): vitória de Jenson Button (10 ponto(s)). No balanço consolidado da temporada, a equipe registrou 1 vitória(s), 3 pódio(s) e 86 ponto(s).",
         "campaign_highlights": [
           {
@@ -220,7 +220,7 @@
         ],
         "legacy": "A campanha de 2006 consolidou a 4ª posição de Honda entre os construtores (86 ponto(s), 1 vitória(s) e 3 pódio(s)), servindo de referência estatística para a trajetória da equipe na década."
       },
-      "editorial_notes": "Registro em status partial: posição (4º), pontos (86), vitórias (1), pódios (3), pilotos, sede, fornecedor de motor e destaques de GP em 2006 são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "editorial_notes": "Registro em status partial: posição (4º), pontos (86), vitórias (1), pódios (3), pilotos, sede e destaques de GP em 2006 são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
       "photos": [],
       "sources": [
         {
@@ -251,7 +251,7 @@
       "identity_override": {
         "official_name": "Honda",
         "base": "Brackley, Reino Unido",
-        "engine": "Honda (especificação detalhada pendente de ficha técnica)"
+        "engine": "Aguardando ficha técnica primária acessível"
       }
     },
     "BMW Sauber": {
@@ -260,9 +260,9 @@
       "status": "partial",
       "headline": "BMW Sauber encerra o Campeonato de Construtores de 2006 na 5ª posição com 36 ponto(s).",
       "sections": {
-        "context": "Na temporada de 2006 (18 etapa(s) no calendário), BMW Sauber sediada em Hinwil, Suíça integrou o Campeonato Mundial de Construtores com propulsores BMW, encerrando na 5ª colocação com 36 ponto(s).",
-        "preparation": "A operação de 2006 concentrou-se nas 18 etapa(s) disputadas pela equipe ao longo de um campeonato de 18 Grandes Prêmios, utilizando fornecimento de motores BMW.",
-        "technical": "Fornecedor de motor registrado para 2006: BMW. Especificações detalhadas de chassi, projetistas e evolução aerodinâmica permanecem pendentes de vinculação a ficha técnica primária acessível.",
+        "context": "Na temporada de 2006 (18 etapa(s) no calendário), BMW Sauber sediada em Hinwil, Suíça integrou o Campeonato Mundial de Construtores, encerrando na 5ª colocação com 36 ponto(s).",
+        "preparation": "A operação de 2006 concentrou-se nas 18 etapa(s) disputadas pela equipe ao longo de um campeonato de 18 Grandes Prêmios.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 2006 aguardam vinculação a ficha técnica primária acessível. Nenhuma especificação de outra temporada é aplicada retroativamente.",
         "drivers_and_episodes": "A formação de pilotos da BMW Sauber em 2006 contou com Jacques Villeneuve (7 pts, 0 vitória(s)); Nick Heidfeld (23 pts, 0 vitória(s)); Robert Kubica (6 pts, 0 vitória(s)). Etapa 13 (Hungaroring): pódio em 3º lugar com Nick Heidfeld (6 ponto(s)). No balanço consolidado da temporada, a equipe registrou 0 vitória(s), 2 pódio(s) e 36 ponto(s).",
         "campaign_highlights": [
           {
@@ -283,7 +283,7 @@
         ],
         "legacy": "A campanha de 2006 consolidou a 5ª posição de BMW Sauber entre os construtores (36 ponto(s), 0 vitória(s) e 2 pódio(s)), servindo de referência estatística para a trajetória da equipe na década."
       },
-      "editorial_notes": "Registro em status partial: posição (5º), pontos (36), vitórias (0), pódios (2), pilotos, sede, fornecedor de motor e destaques de GP em 2006 são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "editorial_notes": "Registro em status partial: posição (5º), pontos (36), vitórias (0), pódios (2), pilotos, sede e destaques de GP em 2006 são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
       "photos": [],
       "sources": [
         {
@@ -314,7 +314,7 @@
       "identity_override": {
         "official_name": "BMW Sauber",
         "base": "Hinwil, Suíça",
-        "engine": "BMW (especificação detalhada pendente de ficha técnica)"
+        "engine": "Aguardando ficha técnica primária acessível"
       }
     },
     "Toyota": {
@@ -323,9 +323,9 @@
       "status": "partial",
       "headline": "Toyota encerra o Campeonato de Construtores de 2006 na 6ª posição com 35 ponto(s).",
       "sections": {
-        "context": "Na temporada de 2006 (18 etapa(s) no calendário), Toyota sediada em Colônia, Alemanha integrou o Campeonato Mundial de Construtores com propulsores Toyota, encerrando na 6ª colocação com 35 ponto(s).",
-        "preparation": "A operação de 2006 concentrou-se nas 18 etapa(s) disputadas pela equipe ao longo de um campeonato de 18 Grandes Prêmios, utilizando fornecimento de motores Toyota.",
-        "technical": "Fornecedor de motor registrado para 2006: Toyota. Especificações detalhadas de chassi, projetistas e evolução aerodinâmica permanecem pendentes de vinculação a ficha técnica primária acessível.",
+        "context": "Na temporada de 2006 (18 etapa(s) no calendário), Toyota sediada em Colônia, Alemanha integrou o Campeonato Mundial de Construtores, encerrando na 6ª colocação com 35 ponto(s).",
+        "preparation": "A operação de 2006 concentrou-se nas 18 etapa(s) disputadas pela equipe ao longo de um campeonato de 18 Grandes Prêmios.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 2006 aguardam vinculação a ficha técnica primária acessível. Nenhuma especificação de outra temporada é aplicada retroativamente.",
         "drivers_and_episodes": "A formação de pilotos da Toyota em 2006 contou com Ralf Schumacher (20 pts, 0 vitória(s)); Jarno Trulli (15 pts, 0 vitória(s)). Etapa 3 (Albert Park Grand Prix Circuit): pódio em 3º lugar com Ralf Schumacher (6 ponto(s)). No balanço consolidado da temporada, a equipe registrou 0 vitória(s), 1 pódio(s) e 35 ponto(s).",
         "campaign_highlights": [
           {
@@ -346,7 +346,7 @@
         ],
         "legacy": "A campanha de 2006 consolidou a 6ª posição de Toyota entre os construtores (35 ponto(s), 0 vitória(s) e 1 pódio(s)), servindo de referência estatística para a trajetória da equipe na década."
       },
-      "editorial_notes": "Registro em status partial: posição (6º), pontos (35), vitórias (0), pódios (1), pilotos, sede, fornecedor de motor e destaques de GP em 2006 são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "editorial_notes": "Registro em status partial: posição (6º), pontos (35), vitórias (0), pódios (1), pilotos, sede e destaques de GP em 2006 são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
       "photos": [],
       "sources": [
         {
@@ -377,7 +377,7 @@
       "identity_override": {
         "official_name": "Toyota",
         "base": "Colônia, Alemanha",
-        "engine": "Toyota (especificação detalhada pendente de ficha técnica)"
+        "engine": "Aguardando ficha técnica primária acessível"
       }
     },
     "Red Bull Racing": {
@@ -386,9 +386,9 @@
       "status": "partial",
       "headline": "Red Bull Racing encerra o Campeonato de Construtores de 2006 na 7ª posição com 16 ponto(s).",
       "sections": {
-        "context": "Na temporada de 2006 (18 etapa(s) no calendário), Red Bull Racing sediada em Milton Keynes, Reino Unido integrou o Campeonato Mundial de Construtores com propulsores Ferrari, encerrando na 7ª colocação com 16 ponto(s).",
-        "preparation": "A operação de 2006 concentrou-se nas 18 etapa(s) disputadas pela equipe ao longo de um campeonato de 18 Grandes Prêmios, utilizando fornecimento de motores Ferrari.",
-        "technical": "Fornecedor de motor registrado para 2006: Ferrari. Especificações detalhadas de chassi, projetistas e evolução aerodinâmica permanecem pendentes de vinculação a ficha técnica primária acessível.",
+        "context": "Na temporada de 2006 (18 etapa(s) no calendário), Red Bull Racing sediada em Milton Keynes, Reino Unido integrou o Campeonato Mundial de Construtores, encerrando na 7ª colocação com 16 ponto(s).",
+        "preparation": "A operação de 2006 concentrou-se nas 18 etapa(s) disputadas pela equipe ao longo de um campeonato de 18 Grandes Prêmios.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 2006 aguardam vinculação a ficha técnica primária acessível. Nenhuma especificação de outra temporada é aplicada retroativamente.",
         "drivers_and_episodes": "A formação de pilotos da Red Bull Racing em 2006 contou com Christian Klien (2 pts, 0 vitória(s)); David Coulthard (14 pts, 0 vitória(s)); Robert Doornbos (0 pts, 0 vitória(s)). Etapa 7 (Circuit de Monaco): pódio em 3º lugar com David Coulthard (6 ponto(s)). No balanço consolidado da temporada, a equipe registrou 0 vitória(s), 1 pódio(s) e 16 ponto(s).",
         "campaign_highlights": [
           {
@@ -409,7 +409,7 @@
         ],
         "legacy": "A campanha de 2006 consolidou a 7ª posição de Red Bull Racing entre os construtores (16 ponto(s), 0 vitória(s) e 1 pódio(s)), servindo de referência estatística para a trajetória da equipe na década."
       },
-      "editorial_notes": "Registro em status partial: posição (7º), pontos (16), vitórias (0), pódios (1), pilotos, sede, fornecedor de motor e destaques de GP em 2006 são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "editorial_notes": "Registro em status partial: posição (7º), pontos (16), vitórias (0), pódios (1), pilotos, sede e destaques de GP em 2006 são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
       "photos": [],
       "sources": [
         {
@@ -440,7 +440,7 @@
       "identity_override": {
         "official_name": "Red Bull Racing",
         "base": "Milton Keynes, Reino Unido",
-        "engine": "Ferrari (especificação detalhada pendente de ficha técnica)"
+        "engine": "Aguardando ficha técnica primária acessível"
       }
     },
     "Williams": {
@@ -449,9 +449,9 @@
       "status": "partial",
       "headline": "Williams encerra o Campeonato de Construtores de 2006 na 8ª posição com 11 ponto(s).",
       "sections": {
-        "context": "Na temporada de 2006 (18 etapa(s) no calendário), Williams sediada em Grove, Reino Unido integrou o Campeonato Mundial de Construtores com propulsores Cosworth, encerrando na 8ª colocação com 11 ponto(s).",
-        "preparation": "A operação de 2006 concentrou-se nas 18 etapa(s) disputadas pela equipe ao longo de um campeonato de 18 Grandes Prêmios, utilizando fornecimento de motores Cosworth.",
-        "technical": "Fornecedor de motor registrado para 2006: Cosworth. Especificações detalhadas de chassi, projetistas e evolução aerodinâmica permanecem pendentes de vinculação a ficha técnica primária acessível.",
+        "context": "Na temporada de 2006 (18 etapa(s) no calendário), Williams sediada em Grove, Reino Unido integrou o Campeonato Mundial de Construtores, encerrando na 8ª colocação com 11 ponto(s).",
+        "preparation": "A operação de 2006 concentrou-se nas 18 etapa(s) disputadas pela equipe ao longo de um campeonato de 18 Grandes Prêmios.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 2006 aguardam vinculação a ficha técnica primária acessível. Nenhuma especificação de outra temporada é aplicada retroativamente.",
         "drivers_and_episodes": "A formação de pilotos da Williams em 2006 contou com Mark Webber (7 pts, 0 vitória(s)); Nico Rosberg (4 pts, 0 vitória(s)). Etapa 1 (Bahrain International Circuit): melhor resultado na etapa com Mark Webber em 6º lugar (3 ponto(s)). No balanço consolidado da temporada, a equipe registrou 0 vitória(s), 0 pódio(s) e 11 ponto(s).",
         "campaign_highlights": [
           {
@@ -472,7 +472,7 @@
         ],
         "legacy": "A campanha de 2006 consolidou a 8ª posição de Williams entre os construtores (11 ponto(s), 0 vitória(s) e 0 pódio(s)), servindo de referência estatística para a trajetória da equipe na década."
       },
-      "editorial_notes": "Registro em status partial: posição (8º), pontos (11), vitórias (0), pódios (0), pilotos, sede, fornecedor de motor e destaques de GP em 2006 são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "editorial_notes": "Registro em status partial: posição (8º), pontos (11), vitórias (0), pódios (0), pilotos, sede e destaques de GP em 2006 são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
       "photos": [],
       "sources": [
         {
@@ -503,7 +503,7 @@
       "identity_override": {
         "official_name": "Williams",
         "base": "Grove, Reino Unido",
-        "engine": "Cosworth (especificação detalhada pendente de ficha técnica)"
+        "engine": "Aguardando ficha técnica primária acessível"
       }
     },
     "Toro Rosso": {
@@ -512,9 +512,9 @@
       "status": "partial",
       "headline": "Toro Rosso encerra o Campeonato de Construtores de 2006 na 9ª posição com 1 ponto(s).",
       "sections": {
-        "context": "Na temporada de 2006 (18 etapa(s) no calendário), Toro Rosso sediada em Faenza, Itália integrou o Campeonato Mundial de Construtores com propulsores Cosworth, encerrando na 9ª colocação com 1 ponto(s).",
-        "preparation": "A operação de 2006 concentrou-se nas 18 etapa(s) disputadas pela equipe ao longo de um campeonato de 18 Grandes Prêmios, utilizando fornecimento de motores Cosworth.",
-        "technical": "Fornecedor de motor registrado para 2006: Cosworth. Especificações detalhadas de chassi, projetistas e evolução aerodinâmica permanecem pendentes de vinculação a ficha técnica primária acessível.",
+        "context": "Na temporada de 2006 (18 etapa(s) no calendário), Toro Rosso sediada em Faenza, Itália integrou o Campeonato Mundial de Construtores, encerrando na 9ª colocação com 1 ponto(s).",
+        "preparation": "A operação de 2006 concentrou-se nas 18 etapa(s) disputadas pela equipe ao longo de um campeonato de 18 Grandes Prêmios.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 2006 aguardam vinculação a ficha técnica primária acessível. Nenhuma especificação de outra temporada é aplicada retroativamente.",
         "drivers_and_episodes": "A formação de pilotos da Toro Rosso em 2006 contou com Scott Speed (0 pts, 0 vitória(s)); Vitantonio Liuzzi (1 pts, 0 vitória(s)). Etapa 10 (Indianapolis Motor Speedway): melhor resultado na etapa com Vitantonio Liuzzi em 8º lugar (1 ponto(s)). No balanço consolidado da temporada, a equipe registrou 0 vitória(s), 0 pódio(s) e 1 ponto(s).",
         "campaign_highlights": [
           {
@@ -535,7 +535,7 @@
         ],
         "legacy": "A campanha de 2006 consolidou a 9ª posição de Toro Rosso entre os construtores (1 ponto(s), 0 vitória(s) e 0 pódio(s)), servindo de referência estatística para a trajetória da equipe na década."
       },
-      "editorial_notes": "Registro em status partial: posição (9º), pontos (1), vitórias (0), pódios (0), pilotos, sede, fornecedor de motor e destaques de GP em 2006 são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "editorial_notes": "Registro em status partial: posição (9º), pontos (1), vitórias (0), pódios (0), pilotos, sede e destaques de GP em 2006 são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
       "photos": [],
       "sources": [
         {
@@ -566,7 +566,7 @@
       "identity_override": {
         "official_name": "Toro Rosso",
         "base": "Faenza, Itália",
-        "engine": "Cosworth (especificação detalhada pendente de ficha técnica)"
+        "engine": "Aguardando ficha técnica primária acessível"
       }
     },
     "MF1": {
@@ -575,9 +575,9 @@
       "status": "partial",
       "headline": "MF1 encerra o Campeonato de Construtores de 2006 na 10ª posição com 0 ponto(s).",
       "sections": {
-        "context": "Na temporada de 2006 (18 etapa(s) no calendário), MF1 sediada em Silverstone, Reino Unido figurou na classificação oficial de construtores com propulsores Toyota, concluindo a campanha na 10ª posição sem somar pontos.",
-        "preparation": "A operação de 2006 concentrou-se nas 14 etapa(s) disputadas pela equipe ao longo de um campeonato de 18 Grandes Prêmios, utilizando fornecimento de motores Toyota.",
-        "technical": "Fornecedor de motor registrado para 2006: Toyota. Especificações detalhadas de chassi, projetistas e evolução aerodinâmica permanecem pendentes de vinculação a ficha técnica primária acessível.",
+        "context": "Na temporada de 2006 (18 etapa(s) no calendário), MF1 sediada em Silverstone, Reino Unido figurou na classificação oficial de construtores, concluindo a campanha na 10ª posição sem somar pontos.",
+        "preparation": "A operação de 2006 concentrou-se nas 14 etapa(s) disputadas pela equipe ao longo de um campeonato de 18 Grandes Prêmios.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 2006 aguardam vinculação a ficha técnica primária acessível. Nenhuma especificação de outra temporada é aplicada retroativamente.",
         "drivers_and_episodes": "A formação de pilotos da MF1 em 2006 contou com Tiago Monteiro; Christijan Albers. Etapa 13 (Hungaroring): melhor resultado na etapa com Tiago Monteiro em 9º lugar. No balanço consolidado da temporada, a equipe registrou 0 vitória(s), 0 pódio(s) e 0 ponto(s).",
         "campaign_highlights": [
           {
@@ -588,7 +588,7 @@
         ],
         "legacy": "Embora sem pontuação positiva em 2006 (10º lugar em 14 etapa(s)), a participação de MF1 permanece documentada na tabela oficial de construtores da temporada."
       },
-      "editorial_notes": "Registro em status partial: posição (10º), pontos (0), vitórias (0), pódios (0), pilotos, sede, fornecedor de motor e destaques de GP em 2006 são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "editorial_notes": "Registro em status partial: posição (10º), pontos (0), vitórias (0), pódios (0), pilotos, sede e destaques de GP em 2006 são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
       "photos": [],
       "sources": [
         {
@@ -619,7 +619,7 @@
       "identity_override": {
         "official_name": "MF1",
         "base": "Silverstone, Reino Unido",
-        "engine": "Toyota (especificação detalhada pendente de ficha técnica)"
+        "engine": "Aguardando ficha técnica primária acessível"
       }
     },
     "Super Aguri": {
@@ -628,9 +628,9 @@
       "status": "partial",
       "headline": "Super Aguri encerra o Campeonato de Construtores de 2006 na 11ª posição com 0 ponto(s).",
       "sections": {
-        "context": "Na temporada de 2006 (18 etapa(s) no calendário), Super Aguri sediada em Leafield, Reino Unido figurou na classificação oficial de construtores com propulsores Honda, concluindo a campanha na 11ª posição sem somar pontos.",
-        "preparation": "A operação de 2006 concentrou-se nas 18 etapa(s) disputadas pela equipe ao longo de um campeonato de 18 Grandes Prêmios, utilizando fornecimento de motores Honda.",
-        "technical": "Fornecedor de motor registrado para 2006: Honda. Especificações detalhadas de chassi, projetistas e evolução aerodinâmica permanecem pendentes de vinculação a ficha técnica primária acessível.",
+        "context": "Na temporada de 2006 (18 etapa(s) no calendário), Super Aguri sediada em Leafield, Reino Unido figurou na classificação oficial de construtores, concluindo a campanha na 11ª posição sem somar pontos.",
+        "preparation": "A operação de 2006 concentrou-se nas 18 etapa(s) disputadas pela equipe ao longo de um campeonato de 18 Grandes Prêmios.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 2006 aguardam vinculação a ficha técnica primária acessível. Nenhuma especificação de outra temporada é aplicada retroativamente.",
         "drivers_and_episodes": "A formação de pilotos da Super Aguri em 2006 contou com Takuma Sato (0 pts, 0 vitória(s)); Yuji Ide (0 pts, 0 vitória(s)); Franck Montagny (0 pts, 0 vitória(s)); Sakon Yamamoto (0 pts, 0 vitória(s)). Etapa 18 (Autódromo José Carlos Pace): melhor resultado na etapa com Takuma Sato em 10º lugar. No balanço consolidado da temporada, a equipe registrou 0 vitória(s), 0 pódio(s) e 0 ponto(s).",
         "campaign_highlights": [
           {
@@ -641,7 +641,7 @@
         ],
         "legacy": "Embora sem pontuação positiva em 2006 (11º lugar em 18 etapa(s)), a participação de Super Aguri permanece documentada na tabela oficial de construtores da temporada."
       },
-      "editorial_notes": "Registro em status partial: posição (11º), pontos (0), vitórias (0), pódios (0), pilotos, sede, fornecedor de motor e destaques de GP em 2006 são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "editorial_notes": "Registro em status partial: posição (11º), pontos (0), vitórias (0), pódios (0), pilotos, sede e destaques de GP em 2006 são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
       "photos": [],
       "sources": [
         {
@@ -672,7 +672,7 @@
       "identity_override": {
         "official_name": "Super Aguri",
         "base": "Leafield, Reino Unido",
-        "engine": "Honda (especificação detalhada pendente de ficha técnica)"
+        "engine": "Aguardando ficha técnica primária acessível"
       }
     },
     "Spyker MF1": {
@@ -681,9 +681,9 @@
       "status": "partial",
       "headline": "Spyker MF1 encerra o Campeonato de Construtores de 2006 na 12ª posição com 0 ponto(s).",
       "sections": {
-        "context": "Na temporada de 2006 (18 etapa(s) no calendário), Spyker MF1 (sediada em Silverstone, Reino Unido) figurou na tabela oficial de construtores com propulsores Toyota (especificação detalhada pendente de ficha técnica), concluindo a campanha na 12ª posição sem somar pontos.",
-        "preparation": "A operação de 2006 concentrou-se nas 4 etapa(s) disputadas pela equipe ao longo de um campeonato de 18 Grandes Prêmios, utilizando fornecimento de motores Toyota (especificação detalhada pendente de ficha técnica).",
-        "technical": "Motorização documentada: Toyota (especificação detalhada pendente de ficha técnica). Especificações complementares de chassi, projetistas e evolução técnica aguardam vinculação a ficha técnica primária adicional.",
+        "context": "Na temporada de 2006 (18 etapa(s) no calendário), Spyker MF1 (sediada em Silverstone, Reino Unido) figurou na tabela oficial de construtores, concluindo a campanha na 12ª posição sem somar pontos.",
+        "preparation": "A operação de 2006 concentrou-se nas 4 etapa(s) disputadas pela equipe ao longo de um campeonato de 18 Grandes Prêmios.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 2006 aguardam vinculação a ficha técnica primária acessível. Nenhuma especificação de outra temporada é aplicada retroativamente.",
         "drivers_and_episodes": "A formação de pilotos da Spyker MF1 em 2006 contou com Tiago Monteiro (0 pts, 0 vitória(s)); Christijan Albers (0 pts, 0 vitória(s)). 12º lugar na classificação oficial de construtores de 2006 (0 ponto(s) em 4 etapa(s)). No balanço consolidado da temporada, a equipe registrou 0 vitória(s), 0 pódio(s) e 0 ponto(s).",
         "campaign_highlights": [
           {
@@ -693,7 +693,7 @@
         ],
         "legacy": "Embora sem pontuação positiva em 2006 (12º em 4 etapa(s)), a participação de Spyker MF1 permanece documentada na tabela oficial de construtores da temporada."
       },
-      "editorial_notes": "Registro em status partial: posição (12º), pontos (0), vitórias (0), pódios (0), pilotos, sede, fornecedor de motor e destaques de GP em 2006 são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "editorial_notes": "Registro em status partial: posição (12º), pontos (0), vitórias (0), pódios (0), pilotos, sede e destaques de GP em 2006 são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
       "photos": [],
       "sources": [
         {
@@ -724,7 +724,7 @@
       "identity_override": {
         "official_name": "Spyker MF1",
         "base": "Silverstone, Reino Unido",
-        "engine": "Toyota (especificação detalhada pendente de ficha técnica)"
+        "engine": "Aguardando ficha técnica primária acessível"
       }
     }
   }
