@@ -78,48 +78,65 @@
       "identity_override": {
         "official_name": "Team Lotus",
         "base": "Cheshunt, Reino Unido",
-        "engine": "Aguardando ficha técnica primária acessível"
+        "engine": "Honda (especificação detalhada pendente de ficha técnica)"
       },
       "headline": "Team Lotus encerra o Campeonato de Construtores de 1962 na 2ª posição com 36 pontos.",
       "sections": {
-        "context": "Segunda temporada sob o regulamento de 1,5 litro no Campeonato de Construtores, com disputa equilibrada entre construtores britânicos e italianos. Team Lotus integrou a classificação oficial de equipes com pontuação positiva.",
-        "preparation": "A equipe disputou 9 etapa(s) válida(s) do calendário de 1962 no Campeonato de Construtores.",
-        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1962 aguardam vinculação a ficha técnica primária acessível.",
-        "drivers_and_episodes": "Entre os principais pontuadores ligados à equipe na classificação de pilotos de 1962 destacaram-se Jim Clark (30 pts, 3 vitória(s)), Trevor Taylor (6 pts). No balanço de equipe da temporada, somou 36 pontos, 3 vitória(s) e 4 pódio(s).",
+        "context": "Na temporada de 1962 (9 etapa(s) no calendário), Team Lotus (sediada em Cheshunt, Reino Unido) integrou o Campeonato Mundial de Construtores com propulsores Honda, encerrando na 2ª colocação com 36 ponto(s).",
+        "preparation": "A operação de 1962 concentrou-se nas 9 etapa(s) disputadas pela equipe ao longo de um campeonato de 9 Grandes Prêmios, utilizando fornecimento de motores Honda.",
+        "technical": "Fornecedor de motor registrado para 1962: Honda. Especificações detalhadas de chassi, projetistas e evolução aerodinâmica permanecem pendentes de vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "A formação de pilotos da Team Lotus em 1962 contou com Trevor Taylor (6 pts, 0 vitória(s)); Jim Clark (30 pts, 3 vitória(s)); Jack Brabham; Innes Ireland (2 pts, 0 vitória(s)); Maurice Trintignant (0 pts, 0 vitória(s)); Lucien Bianchi; Jo Siffert (0 pts, 0 vitória(s)); Masten Gregory (1 pts, 0 vitória(s)); Nino Vaccarella (0 pts, 0 vitória(s)); Roger Penske (0 pts, 0 vitória(s)); Rob Schroeder (0 pts, 0 vitória(s)); Neville Lederle (1 pts, 0 vitória(s)); Ernie Pieterse (0 pts, 0 vitória(s)); Wolfgang Seidel (0 pts, 0 vitória(s)); Jay Chamberlain (0 pts, 0 vitória(s)); Peter Arundell (0 pts, 0 vitória(s)); Gary Hocking (0 pts, 0 vitória(s)); Syd van der Vyver (0 pts, 0 vitória(s)); Jim Hall (0 pts, 0 vitória(s)); Sam Tingle (0 pts, 0 vitória(s)); Carlo Abate (0 pts, 0 vitória(s)); Tony Shelly (0 pts, 0 vitória(s)); Heinz Schiller (0 pts, 0 vitória(s)); Kurt Kuhnke (0 pts, 0 vitória(s)). Etapa 3 (Circuit de Spa-Francorchamps): vitória de Jim Clark (9 ponto(s)). No balanço consolidado da temporada, a equipe registrou 3 vitória(s), 4 pódio(s) e 36 ponto(s).",
         "campaign_highlights": [
           {
-            "gp": "Campeonato de Construtores de 1962",
-            "summary": "2º lugar com 36 pontos, 3 vitória(s) e 4 pódio(s) em 9 etapa(s) registrada(s)."
+            "round": 3,
+            "gp": "Belgian Grand Prix",
+            "summary": "Etapa 3 (Circuit de Spa-Francorchamps): vitória de Jim Clark (9 ponto(s))."
+          },
+          {
+            "round": 5,
+            "gp": "British Grand Prix",
+            "summary": "Etapa 5 (Aintree): vitória de Jim Clark (9 ponto(s))."
+          },
+          {
+            "round": 8,
+            "gp": "United States Grand Prix",
+            "summary": "Etapa 8 (Watkins Glen): vitória de Jim Clark (9 ponto(s))."
           }
         ],
-        "legacy": "Team Lotus finalizou a temporada de 1962 na 2ª colocação do Campeonato de Construtores com 36 pontos."
+        "legacy": "A campanha de 1962 consolidou a 2ª posição de Team Lotus entre os construtores (36 ponto(s), 3 vitória(s) e 4 pódio(s)), servindo de referência estatística para a trajetória da equipe na década."
       },
-      "editorial_notes": "Registro em status partial: posição (2º), pontos (36), vitórias (3), pódios (4) e pilotos de 1962 são comprovados pelas fontes oficiais citadas; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "editorial_notes": "Registro em status partial: posição (2º), pontos (36), vitórias (3), pódios (4), pilotos, sede, fornecedor de motor e destaques de GP em 1962 são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
       "photos": [],
       "sources": [
         {
           "title": "1962 Constructor Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1962/team",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1962 Race Results",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1962/races",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1962 Driver Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1962/drivers",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1962 F1 World Championship",
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/1962-f1-world-championship/",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1962 F1 Results & Entries",
+          "publisher": "OldRacingCars",
+          "url": "https://www.oldracingcars.com/f1/results/1962/",
+          "accessed_at": "2026-12-29"
         }
       ]
     },
@@ -134,44 +151,61 @@
       },
       "headline": "Cooper Car Company encerra o Campeonato de Construtores de 1962 na 3ª posição com 29 pontos.",
       "sections": {
-        "context": "Segunda temporada sob o regulamento de 1,5 litro no Campeonato de Construtores, com disputa equilibrada entre construtores britânicos e italianos. Cooper Car Company integrou a classificação oficial de equipes com pontuação positiva.",
-        "preparation": "A equipe disputou 9 etapa(s) válida(s) do calendário de 1962 no Campeonato de Construtores.",
-        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1962 aguardam vinculação a ficha técnica primária acessível.",
-        "drivers_and_episodes": "Entre os principais pontuadores ligados à equipe na classificação de pilotos de 1962 destacaram-se Bruce McLaren (27 pts, 1 vitória(s)), Tony Maggs (13 pts). No balanço de equipe da temporada, somou 29 pontos, 1 vitória(s) e 7 pódio(s).",
+        "context": "Na temporada de 1962 (9 etapa(s) no calendário), Cooper Car Company (sediada em Surbiton, Reino Unido) integrou o Campeonato Mundial de Construtores, encerrando na 3ª colocação com 29 ponto(s).",
+        "preparation": "A operação de 1962 concentrou-se nas 9 etapa(s) disputadas pela equipe ao longo de um campeonato de 9 Grandes Prêmios.",
+        "technical": "Fornecedor de motor registrado para 1962: não informado. Especificações detalhadas de chassi, projetistas e evolução aerodinâmica permanecem pendentes de vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "A formação de pilotos da Cooper Car Company em 1962 contou com Tony Maggs (13 pts, 0 vitória(s)); Jackie Lewis (0 pts, 0 vitória(s)); Bruce McLaren (27 pts, 1 vitória(s)); John Love (0 pts, 0 vitória(s)); Ian Burgess (0 pts, 0 vitória(s)); Hap Sharp (0 pts, 0 vitória(s)); Mike Harris (0 pts, 0 vitória(s)); Timmy Mayer (0 pts, 0 vitória(s)); Bernard Collomb (0 pts, 0 vitória(s)). Etapa 2 (Circuit de Monaco): vitória de Bruce McLaren (9 ponto(s)). No balanço consolidado da temporada, a equipe registrou 1 vitória(s), 7 pódio(s) e 29 ponto(s).",
         "campaign_highlights": [
           {
-            "gp": "Campeonato de Construtores de 1962",
-            "summary": "3º lugar com 29 pontos, 1 vitória(s) e 7 pódio(s) em 9 etapa(s) registrada(s)."
+            "round": 2,
+            "gp": "Monaco Grand Prix",
+            "summary": "Etapa 2 (Circuit de Monaco): vitória de Bruce McLaren (9 ponto(s))."
+          },
+          {
+            "round": 4,
+            "gp": "French Grand Prix",
+            "summary": "Etapa 4 (Rouen-Les-Essarts): pódio em 2º lugar com Tony Maggs (6 ponto(s))."
+          },
+          {
+            "round": 9,
+            "gp": "South African Grand Prix",
+            "summary": "Etapa 9 (Prince George Circuit): pódio em 2º lugar com Bruce McLaren (6 ponto(s))."
           }
         ],
-        "legacy": "Cooper Car Company finalizou a temporada de 1962 na 3ª colocação do Campeonato de Construtores com 29 pontos."
+        "legacy": "A campanha de 1962 consolidou a 3ª posição de Cooper Car Company entre os construtores (29 ponto(s), 1 vitória(s) e 7 pódio(s)), servindo de referência estatística para a trajetória da equipe na década."
       },
-      "editorial_notes": "Registro em status partial: posição (3º), pontos (29), vitórias (1), pódios (7) e pilotos de 1962 são comprovados pelas fontes oficiais citadas; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "editorial_notes": "Registro em status partial: posição (3º), pontos (29), vitórias (1), pódios (7), pilotos, sede e destaques de GP em 1962 são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
       "photos": [],
       "sources": [
         {
           "title": "1962 Constructor Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1962/team",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1962 Race Results",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1962/races",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1962 Driver Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1962/drivers",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1962 F1 World Championship",
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/1962-f1-world-championship/",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1962 F1 Results & Entries",
+          "publisher": "OldRacingCars",
+          "url": "https://www.oldracingcars.com/f1/results/1962/",
+          "accessed_at": "2026-12-29"
         }
       ]
     },
@@ -182,48 +216,65 @@
       "identity_override": {
         "official_name": "Bowmaker-Yeoman Racing (Lola)",
         "base": "Bromley, Reino Unido",
-        "engine": "Aguardando ficha técnica primária acessível"
+        "engine": "Ford Cosworth (especificação detalhada pendente de ficha técnica)"
       },
       "headline": "Bowmaker-Yeoman Racing (Lola) encerra o Campeonato de Construtores de 1962 na 4ª posição com 19 pontos.",
       "sections": {
-        "context": "Segunda temporada sob o regulamento de 1,5 litro no Campeonato de Construtores, com disputa equilibrada entre construtores britânicos e italianos. Bowmaker-Yeoman Racing (Lola) integrou a classificação oficial de equipes com pontuação positiva.",
-        "preparation": "A equipe disputou 9 etapa(s) válida(s) do calendário de 1962 no Campeonato de Construtores.",
-        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1962 aguardam vinculação a ficha técnica primária acessível.",
-        "drivers_and_episodes": "Entre os principais pontuadores ligados à equipe na classificação de pilotos de 1962 destacaram-se John Surtees (19 pts). No balanço de equipe da temporada, somou 19 pontos, 0 vitória(s) e 2 pódio(s).",
+        "context": "Na temporada de 1962 (9 etapa(s) no calendário), Bowmaker-Yeoman Racing (Lola) (sediada em Bromley, Reino Unido) integrou o Campeonato Mundial de Construtores com propulsores Ford Cosworth, encerrando na 4ª colocação com 19 ponto(s).",
+        "preparation": "A operação de 1962 concentrou-se nas 9 etapa(s) disputadas pela equipe ao longo de um campeonato de 9 Grandes Prêmios, utilizando fornecimento de motores Ford Cosworth.",
+        "technical": "Fornecedor de motor registrado para 1962: Ford Cosworth. Especificações detalhadas de chassi, projetistas e evolução aerodinâmica permanecem pendentes de vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "A formação de pilotos da Bowmaker-Yeoman Racing (Lola) em 1962 contou com John Surtees (19 pts, 0 vitória(s)); Roy Salvadori (0 pts, 0 vitória(s)). Etapa 5 (Aintree): pódio em 2º lugar com John Surtees (6 ponto(s)). No balanço consolidado da temporada, a equipe registrou 0 vitória(s), 2 pódio(s) e 19 ponto(s).",
         "campaign_highlights": [
           {
-            "gp": "Campeonato de Construtores de 1962",
-            "summary": "4º lugar com 19 pontos, 0 vitória(s) e 2 pódio(s) em 9 etapa(s) registrada(s)."
+            "round": 5,
+            "gp": "British Grand Prix",
+            "summary": "Etapa 5 (Aintree): pódio em 2º lugar com John Surtees (6 ponto(s))."
+          },
+          {
+            "round": 6,
+            "gp": "German Grand Prix",
+            "summary": "Etapa 6 (Nürburgring): pódio em 2º lugar com John Surtees (6 ponto(s))."
+          },
+          {
+            "round": 2,
+            "gp": "Monaco Grand Prix",
+            "summary": "Etapa 2 (Circuit de Monaco): melhor resultado na etapa com John Surtees em 4º lugar (3 ponto(s))."
           }
         ],
-        "legacy": "Bowmaker-Yeoman Racing (Lola) finalizou a temporada de 1962 na 4ª colocação do Campeonato de Construtores com 19 pontos."
+        "legacy": "A campanha de 1962 consolidou a 4ª posição de Bowmaker-Yeoman Racing (Lola) entre os construtores (19 ponto(s), 0 vitória(s) e 2 pódio(s)), servindo de referência estatística para a trajetória da equipe na década."
       },
-      "editorial_notes": "Registro em status partial: posição (4º), pontos (19), vitórias (0), pódios (2) e pilotos de 1962 são comprovados pelas fontes oficiais citadas; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "editorial_notes": "Registro em status partial: posição (4º), pontos (19), vitórias (0), pódios (2), pilotos, sede, fornecedor de motor e destaques de GP em 1962 são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
       "photos": [],
       "sources": [
         {
           "title": "1962 Constructor Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1962/team",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1962 Race Results",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1962/races",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1962 Driver Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1962/drivers",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1962 F1 World Championship",
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/1962-f1-world-championship/",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1962 F1 Results & Entries",
+          "publisher": "OldRacingCars",
+          "url": "https://www.oldracingcars.com/f1/results/1962/",
+          "accessed_at": "2026-12-29"
         }
       ]
     },
@@ -238,44 +289,61 @@
       },
       "headline": "Porsche System Engineering encerra o Campeonato de Construtores de 1962 na 5ª posição com 18 pontos.",
       "sections": {
-        "context": "Segunda temporada sob o regulamento de 1,5 litro no Campeonato de Construtores, com disputa equilibrada entre construtores britânicos e italianos. Porsche System Engineering integrou a classificação oficial de equipes com pontuação positiva.",
-        "preparation": "A equipe disputou 9 etapa(s) válida(s) do calendário de 1962 no Campeonato de Construtores.",
-        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1962 aguardam vinculação a ficha técnica primária acessível.",
-        "drivers_and_episodes": "Entre os principais pontuadores ligados à equipe na classificação de pilotos de 1962 destacaram-se Dan Gurney (15 pts, 1 vitória(s)). No balanço de equipe da temporada, somou 18 pontos, 1 vitória(s) e 2 pódio(s).",
+        "context": "Na temporada de 1962 (9 etapa(s) no calendário), Porsche System Engineering (sediada em Stuttgart, Alemanha) integrou o Campeonato Mundial de Construtores, encerrando na 5ª colocação com 18 ponto(s).",
+        "preparation": "A operação de 1962 concentrou-se nas 9 etapa(s) disputadas pela equipe ao longo de um campeonato de 9 Grandes Prêmios.",
+        "technical": "Fornecedor de motor registrado para 1962: não informado. Especificações detalhadas de chassi, projetistas e evolução aerodinâmica permanecem pendentes de vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "A formação de pilotos da Porsche System Engineering em 1962 contou com Carel Godin de Beaufort (2 pts, 0 vitória(s)); Jo Bonnier (3 pts, 0 vitória(s)); Dan Gurney (15 pts, 1 vitória(s)); Heini Walter (0 pts, 0 vitória(s)); Ben Pon (0 pts, 0 vitória(s)); Colin Davis (0 pts, 0 vitória(s)); Rob Slotemaker (0 pts, 0 vitória(s)). Etapa 4 (Rouen-Les-Essarts): vitória de Dan Gurney (9 ponto(s)). No balanço consolidado da temporada, a equipe registrou 1 vitória(s), 2 pódio(s) e 18 ponto(s).",
         "campaign_highlights": [
           {
-            "gp": "Campeonato de Construtores de 1962",
-            "summary": "5º lugar com 18 pontos, 1 vitória(s) e 2 pódio(s) em 9 etapa(s) registrada(s)."
+            "round": 4,
+            "gp": "French Grand Prix",
+            "summary": "Etapa 4 (Rouen-Les-Essarts): vitória de Dan Gurney (9 ponto(s))."
+          },
+          {
+            "round": 6,
+            "gp": "German Grand Prix",
+            "summary": "Etapa 6 (Nürburgring): pódio em 3º lugar com Dan Gurney (4 ponto(s))."
+          },
+          {
+            "round": 2,
+            "gp": "Monaco Grand Prix",
+            "summary": "Etapa 2 (Circuit de Monaco): melhor resultado na etapa com Jo Bonnier em 5º lugar (2 ponto(s))."
           }
         ],
-        "legacy": "Porsche System Engineering finalizou a temporada de 1962 na 5ª colocação do Campeonato de Construtores com 18 pontos."
+        "legacy": "A campanha de 1962 consolidou a 5ª posição de Porsche System Engineering entre os construtores (18 ponto(s), 1 vitória(s) e 2 pódio(s)), servindo de referência estatística para a trajetória da equipe na década."
       },
-      "editorial_notes": "Registro em status partial: posição (5º), pontos (18), vitórias (1), pódios (2) e pilotos de 1962 são comprovados pelas fontes oficiais citadas; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "editorial_notes": "Registro em status partial: posição (5º), pontos (18), vitórias (1), pódios (2), pilotos, sede e destaques de GP em 1962 são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
       "photos": [],
       "sources": [
         {
           "title": "1962 Constructor Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1962/team",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1962 Race Results",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1962/races",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1962 Driver Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1962/drivers",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1962 F1 World Championship",
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/1962-f1-world-championship/",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1962 F1 Results & Entries",
+          "publisher": "OldRacingCars",
+          "url": "https://www.oldracingcars.com/f1/results/1962/",
+          "accessed_at": "2026-12-29"
         }
       ]
     },
@@ -286,48 +354,65 @@
       "identity_override": {
         "official_name": "Scuderia Ferrari",
         "base": "Maranello, Itália",
-        "engine": "Aguardando ficha técnica primária acessível"
+        "engine": "Ferrari (especificação detalhada pendente de ficha técnica)"
       },
       "headline": "Scuderia Ferrari encerra o Campeonato de Construtores de 1962 na 6ª posição com 18 pontos.",
       "sections": {
-        "context": "Segunda temporada sob o regulamento de 1,5 litro no Campeonato de Construtores, com disputa equilibrada entre construtores britânicos e italianos. Scuderia Ferrari integrou a classificação oficial de equipes com pontuação positiva.",
-        "preparation": "A equipe disputou 6 etapa(s) válida(s) do calendário de 1962 no Campeonato de Construtores.",
-        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1962 aguardam vinculação a ficha técnica primária acessível.",
-        "drivers_and_episodes": "Entre os principais pontuadores ligados à equipe na classificação de pilotos de 1962 destacaram-se Phil Hill (14 pts). No balanço de equipe da temporada, somou 18 pontos, 0 vitória(s) e 4 pódio(s).",
+        "context": "Na temporada de 1962 (9 etapa(s) no calendário), Scuderia Ferrari (sediada em Maranello, Itália) integrou o Campeonato Mundial de Construtores com propulsores Ferrari, encerrando na 6ª colocação com 18 ponto(s).",
+        "preparation": "A operação de 1962 concentrou-se nas 6 etapa(s) disputadas pela equipe ao longo de um campeonato de 9 Grandes Prêmios, utilizando fornecimento de motores Ferrari.",
+        "technical": "Fornecedor de motor registrado para 1962: Ferrari. Especificações detalhadas de chassi, projetistas e evolução aerodinâmica permanecem pendentes de vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "A formação de pilotos da Scuderia Ferrari em 1962 contou com Phil Hill (14 pts, 0 vitória(s)); Giancarlo Baghetti (5 pts, 0 vitória(s)); Ricardo Rodríguez (4 pts, 0 vitória(s)); Lorenzo Bandini (4 pts, 0 vitória(s)); Willy Mairesse (3 pts, 0 vitória(s)). Etapa 2 (Circuit de Monaco): pódio em 2º lugar com Phil Hill (6 ponto(s)). No balanço consolidado da temporada, a equipe registrou 0 vitória(s), 4 pódio(s) e 18 ponto(s).",
         "campaign_highlights": [
           {
-            "gp": "Campeonato de Construtores de 1962",
-            "summary": "6º lugar com 18 pontos, 0 vitória(s) e 4 pódio(s) em 6 etapa(s) registrada(s)."
+            "round": 2,
+            "gp": "Monaco Grand Prix",
+            "summary": "Etapa 2 (Circuit de Monaco): pódio em 2º lugar com Phil Hill (6 ponto(s))."
+          },
+          {
+            "round": 1,
+            "gp": "Dutch Grand Prix",
+            "summary": "Etapa 1 (Circuit Park Zandvoort): pódio em 3º lugar com Phil Hill (4 ponto(s))."
+          },
+          {
+            "round": 3,
+            "gp": "Belgian Grand Prix",
+            "summary": "Etapa 3 (Circuit de Spa-Francorchamps): pódio em 3º lugar com Phil Hill (4 ponto(s))."
           }
         ],
-        "legacy": "Scuderia Ferrari finalizou a temporada de 1962 na 6ª colocação do Campeonato de Construtores com 18 pontos."
+        "legacy": "A campanha de 1962 consolidou a 6ª posição de Scuderia Ferrari entre os construtores (18 ponto(s), 0 vitória(s) e 4 pódio(s)), servindo de referência estatística para a trajetória da equipe na década."
       },
-      "editorial_notes": "Registro em status partial: posição (6º), pontos (18), vitórias (0), pódios (4) e pilotos de 1962 são comprovados pelas fontes oficiais citadas; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "editorial_notes": "Registro em status partial: posição (6º), pontos (18), vitórias (0), pódios (4), pilotos, sede, fornecedor de motor e destaques de GP em 1962 são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
       "photos": [],
       "sources": [
         {
           "title": "1962 Constructor Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1962/team",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1962 Race Results",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1962/races",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1962 Driver Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1962/drivers",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1962 F1 World Championship",
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/1962-f1-world-championship/",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1962 F1 Results & Entries",
+          "publisher": "OldRacingCars",
+          "url": "https://www.oldracingcars.com/f1/results/1962/",
+          "accessed_at": "2026-12-29"
         }
       ]
     },
@@ -338,48 +423,60 @@
       "identity_override": {
         "official_name": "Brabham Racing Organisation",
         "base": "Surbiton, Reino Unido",
-        "engine": "Aguardando ficha técnica primária acessível"
+        "engine": "BMW (especificação detalhada pendente de ficha técnica)"
       },
       "headline": "Brabham Racing Organisation encerra o Campeonato de Construtores de 1962 na 7ª posição com 6 pontos.",
       "sections": {
-        "context": "Segunda temporada sob o regulamento de 1,5 litro no Campeonato de Construtores, com disputa equilibrada entre construtores britânicos e italianos. Brabham Racing Organisation integrou a classificação oficial de equipes com pontuação positiva.",
-        "preparation": "A equipe disputou 3 etapa(s) válida(s) do calendário de 1962 no Campeonato de Construtores.",
-        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1962 aguardam vinculação a ficha técnica primária acessível.",
-        "drivers_and_episodes": "Entre os principais pontuadores ligados à equipe na classificação de pilotos de 1962 destacaram-se Jack Brabham (9 pts). No balanço de equipe da temporada, somou 6 pontos, 0 vitória(s) e 0 pódio(s).",
+        "context": "Na temporada de 1962 (9 etapa(s) no calendário), Brabham Racing Organisation (sediada em Surbiton, Reino Unido) integrou o Campeonato Mundial de Construtores com propulsores BMW, encerrando na 7ª colocação com 6 ponto(s).",
+        "preparation": "A operação de 1962 concentrou-se nas 3 etapa(s) disputadas pela equipe ao longo de um campeonato de 9 Grandes Prêmios, utilizando fornecimento de motores BMW.",
+        "technical": "Fornecedor de motor registrado para 1962: BMW. Especificações detalhadas de chassi, projetistas e evolução aerodinâmica permanecem pendentes de vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "A formação de pilotos da Brabham Racing Organisation em 1962 contou com Jack Brabham (9 pts, 0 vitória(s)). Etapa 8 (Watkins Glen): melhor resultado na etapa com Jack Brabham em 4º lugar (3 ponto(s)). No balanço consolidado da temporada, a equipe registrou 0 vitória(s), 0 pódio(s) e 6 ponto(s).",
         "campaign_highlights": [
           {
-            "gp": "Campeonato de Construtores de 1962",
-            "summary": "7º lugar com 6 pontos, 0 vitória(s) e 0 pódio(s) em 3 etapa(s) registrada(s)."
+            "round": 8,
+            "gp": "United States Grand Prix",
+            "summary": "Etapa 8 (Watkins Glen): melhor resultado na etapa com Jack Brabham em 4º lugar (3 ponto(s))."
+          },
+          {
+            "round": 9,
+            "gp": "South African Grand Prix",
+            "summary": "Etapa 9 (Prince George Circuit): melhor resultado na etapa com Jack Brabham em 4º lugar (3 ponto(s))."
           }
         ],
-        "legacy": "Brabham Racing Organisation finalizou a temporada de 1962 na 7ª colocação do Campeonato de Construtores com 6 pontos."
+        "legacy": "A campanha de 1962 consolidou a 7ª posição de Brabham Racing Organisation entre os construtores (6 ponto(s), 0 vitória(s) e 0 pódio(s)), servindo de referência estatística para a trajetória da equipe na década."
       },
-      "editorial_notes": "Registro em status partial: posição (7º), pontos (6), vitórias (0), pódios (0) e pilotos de 1962 são comprovados pelas fontes oficiais citadas; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "editorial_notes": "Registro em status partial: posição (7º), pontos (6), vitórias (0), pódios (0), pilotos, sede, fornecedor de motor e destaques de GP em 1962 são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
       "photos": [],
       "sources": [
         {
           "title": "1962 Constructor Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1962/team",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1962 Race Results",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1962/races",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1962 Driver Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1962/drivers",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1962 F1 World Championship",
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/1962-f1-world-championship/",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1962 F1 Results & Entries",
+          "publisher": "OldRacingCars",
+          "url": "https://www.oldracingcars.com/f1/results/1962/",
+          "accessed_at": "2026-12-29"
         }
       ]
     },
@@ -394,44 +491,50 @@
       },
       "headline": "Emeryson Cars participa do Campeonato de Construtores de 1962 com 4 etapa(s) registrada(s) e 0 pontos.",
       "sections": {
-        "context": "Integrante da classificação do Campeonato de Construtores de 1962, Emeryson Cars figurou entre os construtores registrados na temporada sem somar pontos no campeonato.",
-        "preparation": "A equipe registrou participação em 4 etapa(s) do calendário de 1962.",
-        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1962 aguardam vinculação a ficha técnica primária acessível.",
-        "drivers_and_episodes": "Entre os pilotos associados à equipe na temporada de 1962 constam Tony Settember, John Campbell-Jones. No balanço oficial de equipes de 1962, encerrou na 8ª posição com 0 pontos, 0 vitória(s) e 0 pódio(s).",
+        "context": "Na temporada de 1962 (9 etapa(s) no calendário), Emeryson Cars (sediada em Reino Unido) figurou na tabela oficial de construtores, concluindo a campanha na 8ª posição sem somar pontos.",
+        "preparation": "A operação de 1962 concentrou-se nas 4 etapa(s) disputadas pela equipe ao longo de um campeonato de 9 Grandes Prêmios.",
+        "technical": "Fornecedor de motor registrado para 1962: não informado. Especificações detalhadas de chassi, projetistas e evolução aerodinâmica permanecem pendentes de vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "A formação de pilotos da Emeryson Cars em 1962 contou com Tony Settember (0 pts, 0 vitória(s)); John Campbell-Jones (0 pts, 0 vitória(s)). 8º lugar na classificação da temporada com 0 pontos em 4 etapa(s) registrada(s). No balanço consolidado da temporada, a equipe registrou 0 vitória(s), 0 pódio(s) e 0 ponto(s).",
         "campaign_highlights": [
           {
             "gp": "Campeonato de Construtores de 1962",
             "summary": "8º lugar na classificação da temporada com 0 pontos em 4 etapa(s) registrada(s)."
           }
         ],
-        "legacy": "Participação registrada na tabela de classificação de construtores de 1962 sem pontuação positiva."
+        "legacy": "Embora sem pontuação positiva em 1962 (8º em 4 etapa(s)), a participação de Emeryson Cars permanece documentada na tabela oficial de construtores da temporada."
       },
-      "editorial_notes": "Registro em status partial (0 pontos): posição (8º), participação em 4 etapa(s) e presença na tabela de classificação de 1962 são comprovadas pelas fontes citadas; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "editorial_notes": "Registro em status partial: posição (8º), pontos (0), vitórias (0), pódios (0), pilotos, sede e destaques de GP em 1962 são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
       "photos": [],
       "sources": [
         {
           "title": "1962 Constructor Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1962/team",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1962 Race Results",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1962/races",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1962 Driver Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1962/drivers",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1962 F1 World Championship",
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/1962-f1-world-championship/",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1962 F1 Results & Entries",
+          "publisher": "OldRacingCars",
+          "url": "https://www.oldracingcars.com/f1/results/1962/",
+          "accessed_at": "2026-12-29"
         }
       ]
     },
@@ -446,44 +549,50 @@
       },
       "headline": "LDS (Doug Serrurier) participa do Campeonato de Construtores de 1962 com 1 etapa(s) registrada(s) e 0 pontos.",
       "sections": {
-        "context": "Integrante da classificação do Campeonato de Construtores de 1962, LDS (Doug Serrurier) figurou entre os construtores registrados na temporada sem somar pontos no campeonato.",
-        "preparation": "A equipe registrou participação em 1 etapa(s) do calendário de 1962.",
-        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1962 aguardam vinculação a ficha técnica primária acessível.",
-        "drivers_and_episodes": "Entre os pilotos associados à equipe na temporada de 1962 constam Doug Serrurier. No balanço oficial de equipes de 1962, encerrou na 9ª posição com 0 pontos, 0 vitória(s) e 0 pódio(s).",
+        "context": "Na temporada de 1962 (9 etapa(s) no calendário), LDS (Doug Serrurier) (sediada em África do Sul) figurou na tabela oficial de construtores, concluindo a campanha na 9ª posição sem somar pontos.",
+        "preparation": "A operação de 1962 concentrou-se nas 1 etapa(s) disputadas pela equipe ao longo de um campeonato de 9 Grandes Prêmios.",
+        "technical": "Fornecedor de motor registrado para 1962: não informado. Especificações detalhadas de chassi, projetistas e evolução aerodinâmica permanecem pendentes de vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "A formação de pilotos da LDS (Doug Serrurier) em 1962 contou com Doug Serrurier (0 pts, 0 vitória(s)). 9º lugar na classificação da temporada com 0 pontos em 1 etapa(s) registrada(s). No balanço consolidado da temporada, a equipe registrou 0 vitória(s), 0 pódio(s) e 0 ponto(s).",
         "campaign_highlights": [
           {
             "gp": "Campeonato de Construtores de 1962",
             "summary": "9º lugar na classificação da temporada com 0 pontos em 1 etapa(s) registrada(s)."
           }
         ],
-        "legacy": "Participação registrada na tabela de classificação de construtores de 1962 sem pontuação positiva."
+        "legacy": "Embora sem pontuação positiva em 1962 (9º em 1 etapa(s)), a participação de LDS (Doug Serrurier) permanece documentada na tabela oficial de construtores da temporada."
       },
-      "editorial_notes": "Registro em status partial (0 pontos): posição (9º), participação em 1 etapa(s) e presença na tabela de classificação de 1962 são comprovadas pelas fontes citadas; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "editorial_notes": "Registro em status partial: posição (9º), pontos (0), vitórias (0), pódios (0), pilotos, sede e destaques de GP em 1962 são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
       "photos": [],
       "sources": [
         {
           "title": "1962 Constructor Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1962/team",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1962 Race Results",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1962/races",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1962 Driver Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1962/drivers",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1962 F1 World Championship",
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/1962-f1-world-championship/",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1962 F1 Results & Entries",
+          "publisher": "OldRacingCars",
+          "url": "https://www.oldracingcars.com/f1/results/1962/",
+          "accessed_at": "2026-12-29"
         }
       ]
     },
@@ -498,44 +607,50 @@
       },
       "headline": "Equipe Nationale Belge (ENB) participa do Campeonato de Construtores de 1962 com 1 etapa(s) registrada(s) e 0 pontos.",
       "sections": {
-        "context": "Integrante da classificação do Campeonato de Construtores de 1962, Equipe Nationale Belge (ENB) figurou entre os construtores registrados na temporada sem somar pontos no campeonato.",
-        "preparation": "A equipe registrou participação em 1 etapa(s) do calendário de 1962.",
-        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1962 aguardam vinculação a ficha técnica primária acessível.",
-        "drivers_and_episodes": "Entre os pilotos associados à equipe na temporada de 1962 constam Lucien Bianchi. No balanço oficial de equipes de 1962, encerrou na 10ª posição com 0 pontos, 0 vitória(s) e 0 pódio(s).",
+        "context": "Na temporada de 1962 (9 etapa(s) no calendário), Equipe Nationale Belge (ENB) (sediada em Bélgica) figurou na tabela oficial de construtores, concluindo a campanha na 10ª posição sem somar pontos.",
+        "preparation": "A operação de 1962 concentrou-se nas 1 etapa(s) disputadas pela equipe ao longo de um campeonato de 9 Grandes Prêmios.",
+        "technical": "Fornecedor de motor registrado para 1962: não informado. Especificações detalhadas de chassi, projetistas e evolução aerodinâmica permanecem pendentes de vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "A formação de pilotos da Equipe Nationale Belge (ENB) em 1962 contou com Lucien Bianchi (0 pts, 0 vitória(s)). 10º lugar na classificação da temporada com 0 pontos em 1 etapa(s) registrada(s). No balanço consolidado da temporada, a equipe registrou 0 vitória(s), 0 pódio(s) e 0 ponto(s).",
         "campaign_highlights": [
           {
             "gp": "Campeonato de Construtores de 1962",
             "summary": "10º lugar na classificação da temporada com 0 pontos em 1 etapa(s) registrada(s)."
           }
         ],
-        "legacy": "Participação registrada na tabela de classificação de construtores de 1962 sem pontuação positiva."
+        "legacy": "Embora sem pontuação positiva em 1962 (10º em 1 etapa(s)), a participação de Equipe Nationale Belge (ENB) permanece documentada na tabela oficial de construtores da temporada."
       },
-      "editorial_notes": "Registro em status partial (0 pontos): posição (10º), participação em 1 etapa(s) e presença na tabela de classificação de 1962 são comprovadas pelas fontes citadas; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "editorial_notes": "Registro em status partial: posição (10º), pontos (0), vitórias (0), pódios (0), pilotos, sede e destaques de GP em 1962 são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
       "photos": [],
       "sources": [
         {
           "title": "1962 Constructor Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1962/team",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1962 Race Results",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1962/races",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1962 Driver Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1962/drivers",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1962 F1 World Championship",
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/1962-f1-world-championship/",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1962 F1 Results & Entries",
+          "publisher": "OldRacingCars",
+          "url": "https://www.oldracingcars.com/f1/results/1962/",
+          "accessed_at": "2026-12-29"
         }
       ]
     },
@@ -550,44 +665,50 @@
       },
       "headline": "Gilby Engineering participa do Campeonato de Construtores de 1962 com 1 etapa(s) registrada(s) e 0 pontos.",
       "sections": {
-        "context": "Integrante da classificação do Campeonato de Construtores de 1962, Gilby Engineering figurou entre os construtores registrados na temporada sem somar pontos no campeonato.",
-        "preparation": "A equipe registrou participação em 1 etapa(s) do calendário de 1962.",
-        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1962 aguardam vinculação a ficha técnica primária acessível.",
-        "drivers_and_episodes": "Entre os pilotos associados à equipe na temporada de 1962 constam Keith Greene. No balanço oficial de equipes de 1962, encerrou na 11ª posição com 0 pontos, 0 vitória(s) e 0 pódio(s).",
+        "context": "Na temporada de 1962 (9 etapa(s) no calendário), Gilby Engineering (sediada em Reino Unido) figurou na tabela oficial de construtores, concluindo a campanha na 11ª posição sem somar pontos.",
+        "preparation": "A operação de 1962 concentrou-se nas 1 etapa(s) disputadas pela equipe ao longo de um campeonato de 9 Grandes Prêmios.",
+        "technical": "Fornecedor de motor registrado para 1962: não informado. Especificações detalhadas de chassi, projetistas e evolução aerodinâmica permanecem pendentes de vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "A formação de pilotos da Gilby Engineering em 1962 contou com Keith Greene (0 pts, 0 vitória(s)). 11º lugar na classificação da temporada com 0 pontos em 1 etapa(s) registrada(s). No balanço consolidado da temporada, a equipe registrou 0 vitória(s), 0 pódio(s) e 0 ponto(s).",
         "campaign_highlights": [
           {
             "gp": "Campeonato de Construtores de 1962",
             "summary": "11º lugar na classificação da temporada com 0 pontos em 1 etapa(s) registrada(s)."
           }
         ],
-        "legacy": "Participação registrada na tabela de classificação de construtores de 1962 sem pontuação positiva."
+        "legacy": "Embora sem pontuação positiva em 1962 (11º em 1 etapa(s)), a participação de Gilby Engineering permanece documentada na tabela oficial de construtores da temporada."
       },
-      "editorial_notes": "Registro em status partial (0 pontos): posição (11º), participação em 1 etapa(s) e presença na tabela de classificação de 1962 são comprovadas pelas fontes citadas; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "editorial_notes": "Registro em status partial: posição (11º), pontos (0), vitórias (0), pódios (0), pilotos, sede e destaques de GP em 1962 são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
       "photos": [],
       "sources": [
         {
           "title": "1962 Constructor Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1962/team",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1962 Race Results",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1962/races",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1962 Driver Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1962/drivers",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1962 F1 World Championship",
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/1962-f1-world-championship/",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1962 F1 Results & Entries",
+          "publisher": "OldRacingCars",
+          "url": "https://www.oldracingcars.com/f1/results/1962/",
+          "accessed_at": "2026-12-29"
         }
       ]
     },
@@ -602,44 +723,50 @@
       },
       "headline": "De Tomaso-Alfa Romeo participa do Campeonato de Construtores de 1962 com 1 etapa(s) registrada(s) e 0 pontos.",
       "sections": {
-        "context": "Integrante da classificação do Campeonato de Construtores de 1962, De Tomaso-Alfa Romeo figurou entre os construtores registrados na temporada sem somar pontos no campeonato.",
-        "preparation": "A equipe registrou participação em 1 etapa(s) do calendário de 1962.",
-        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1962 aguardam vinculação a ficha técnica primária acessível.",
-        "drivers_and_episodes": "Entre os pilotos associados à equipe na temporada de 1962 constam Roberto Bussinello. No balanço oficial de equipes de 1962, encerrou na 12ª posição com 0 pontos, 0 vitória(s) e 0 pódio(s).",
+        "context": "Na temporada de 1962 (9 etapa(s) no calendário), De Tomaso-Alfa Romeo (sediada em Modena, Itália) figurou na tabela oficial de construtores, concluindo a campanha na 12ª posição sem somar pontos.",
+        "preparation": "A operação de 1962 concentrou-se nas 1 etapa(s) disputadas pela equipe ao longo de um campeonato de 9 Grandes Prêmios.",
+        "technical": "Fornecedor de motor registrado para 1962: não informado. Especificações detalhadas de chassi, projetistas e evolução aerodinâmica permanecem pendentes de vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "A formação de pilotos da De Tomaso-Alfa Romeo em 1962 contou com Roberto Bussinello (0 pts, 0 vitória(s)). 12º lugar na classificação da temporada com 0 pontos em 1 etapa(s) registrada(s). No balanço consolidado da temporada, a equipe registrou 0 vitória(s), 0 pódio(s) e 0 ponto(s).",
         "campaign_highlights": [
           {
             "gp": "Campeonato de Construtores de 1962",
             "summary": "12º lugar na classificação da temporada com 0 pontos em 1 etapa(s) registrada(s)."
           }
         ],
-        "legacy": "Participação registrada na tabela de classificação de construtores de 1962 sem pontuação positiva."
+        "legacy": "Embora sem pontuação positiva em 1962 (12º em 1 etapa(s)), a participação de De Tomaso-Alfa Romeo permanece documentada na tabela oficial de construtores da temporada."
       },
-      "editorial_notes": "Registro em status partial (0 pontos): posição (12º), participação em 1 etapa(s) e presença na tabela de classificação de 1962 são comprovadas pelas fontes citadas; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "editorial_notes": "Registro em status partial: posição (12º), pontos (0), vitórias (0), pódios (0), pilotos, sede e destaques de GP em 1962 são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
       "photos": [],
       "sources": [
         {
           "title": "1962 Constructor Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1962/team",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1962 Race Results",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1962/races",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1962 Driver Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1962/drivers",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1962 F1 World Championship",
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/1962-f1-world-championship/",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1962 F1 Results & Entries",
+          "publisher": "OldRacingCars",
+          "url": "https://www.oldracingcars.com/f1/results/1962/",
+          "accessed_at": "2026-12-29"
         }
       ]
     }

@@ -72,48 +72,59 @@
       "identity_override": {
         "official_name": "Ferrari",
         "base": "Maranello, Itália",
-        "engine": "Aguardando ficha técnica primária acessível"
+        "engine": "Ferrari (especificação detalhada pendente de ficha técnica)"
       },
       "headline": "Ferrari encerra o Campeonato de Construtores de 2012 na 2ª posição com 400 ponto(s).",
       "sections": {
-        "context": "Temporada de 20 etapa(s) do Campeonato de Construtores da Fórmula 1 em 2012. Ferrari integrou a classificação oficial de construtores da temporada com pontuação positiva.",
-        "preparation": "A equipe disputou a temporada de 2012 (20 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
-        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 2012 aguardam vinculação a ficha técnica primária acessível.",
-        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 2012 destacaram-se Fernando Alonso (278 pts, 3 vitória(s)), Felipe Massa (122 pts, 0 vitória(s)). No balanço oficial da equipe em 2012, somou 400 ponto(s), 3 vitória(s) e 15 pódio(s).",
+        "context": "Na temporada de 2012 (20 etapa(s) no calendário), Ferrari (sediada em Maranello, Itália) integrou o Campeonato Mundial de Construtores com propulsores Ferrari, encerrando na 2ª colocação com 400 ponto(s).",
+        "preparation": "A operação de 2012 concentrou-se nas 20 etapa(s) disputadas pela equipe ao longo de um campeonato de 20 Grandes Prêmios, utilizando fornecimento de motores Ferrari.",
+        "technical": "Fornecedor de motor registrado para 2012: Ferrari. Especificações detalhadas de chassi, projetistas e evolução aerodinâmica permanecem pendentes de vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "A formação de pilotos da Ferrari em 2012 contou com Fernando Alonso (278 pts, 3 vitória(s)); Felipe Massa (122 pts, 0 vitória(s)). Etapa 2 (Sepang International Circuit): vitória de Fernando Alonso (25 ponto(s)). No balanço consolidado da temporada, a equipe registrou 3 vitória(s), 15 pódio(s) e 400 ponto(s).",
         "campaign_highlights": [
           {
-            "gp": "Campeonato de Construtores de 2012",
-            "summary": "2º lugar com 400 ponto(s), 3 vitória(s) e 15 pódio(s) na temporada (20 etapa(s) no calendário)."
+            "round": 2,
+            "gp": "Malaysian Grand Prix",
+            "summary": "Etapa 2 (Sepang International Circuit): vitória de Fernando Alonso (25 ponto(s))."
+          },
+          {
+            "round": 8,
+            "gp": "European Grand Prix",
+            "summary": "Etapa 8 (Valencia Street Circuit): vitória de Fernando Alonso (25 ponto(s))."
+          },
+          {
+            "round": 10,
+            "gp": "German Grand Prix",
+            "summary": "Etapa 10 (Hockenheimring): vitória de Fernando Alonso (25 ponto(s))."
           }
         ],
-        "legacy": "Ferrari finalizou a temporada de 2012 na 2ª colocação do Campeonato de Construtores com 400 ponto(s)."
+        "legacy": "A campanha de 2012 consolidou a 2ª posição de Ferrari entre os construtores (400 ponto(s), 3 vitória(s) e 15 pódio(s)), servindo de referência estatística para a trajetória da equipe na década."
       },
-      "editorial_notes": "Registro em status partial: posição (2º), pontos (400), vitórias (3) e pódios (15) em 2012 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "editorial_notes": "Registro em status partial: posição (2º), pontos (400), vitórias (3), pódios (15), pilotos, sede, fornecedor de motor e destaques de GP em 2012 são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
       "photos": [],
       "sources": [
         {
           "title": "2012 Constructor Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/2012/team",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "2012 Race Results",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/2012/races",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "2012 Driver Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/2012/drivers",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "2012 F1 World Championship",
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/2012-f1-world-championship/",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         }
       ]
     },
@@ -124,48 +135,59 @@
       "identity_override": {
         "official_name": "McLaren",
         "base": "Woking, Reino Unido",
-        "engine": "Aguardando ficha técnica primária acessível"
+        "engine": "Mercedes (especificação detalhada pendente de ficha técnica)"
       },
       "headline": "McLaren encerra o Campeonato de Construtores de 2012 na 3ª posição com 378 ponto(s).",
       "sections": {
-        "context": "Temporada de 20 etapa(s) do Campeonato de Construtores da Fórmula 1 em 2012. McLaren integrou a classificação oficial de construtores da temporada com pontuação positiva.",
-        "preparation": "A equipe disputou a temporada de 2012 (20 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
-        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 2012 aguardam vinculação a ficha técnica primária acessível.",
-        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 2012 destacaram-se Lewis Hamilton (190 pts, 4 vitória(s)), Jenson Button (188 pts, 3 vitória(s)). No balanço oficial da equipe em 2012, somou 378 ponto(s), 7 vitória(s) e 13 pódio(s).",
+        "context": "Na temporada de 2012 (20 etapa(s) no calendário), McLaren (sediada em Woking, Reino Unido) integrou o Campeonato Mundial de Construtores com propulsores Mercedes, encerrando na 3ª colocação com 378 ponto(s).",
+        "preparation": "A operação de 2012 concentrou-se nas 20 etapa(s) disputadas pela equipe ao longo de um campeonato de 20 Grandes Prêmios, utilizando fornecimento de motores Mercedes.",
+        "technical": "Fornecedor de motor registrado para 2012: Mercedes. Especificações detalhadas de chassi, projetistas e evolução aerodinâmica permanecem pendentes de vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "A formação de pilotos da McLaren em 2012 contou com Jenson Button (188 pts, 3 vitória(s)); Lewis Hamilton (190 pts, 4 vitória(s)). Etapa 1 (Albert Park Grand Prix Circuit): vitória de Jenson Button (25 ponto(s)). No balanço consolidado da temporada, a equipe registrou 7 vitória(s), 13 pódio(s) e 378 ponto(s).",
         "campaign_highlights": [
           {
-            "gp": "Campeonato de Construtores de 2012",
-            "summary": "3º lugar com 378 ponto(s), 7 vitória(s) e 13 pódio(s) na temporada (20 etapa(s) no calendário)."
+            "round": 1,
+            "gp": "Australian Grand Prix",
+            "summary": "Etapa 1 (Albert Park Grand Prix Circuit): vitória de Jenson Button (25 ponto(s))."
+          },
+          {
+            "round": 7,
+            "gp": "Canadian Grand Prix",
+            "summary": "Etapa 7 (Circuit Gilles Villeneuve): vitória de Lewis Hamilton (25 ponto(s))."
+          },
+          {
+            "round": 11,
+            "gp": "Hungarian Grand Prix",
+            "summary": "Etapa 11 (Hungaroring): vitória de Lewis Hamilton (25 ponto(s))."
           }
         ],
-        "legacy": "McLaren finalizou a temporada de 2012 na 3ª colocação do Campeonato de Construtores com 378 ponto(s)."
+        "legacy": "A campanha de 2012 consolidou a 3ª posição de McLaren entre os construtores (378 ponto(s), 7 vitória(s) e 13 pódio(s)), servindo de referência estatística para a trajetória da equipe na década."
       },
-      "editorial_notes": "Registro em status partial: posição (3º), pontos (378), vitórias (7) e pódios (13) em 2012 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "editorial_notes": "Registro em status partial: posição (3º), pontos (378), vitórias (7), pódios (13), pilotos, sede, fornecedor de motor e destaques de GP em 2012 são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
       "photos": [],
       "sources": [
         {
           "title": "2012 Constructor Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/2012/team",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "2012 Race Results",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/2012/races",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "2012 Driver Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/2012/drivers",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "2012 F1 World Championship",
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/2012-f1-world-championship/",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         }
       ]
     },
@@ -176,48 +198,59 @@
       "identity_override": {
         "official_name": "Lotus F1",
         "base": "Enstone, Reino Unido",
-        "engine": "Aguardando ficha técnica primária acessível"
+        "engine": "Renault (especificação detalhada pendente de ficha técnica)"
       },
       "headline": "Lotus F1 encerra o Campeonato de Construtores de 2012 na 4ª posição com 303 ponto(s).",
       "sections": {
-        "context": "Temporada de 20 etapa(s) do Campeonato de Construtores da Fórmula 1 em 2012. Lotus F1 integrou a classificação oficial de construtores da temporada com pontuação positiva.",
-        "preparation": "A equipe disputou a temporada de 2012 (20 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
-        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 2012 aguardam vinculação a ficha técnica primária acessível.",
-        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 2012 destacaram-se Kimi Räikkönen (207 pts, 1 vitória(s)), Romain Grosjean (96 pts, 0 vitória(s)), Jérôme d'Ambrosio (0 pts, 0 vitória(s)). No balanço oficial da equipe em 2012, somou 303 ponto(s), 1 vitória(s) e 10 pódio(s).",
+        "context": "Na temporada de 2012 (20 etapa(s) no calendário), Lotus F1 (sediada em Enstone, Reino Unido) integrou o Campeonato Mundial de Construtores com propulsores Renault, encerrando na 4ª colocação com 303 ponto(s).",
+        "preparation": "A operação de 2012 concentrou-se nas 20 etapa(s) disputadas pela equipe ao longo de um campeonato de 20 Grandes Prêmios, utilizando fornecimento de motores Renault.",
+        "technical": "Fornecedor de motor registrado para 2012: Renault. Especificações detalhadas de chassi, projetistas e evolução aerodinâmica permanecem pendentes de vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "A formação de pilotos da Lotus F1 em 2012 contou com Kimi Räikkönen (207 pts, 1 vitória(s)); Romain Grosjean (96 pts, 0 vitória(s)); Jérôme d'Ambrosio (0 pts, 0 vitória(s)). Etapa 18 (Yas Marina Circuit): vitória de Kimi Räikkönen (25 ponto(s)). No balanço consolidado da temporada, a equipe registrou 1 vitória(s), 10 pódio(s) e 303 ponto(s).",
         "campaign_highlights": [
           {
-            "gp": "Campeonato de Construtores de 2012",
-            "summary": "4º lugar com 303 ponto(s), 1 vitória(s) e 10 pódio(s) na temporada (20 etapa(s) no calendário)."
+            "round": 18,
+            "gp": "Abu Dhabi Grand Prix",
+            "summary": "Etapa 18 (Yas Marina Circuit): vitória de Kimi Räikkönen (25 ponto(s))."
+          },
+          {
+            "round": 4,
+            "gp": "Bahrain Grand Prix",
+            "summary": "Etapa 4 (Bahrain International Circuit): pódio em 2º lugar com Kimi Räikkönen (18 ponto(s))."
+          },
+          {
+            "round": 7,
+            "gp": "Canadian Grand Prix",
+            "summary": "Etapa 7 (Circuit Gilles Villeneuve): pódio em 2º lugar com Romain Grosjean (18 ponto(s))."
           }
         ],
-        "legacy": "Lotus F1 finalizou a temporada de 2012 na 4ª colocação do Campeonato de Construtores com 303 ponto(s)."
+        "legacy": "A campanha de 2012 consolidou a 4ª posição de Lotus F1 entre os construtores (303 ponto(s), 1 vitória(s) e 10 pódio(s)), servindo de referência estatística para a trajetória da equipe na década."
       },
-      "editorial_notes": "Registro em status partial: posição (4º), pontos (303), vitórias (1) e pódios (10) em 2012 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "editorial_notes": "Registro em status partial: posição (4º), pontos (303), vitórias (1), pódios (10), pilotos, sede, fornecedor de motor e destaques de GP em 2012 são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
       "photos": [],
       "sources": [
         {
           "title": "2012 Constructor Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/2012/team",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "2012 Race Results",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/2012/races",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "2012 Driver Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/2012/drivers",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "2012 F1 World Championship",
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/2012-f1-world-championship/",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         }
       ]
     },
@@ -228,48 +261,59 @@
       "identity_override": {
         "official_name": "Mercedes",
         "base": "Brackley, Alemanha",
-        "engine": "Aguardando ficha técnica primária acessível"
+        "engine": "Mercedes (especificação detalhada pendente de ficha técnica)"
       },
       "headline": "Mercedes encerra o Campeonato de Construtores de 2012 na 5ª posição com 142 ponto(s).",
       "sections": {
-        "context": "Temporada de 20 etapa(s) do Campeonato de Construtores da Fórmula 1 em 2012. Mercedes integrou a classificação oficial de construtores da temporada com pontuação positiva.",
-        "preparation": "A equipe disputou a temporada de 2012 (20 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
-        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 2012 aguardam vinculação a ficha técnica primária acessível.",
-        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 2012 destacaram-se Nico Rosberg (93 pts, 1 vitória(s)), Michael Schumacher (49 pts, 0 vitória(s)). No balanço oficial da equipe em 2012, somou 142 ponto(s), 1 vitória(s) e 3 pódio(s).",
+        "context": "Na temporada de 2012 (20 etapa(s) no calendário), Mercedes (sediada em Brackley, Alemanha) integrou o Campeonato Mundial de Construtores com propulsores Mercedes, encerrando na 5ª colocação com 142 ponto(s).",
+        "preparation": "A operação de 2012 concentrou-se nas 20 etapa(s) disputadas pela equipe ao longo de um campeonato de 20 Grandes Prêmios, utilizando fornecimento de motores Mercedes.",
+        "technical": "Fornecedor de motor registrado para 2012: Mercedes. Especificações detalhadas de chassi, projetistas e evolução aerodinâmica permanecem pendentes de vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "A formação de pilotos da Mercedes em 2012 contou com Michael Schumacher (49 pts, 0 vitória(s)); Nico Rosberg (93 pts, 1 vitória(s)). Etapa 3 (Shanghai International Circuit): vitória de Nico Rosberg (25 ponto(s)). No balanço consolidado da temporada, a equipe registrou 1 vitória(s), 3 pódio(s) e 142 ponto(s).",
         "campaign_highlights": [
           {
-            "gp": "Campeonato de Construtores de 2012",
-            "summary": "5º lugar com 142 ponto(s), 1 vitória(s) e 3 pódio(s) na temporada (20 etapa(s) no calendário)."
+            "round": 3,
+            "gp": "Chinese Grand Prix",
+            "summary": "Etapa 3 (Shanghai International Circuit): vitória de Nico Rosberg (25 ponto(s))."
+          },
+          {
+            "round": 6,
+            "gp": "Monaco Grand Prix",
+            "summary": "Etapa 6 (Circuit de Monaco): pódio em 2º lugar com Nico Rosberg (18 ponto(s))."
+          },
+          {
+            "round": 8,
+            "gp": "European Grand Prix",
+            "summary": "Etapa 8 (Valencia Street Circuit): pódio em 3º lugar com Michael Schumacher (15 ponto(s))."
           }
         ],
-        "legacy": "Mercedes finalizou a temporada de 2012 na 5ª colocação do Campeonato de Construtores com 142 ponto(s)."
+        "legacy": "A campanha de 2012 consolidou a 5ª posição de Mercedes entre os construtores (142 ponto(s), 1 vitória(s) e 3 pódio(s)), servindo de referência estatística para a trajetória da equipe na década."
       },
-      "editorial_notes": "Registro em status partial: posição (5º), pontos (142), vitórias (1) e pódios (3) em 2012 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "editorial_notes": "Registro em status partial: posição (5º), pontos (142), vitórias (1), pódios (3), pilotos, sede, fornecedor de motor e destaques de GP em 2012 são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
       "photos": [],
       "sources": [
         {
           "title": "2012 Constructor Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/2012/team",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "2012 Race Results",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/2012/races",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "2012 Driver Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/2012/drivers",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "2012 F1 World Championship",
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/2012-f1-world-championship/",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         }
       ]
     },
@@ -280,48 +324,59 @@
       "identity_override": {
         "official_name": "Sauber",
         "base": "Hinwil, Suíça",
-        "engine": "Aguardando ficha técnica primária acessível"
+        "engine": "Ferrari (especificação detalhada pendente de ficha técnica)"
       },
       "headline": "Sauber encerra o Campeonato de Construtores de 2012 na 6ª posição com 126 ponto(s).",
       "sections": {
-        "context": "Temporada de 20 etapa(s) do Campeonato de Construtores da Fórmula 1 em 2012. Sauber integrou a classificação oficial de construtores da temporada com pontuação positiva.",
-        "preparation": "A equipe disputou a temporada de 2012 (20 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
-        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 2012 aguardam vinculação a ficha técnica primária acessível.",
-        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 2012 destacaram-se Sergio Perez (66 pts, 0 vitória(s)), Kamui Kobayashi (60 pts, 0 vitória(s)). No balanço oficial da equipe em 2012, somou 126 ponto(s), 0 vitória(s) e 4 pódio(s).",
+        "context": "Na temporada de 2012 (20 etapa(s) no calendário), Sauber (sediada em Hinwil, Suíça) integrou o Campeonato Mundial de Construtores com propulsores Ferrari, encerrando na 6ª colocação com 126 ponto(s).",
+        "preparation": "A operação de 2012 concentrou-se nas 20 etapa(s) disputadas pela equipe ao longo de um campeonato de 20 Grandes Prêmios, utilizando fornecimento de motores Ferrari.",
+        "technical": "Fornecedor de motor registrado para 2012: Ferrari. Especificações detalhadas de chassi, projetistas e evolução aerodinâmica permanecem pendentes de vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "A formação de pilotos da Sauber em 2012 contou com Kamui Kobayashi (60 pts, 0 vitória(s)); Sergio Perez (66 pts, 0 vitória(s)). Etapa 2 (Sepang International Circuit): pódio em 2º lugar com Sergio Perez (18 ponto(s)). No balanço consolidado da temporada, a equipe registrou 0 vitória(s), 4 pódio(s) e 126 ponto(s).",
         "campaign_highlights": [
           {
-            "gp": "Campeonato de Construtores de 2012",
-            "summary": "6º lugar com 126 ponto(s), 0 vitória(s) e 4 pódio(s) na temporada (20 etapa(s) no calendário)."
+            "round": 2,
+            "gp": "Malaysian Grand Prix",
+            "summary": "Etapa 2 (Sepang International Circuit): pódio em 2º lugar com Sergio Perez (18 ponto(s))."
+          },
+          {
+            "round": 13,
+            "gp": "Italian Grand Prix",
+            "summary": "Etapa 13 (Autodromo Nazionale di Monza): pódio em 2º lugar com Sergio Perez (18 ponto(s))."
+          },
+          {
+            "round": 7,
+            "gp": "Canadian Grand Prix",
+            "summary": "Etapa 7 (Circuit Gilles Villeneuve): pódio em 3º lugar com Sergio Perez (15 ponto(s))."
           }
         ],
-        "legacy": "Sauber finalizou a temporada de 2012 na 6ª colocação do Campeonato de Construtores com 126 ponto(s)."
+        "legacy": "A campanha de 2012 consolidou a 6ª posição de Sauber entre os construtores (126 ponto(s), 0 vitória(s) e 4 pódio(s)), servindo de referência estatística para a trajetória da equipe na década."
       },
-      "editorial_notes": "Registro em status partial: posição (6º), pontos (126), vitórias (0) e pódios (4) em 2012 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "editorial_notes": "Registro em status partial: posição (6º), pontos (126), vitórias (0), pódios (4), pilotos, sede, fornecedor de motor e destaques de GP em 2012 são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
       "photos": [],
       "sources": [
         {
           "title": "2012 Constructor Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/2012/team",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "2012 Race Results",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/2012/races",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "2012 Driver Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/2012/drivers",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "2012 F1 World Championship",
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/2012-f1-world-championship/",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         }
       ]
     },
@@ -332,48 +387,59 @@
       "identity_override": {
         "official_name": "Force India",
         "base": "Silverstone, Reino Unido",
-        "engine": "Aguardando ficha técnica primária acessível"
+        "engine": "Mercedes (especificação detalhada pendente de ficha técnica)"
       },
       "headline": "Force India encerra o Campeonato de Construtores de 2012 na 7ª posição com 109 ponto(s).",
       "sections": {
-        "context": "Temporada de 20 etapa(s) do Campeonato de Construtores da Fórmula 1 em 2012. Force India integrou a classificação oficial de construtores da temporada com pontuação positiva.",
-        "preparation": "A equipe disputou a temporada de 2012 (20 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
-        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 2012 aguardam vinculação a ficha técnica primária acessível.",
-        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 2012 destacaram-se Nico Hulkenberg (63 pts, 0 vitória(s)), Paul di Resta (46 pts, 0 vitória(s)). No balanço oficial da equipe em 2012, somou 109 ponto(s), 0 vitória(s) e 0 pódio(s).",
+        "context": "Na temporada de 2012 (20 etapa(s) no calendário), Force India (sediada em Silverstone, Reino Unido) integrou o Campeonato Mundial de Construtores com propulsores Mercedes, encerrando na 7ª colocação com 109 ponto(s).",
+        "preparation": "A operação de 2012 concentrou-se nas 20 etapa(s) disputadas pela equipe ao longo de um campeonato de 20 Grandes Prêmios, utilizando fornecimento de motores Mercedes.",
+        "technical": "Fornecedor de motor registrado para 2012: Mercedes. Especificações detalhadas de chassi, projetistas e evolução aerodinâmica permanecem pendentes de vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "A formação de pilotos da Force India em 2012 contou com Paul di Resta (46 pts, 0 vitória(s)); Nico Hulkenberg (63 pts, 0 vitória(s)). Etapa 12 (Circuit de Spa-Francorchamps): melhor resultado na etapa com Nico Hulkenberg em 4º lugar (12 ponto(s)). No balanço consolidado da temporada, a equipe registrou 0 vitória(s), 0 pódio(s) e 109 ponto(s).",
         "campaign_highlights": [
           {
-            "gp": "Campeonato de Construtores de 2012",
-            "summary": "7º lugar com 109 ponto(s), 0 vitória(s) e 0 pódio(s) na temporada (20 etapa(s) no calendário)."
+            "round": 12,
+            "gp": "Belgian Grand Prix",
+            "summary": "Etapa 12 (Circuit de Spa-Francorchamps): melhor resultado na etapa com Nico Hulkenberg em 4º lugar (12 ponto(s))."
+          },
+          {
+            "round": 14,
+            "gp": "Singapore Grand Prix",
+            "summary": "Etapa 14 (Marina Bay Street Circuit): melhor resultado na etapa com Paul di Resta em 4º lugar (12 ponto(s))."
+          },
+          {
+            "round": 8,
+            "gp": "European Grand Prix",
+            "summary": "Etapa 8 (Valencia Street Circuit): melhor resultado na etapa com Nico Hulkenberg em 5º lugar (10 ponto(s))."
           }
         ],
-        "legacy": "Force India finalizou a temporada de 2012 na 7ª colocação do Campeonato de Construtores com 109 ponto(s)."
+        "legacy": "A campanha de 2012 consolidou a 7ª posição de Force India entre os construtores (109 ponto(s), 0 vitória(s) e 0 pódio(s)), servindo de referência estatística para a trajetória da equipe na década."
       },
-      "editorial_notes": "Registro em status partial: posição (7º), pontos (109), vitórias (0) e pódios (0) em 2012 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "editorial_notes": "Registro em status partial: posição (7º), pontos (109), vitórias (0), pódios (0), pilotos, sede, fornecedor de motor e destaques de GP em 2012 são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
       "photos": [],
       "sources": [
         {
           "title": "2012 Constructor Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/2012/team",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "2012 Race Results",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/2012/races",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "2012 Driver Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/2012/drivers",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "2012 F1 World Championship",
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/2012-f1-world-championship/",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         }
       ]
     },
@@ -384,48 +450,59 @@
       "identity_override": {
         "official_name": "Williams",
         "base": "Grove, Reino Unido",
-        "engine": "Aguardando ficha técnica primária acessível"
+        "engine": "Renault (especificação detalhada pendente de ficha técnica)"
       },
       "headline": "Williams encerra o Campeonato de Construtores de 2012 na 8ª posição com 76 ponto(s).",
       "sections": {
-        "context": "Temporada de 20 etapa(s) do Campeonato de Construtores da Fórmula 1 em 2012. Williams integrou a classificação oficial de construtores da temporada com pontuação positiva.",
-        "preparation": "A equipe disputou a temporada de 2012 (20 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
-        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 2012 aguardam vinculação a ficha técnica primária acessível.",
-        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 2012 destacaram-se Pastor Maldonado (45 pts, 1 vitória(s)), Bruno Senna (31 pts, 0 vitória(s)). No balanço oficial da equipe em 2012, somou 76 ponto(s), 1 vitória(s) e 1 pódio(s).",
+        "context": "Na temporada de 2012 (20 etapa(s) no calendário), Williams (sediada em Grove, Reino Unido) integrou o Campeonato Mundial de Construtores com propulsores Renault, encerrando na 8ª colocação com 76 ponto(s).",
+        "preparation": "A operação de 2012 concentrou-se nas 20 etapa(s) disputadas pela equipe ao longo de um campeonato de 20 Grandes Prêmios, utilizando fornecimento de motores Renault.",
+        "technical": "Fornecedor de motor registrado para 2012: Renault. Especificações detalhadas de chassi, projetistas e evolução aerodinâmica permanecem pendentes de vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "A formação de pilotos da Williams em 2012 contou com Bruno Senna (31 pts, 0 vitória(s)); Pastor Maldonado (45 pts, 1 vitória(s)). Etapa 5 (Circuit de Barcelona-Catalunya): vitória de Pastor Maldonado (25 ponto(s)). No balanço consolidado da temporada, a equipe registrou 1 vitória(s), 1 pódio(s) e 76 ponto(s).",
         "campaign_highlights": [
           {
-            "gp": "Campeonato de Construtores de 2012",
-            "summary": "8º lugar com 76 ponto(s), 1 vitória(s) e 1 pódio(s) na temporada (20 etapa(s) no calendário)."
+            "round": 5,
+            "gp": "Spanish Grand Prix",
+            "summary": "Etapa 5 (Circuit de Barcelona-Catalunya): vitória de Pastor Maldonado (25 ponto(s))."
+          },
+          {
+            "round": 18,
+            "gp": "Abu Dhabi Grand Prix",
+            "summary": "Etapa 18 (Yas Marina Circuit): melhor resultado na etapa com Pastor Maldonado em 5º lugar (10 ponto(s))."
+          },
+          {
+            "round": 2,
+            "gp": "Malaysian Grand Prix",
+            "summary": "Etapa 2 (Sepang International Circuit): melhor resultado na etapa com Bruno Senna em 6º lugar (8 ponto(s))."
           }
         ],
-        "legacy": "Williams finalizou a temporada de 2012 na 8ª colocação do Campeonato de Construtores com 76 ponto(s)."
+        "legacy": "A campanha de 2012 consolidou a 8ª posição de Williams entre os construtores (76 ponto(s), 1 vitória(s) e 1 pódio(s)), servindo de referência estatística para a trajetória da equipe na década."
       },
-      "editorial_notes": "Registro em status partial: posição (8º), pontos (76), vitórias (1) e pódios (1) em 2012 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "editorial_notes": "Registro em status partial: posição (8º), pontos (76), vitórias (1), pódios (1), pilotos, sede, fornecedor de motor e destaques de GP em 2012 são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
       "photos": [],
       "sources": [
         {
           "title": "2012 Constructor Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/2012/team",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "2012 Race Results",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/2012/races",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "2012 Driver Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/2012/drivers",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "2012 F1 World Championship",
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/2012-f1-world-championship/",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         }
       ]
     },
@@ -436,48 +513,59 @@
       "identity_override": {
         "official_name": "Toro Rosso",
         "base": "Faenza, Itália",
-        "engine": "Aguardando ficha técnica primária acessível"
+        "engine": "Ferrari (especificação detalhada pendente de ficha técnica)"
       },
       "headline": "Toro Rosso encerra o Campeonato de Construtores de 2012 na 9ª posição com 26 ponto(s).",
       "sections": {
-        "context": "Temporada de 20 etapa(s) do Campeonato de Construtores da Fórmula 1 em 2012. Toro Rosso integrou a classificação oficial de construtores da temporada com pontuação positiva.",
-        "preparation": "A equipe disputou a temporada de 2012 (20 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
-        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 2012 aguardam vinculação a ficha técnica primária acessível.",
-        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 2012 destacaram-se Jean-Éric Vergne (16 pts, 0 vitória(s)), Daniel Ricciardo (10 pts, 0 vitória(s)). No balanço oficial da equipe em 2012, somou 26 ponto(s), 0 vitória(s) e 0 pódio(s).",
+        "context": "Na temporada de 2012 (20 etapa(s) no calendário), Toro Rosso (sediada em Faenza, Itália) integrou o Campeonato Mundial de Construtores com propulsores Ferrari, encerrando na 9ª colocação com 26 ponto(s).",
+        "preparation": "A operação de 2012 concentrou-se nas 20 etapa(s) disputadas pela equipe ao longo de um campeonato de 20 Grandes Prêmios, utilizando fornecimento de motores Ferrari.",
+        "technical": "Fornecedor de motor registrado para 2012: Ferrari. Especificações detalhadas de chassi, projetistas e evolução aerodinâmica permanecem pendentes de vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "A formação de pilotos da Toro Rosso em 2012 contou com Daniel Ricciardo (10 pts, 0 vitória(s)); Jean-Éric Vergne (16 pts, 0 vitória(s)). Etapa 2 (Sepang International Circuit): melhor resultado na etapa com Jean-Éric Vergne em 8º lugar (4 ponto(s)). No balanço consolidado da temporada, a equipe registrou 0 vitória(s), 0 pódio(s) e 26 ponto(s).",
         "campaign_highlights": [
           {
-            "gp": "Campeonato de Construtores de 2012",
-            "summary": "9º lugar com 26 ponto(s), 0 vitória(s) e 0 pódio(s) na temporada (20 etapa(s) no calendário)."
+            "round": 2,
+            "gp": "Malaysian Grand Prix",
+            "summary": "Etapa 2 (Sepang International Circuit): melhor resultado na etapa com Jean-Éric Vergne em 8º lugar (4 ponto(s))."
+          },
+          {
+            "round": 12,
+            "gp": "Belgian Grand Prix",
+            "summary": "Etapa 12 (Circuit de Spa-Francorchamps): melhor resultado na etapa com Jean-Éric Vergne em 8º lugar (4 ponto(s))."
+          },
+          {
+            "round": 16,
+            "gp": "Korean Grand Prix",
+            "summary": "Etapa 16 (Korean International Circuit): melhor resultado na etapa com Jean-Éric Vergne em 8º lugar (4 ponto(s))."
           }
         ],
-        "legacy": "Toro Rosso finalizou a temporada de 2012 na 9ª colocação do Campeonato de Construtores com 26 ponto(s)."
+        "legacy": "A campanha de 2012 consolidou a 9ª posição de Toro Rosso entre os construtores (26 ponto(s), 0 vitória(s) e 0 pódio(s)), servindo de referência estatística para a trajetória da equipe na década."
       },
-      "editorial_notes": "Registro em status partial: posição (9º), pontos (26), vitórias (0) e pódios (0) em 2012 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "editorial_notes": "Registro em status partial: posição (9º), pontos (26), vitórias (0), pódios (0), pilotos, sede, fornecedor de motor e destaques de GP em 2012 são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
       "photos": [],
       "sources": [
         {
           "title": "2012 Constructor Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/2012/team",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "2012 Race Results",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/2012/races",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "2012 Driver Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/2012/drivers",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "2012 F1 World Championship",
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/2012-f1-world-championship/",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         }
       ]
     },
@@ -488,48 +576,48 @@
       "identity_override": {
         "official_name": "Caterham",
         "base": "Leafield, Reino Unido",
-        "engine": "Aguardando ficha técnica primária acessível"
+        "engine": "Renault (especificação detalhada pendente de ficha técnica)"
       },
       "headline": "Caterham encerra o Campeonato de Construtores de 2012 na 10ª posição com 0 ponto(s).",
       "sections": {
-        "context": "Temporada de 20 etapa(s) do Campeonato de Construtores da Fórmula 1 em 2012. Caterham integrou a classificação oficial de construtores da temporada sem pontuar na classificação oficial (0 ponto(s)).",
-        "preparation": "A equipe disputou a temporada de 2012 (20 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
-        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 2012 aguardam vinculação a ficha técnica primária acessível.",
-        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 2012 destacaram-se Vitaly Petrov (0 pts, 0 vitória(s)), Heikki Kovalainen (0 pts, 0 vitória(s)). No balanço oficial da equipe em 2012, somou 0 ponto(s), 0 vitória(s) e 0 pódio(s).",
+        "context": "Na temporada de 2012 (20 etapa(s) no calendário), Caterham (sediada em Leafield, Reino Unido) figurou na tabela oficial de construtores com propulsores Renault, concluindo a campanha na 10ª posição sem somar pontos.",
+        "preparation": "A operação de 2012 concentrou-se nas 20 etapa(s) disputadas pela equipe ao longo de um campeonato de 20 Grandes Prêmios, utilizando fornecimento de motores Renault.",
+        "technical": "Fornecedor de motor registrado para 2012: Renault. Especificações detalhadas de chassi, projetistas e evolução aerodinâmica permanecem pendentes de vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "A formação de pilotos da Caterham em 2012 contou com Vitaly Petrov (0 pts, 0 vitória(s)); Heikki Kovalainen (0 pts, 0 vitória(s)). 10º lugar com 0 ponto(s), 0 vitória(s) e 0 pódio(s) na temporada (20 etapa(s) no calendário). No balanço consolidado da temporada, a equipe registrou 0 vitória(s), 0 pódio(s) e 0 ponto(s).",
         "campaign_highlights": [
           {
             "gp": "Campeonato de Construtores de 2012",
             "summary": "10º lugar com 0 ponto(s), 0 vitória(s) e 0 pódio(s) na temporada (20 etapa(s) no calendário)."
           }
         ],
-        "legacy": "Caterham finalizou a temporada de 2012 na 10ª colocação do Campeonato de Construtores com 0 ponto(s)."
+        "legacy": "Embora sem pontuação positiva em 2012 (10º em 20 etapa(s)), a participação de Caterham permanece documentada na tabela oficial de construtores da temporada."
       },
-      "editorial_notes": "Registro em status partial: posição (10º), pontos (0), vitórias (0) e pódios (0) em 2012 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "editorial_notes": "Registro em status partial: posição (10º), pontos (0), vitórias (0), pódios (0), pilotos, sede, fornecedor de motor e destaques de GP em 2012 são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
       "photos": [],
       "sources": [
         {
           "title": "2012 Constructor Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/2012/team",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "2012 Race Results",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/2012/races",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "2012 Driver Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/2012/drivers",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "2012 F1 World Championship",
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/2012-f1-world-championship/",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         }
       ]
     },
@@ -540,48 +628,48 @@
       "identity_override": {
         "official_name": "Marussia",
         "base": "Banbury, Reino Unido",
-        "engine": "Aguardando ficha técnica primária acessível"
+        "engine": "Cosworth (especificação detalhada pendente de ficha técnica)"
       },
       "headline": "Marussia encerra o Campeonato de Construtores de 2012 na 11ª posição com 0 ponto(s).",
       "sections": {
-        "context": "Temporada de 20 etapa(s) do Campeonato de Construtores da Fórmula 1 em 2012. Marussia integrou a classificação oficial de construtores da temporada sem pontuar na classificação oficial (0 ponto(s)).",
-        "preparation": "A equipe disputou a temporada de 2012 (20 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
-        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 2012 aguardam vinculação a ficha técnica primária acessível.",
-        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 2012 destacaram-se Timo Glock (0 pts, 0 vitória(s)), Charles Pic (0 pts, 0 vitória(s)). No balanço oficial da equipe em 2012, somou 0 ponto(s), 0 vitória(s) e 0 pódio(s).",
+        "context": "Na temporada de 2012 (20 etapa(s) no calendário), Marussia (sediada em Banbury, Reino Unido) figurou na tabela oficial de construtores com propulsores Cosworth, concluindo a campanha na 11ª posição sem somar pontos.",
+        "preparation": "A operação de 2012 concentrou-se nas 20 etapa(s) disputadas pela equipe ao longo de um campeonato de 20 Grandes Prêmios, utilizando fornecimento de motores Cosworth.",
+        "technical": "Fornecedor de motor registrado para 2012: Cosworth. Especificações detalhadas de chassi, projetistas e evolução aerodinâmica permanecem pendentes de vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "A formação de pilotos da Marussia em 2012 contou com Timo Glock (0 pts, 0 vitória(s)); Charles Pic (0 pts, 0 vitória(s)). 11º lugar com 0 ponto(s), 0 vitória(s) e 0 pódio(s) na temporada (20 etapa(s) no calendário). No balanço consolidado da temporada, a equipe registrou 0 vitória(s), 0 pódio(s) e 0 ponto(s).",
         "campaign_highlights": [
           {
             "gp": "Campeonato de Construtores de 2012",
             "summary": "11º lugar com 0 ponto(s), 0 vitória(s) e 0 pódio(s) na temporada (20 etapa(s) no calendário)."
           }
         ],
-        "legacy": "Marussia finalizou a temporada de 2012 na 11ª colocação do Campeonato de Construtores com 0 ponto(s)."
+        "legacy": "Embora sem pontuação positiva em 2012 (11º em 20 etapa(s)), a participação de Marussia permanece documentada na tabela oficial de construtores da temporada."
       },
-      "editorial_notes": "Registro em status partial: posição (11º), pontos (0), vitórias (0) e pódios (0) em 2012 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "editorial_notes": "Registro em status partial: posição (11º), pontos (0), vitórias (0), pódios (0), pilotos, sede, fornecedor de motor e destaques de GP em 2012 são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
       "photos": [],
       "sources": [
         {
           "title": "2012 Constructor Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/2012/team",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "2012 Race Results",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/2012/races",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "2012 Driver Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/2012/drivers",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "2012 F1 World Championship",
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/2012-f1-world-championship/",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         }
       ]
     },
@@ -592,48 +680,48 @@
       "identity_override": {
         "official_name": "HRT",
         "base": "Madrid, Espanha",
-        "engine": "Aguardando ficha técnica primária acessível"
+        "engine": "Cosworth (especificação detalhada pendente de ficha técnica)"
       },
       "headline": "HRT encerra o Campeonato de Construtores de 2012 na 12ª posição com 0 ponto(s).",
       "sections": {
-        "context": "Temporada de 20 etapa(s) do Campeonato de Construtores da Fórmula 1 em 2012. HRT integrou a classificação oficial de construtores da temporada sem pontuar na classificação oficial (0 ponto(s)).",
-        "preparation": "A equipe disputou a temporada de 2012 (20 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
-        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 2012 aguardam vinculação a ficha técnica primária acessível.",
-        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 2012 destacaram-se Narain Karthikeyan (0 pts, 0 vitória(s)), Pedro de la Rosa (0 pts, 0 vitória(s)). No balanço oficial da equipe em 2012, somou 0 ponto(s), 0 vitória(s) e 0 pódio(s).",
+        "context": "Na temporada de 2012 (20 etapa(s) no calendário), HRT (sediada em Madrid, Espanha) figurou na tabela oficial de construtores com propulsores Cosworth, concluindo a campanha na 12ª posição sem somar pontos.",
+        "preparation": "A operação de 2012 concentrou-se nas 19 etapa(s) disputadas pela equipe ao longo de um campeonato de 20 Grandes Prêmios, utilizando fornecimento de motores Cosworth.",
+        "technical": "Fornecedor de motor registrado para 2012: Cosworth. Especificações detalhadas de chassi, projetistas e evolução aerodinâmica permanecem pendentes de vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "A formação de pilotos da HRT em 2012 contou com Narain Karthikeyan (0 pts, 0 vitória(s)); Pedro de la Rosa (0 pts, 0 vitória(s)). 12º lugar com 0 ponto(s), 0 vitória(s) e 0 pódio(s) na temporada (20 etapa(s) no calendário). No balanço consolidado da temporada, a equipe registrou 0 vitória(s), 0 pódio(s) e 0 ponto(s).",
         "campaign_highlights": [
           {
             "gp": "Campeonato de Construtores de 2012",
             "summary": "12º lugar com 0 ponto(s), 0 vitória(s) e 0 pódio(s) na temporada (20 etapa(s) no calendário)."
           }
         ],
-        "legacy": "HRT finalizou a temporada de 2012 na 12ª colocação do Campeonato de Construtores com 0 ponto(s)."
+        "legacy": "Embora sem pontuação positiva em 2012 (12º em 19 etapa(s)), a participação de HRT permanece documentada na tabela oficial de construtores da temporada."
       },
-      "editorial_notes": "Registro em status partial: posição (12º), pontos (0), vitórias (0) e pódios (0) em 2012 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "editorial_notes": "Registro em status partial: posição (12º), pontos (0), vitórias (0), pódios (0), pilotos, sede, fornecedor de motor e destaques de GP em 2012 são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
       "photos": [],
       "sources": [
         {
           "title": "2012 Constructor Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/2012/team",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "2012 Race Results",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/2012/races",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "2012 Driver Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/2012/drivers",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "2012 F1 World Championship",
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/2012-f1-world-championship/",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         }
       ]
     }

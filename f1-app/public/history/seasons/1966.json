@@ -78,48 +78,65 @@
       "identity_override": {
         "official_name": "Scuderia Ferrari",
         "base": "Maranello, Itália",
-        "engine": "Aguardando ficha técnica primária acessível"
+        "engine": "Ferrari (especificação detalhada pendente de ficha técnica)"
       },
       "headline": "Scuderia Ferrari encerra o Campeonato de Construtores de 1966 na 2ª posição com 31 ponto(s).",
       "sections": {
-        "context": "Temporada de 9 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1966. Scuderia Ferrari constou na classificação oficial de construtores da temporada com pontuação positiva.",
-        "preparation": "A equipe registrou participação vinculada ao calendário de 1966 (9 etapa(s) oficial(is)) no Campeonato de Construtores.",
-        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1966 aguardam vinculação a ficha técnica primária acessível.",
-        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1966 destacaram-se Mike Parkes (12 pts, 0 vitória(s)), Lorenzo Bandini (12 pts, 0 vitória(s)), Ludovico Scarfiotti (9 pts, 1 vitória(s)), Giancarlo Baghetti (0 pts, 0 vitória(s)). No balanço oficial da equipe em 1966, somou 31 ponto(s), 2 vitória(s) e 6 pódio(s).",
+        "context": "Na temporada de 1966 (9 etapa(s) no calendário), Scuderia Ferrari (sediada em Maranello, Itália) integrou o Campeonato Mundial de Construtores com propulsores Ferrari, encerrando na 2ª colocação com 31 ponto(s).",
+        "preparation": "A operação de 1966 concentrou-se nas 7 etapa(s) disputadas pela equipe ao longo de um campeonato de 9 Grandes Prêmios, utilizando fornecimento de motores Ferrari.",
+        "technical": "Fornecedor de motor registrado para 1966: Ferrari. Especificações detalhadas de chassi, projetistas e evolução aerodinâmica permanecem pendentes de vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "A formação de pilotos da Scuderia Ferrari em 1966 contou com Lorenzo Bandini (12 pts, 0 vitória(s)); John Surtees; Mike Parkes (12 pts, 0 vitória(s)); Ludovico Scarfiotti (9 pts, 1 vitória(s)); Giancarlo Baghetti (0 pts, 0 vitória(s)). Etapa 2 (Circuit de Spa-Francorchamps): vitória de John Surtees (9 ponto(s)). No balanço consolidado da temporada, a equipe registrou 2 vitória(s), 6 pódio(s) e 31 ponto(s).",
         "campaign_highlights": [
           {
-            "gp": "Campeonato de Construtores de 1966",
-            "summary": "2º lugar com 31 ponto(s), 2 vitória(s) e 6 pódio(s) na temporada (9 etapa(s) no calendário)."
+            "round": 2,
+            "gp": "Belgian Grand Prix",
+            "summary": "Etapa 2 (Circuit de Spa-Francorchamps): vitória de John Surtees (9 ponto(s))."
+          },
+          {
+            "round": 7,
+            "gp": "Italian Grand Prix",
+            "summary": "Etapa 7 (Autodromo Nazionale di Monza): vitória de Ludovico Scarfiotti (9 ponto(s))."
+          },
+          {
+            "round": 1,
+            "gp": "Monaco Grand Prix",
+            "summary": "Etapa 1 (Circuit de Monaco): pódio em 2º lugar com Lorenzo Bandini (6 ponto(s))."
           }
         ],
-        "legacy": "Scuderia Ferrari finalizou a temporada de 1966 na 2ª colocação do Campeonato de Construtores com 31 ponto(s)."
+        "legacy": "A campanha de 1966 consolidou a 2ª posição de Scuderia Ferrari entre os construtores (31 ponto(s), 2 vitória(s) e 6 pódio(s)), servindo de referência estatística para a trajetória da equipe na década."
       },
-      "editorial_notes": "Registro em status partial: posição (2º), pontos (31), vitórias (2) e pódios (6) em 1966 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "editorial_notes": "Registro em status partial: posição (2º), pontos (31), vitórias (2), pódios (6), pilotos, sede, fornecedor de motor e destaques de GP em 1966 são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
       "photos": [],
       "sources": [
         {
           "title": "1966 Constructor Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1966/team",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1966 Race Results",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1966/races",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1966 Driver Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1966/drivers",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1966 F1 World Championship",
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/1966-f1-world-championship/",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1966 F1 Results & Entries",
+          "publisher": "OldRacingCars",
+          "url": "https://www.oldracingcars.com/f1/results/1966/",
+          "accessed_at": "2026-12-29"
         }
       ]
     },
@@ -134,44 +151,61 @@
       },
       "headline": "Cooper Car Company encerra o Campeonato de Construtores de 1966 na 3ª posição com 30 ponto(s).",
       "sections": {
-        "context": "Temporada de 9 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1966. Cooper Car Company constou na classificação oficial de construtores da temporada com pontuação positiva.",
-        "preparation": "A equipe registrou participação vinculada ao calendário de 1966 (9 etapa(s) oficial(is)) no Campeonato de Construtores.",
-        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1966 aguardam vinculação a ficha técnica primária acessível.",
-        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1966 destacaram-se John Surtees (28 pts, 2 vitória(s)), Jochen Rindt (22 pts, 0 vitória(s)), Jo Siffert (3 pts, 0 vitória(s)), Jo Bonnier (1 pts, 0 vitória(s)). No balanço oficial da equipe em 1966, somou 30 ponto(s), 1 vitória(s) e 6 pódio(s).",
+        "context": "Na temporada de 1966 (9 etapa(s) no calendário), Cooper Car Company (sediada em Surbiton, Reino Unido) integrou o Campeonato Mundial de Construtores, encerrando na 3ª colocação com 30 ponto(s).",
+        "preparation": "A operação de 1966 concentrou-se nas 9 etapa(s) disputadas pela equipe ao longo de um campeonato de 9 Grandes Prêmios.",
+        "technical": "Fornecedor de motor registrado para 1966: não informado. Especificações detalhadas de chassi, projetistas e evolução aerodinâmica permanecem pendentes de vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "A formação de pilotos da Cooper Car Company em 1966 contou com Richie Ginther; Guy Ligier (0 pts, 0 vitória(s)); Jo Bonnier (1 pts, 0 vitória(s)); Jochen Rindt (22 pts, 0 vitória(s)); Chris Amon (0 pts, 0 vitória(s)); Jo Siffert (3 pts, 0 vitória(s)); John Surtees (28 pts, 2 vitória(s)); Chris Lawrence (0 pts, 0 vitória(s)); Moisés Solana (0 pts, 0 vitória(s)). Etapa 9 (Autódromo Hermanos Rodríguez): vitória de John Surtees (9 ponto(s)). No balanço consolidado da temporada, a equipe registrou 1 vitória(s), 6 pódio(s) e 30 ponto(s).",
         "campaign_highlights": [
           {
-            "gp": "Campeonato de Construtores de 1966",
-            "summary": "3º lugar com 30 ponto(s), 1 vitória(s) e 6 pódio(s) na temporada (9 etapa(s) no calendário)."
+            "round": 9,
+            "gp": "Mexican Grand Prix",
+            "summary": "Etapa 9 (Autódromo Hermanos Rodríguez): vitória de John Surtees (9 ponto(s))."
+          },
+          {
+            "round": 2,
+            "gp": "Belgian Grand Prix",
+            "summary": "Etapa 2 (Circuit de Spa-Francorchamps): pódio em 2º lugar com Jochen Rindt (6 ponto(s))."
+          },
+          {
+            "round": 6,
+            "gp": "German Grand Prix",
+            "summary": "Etapa 6 (Nürburgring): pódio em 2º lugar com John Surtees (6 ponto(s))."
           }
         ],
-        "legacy": "Cooper Car Company finalizou a temporada de 1966 na 3ª colocação do Campeonato de Construtores com 30 ponto(s)."
+        "legacy": "A campanha de 1966 consolidou a 3ª posição de Cooper Car Company entre os construtores (30 ponto(s), 1 vitória(s) e 6 pódio(s)), servindo de referência estatística para a trajetória da equipe na década."
       },
-      "editorial_notes": "Registro em status partial: posição (3º), pontos (30), vitórias (1) e pódios (6) em 1966 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "editorial_notes": "Registro em status partial: posição (3º), pontos (30), vitórias (1), pódios (6), pilotos, sede e destaques de GP em 1966 são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
       "photos": [],
       "sources": [
         {
           "title": "1966 Constructor Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1966/team",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1966 Race Results",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1966/races",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1966 Driver Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1966/drivers",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1966 F1 World Championship",
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/1966-f1-world-championship/",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1966 F1 Results & Entries",
+          "publisher": "OldRacingCars",
+          "url": "https://www.oldracingcars.com/f1/results/1966/",
+          "accessed_at": "2026-12-29"
         }
       ]
     },
@@ -182,48 +216,65 @@
       "identity_override": {
         "official_name": "British Racing Motors",
         "base": "Bourne, Reino Unido",
-        "engine": "Aguardando ficha técnica primária acessível"
+        "engine": "BRM (especificação detalhada pendente de ficha técnica)"
       },
       "headline": "British Racing Motors encerra o Campeonato de Construtores de 1966 na 4ª posição com 22 ponto(s).",
       "sections": {
-        "context": "Temporada de 9 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1966. British Racing Motors constou na classificação oficial de construtores da temporada com pontuação positiva.",
-        "preparation": "A equipe registrou participação vinculada ao calendário de 1966 (9 etapa(s) oficial(is)) no Campeonato de Construtores.",
-        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1966 aguardam vinculação a ficha técnica primária acessível.",
-        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1966 destacaram-se Graham Hill (17 pts, 0 vitória(s)), Jackie Stewart (14 pts, 1 vitória(s)), Innes Ireland (0 pts, 0 vitória(s)), Vic Wilson (0 pts, 0 vitória(s)). No balanço oficial da equipe em 1966, somou 22 ponto(s), 1 vitória(s) e 4 pódio(s).",
+        "context": "Na temporada de 1966 (9 etapa(s) no calendário), British Racing Motors (sediada em Bourne, Reino Unido) integrou o Campeonato Mundial de Construtores com propulsores BRM, encerrando na 4ª colocação com 22 ponto(s).",
+        "preparation": "A operação de 1966 concentrou-se nas 9 etapa(s) disputadas pela equipe ao longo de um campeonato de 9 Grandes Prêmios, utilizando fornecimento de motores BRM.",
+        "technical": "Fornecedor de motor registrado para 1966: BRM. Especificações detalhadas de chassi, projetistas e evolução aerodinâmica permanecem pendentes de vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "A formação de pilotos da British Racing Motors em 1966 contou com Jackie Stewart (14 pts, 1 vitória(s)); Graham Hill (17 pts, 0 vitória(s)); Bob Bondurant; Innes Ireland (0 pts, 0 vitória(s)); Vic Wilson (0 pts, 0 vitória(s)). Etapa 1 (Circuit de Monaco): vitória de Jackie Stewart (9 ponto(s)). No balanço consolidado da temporada, a equipe registrou 1 vitória(s), 4 pódio(s) e 22 ponto(s).",
         "campaign_highlights": [
           {
-            "gp": "Campeonato de Construtores de 1966",
-            "summary": "4º lugar com 22 ponto(s), 1 vitória(s) e 4 pódio(s) na temporada (9 etapa(s) no calendário)."
+            "round": 1,
+            "gp": "Monaco Grand Prix",
+            "summary": "Etapa 1 (Circuit de Monaco): vitória de Jackie Stewart (9 ponto(s))."
+          },
+          {
+            "round": 5,
+            "gp": "Dutch Grand Prix",
+            "summary": "Etapa 5 (Circuit Park Zandvoort): pódio em 2º lugar com Graham Hill (6 ponto(s))."
+          },
+          {
+            "round": 4,
+            "gp": "British Grand Prix",
+            "summary": "Etapa 4 (Brands Hatch): pódio em 3º lugar com Graham Hill (4 ponto(s))."
           }
         ],
-        "legacy": "British Racing Motors finalizou a temporada de 1966 na 4ª colocação do Campeonato de Construtores com 22 ponto(s)."
+        "legacy": "A campanha de 1966 consolidou a 4ª posição de British Racing Motors entre os construtores (22 ponto(s), 1 vitória(s) e 4 pódio(s)), servindo de referência estatística para a trajetória da equipe na década."
       },
-      "editorial_notes": "Registro em status partial: posição (4º), pontos (22), vitórias (1) e pódios (4) em 1966 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "editorial_notes": "Registro em status partial: posição (4º), pontos (22), vitórias (1), pódios (4), pilotos, sede, fornecedor de motor e destaques de GP em 1966 são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
       "photos": [],
       "sources": [
         {
           "title": "1966 Constructor Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1966/team",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1966 Race Results",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1966/races",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1966 Driver Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1966/drivers",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1966 F1 World Championship",
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/1966-f1-world-championship/",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1966 F1 Results & Entries",
+          "publisher": "OldRacingCars",
+          "url": "https://www.oldracingcars.com/f1/results/1966/",
+          "accessed_at": "2026-12-29"
         }
       ]
     },
@@ -234,48 +285,65 @@
       "identity_override": {
         "official_name": "Team Lotus",
         "base": "Cheshunt / Hethel, Reino Unido",
-        "engine": "Aguardando ficha técnica primária acessível"
+        "engine": "Honda (especificação detalhada pendente de ficha técnica)"
       },
       "headline": "Team Lotus encerra o Campeonato de Construtores de 1966 na 5ª posição com 18 ponto(s).",
       "sections": {
-        "context": "Temporada de 9 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1966. Team Lotus constou na classificação oficial de construtores da temporada com pontuação positiva.",
-        "preparation": "A equipe registrou participação vinculada ao calendário de 1966 (9 etapa(s) oficial(is)) no Campeonato de Construtores.",
-        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1966 aguardam vinculação a ficha técnica primária acessível.",
-        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1966 destacaram-se Jim Clark (16 pts, 1 vitória(s)), Mike Spence (4 pts, 0 vitória(s)), Peter Arundell (1 pts, 0 vitória(s)), Pedro Rodríguez (0 pts, 0 vitória(s)). No balanço oficial da equipe em 1966, somou 18 ponto(s), 1 vitória(s) e 2 pódio(s).",
+        "context": "Na temporada de 1966 (9 etapa(s) no calendário), Team Lotus (sediada em Cheshunt / Hethel, Reino Unido) integrou o Campeonato Mundial de Construtores com propulsores Honda, encerrando na 5ª colocação com 18 ponto(s).",
+        "preparation": "A operação de 1966 concentrou-se nas 9 etapa(s) disputadas pela equipe ao longo de um campeonato de 9 Grandes Prêmios, utilizando fornecimento de motores Honda.",
+        "technical": "Fornecedor de motor registrado para 1966: Honda. Especificações detalhadas de chassi, projetistas e evolução aerodinâmica permanecem pendentes de vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "A formação de pilotos da Team Lotus em 1966 contou com Jim Clark (16 pts, 1 vitória(s)); Mike Spence (4 pts, 0 vitória(s)); Pedro Rodríguez (0 pts, 0 vitória(s)); Peter Arundell (1 pts, 0 vitória(s)); Giacomo Russo (0 pts, 0 vitória(s)). Etapa 8 (Watkins Glen): vitória de Jim Clark (9 ponto(s)). No balanço consolidado da temporada, a equipe registrou 1 vitória(s), 2 pódio(s) e 18 ponto(s).",
         "campaign_highlights": [
           {
-            "gp": "Campeonato de Construtores de 1966",
-            "summary": "5º lugar com 18 ponto(s), 1 vitória(s) e 2 pódio(s) na temporada (9 etapa(s) no calendário)."
+            "round": 8,
+            "gp": "United States Grand Prix",
+            "summary": "Etapa 8 (Watkins Glen): vitória de Jim Clark (9 ponto(s))."
+          },
+          {
+            "round": 5,
+            "gp": "Dutch Grand Prix",
+            "summary": "Etapa 5 (Circuit Park Zandvoort): pódio em 3º lugar com Jim Clark (4 ponto(s))."
+          },
+          {
+            "round": 4,
+            "gp": "British Grand Prix",
+            "summary": "Etapa 4 (Brands Hatch): melhor resultado na etapa com Jim Clark em 4º lugar (3 ponto(s))."
           }
         ],
-        "legacy": "Team Lotus finalizou a temporada de 1966 na 5ª colocação do Campeonato de Construtores com 18 ponto(s)."
+        "legacy": "A campanha de 1966 consolidou a 5ª posição de Team Lotus entre os construtores (18 ponto(s), 1 vitória(s) e 2 pódio(s)), servindo de referência estatística para a trajetória da equipe na década."
       },
-      "editorial_notes": "Registro em status partial: posição (5º), pontos (18), vitórias (1) e pódios (2) em 1966 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "editorial_notes": "Registro em status partial: posição (5º), pontos (18), vitórias (1), pódios (2), pilotos, sede, fornecedor de motor e destaques de GP em 1966 são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
       "photos": [],
       "sources": [
         {
           "title": "1966 Constructor Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1966/team",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1966 Race Results",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1966/races",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1966 Driver Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1966/drivers",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1966 F1 World Championship",
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/1966-f1-world-championship/",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1966 F1 Results & Entries",
+          "publisher": "OldRacingCars",
+          "url": "https://www.oldracingcars.com/f1/results/1966/",
+          "accessed_at": "2026-12-29"
         }
       ]
     },
@@ -290,44 +358,61 @@
       },
       "headline": "Anglo American Racers (Eagle) encerra o Campeonato de Construtores de 1966 na 6ª posição com 4 ponto(s).",
       "sections": {
-        "context": "Temporada de 9 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1966. Anglo American Racers (Eagle) constou na classificação oficial de construtores da temporada com pontuação positiva.",
-        "preparation": "A equipe registrou participação vinculada ao calendário de 1966 (9 etapa(s) oficial(is)) no Campeonato de Construtores.",
-        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1966 aguardam vinculação a ficha técnica primária acessível.",
-        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1966 destacaram-se Dan Gurney (4 pts, 0 vitória(s)), Bob Bondurant (3 pts, 0 vitória(s)). No balanço oficial da equipe em 1966, somou 4 ponto(s), 0 vitória(s) e 0 pódio(s).",
+        "context": "Na temporada de 1966 (9 etapa(s) no calendário), Anglo American Racers (Eagle) (sediada em Santa Ana, EUA / Rye, Reino Unido) integrou o Campeonato Mundial de Construtores, encerrando na 6ª colocação com 4 ponto(s).",
+        "preparation": "A operação de 1966 concentrou-se nas 8 etapa(s) disputadas pela equipe ao longo de um campeonato de 9 Grandes Prêmios.",
+        "technical": "Fornecedor de motor registrado para 1966: não informado. Especificações detalhadas de chassi, projetistas e evolução aerodinâmica permanecem pendentes de vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "A formação de pilotos da Anglo American Racers (Eagle) em 1966 contou com Dan Gurney (4 pts, 0 vitória(s)); Bob Bondurant (3 pts, 0 vitória(s)). Etapa 3 (Reims-Gueux): melhor resultado na etapa com Dan Gurney em 5º lugar (2 ponto(s)). No balanço consolidado da temporada, a equipe registrou 0 vitória(s), 0 pódio(s) e 4 ponto(s).",
         "campaign_highlights": [
           {
-            "gp": "Campeonato de Construtores de 1966",
-            "summary": "6º lugar com 4 ponto(s), 0 vitória(s) e 0 pódio(s) na temporada (9 etapa(s) no calendário)."
+            "round": 3,
+            "gp": "French Grand Prix",
+            "summary": "Etapa 3 (Reims-Gueux): melhor resultado na etapa com Dan Gurney em 5º lugar (2 ponto(s))."
+          },
+          {
+            "round": 9,
+            "gp": "Mexican Grand Prix",
+            "summary": "Etapa 9 (Autódromo Hermanos Rodríguez): melhor resultado na etapa com Dan Gurney em 5º lugar (2 ponto(s))."
+          },
+          {
+            "round": 2,
+            "gp": "Belgian Grand Prix",
+            "summary": "Etapa 2 (Circuit de Spa-Francorchamps): melhor resultado na etapa com Dan Gurney em 7º lugar."
           }
         ],
-        "legacy": "Anglo American Racers (Eagle) finalizou a temporada de 1966 na 6ª colocação do Campeonato de Construtores com 4 ponto(s)."
+        "legacy": "A campanha de 1966 consolidou a 6ª posição de Anglo American Racers (Eagle) entre os construtores (4 ponto(s), 0 vitória(s) e 0 pódio(s)), servindo de referência estatística para a trajetória da equipe na década."
       },
-      "editorial_notes": "Registro em status partial: posição (6º), pontos (4), vitórias (0) e pódios (0) em 1966 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "editorial_notes": "Registro em status partial: posição (6º), pontos (4), vitórias (0), pódios (0), pilotos, sede e destaques de GP em 1966 são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
       "photos": [],
       "sources": [
         {
           "title": "1966 Constructor Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1966/team",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1966 Race Results",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1966/races",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1966 Driver Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1966/drivers",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1966 F1 World Championship",
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/1966-f1-world-championship/",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1966 F1 Results & Entries",
+          "publisher": "OldRacingCars",
+          "url": "https://www.oldracingcars.com/f1/results/1966/",
+          "accessed_at": "2026-12-29"
         }
       ]
     },
@@ -338,48 +423,60 @@
       "identity_override": {
         "official_name": "Honda R&D Co.",
         "base": "Tóquio, Japão",
-        "engine": "Aguardando ficha técnica primária acessível"
+        "engine": "Honda (especificação detalhada pendente de ficha técnica)"
       },
       "headline": "Honda R&D Co. encerra o Campeonato de Construtores de 1966 na 7ª posição com 3 ponto(s).",
       "sections": {
-        "context": "Temporada de 9 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1966. Honda R&D Co. constou na classificação oficial de construtores da temporada com pontuação positiva.",
-        "preparation": "A equipe registrou participação vinculada ao calendário de 1966 (9 etapa(s) oficial(is)) no Campeonato de Construtores.",
-        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1966 aguardam vinculação a ficha técnica primária acessível.",
-        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1966 destacaram-se Richie Ginther (5 pts, 0 vitória(s)), Ronnie Bucknum (0 pts, 0 vitória(s)). No balanço oficial da equipe em 1966, somou 3 ponto(s), 0 vitória(s) e 0 pódio(s).",
+        "context": "Na temporada de 1966 (9 etapa(s) no calendário), Honda R&D Co. (sediada em Tóquio, Japão) integrou o Campeonato Mundial de Construtores com propulsores Honda, encerrando na 7ª colocação com 3 ponto(s).",
+        "preparation": "A operação de 1966 concentrou-se nas 3 etapa(s) disputadas pela equipe ao longo de um campeonato de 9 Grandes Prêmios, utilizando fornecimento de motores Honda.",
+        "technical": "Fornecedor de motor registrado para 1966: Honda. Especificações detalhadas de chassi, projetistas e evolução aerodinâmica permanecem pendentes de vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "A formação de pilotos da Honda R&D Co. em 1966 contou com Richie Ginther (5 pts, 0 vitória(s)); Ronnie Bucknum (0 pts, 0 vitória(s)). Etapa 9 (Autódromo Hermanos Rodríguez): melhor resultado na etapa com Richie Ginther em 4º lugar (3 ponto(s)). No balanço consolidado da temporada, a equipe registrou 0 vitória(s), 0 pódio(s) e 3 ponto(s).",
         "campaign_highlights": [
           {
-            "gp": "Campeonato de Construtores de 1966",
-            "summary": "7º lugar com 3 ponto(s), 0 vitória(s) e 0 pódio(s) na temporada (9 etapa(s) no calendário)."
+            "round": 9,
+            "gp": "Mexican Grand Prix",
+            "summary": "Etapa 9 (Autódromo Hermanos Rodríguez): melhor resultado na etapa com Richie Ginther em 4º lugar (3 ponto(s))."
+          },
+          {
+            "round": 8,
+            "gp": "United States Grand Prix",
+            "summary": "Etapa 8 (Watkins Glen): melhor resultado na etapa com Richie Ginther em 8º lugar."
           }
         ],
-        "legacy": "Honda R&D Co. finalizou a temporada de 1966 na 7ª colocação do Campeonato de Construtores com 3 ponto(s)."
+        "legacy": "A campanha de 1966 consolidou a 7ª posição de Honda R&D Co. entre os construtores (3 ponto(s), 0 vitória(s) e 0 pódio(s)), servindo de referência estatística para a trajetória da equipe na década."
       },
-      "editorial_notes": "Registro em status partial: posição (7º), pontos (3), vitórias (0) e pódios (0) em 1966 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "editorial_notes": "Registro em status partial: posição (7º), pontos (3), vitórias (0), pódios (0), pilotos, sede, fornecedor de motor e destaques de GP em 1966 são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
       "photos": [],
       "sources": [
         {
           "title": "1966 Constructor Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1966/team",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1966 Race Results",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1966/races",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1966 Driver Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1966/drivers",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1966 F1 World Championship",
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/1966-f1-world-championship/",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1966 F1 Results & Entries",
+          "publisher": "OldRacingCars",
+          "url": "https://www.oldracingcars.com/f1/results/1966/",
+          "accessed_at": "2026-12-29"
         }
       ]
     },
@@ -390,48 +487,65 @@
       "identity_override": {
         "official_name": "Bruce McLaren Motor Racing",
         "base": "Colnbrook, Reino Unido",
-        "engine": "Aguardando ficha técnica primária acessível"
+        "engine": "Mercedes (especificação detalhada pendente de ficha técnica)"
       },
       "headline": "Bruce McLaren Motor Racing encerra o Campeonato de Construtores de 1966 na 8ª posição com 3 ponto(s).",
       "sections": {
-        "context": "Temporada de 9 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1966. Bruce McLaren Motor Racing constou na classificação oficial de construtores da temporada com pontuação positiva.",
-        "preparation": "A equipe registrou participação vinculada ao calendário de 1966 (9 etapa(s) oficial(is)) no Campeonato de Construtores.",
-        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1966 aguardam vinculação a ficha técnica primária acessível.",
-        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1966 destacaram-se Bruce McLaren (3 pts, 0 vitória(s)). No balanço oficial da equipe em 1966, somou 3 ponto(s), 0 vitória(s) e 0 pódio(s).",
+        "context": "Na temporada de 1966 (9 etapa(s) no calendário), Bruce McLaren Motor Racing (sediada em Colnbrook, Reino Unido) integrou o Campeonato Mundial de Construtores com propulsores Mercedes, encerrando na 8ª colocação com 3 ponto(s).",
+        "preparation": "A operação de 1966 concentrou-se nas 5 etapa(s) disputadas pela equipe ao longo de um campeonato de 9 Grandes Prêmios, utilizando fornecimento de motores Mercedes.",
+        "technical": "Fornecedor de motor registrado para 1966: Mercedes. Especificações detalhadas de chassi, projetistas e evolução aerodinâmica permanecem pendentes de vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "A formação de pilotos da Bruce McLaren Motor Racing em 1966 contou com Bruce McLaren (3 pts, 0 vitória(s)). Etapa 8 (Watkins Glen): melhor resultado na etapa com Bruce McLaren em 5º lugar (2 ponto(s)). No balanço consolidado da temporada, a equipe registrou 0 vitória(s), 0 pódio(s) e 3 ponto(s).",
         "campaign_highlights": [
           {
-            "gp": "Campeonato de Construtores de 1966",
-            "summary": "8º lugar com 3 ponto(s), 0 vitória(s) e 0 pódio(s) na temporada (9 etapa(s) no calendário)."
+            "round": 8,
+            "gp": "United States Grand Prix",
+            "summary": "Etapa 8 (Watkins Glen): melhor resultado na etapa com Bruce McLaren em 5º lugar (2 ponto(s))."
+          },
+          {
+            "round": 4,
+            "gp": "British Grand Prix",
+            "summary": "Etapa 4 (Brands Hatch): melhor resultado na etapa com Bruce McLaren em 6º lugar (1 ponto(s))."
+          },
+          {
+            "round": 9,
+            "gp": "Mexican Grand Prix",
+            "summary": "Etapa 9 (Autódromo Hermanos Rodríguez): melhor resultado na etapa com Bruce McLaren em 10º lugar."
           }
         ],
-        "legacy": "Bruce McLaren Motor Racing finalizou a temporada de 1966 na 8ª colocação do Campeonato de Construtores com 3 ponto(s)."
+        "legacy": "A campanha de 1966 consolidou a 8ª posição de Bruce McLaren Motor Racing entre os construtores (3 ponto(s), 0 vitória(s) e 0 pódio(s)), servindo de referência estatística para a trajetória da equipe na década."
       },
-      "editorial_notes": "Registro em status partial: posição (8º), pontos (3), vitórias (0) e pódios (0) em 1966 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "editorial_notes": "Registro em status partial: posição (8º), pontos (3), vitórias (0), pódios (0), pilotos, sede, fornecedor de motor e destaques de GP em 1966 são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
       "photos": [],
       "sources": [
         {
           "title": "1966 Constructor Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1966/team",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1966 Race Results",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1966/races",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1966 Driver Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1966/drivers",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1966 F1 World Championship",
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/1966-f1-world-championship/",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1966 F1 Results & Entries",
+          "publisher": "OldRacingCars",
+          "url": "https://www.oldracingcars.com/f1/results/1966/",
+          "accessed_at": "2026-12-29"
         }
       ]
     },
@@ -446,44 +560,50 @@
       },
       "headline": "Shannon Racing Cars integra a classificação do Campeonato de Construtores de 1966 sem pontuação registrada (0 pontos).",
       "sections": {
-        "context": "Temporada de 9 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1966. Shannon Racing Cars constou na classificação oficial de construtores da temporada sem pontos computados.",
-        "preparation": "A equipe registrou participação vinculada ao calendário de 1966 (9 etapa(s) oficial(is)) no Campeonato de Construtores.",
-        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1966 aguardam vinculação a ficha técnica primária acessível.",
-        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1966 destacaram-se Trevor Taylor (0 pts, 0 vitória(s)). No balanço oficial da equipe em 1966, somou 0 ponto(s), 0 vitória(s) e 0 pódio(s).",
+        "context": "Na temporada de 1966 (9 etapa(s) no calendário), Shannon Racing Cars (sediada em Reino Unido) figurou na tabela oficial de construtores, concluindo a campanha na 9ª posição sem somar pontos.",
+        "preparation": "A operação de 1966 concentrou-se nas 1 etapa(s) disputadas pela equipe ao longo de um campeonato de 9 Grandes Prêmios.",
+        "technical": "Fornecedor de motor registrado para 1966: não informado. Especificações detalhadas de chassi, projetistas e evolução aerodinâmica permanecem pendentes de vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "A formação de pilotos da Shannon Racing Cars em 1966 contou com Trevor Taylor (0 pts, 0 vitória(s)). 9º lugar com 0 ponto(s), 0 vitória(s) e 0 pódio(s) na temporada (9 etapa(s) no calendário). No balanço consolidado da temporada, a equipe registrou 0 vitória(s), 0 pódio(s) e 0 ponto(s).",
         "campaign_highlights": [
           {
             "gp": "Campeonato de Construtores de 1966",
             "summary": "9º lugar com 0 ponto(s), 0 vitória(s) e 0 pódio(s) na temporada (9 etapa(s) no calendário)."
           }
         ],
-        "legacy": "Shannon Racing Cars finalizou a temporada de 1966 na 9ª colocação do Campeonato de Construtores com 0 ponto(s)."
+        "legacy": "Embora sem pontuação positiva em 1966 (9º em 1 etapa(s)), a participação de Shannon Racing Cars permanece documentada na tabela oficial de construtores da temporada."
       },
-      "editorial_notes": "Registro em status partial: posição (9º), pontos (0), vitórias (0) e pódios (0) em 1966 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "editorial_notes": "Registro em status partial: posição (9º), pontos (0), vitórias (0), pódios (0), pilotos, sede e destaques de GP em 1966 são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
       "photos": [],
       "sources": [
         {
           "title": "1966 Constructor Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1966/team",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1966 Race Results",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1966/races",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1966 Driver Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1966/drivers",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1966 F1 World Championship",
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/1966-f1-world-championship/",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1966 F1 Results & Entries",
+          "publisher": "OldRacingCars",
+          "url": "https://www.oldracingcars.com/f1/results/1966/",
+          "accessed_at": "2026-12-29"
         }
       ]
     }

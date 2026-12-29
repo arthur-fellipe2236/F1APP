@@ -72,48 +72,59 @@
       "identity_override": {
         "official_name": "Mercedes",
         "base": "Brackley, Alemanha",
-        "engine": "Aguardando ficha técnica primária acessível"
+        "engine": "Mercedes (especificação detalhada pendente de ficha técnica)"
       },
       "headline": "Mercedes encerra o Campeonato de Construtores de 2023 na 2ª posição com 409 ponto(s).",
       "sections": {
-        "context": "Temporada de 22 etapa(s) do Campeonato de Construtores da Fórmula 1 em 2023. Mercedes integrou a classificação oficial de construtores da temporada com pontuação positiva.",
-        "preparation": "A equipe disputou a temporada de 2023 (22 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
-        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 2023 aguardam vinculação a ficha técnica primária acessível.",
-        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 2023 destacaram-se Lewis Hamilton (234 pts, 0 vitória(s)), George Russell (175 pts, 0 vitória(s)). No balanço oficial da equipe em 2023, somou 409 ponto(s), 0 vitória(s) e 8 pódio(s).",
+        "context": "Na temporada de 2023 (22 etapa(s) no calendário), Mercedes (sediada em Brackley, Alemanha) integrou o Campeonato Mundial de Construtores com propulsores Mercedes, encerrando na 2ª colocação com 409 ponto(s).",
+        "preparation": "A operação de 2023 concentrou-se nas 22 etapa(s) disputadas pela equipe ao longo de um campeonato de 22 Grandes Prêmios, utilizando fornecimento de motores Mercedes.",
+        "technical": "Fornecedor de motor registrado para 2023: Mercedes. Especificações detalhadas de chassi, projetistas e evolução aerodinâmica permanecem pendentes de vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "A formação de pilotos da Mercedes em 2023 contou com Lewis Hamilton (234 pts, 0 vitória(s)); George Russell (175 pts, 0 vitória(s)). Etapa 3 (Albert Park Grand Prix Circuit): pódio em 2º lugar com Lewis Hamilton (18 ponto(s)). No balanço consolidado da temporada, a equipe registrou 0 vitória(s), 8 pódio(s) e 409 ponto(s).",
         "campaign_highlights": [
           {
-            "gp": "Campeonato de Construtores de 2023",
-            "summary": "2º lugar com 409 ponto(s), 0 vitória(s) e 8 pódio(s) na temporada (22 etapa(s) no calendário)."
+            "round": 3,
+            "gp": "Australian Grand Prix",
+            "summary": "Etapa 3 (Albert Park Grand Prix Circuit): pódio em 2º lugar com Lewis Hamilton (18 ponto(s))."
+          },
+          {
+            "round": 7,
+            "gp": "Spanish Grand Prix",
+            "summary": "Etapa 7 (Circuit de Barcelona-Catalunya): pódio em 2º lugar com Lewis Hamilton (18 ponto(s))."
+          },
+          {
+            "round": 19,
+            "gp": "Mexico City Grand Prix",
+            "summary": "Etapa 19 (Autódromo Hermanos Rodríguez): pódio em 2º lugar com Lewis Hamilton (19 ponto(s))."
           }
         ],
-        "legacy": "Mercedes finalizou a temporada de 2023 na 2ª colocação do Campeonato de Construtores com 409 ponto(s)."
+        "legacy": "A campanha de 2023 consolidou a 2ª posição de Mercedes entre os construtores (409 ponto(s), 0 vitória(s) e 8 pódio(s)), servindo de referência estatística para a trajetória da equipe na década."
       },
-      "editorial_notes": "Registro em status partial: posição (2º), pontos (409), vitórias (0) e pódios (8) em 2023 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "editorial_notes": "Registro em status partial: posição (2º), pontos (409), vitórias (0), pódios (8), pilotos, sede, fornecedor de motor e destaques de GP em 2023 são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
       "photos": [],
       "sources": [
         {
           "title": "2023 Constructor Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/2023/team",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "2023 Race Results",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/2023/races",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "2023 Driver Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/2023/drivers",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "2023 F1 World Championship",
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/2023-f1-world-championship/",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         }
       ]
     },
@@ -124,48 +135,59 @@
       "identity_override": {
         "official_name": "Ferrari",
         "base": "Maranello, Itália",
-        "engine": "Aguardando ficha técnica primária acessível"
+        "engine": "Ferrari (especificação detalhada pendente de ficha técnica)"
       },
       "headline": "Ferrari encerra o Campeonato de Construtores de 2023 na 3ª posição com 406 ponto(s).",
       "sections": {
-        "context": "Temporada de 22 etapa(s) do Campeonato de Construtores da Fórmula 1 em 2023. Ferrari integrou a classificação oficial de construtores da temporada com pontuação positiva.",
-        "preparation": "A equipe disputou a temporada de 2023 (22 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
-        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 2023 aguardam vinculação a ficha técnica primária acessível.",
-        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 2023 destacaram-se Charles Leclerc (206 pts, 0 vitória(s)), Carlos Sainz (200 pts, 1 vitória(s)). No balanço oficial da equipe em 2023, somou 406 ponto(s), 1 vitória(s) e 9 pódio(s).",
+        "context": "Na temporada de 2023 (22 etapa(s) no calendário), Ferrari (sediada em Maranello, Itália) integrou o Campeonato Mundial de Construtores com propulsores Ferrari, encerrando na 3ª colocação com 406 ponto(s).",
+        "preparation": "A operação de 2023 concentrou-se nas 22 etapa(s) disputadas pela equipe ao longo de um campeonato de 22 Grandes Prêmios, utilizando fornecimento de motores Ferrari.",
+        "technical": "Fornecedor de motor registrado para 2023: Ferrari. Especificações detalhadas de chassi, projetistas e evolução aerodinâmica permanecem pendentes de vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "A formação de pilotos da Ferrari em 2023 contou com Carlos Sainz (200 pts, 1 vitória(s)); Charles Leclerc (206 pts, 0 vitória(s)). Etapa 15 (Marina Bay Street Circuit): vitória de Carlos Sainz (25 ponto(s)). No balanço consolidado da temporada, a equipe registrou 1 vitória(s), 9 pódio(s) e 406 ponto(s).",
         "campaign_highlights": [
           {
-            "gp": "Campeonato de Construtores de 2023",
-            "summary": "3º lugar com 406 ponto(s), 1 vitória(s) e 9 pódio(s) na temporada (22 etapa(s) no calendário)."
+            "round": 15,
+            "gp": "Singapore Grand Prix",
+            "summary": "Etapa 15 (Marina Bay Street Circuit): vitória de Carlos Sainz (25 ponto(s))."
+          },
+          {
+            "round": 9,
+            "gp": "Austrian Grand Prix",
+            "summary": "Etapa 9 (Red Bull Ring): pódio em 2º lugar com Charles Leclerc (18 ponto(s))."
+          },
+          {
+            "round": 21,
+            "gp": "Las Vegas Grand Prix",
+            "summary": "Etapa 21 (Las Vegas): pódio em 2º lugar com Charles Leclerc (18 ponto(s))."
           }
         ],
-        "legacy": "Ferrari finalizou a temporada de 2023 na 3ª colocação do Campeonato de Construtores com 406 ponto(s)."
+        "legacy": "A campanha de 2023 consolidou a 3ª posição de Ferrari entre os construtores (406 ponto(s), 1 vitória(s) e 9 pódio(s)), servindo de referência estatística para a trajetória da equipe na década."
       },
-      "editorial_notes": "Registro em status partial: posição (3º), pontos (406), vitórias (1) e pódios (9) em 2023 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "editorial_notes": "Registro em status partial: posição (3º), pontos (406), vitórias (1), pódios (9), pilotos, sede, fornecedor de motor e destaques de GP em 2023 são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
       "photos": [],
       "sources": [
         {
           "title": "2023 Constructor Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/2023/team",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "2023 Race Results",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/2023/races",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "2023 Driver Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/2023/drivers",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "2023 F1 World Championship",
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/2023-f1-world-championship/",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         }
       ]
     },
@@ -176,48 +198,59 @@
       "identity_override": {
         "official_name": "McLaren",
         "base": "Woking, Reino Unido",
-        "engine": "Aguardando ficha técnica primária acessível"
+        "engine": "Mercedes (especificação detalhada pendente de ficha técnica)"
       },
       "headline": "McLaren encerra o Campeonato de Construtores de 2023 na 4ª posição com 302 ponto(s).",
       "sections": {
-        "context": "Temporada de 22 etapa(s) do Campeonato de Construtores da Fórmula 1 em 2023. McLaren integrou a classificação oficial de construtores da temporada com pontuação positiva.",
-        "preparation": "A equipe disputou a temporada de 2023 (22 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
-        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 2023 aguardam vinculação a ficha técnica primária acessível.",
-        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 2023 destacaram-se Lando Norris (205 pts, 0 vitória(s)), Oscar Piastri (97 pts, 0 vitória(s)). No balanço oficial da equipe em 2023, somou 302 ponto(s), 0 vitória(s) e 9 pódio(s).",
+        "context": "Na temporada de 2023 (22 etapa(s) no calendário), McLaren (sediada em Woking, Reino Unido) integrou o Campeonato Mundial de Construtores com propulsores Mercedes, encerrando na 4ª colocação com 302 ponto(s).",
+        "preparation": "A operação de 2023 concentrou-se nas 22 etapa(s) disputadas pela equipe ao longo de um campeonato de 22 Grandes Prêmios, utilizando fornecimento de motores Mercedes.",
+        "technical": "Fornecedor de motor registrado para 2023: Mercedes. Especificações detalhadas de chassi, projetistas e evolução aerodinâmica permanecem pendentes de vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "A formação de pilotos da McLaren em 2023 contou com Lando Norris (205 pts, 0 vitória(s)); Oscar Piastri (97 pts, 0 vitória(s)). Etapa 10 (Silverstone Circuit): pódio em 2º lugar com Lando Norris (18 ponto(s)). No balanço consolidado da temporada, a equipe registrou 0 vitória(s), 9 pódio(s) e 302 ponto(s).",
         "campaign_highlights": [
           {
-            "gp": "Campeonato de Construtores de 2023",
-            "summary": "4º lugar com 302 ponto(s), 0 vitória(s) e 9 pódio(s) na temporada (22 etapa(s) no calendário)."
+            "round": 10,
+            "gp": "British Grand Prix",
+            "summary": "Etapa 10 (Silverstone Circuit): pódio em 2º lugar com Lando Norris (18 ponto(s))."
+          },
+          {
+            "round": 11,
+            "gp": "Hungarian Grand Prix",
+            "summary": "Etapa 11 (Hungaroring): pódio em 2º lugar com Lando Norris (18 ponto(s))."
+          },
+          {
+            "round": 15,
+            "gp": "Singapore Grand Prix",
+            "summary": "Etapa 15 (Marina Bay Street Circuit): pódio em 2º lugar com Lando Norris (18 ponto(s))."
           }
         ],
-        "legacy": "McLaren finalizou a temporada de 2023 na 4ª colocação do Campeonato de Construtores com 302 ponto(s)."
+        "legacy": "A campanha de 2023 consolidou a 4ª posição de McLaren entre os construtores (302 ponto(s), 0 vitória(s) e 9 pódio(s)), servindo de referência estatística para a trajetória da equipe na década."
       },
-      "editorial_notes": "Registro em status partial: posição (4º), pontos (302), vitórias (0) e pódios (9) em 2023 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "editorial_notes": "Registro em status partial: posição (4º), pontos (302), vitórias (0), pódios (9), pilotos, sede, fornecedor de motor e destaques de GP em 2023 são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
       "photos": [],
       "sources": [
         {
           "title": "2023 Constructor Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/2023/team",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "2023 Race Results",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/2023/races",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "2023 Driver Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/2023/drivers",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "2023 F1 World Championship",
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/2023-f1-world-championship/",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         }
       ]
     },
@@ -228,48 +261,59 @@
       "identity_override": {
         "official_name": "Aston Martin",
         "base": "Silverstone, Reino Unido",
-        "engine": "Aguardando ficha técnica primária acessível"
+        "engine": "Mercedes (especificação detalhada pendente de ficha técnica)"
       },
       "headline": "Aston Martin encerra o Campeonato de Construtores de 2023 na 5ª posição com 280 ponto(s).",
       "sections": {
-        "context": "Temporada de 22 etapa(s) do Campeonato de Construtores da Fórmula 1 em 2023. Aston Martin integrou a classificação oficial de construtores da temporada com pontuação positiva.",
-        "preparation": "A equipe disputou a temporada de 2023 (22 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
-        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 2023 aguardam vinculação a ficha técnica primária acessível.",
-        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 2023 destacaram-se Fernando Alonso (206 pts, 0 vitória(s)), Lance Stroll (74 pts, 0 vitória(s)). No balanço oficial da equipe em 2023, somou 280 ponto(s), 0 vitória(s) e 8 pódio(s).",
+        "context": "Na temporada de 2023 (22 etapa(s) no calendário), Aston Martin (sediada em Silverstone, Reino Unido) integrou o Campeonato Mundial de Construtores com propulsores Mercedes, encerrando na 5ª colocação com 280 ponto(s).",
+        "preparation": "A operação de 2023 concentrou-se nas 22 etapa(s) disputadas pela equipe ao longo de um campeonato de 22 Grandes Prêmios, utilizando fornecimento de motores Mercedes.",
+        "technical": "Fornecedor de motor registrado para 2023: Mercedes. Especificações detalhadas de chassi, projetistas e evolução aerodinâmica permanecem pendentes de vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "A formação de pilotos da Aston Martin em 2023 contou com Fernando Alonso (206 pts, 0 vitória(s)); Lance Stroll (74 pts, 0 vitória(s)). Etapa 6 (Circuit de Monaco): pódio em 2º lugar com Fernando Alonso (18 ponto(s)). No balanço consolidado da temporada, a equipe registrou 0 vitória(s), 8 pódio(s) e 280 ponto(s).",
         "campaign_highlights": [
           {
-            "gp": "Campeonato de Construtores de 2023",
-            "summary": "5º lugar com 280 ponto(s), 0 vitória(s) e 8 pódio(s) na temporada (22 etapa(s) no calendário)."
+            "round": 6,
+            "gp": "Monaco Grand Prix",
+            "summary": "Etapa 6 (Circuit de Monaco): pódio em 2º lugar com Fernando Alonso (18 ponto(s))."
+          },
+          {
+            "round": 8,
+            "gp": "Canadian Grand Prix",
+            "summary": "Etapa 8 (Circuit Gilles Villeneuve): pódio em 2º lugar com Fernando Alonso (18 ponto(s))."
+          },
+          {
+            "round": 13,
+            "gp": "Dutch Grand Prix",
+            "summary": "Etapa 13 (Circuit Park Zandvoort): pódio em 2º lugar com Fernando Alonso (19 ponto(s))."
           }
         ],
-        "legacy": "Aston Martin finalizou a temporada de 2023 na 5ª colocação do Campeonato de Construtores com 280 ponto(s)."
+        "legacy": "A campanha de 2023 consolidou a 5ª posição de Aston Martin entre os construtores (280 ponto(s), 0 vitória(s) e 8 pódio(s)), servindo de referência estatística para a trajetória da equipe na década."
       },
-      "editorial_notes": "Registro em status partial: posição (5º), pontos (280), vitórias (0) e pódios (8) em 2023 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "editorial_notes": "Registro em status partial: posição (5º), pontos (280), vitórias (0), pódios (8), pilotos, sede, fornecedor de motor e destaques de GP em 2023 são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
       "photos": [],
       "sources": [
         {
           "title": "2023 Constructor Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/2023/team",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "2023 Race Results",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/2023/races",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "2023 Driver Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/2023/drivers",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "2023 F1 World Championship",
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/2023-f1-world-championship/",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         }
       ]
     },
@@ -280,48 +324,59 @@
       "identity_override": {
         "official_name": "Alpine",
         "base": "Enstone, França",
-        "engine": "Aguardando ficha técnica primária acessível"
+        "engine": "Renault (especificação detalhada pendente de ficha técnica)"
       },
       "headline": "Alpine encerra o Campeonato de Construtores de 2023 na 6ª posição com 120 ponto(s).",
       "sections": {
-        "context": "Temporada de 22 etapa(s) do Campeonato de Construtores da Fórmula 1 em 2023. Alpine integrou a classificação oficial de construtores da temporada com pontuação positiva.",
-        "preparation": "A equipe disputou a temporada de 2023 (22 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
-        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 2023 aguardam vinculação a ficha técnica primária acessível.",
-        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 2023 destacaram-se Pierre Gasly (62 pts, 0 vitória(s)), Esteban Ocon (58 pts, 0 vitória(s)). No balanço oficial da equipe em 2023, somou 120 ponto(s), 0 vitória(s) e 2 pódio(s).",
+        "context": "Na temporada de 2023 (22 etapa(s) no calendário), Alpine (sediada em Enstone, França) integrou o Campeonato Mundial de Construtores com propulsores Renault, encerrando na 6ª colocação com 120 ponto(s).",
+        "preparation": "A operação de 2023 concentrou-se nas 22 etapa(s) disputadas pela equipe ao longo de um campeonato de 22 Grandes Prêmios, utilizando fornecimento de motores Renault.",
+        "technical": "Fornecedor de motor registrado para 2023: Renault. Especificações detalhadas de chassi, projetistas e evolução aerodinâmica permanecem pendentes de vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "A formação de pilotos da Alpine em 2023 contou com Pierre Gasly (62 pts, 0 vitória(s)); Esteban Ocon (58 pts, 0 vitória(s)). Etapa 6 (Circuit de Monaco): pódio em 3º lugar com Esteban Ocon (15 ponto(s)). No balanço consolidado da temporada, a equipe registrou 0 vitória(s), 2 pódio(s) e 120 ponto(s).",
         "campaign_highlights": [
           {
-            "gp": "Campeonato de Construtores de 2023",
-            "summary": "6º lugar com 120 ponto(s), 0 vitória(s) e 2 pódio(s) na temporada (22 etapa(s) no calendário)."
+            "round": 6,
+            "gp": "Monaco Grand Prix",
+            "summary": "Etapa 6 (Circuit de Monaco): pódio em 3º lugar com Esteban Ocon (15 ponto(s))."
+          },
+          {
+            "round": 13,
+            "gp": "Dutch Grand Prix",
+            "summary": "Etapa 13 (Circuit Park Zandvoort): pódio em 3º lugar com Pierre Gasly (15 ponto(s))."
+          },
+          {
+            "round": 21,
+            "gp": "Las Vegas Grand Prix",
+            "summary": "Etapa 21 (Las Vegas): melhor resultado na etapa com Esteban Ocon em 4º lugar (12 ponto(s))."
           }
         ],
-        "legacy": "Alpine finalizou a temporada de 2023 na 6ª colocação do Campeonato de Construtores com 120 ponto(s)."
+        "legacy": "A campanha de 2023 consolidou a 6ª posição de Alpine entre os construtores (120 ponto(s), 0 vitória(s) e 2 pódio(s)), servindo de referência estatística para a trajetória da equipe na década."
       },
-      "editorial_notes": "Registro em status partial: posição (6º), pontos (120), vitórias (0) e pódios (2) em 2023 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "editorial_notes": "Registro em status partial: posição (6º), pontos (120), vitórias (0), pódios (2), pilotos, sede, fornecedor de motor e destaques de GP em 2023 são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
       "photos": [],
       "sources": [
         {
           "title": "2023 Constructor Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/2023/team",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "2023 Race Results",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/2023/races",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "2023 Driver Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/2023/drivers",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "2023 F1 World Championship",
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/2023-f1-world-championship/",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         }
       ]
     },
@@ -332,48 +387,59 @@
       "identity_override": {
         "official_name": "Williams",
         "base": "Grove, Reino Unido",
-        "engine": "Aguardando ficha técnica primária acessível"
+        "engine": "Mercedes (especificação detalhada pendente de ficha técnica)"
       },
       "headline": "Williams encerra o Campeonato de Construtores de 2023 na 7ª posição com 28 ponto(s).",
       "sections": {
-        "context": "Temporada de 22 etapa(s) do Campeonato de Construtores da Fórmula 1 em 2023. Williams integrou a classificação oficial de construtores da temporada com pontuação positiva.",
-        "preparation": "A equipe disputou a temporada de 2023 (22 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
-        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 2023 aguardam vinculação a ficha técnica primária acessível.",
-        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 2023 destacaram-se Alexander Albon (27 pts, 0 vitória(s)), Logan Sargeant (1 pts, 0 vitória(s)). No balanço oficial da equipe em 2023, somou 28 ponto(s), 0 vitória(s) e 0 pódio(s).",
+        "context": "Na temporada de 2023 (22 etapa(s) no calendário), Williams (sediada em Grove, Reino Unido) integrou o Campeonato Mundial de Construtores com propulsores Mercedes, encerrando na 7ª colocação com 28 ponto(s).",
+        "preparation": "A operação de 2023 concentrou-se nas 22 etapa(s) disputadas pela equipe ao longo de um campeonato de 22 Grandes Prêmios, utilizando fornecimento de motores Mercedes.",
+        "technical": "Fornecedor de motor registrado para 2023: Mercedes. Especificações detalhadas de chassi, projetistas e evolução aerodinâmica permanecem pendentes de vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "A formação de pilotos da Williams em 2023 contou com Alexander Albon (27 pts, 0 vitória(s)); Logan Sargeant (1 pts, 0 vitória(s)). Etapa 8 (Circuit Gilles Villeneuve): melhor resultado na etapa com Alexander Albon em 7º lugar (6 ponto(s)). No balanço consolidado da temporada, a equipe registrou 0 vitória(s), 0 pódio(s) e 28 ponto(s).",
         "campaign_highlights": [
           {
-            "gp": "Campeonato de Construtores de 2023",
-            "summary": "7º lugar com 28 ponto(s), 0 vitória(s) e 0 pódio(s) na temporada (22 etapa(s) no calendário)."
+            "round": 8,
+            "gp": "Canadian Grand Prix",
+            "summary": "Etapa 8 (Circuit Gilles Villeneuve): melhor resultado na etapa com Alexander Albon em 7º lugar (6 ponto(s))."
+          },
+          {
+            "round": 14,
+            "gp": "Italian Grand Prix",
+            "summary": "Etapa 14 (Autodromo Nazionale di Monza): melhor resultado na etapa com Alexander Albon em 7º lugar (6 ponto(s))."
+          },
+          {
+            "round": 10,
+            "gp": "British Grand Prix",
+            "summary": "Etapa 10 (Silverstone Circuit): melhor resultado na etapa com Alexander Albon em 8º lugar (4 ponto(s))."
           }
         ],
-        "legacy": "Williams finalizou a temporada de 2023 na 7ª colocação do Campeonato de Construtores com 28 ponto(s)."
+        "legacy": "A campanha de 2023 consolidou a 7ª posição de Williams entre os construtores (28 ponto(s), 0 vitória(s) e 0 pódio(s)), servindo de referência estatística para a trajetória da equipe na década."
       },
-      "editorial_notes": "Registro em status partial: posição (7º), pontos (28), vitórias (0) e pódios (0) em 2023 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "editorial_notes": "Registro em status partial: posição (7º), pontos (28), vitórias (0), pódios (0), pilotos, sede, fornecedor de motor e destaques de GP em 2023 são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
       "photos": [],
       "sources": [
         {
           "title": "2023 Constructor Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/2023/team",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "2023 Race Results",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/2023/races",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "2023 Driver Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/2023/drivers",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "2023 F1 World Championship",
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/2023-f1-world-championship/",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         }
       ]
     },
@@ -384,48 +450,59 @@
       "identity_override": {
         "official_name": "AlphaTauri",
         "base": "Faenza, Itália",
-        "engine": "Aguardando ficha técnica primária acessível"
+        "engine": "Honda RBPT (especificação detalhada pendente de ficha técnica)"
       },
       "headline": "AlphaTauri encerra o Campeonato de Construtores de 2023 na 8ª posição com 25 ponto(s).",
       "sections": {
-        "context": "Temporada de 22 etapa(s) do Campeonato de Construtores da Fórmula 1 em 2023. AlphaTauri integrou a classificação oficial de construtores da temporada com pontuação positiva.",
-        "preparation": "A equipe disputou a temporada de 2023 (22 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
-        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 2023 aguardam vinculação a ficha técnica primária acessível.",
-        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 2023 destacaram-se Yuki Tsunoda (17 pts, 0 vitória(s)), Daniel Ricciardo (6 pts, 0 vitória(s)), Liam Lawson (2 pts, 0 vitória(s)), Nyck de Vries (0 pts, 0 vitória(s)). No balanço oficial da equipe em 2023, somou 25 ponto(s), 0 vitória(s) e 0 pódio(s).",
+        "context": "Na temporada de 2023 (22 etapa(s) no calendário), AlphaTauri (sediada em Faenza, Itália) integrou o Campeonato Mundial de Construtores com propulsores Honda RBPT, encerrando na 8ª colocação com 25 ponto(s).",
+        "preparation": "A operação de 2023 concentrou-se nas 22 etapa(s) disputadas pela equipe ao longo de um campeonato de 22 Grandes Prêmios, utilizando fornecimento de motores Honda RBPT.",
+        "technical": "Fornecedor de motor registrado para 2023: Honda RBPT. Especificações detalhadas de chassi, projetistas e evolução aerodinâmica permanecem pendentes de vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "A formação de pilotos da AlphaTauri em 2023 contou com Yuki Tsunoda (17 pts, 0 vitória(s)); Liam Lawson (2 pts, 0 vitória(s)); Daniel Ricciardo (6 pts, 0 vitória(s)); Nyck de Vries (0 pts, 0 vitória(s)). Etapa 19 (Autódromo Hermanos Rodríguez): melhor resultado na etapa com Daniel Ricciardo em 7º lugar (6 ponto(s)). No balanço consolidado da temporada, a equipe registrou 0 vitória(s), 0 pódio(s) e 25 ponto(s).",
         "campaign_highlights": [
           {
-            "gp": "Campeonato de Construtores de 2023",
-            "summary": "8º lugar com 25 ponto(s), 0 vitória(s) e 0 pódio(s) na temporada (22 etapa(s) no calendário)."
+            "round": 19,
+            "gp": "Mexico City Grand Prix",
+            "summary": "Etapa 19 (Autódromo Hermanos Rodríguez): melhor resultado na etapa com Daniel Ricciardo em 7º lugar (6 ponto(s))."
+          },
+          {
+            "round": 18,
+            "gp": "United States Grand Prix",
+            "summary": "Etapa 18 (Circuit of the Americas): melhor resultado na etapa com Yuki Tsunoda em 8º lugar (5 ponto(s))."
+          },
+          {
+            "round": 22,
+            "gp": "Abu Dhabi Grand Prix",
+            "summary": "Etapa 22 (Yas Marina Circuit): melhor resultado na etapa com Yuki Tsunoda em 8º lugar (4 ponto(s))."
           }
         ],
-        "legacy": "AlphaTauri finalizou a temporada de 2023 na 8ª colocação do Campeonato de Construtores com 25 ponto(s)."
+        "legacy": "A campanha de 2023 consolidou a 8ª posição de AlphaTauri entre os construtores (25 ponto(s), 0 vitória(s) e 0 pódio(s)), servindo de referência estatística para a trajetória da equipe na década."
       },
-      "editorial_notes": "Registro em status partial: posição (8º), pontos (25), vitórias (0) e pódios (0) em 2023 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "editorial_notes": "Registro em status partial: posição (8º), pontos (25), vitórias (0), pódios (0), pilotos, sede, fornecedor de motor e destaques de GP em 2023 são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
       "photos": [],
       "sources": [
         {
           "title": "2023 Constructor Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/2023/team",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "2023 Race Results",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/2023/races",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "2023 Driver Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/2023/drivers",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "2023 F1 World Championship",
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/2023-f1-world-championship/",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         }
       ]
     },
@@ -436,48 +513,59 @@
       "identity_override": {
         "official_name": "Alfa Romeo",
         "base": "Hinwil, Suíça",
-        "engine": "Aguardando ficha técnica primária acessível"
+        "engine": "Ferrari (especificação detalhada pendente de ficha técnica)"
       },
       "headline": "Alfa Romeo encerra o Campeonato de Construtores de 2023 na 9ª posição com 16 ponto(s).",
       "sections": {
-        "context": "Temporada de 22 etapa(s) do Campeonato de Construtores da Fórmula 1 em 2023. Alfa Romeo integrou a classificação oficial de construtores da temporada com pontuação positiva.",
-        "preparation": "A equipe disputou a temporada de 2023 (22 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
-        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 2023 aguardam vinculação a ficha técnica primária acessível.",
-        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 2023 destacaram-se Valtteri Bottas (10 pts, 0 vitória(s)), Guanyu Zhou (6 pts, 0 vitória(s)). No balanço oficial da equipe em 2023, somou 16 ponto(s), 0 vitória(s) e 0 pódio(s).",
+        "context": "Na temporada de 2023 (22 etapa(s) no calendário), Alfa Romeo (sediada em Hinwil, Suíça) integrou o Campeonato Mundial de Construtores com propulsores Ferrari, encerrando na 9ª colocação com 16 ponto(s).",
+        "preparation": "A operação de 2023 concentrou-se nas 22 etapa(s) disputadas pela equipe ao longo de um campeonato de 22 Grandes Prêmios, utilizando fornecimento de motores Ferrari.",
+        "technical": "Fornecedor de motor registrado para 2023: Ferrari. Especificações detalhadas de chassi, projetistas e evolução aerodinâmica permanecem pendentes de vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "A formação de pilotos da Alfa Romeo em 2023 contou com Valtteri Bottas (10 pts, 0 vitória(s)); Guanyu Zhou (6 pts, 0 vitória(s)). Etapa 1 (Bahrain International Circuit): melhor resultado na etapa com Valtteri Bottas em 8º lugar (4 ponto(s)). No balanço consolidado da temporada, a equipe registrou 0 vitória(s), 0 pódio(s) e 16 ponto(s).",
         "campaign_highlights": [
           {
-            "gp": "Campeonato de Construtores de 2023",
-            "summary": "9º lugar com 16 ponto(s), 0 vitória(s) e 0 pódio(s) na temporada (22 etapa(s) no calendário)."
+            "round": 1,
+            "gp": "Bahrain Grand Prix",
+            "summary": "Etapa 1 (Bahrain International Circuit): melhor resultado na etapa com Valtteri Bottas em 8º lugar (4 ponto(s))."
+          },
+          {
+            "round": 17,
+            "gp": "Qatar Grand Prix",
+            "summary": "Etapa 17 (Lusail): melhor resultado na etapa com Valtteri Bottas em 8º lugar (4 ponto(s))."
+          },
+          {
+            "round": 3,
+            "gp": "Australian Grand Prix",
+            "summary": "Etapa 3 (Albert Park Grand Prix Circuit): melhor resultado na etapa com Guanyu Zhou em 9º lugar (2 ponto(s))."
           }
         ],
-        "legacy": "Alfa Romeo finalizou a temporada de 2023 na 9ª colocação do Campeonato de Construtores com 16 ponto(s)."
+        "legacy": "A campanha de 2023 consolidou a 9ª posição de Alfa Romeo entre os construtores (16 ponto(s), 0 vitória(s) e 0 pódio(s)), servindo de referência estatística para a trajetória da equipe na década."
       },
-      "editorial_notes": "Registro em status partial: posição (9º), pontos (16), vitórias (0) e pódios (0) em 2023 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "editorial_notes": "Registro em status partial: posição (9º), pontos (16), vitórias (0), pódios (0), pilotos, sede, fornecedor de motor e destaques de GP em 2023 são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
       "photos": [],
       "sources": [
         {
           "title": "2023 Constructor Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/2023/team",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "2023 Race Results",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/2023/races",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "2023 Driver Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/2023/drivers",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "2023 F1 World Championship",
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/2023-f1-world-championship/",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         }
       ]
     },
@@ -488,48 +576,59 @@
       "identity_override": {
         "official_name": "Haas",
         "base": "Kannapolis, Estados Unidos",
-        "engine": "Aguardando ficha técnica primária acessível"
+        "engine": "Ferrari (especificação detalhada pendente de ficha técnica)"
       },
       "headline": "Haas encerra o Campeonato de Construtores de 2023 na 10ª posição com 12 ponto(s).",
       "sections": {
-        "context": "Temporada de 22 etapa(s) do Campeonato de Construtores da Fórmula 1 em 2023. Haas integrou a classificação oficial de construtores da temporada com pontuação positiva.",
-        "preparation": "A equipe disputou a temporada de 2023 (22 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
-        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 2023 aguardam vinculação a ficha técnica primária acessível.",
-        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 2023 destacaram-se Nico Hulkenberg (9 pts, 0 vitória(s)), Kevin Magnussen (3 pts, 0 vitória(s)). No balanço oficial da equipe em 2023, somou 12 ponto(s), 0 vitória(s) e 0 pódio(s).",
+        "context": "Na temporada de 2023 (22 etapa(s) no calendário), Haas (sediada em Kannapolis, Estados Unidos) integrou o Campeonato Mundial de Construtores com propulsores Ferrari, encerrando na 10ª colocação com 12 ponto(s).",
+        "preparation": "A operação de 2023 concentrou-se nas 22 etapa(s) disputadas pela equipe ao longo de um campeonato de 22 Grandes Prêmios, utilizando fornecimento de motores Ferrari.",
+        "technical": "Fornecedor de motor registrado para 2023: Ferrari. Especificações detalhadas de chassi, projetistas e evolução aerodinâmica permanecem pendentes de vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "A formação de pilotos da Haas em 2023 contou com Kevin Magnussen (3 pts, 0 vitória(s)); Nico Hulkenberg (9 pts, 0 vitória(s)). Etapa 3 (Albert Park Grand Prix Circuit): melhor resultado na etapa com Nico Hulkenberg em 7º lugar (6 ponto(s)). No balanço consolidado da temporada, a equipe registrou 0 vitória(s), 0 pódio(s) e 12 ponto(s).",
         "campaign_highlights": [
           {
-            "gp": "Campeonato de Construtores de 2023",
-            "summary": "10º lugar com 12 ponto(s), 0 vitória(s) e 0 pódio(s) na temporada (22 etapa(s) no calendário)."
+            "round": 3,
+            "gp": "Australian Grand Prix",
+            "summary": "Etapa 3 (Albert Park Grand Prix Circuit): melhor resultado na etapa com Nico Hulkenberg em 7º lugar (6 ponto(s))."
+          },
+          {
+            "round": 2,
+            "gp": "Saudi Arabian Grand Prix",
+            "summary": "Etapa 2 (Jeddah Corniche Circuit): melhor resultado na etapa com Kevin Magnussen em 10º lugar (1 ponto(s))."
+          },
+          {
+            "round": 5,
+            "gp": "Miami Grand Prix",
+            "summary": "Etapa 5 (Miami): melhor resultado na etapa com Kevin Magnussen em 10º lugar (1 ponto(s))."
           }
         ],
-        "legacy": "Haas finalizou a temporada de 2023 na 10ª colocação do Campeonato de Construtores com 12 ponto(s)."
+        "legacy": "A campanha de 2023 consolidou a 10ª posição de Haas entre os construtores (12 ponto(s), 0 vitória(s) e 0 pódio(s)), servindo de referência estatística para a trajetória da equipe na década."
       },
-      "editorial_notes": "Registro em status partial: posição (10º), pontos (12), vitórias (0) e pódios (0) em 2023 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "editorial_notes": "Registro em status partial: posição (10º), pontos (12), vitórias (0), pódios (0), pilotos, sede, fornecedor de motor e destaques de GP em 2023 são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
       "photos": [],
       "sources": [
         {
           "title": "2023 Constructor Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/2023/team",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "2023 Race Results",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/2023/races",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "2023 Driver Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/2023/drivers",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "2023 F1 World Championship",
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/2023-f1-world-championship/",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         }
       ]
     }

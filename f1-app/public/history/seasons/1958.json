@@ -78,48 +78,65 @@
       "identity_override": {
         "official_name": "Scuderia Ferrari",
         "base": "Maranello, Itália",
-        "engine": "Aguardando ficha técnica primária acessível"
+        "engine": "Ferrari (especificação detalhada pendente de ficha técnica)"
       },
       "headline": "Scuderia Ferrari encerra o Campeonato de Construtores de 1958 na 2ª posição com 40 pontos.",
       "sections": {
-        "context": "Temporada inaugural do Campeonato de Construtores da Fórmula 1, instituído oficialmente pela FIA em 1958. Scuderia Ferrari integrou a classificação oficial de equipes com pontuação positiva.",
-        "preparation": "A equipe disputou 10 etapa(s) válida(s) do calendário de 1958 no Campeonato de Construtores.",
-        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1958 aguardam vinculação a ficha técnica primária acessível.",
-        "drivers_and_episodes": "Entre os principais pontuadores ligados à equipe na classificação de pilotos de 1958 destacaram-se Mike Hawthorn (42 pts, 1 vitória(s)), Peter Collins (14 pts, 1 vitória(s)), Luigi Musso (12 pts). No balanço de equipe da temporada, somou 40 pontos, 2 vitória(s) e 14 pódio(s).",
+        "context": "Na temporada de 1958 (11 etapa(s) no calendário), Scuderia Ferrari (sediada em Maranello, Itália) integrou o Campeonato Mundial de Construtores com propulsores Ferrari, encerrando na 2ª colocação com 40 ponto(s).",
+        "preparation": "A operação de 1958 concentrou-se nas 10 etapa(s) disputadas pela equipe ao longo de um campeonato de 11 Grandes Prêmios, utilizando fornecimento de motores Ferrari.",
+        "technical": "Fornecedor de motor registrado para 1958: Ferrari. Especificações detalhadas de chassi, projetistas e evolução aerodinâmica permanecem pendentes de vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "A formação de pilotos da Scuderia Ferrari em 1958 contou com Luigi Musso (12 pts, 0 vitória(s)); Mike Hawthorn (42 pts, 1 vitória(s)); Peter Collins (14 pts, 1 vitória(s)); Wolfgang von Trips (9 pts, 0 vitória(s)); Olivier Gendebien (0 pts, 0 vitória(s)); Phil Hill (9 pts, 0 vitória(s)). Etapa 6 (Reims-Gueux): vitória de Mike Hawthorn (9 ponto(s)). No balanço consolidado da temporada, a equipe registrou 2 vitória(s), 14 pódio(s) e 40 ponto(s).",
         "campaign_highlights": [
           {
-            "gp": "Campeonato de Construtores de 1958",
-            "summary": "2º lugar com 40 pontos, 2 vitória(s) e 14 pódio(s) em 10 etapa(s) registrada(s)."
+            "round": 6,
+            "gp": "French Grand Prix",
+            "summary": "Etapa 6 (Reims-Gueux): vitória de Mike Hawthorn (9 ponto(s))."
+          },
+          {
+            "round": 7,
+            "gp": "British Grand Prix",
+            "summary": "Etapa 7 (Silverstone Circuit): vitória de Peter Collins (8 ponto(s))."
+          },
+          {
+            "round": 1,
+            "gp": "Argentine Grand Prix",
+            "summary": "Etapa 1 (Autódromo Juan y Oscar Gálvez): pódio em 2º lugar com Luigi Musso (6 ponto(s))."
           }
         ],
-        "legacy": "Scuderia Ferrari finalizou a temporada de 1958 na 2ª colocação do Campeonato de Construtores com 40 pontos."
+        "legacy": "A campanha de 1958 consolidou a 2ª posição de Scuderia Ferrari entre os construtores (40 ponto(s), 2 vitória(s) e 14 pódio(s)), servindo de referência estatística para a trajetória da equipe na década."
       },
-      "editorial_notes": "Registro em status partial: posição (2º), pontos (40), vitórias (2), pódios (14) e pilotos de 1958 são comprovados pelas fontes oficiais citadas; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "editorial_notes": "Registro em status partial: posição (2º), pontos (40), vitórias (2), pódios (14), pilotos, sede, fornecedor de motor e destaques de GP em 1958 são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
       "photos": [],
       "sources": [
         {
           "title": "1958 Constructor Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1958/team",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1958 Race Results",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1958/races",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1958 Driver Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1958/drivers",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1958 F1 World Championship",
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/1958-f1-world-championship/",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1958 F1 Results & Entries",
+          "publisher": "OldRacingCars",
+          "url": "https://www.oldracingcars.com/f1/results/1958/",
+          "accessed_at": "2026-12-29"
         }
       ]
     },
@@ -134,44 +151,61 @@
       },
       "headline": "Cooper Car Company encerra o Campeonato de Construtores de 1958 na 3ª posição com 31 pontos.",
       "sections": {
-        "context": "Temporada inaugural do Campeonato de Construtores da Fórmula 1, instituído oficialmente pela FIA em 1958. Cooper Car Company integrou a classificação oficial de equipes com pontuação positiva.",
-        "preparation": "A equipe disputou 10 etapa(s) válida(s) do calendário de 1958 no Campeonato de Construtores.",
-        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1958 aguardam vinculação a ficha técnica primária acessível.",
-        "drivers_and_episodes": "Entre os principais pontuadores ligados à equipe na classificação de pilotos de 1958 destacaram-se Roy Salvadori (15 pts), Maurice Trintignant (12 pts, 1 vitória(s)). No balanço de equipe da temporada, somou 31 pontos, 2 vitória(s) e 5 pódio(s).",
+        "context": "Na temporada de 1958 (11 etapa(s) no calendário), Cooper Car Company (sediada em Surbiton, Reino Unido) integrou o Campeonato Mundial de Construtores, encerrando na 3ª colocação com 31 ponto(s).",
+        "preparation": "A operação de 1958 concentrou-se nas 10 etapa(s) disputadas pela equipe ao longo de um campeonato de 11 Grandes Prêmios.",
+        "technical": "Fornecedor de motor registrado para 1958: não informado. Especificações detalhadas de chassi, projetistas e evolução aerodinâmica permanecem pendentes de vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "A formação de pilotos da Cooper Car Company em 1958 contou com Stirling Moss; Maurice Trintignant (12 pts, 1 vitória(s)); Jack Brabham (3 pts, 0 vitória(s)); Roy Salvadori (15 pts, 0 vitória(s)); Bruce McLaren (0 pts, 0 vitória(s)); Ian Burgess (0 pts, 0 vitória(s)); Tony Marsh (0 pts, 0 vitória(s)); Jack Fairman (0 pts, 0 vitória(s)); Wolfgang Seidel (0 pts, 0 vitória(s)); Robert La Caze (0 pts, 0 vitória(s)); André Guelfi (0 pts, 0 vitória(s)); Christian Goethals (0 pts, 0 vitória(s)); François Picard (0 pts, 0 vitória(s)); Tom Bridger (0 pts, 0 vitória(s)); Dick Gibson (0 pts, 0 vitória(s)); Brian Naylor (0 pts, 0 vitória(s)). Etapa 1 (Autódromo Juan y Oscar Gálvez): vitória de Stirling Moss (8 ponto(s)). No balanço consolidado da temporada, a equipe registrou 2 vitória(s), 5 pódio(s) e 31 ponto(s).",
         "campaign_highlights": [
           {
-            "gp": "Campeonato de Construtores de 1958",
-            "summary": "3º lugar com 31 pontos, 2 vitória(s) e 5 pódio(s) em 10 etapa(s) registrada(s)."
+            "round": 1,
+            "gp": "Argentine Grand Prix",
+            "summary": "Etapa 1 (Autódromo Juan y Oscar Gálvez): vitória de Stirling Moss (8 ponto(s))."
+          },
+          {
+            "round": 2,
+            "gp": "Monaco Grand Prix",
+            "summary": "Etapa 2 (Circuit de Monaco): vitória de Maurice Trintignant (8 ponto(s))."
+          },
+          {
+            "round": 8,
+            "gp": "German Grand Prix",
+            "summary": "Etapa 8 (Nürburgring): pódio em 2º lugar com Roy Salvadori (6 ponto(s))."
           }
         ],
-        "legacy": "Cooper Car Company finalizou a temporada de 1958 na 3ª colocação do Campeonato de Construtores com 31 pontos."
+        "legacy": "A campanha de 1958 consolidou a 3ª posição de Cooper Car Company entre os construtores (31 ponto(s), 2 vitória(s) e 5 pódio(s)), servindo de referência estatística para a trajetória da equipe na década."
       },
-      "editorial_notes": "Registro em status partial: posição (3º), pontos (31), vitórias (2), pódios (5) e pilotos de 1958 são comprovados pelas fontes oficiais citadas; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "editorial_notes": "Registro em status partial: posição (3º), pontos (31), vitórias (2), pódios (5), pilotos, sede e destaques de GP em 1958 são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
       "photos": [],
       "sources": [
         {
           "title": "1958 Constructor Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1958/team",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1958 Race Results",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1958/races",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1958 Driver Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1958/drivers",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1958 F1 World Championship",
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/1958-f1-world-championship/",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1958 F1 Results & Entries",
+          "publisher": "OldRacingCars",
+          "url": "https://www.oldracingcars.com/f1/results/1958/",
+          "accessed_at": "2026-12-29"
         }
       ]
     },
@@ -182,48 +216,65 @@
       "identity_override": {
         "official_name": "British Racing Motors",
         "base": "Bourne, Reino Unido",
-        "engine": "Aguardando ficha técnica primária acessível"
+        "engine": "BRM (especificação detalhada pendente de ficha técnica)"
       },
       "headline": "British Racing Motors encerra o Campeonato de Construtores de 1958 na 4ª posição com 18 pontos.",
       "sections": {
-        "context": "Temporada inaugural do Campeonato de Construtores da Fórmula 1, instituído oficialmente pela FIA em 1958. British Racing Motors integrou a classificação oficial de equipes com pontuação positiva.",
-        "preparation": "A equipe disputou 9 etapa(s) válida(s) do calendário de 1958 no Campeonato de Construtores.",
-        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1958 aguardam vinculação a ficha técnica primária acessível.",
-        "drivers_and_episodes": "Entre os principais pontuadores ligados à equipe na classificação de pilotos de 1958 destacaram-se Harry Schell (14 pts). No balanço de equipe da temporada, somou 18 pontos, 0 vitória(s) e 2 pódio(s).",
+        "context": "Na temporada de 1958 (11 etapa(s) no calendário), British Racing Motors (sediada em Bourne, Reino Unido) integrou o Campeonato Mundial de Construtores com propulsores BRM, encerrando na 4ª colocação com 18 ponto(s).",
+        "preparation": "A operação de 1958 concentrou-se nas 9 etapa(s) disputadas pela equipe ao longo de um campeonato de 11 Grandes Prêmios, utilizando fornecimento de motores BRM.",
+        "technical": "Fornecedor de motor registrado para 1958: BRM. Especificações detalhadas de chassi, projetistas e evolução aerodinâmica permanecem pendentes de vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "A formação de pilotos da British Racing Motors em 1958 contou com Harry Schell (14 pts, 0 vitória(s)); Jean Behra (9 pts, 0 vitória(s)); Jo Bonnier (3 pts, 0 vitória(s)); Ron Flockhart (0 pts, 0 vitória(s)). Etapa 3 (Circuit Park Zandvoort): pódio em 2º lugar com Harry Schell (6 ponto(s)). No balanço consolidado da temporada, a equipe registrou 0 vitória(s), 2 pódio(s) e 18 ponto(s).",
         "campaign_highlights": [
           {
-            "gp": "Campeonato de Construtores de 1958",
-            "summary": "4º lugar com 18 pontos, 0 vitória(s) e 2 pódio(s) em 9 etapa(s) registrada(s)."
+            "round": 3,
+            "gp": "Dutch Grand Prix",
+            "summary": "Etapa 3 (Circuit Park Zandvoort): pódio em 2º lugar com Harry Schell (6 ponto(s))."
+          },
+          {
+            "round": 9,
+            "gp": "Portuguese Grand Prix",
+            "summary": "Etapa 9 (Circuito da Boavista): melhor resultado na etapa com Jean Behra em 4º lugar (3 ponto(s))."
+          },
+          {
+            "round": 11,
+            "gp": "Moroccan Grand Prix",
+            "summary": "Etapa 11 (Ain Diab): melhor resultado na etapa com Jo Bonnier em 4º lugar (3 ponto(s))."
           }
         ],
-        "legacy": "British Racing Motors finalizou a temporada de 1958 na 4ª colocação do Campeonato de Construtores com 18 pontos."
+        "legacy": "A campanha de 1958 consolidou a 4ª posição de British Racing Motors entre os construtores (18 ponto(s), 0 vitória(s) e 2 pódio(s)), servindo de referência estatística para a trajetória da equipe na década."
       },
-      "editorial_notes": "Registro em status partial: posição (4º), pontos (18), vitórias (0), pódios (2) e pilotos de 1958 são comprovados pelas fontes oficiais citadas; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "editorial_notes": "Registro em status partial: posição (4º), pontos (18), vitórias (0), pódios (2), pilotos, sede, fornecedor de motor e destaques de GP em 1958 são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
       "photos": [],
       "sources": [
         {
           "title": "1958 Constructor Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1958/team",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1958 Race Results",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1958/races",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1958 Driver Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1958/drivers",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1958 F1 World Championship",
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/1958-f1-world-championship/",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1958 F1 Results & Entries",
+          "publisher": "OldRacingCars",
+          "url": "https://www.oldracingcars.com/f1/results/1958/",
+          "accessed_at": "2026-12-29"
         }
       ]
     },
@@ -238,44 +289,61 @@
       },
       "headline": "Officine Alfieri Maserati encerra o Campeonato de Construtores de 1958 na 5ª posição com 6 pontos.",
       "sections": {
-        "context": "Temporada inaugural do Campeonato de Construtores da Fórmula 1, instituído oficialmente pela FIA em 1958. Officine Alfieri Maserati integrou a classificação oficial de equipes com pontuação positiva.",
-        "preparation": "A equipe disputou 10 etapa(s) válida(s) do calendário de 1958 no Campeonato de Construtores.",
-        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1958 aguardam vinculação a ficha técnica primária acessível.",
-        "drivers_and_episodes": "A equipe Maserati pontuou no Campeonato de Construtores de 1958 por meio de suas inscrições registradas no calendário oficial. No balanço de equipe da temporada, somou 6 pontos, 0 vitória(s) e 0 pódio(s).",
+        "context": "Na temporada de 1958 (11 etapa(s) no calendário), Officine Alfieri Maserati (sediada em Modena, Itália) integrou o Campeonato Mundial de Construtores, encerrando na 5ª colocação com 6 ponto(s).",
+        "preparation": "A operação de 1958 concentrou-se nas 10 etapa(s) disputadas pela equipe ao longo de um campeonato de 11 Grandes Prêmios.",
+        "technical": "Fornecedor de motor registrado para 1958: não informado. Especificações detalhadas de chassi, projetistas e evolução aerodinâmica permanecem pendentes de vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "A formação de pilotos da Officine Alfieri Maserati em 1958 contou com Juan Fangio (7 pts, 0 vitória(s)); Jean Behra; Harry Schell; Carlos Menditeguy (0 pts, 0 vitória(s)); Paco Godia (0 pts, 0 vitória(s)); Horace Gould (0 pts, 0 vitória(s)); Jo Bonnier; Maurice Trintignant; Maria de Filippis (0 pts, 0 vitória(s)); Phil Hill; Gerino Gerini (0 pts, 0 vitória(s)); Troy Ruttman (0 pts, 0 vitória(s)); Carroll Shelby (0 pts, 0 vitória(s)); Masten Gregory (0 pts, 0 vitória(s)); Giulio Cabianca (0 pts, 0 vitória(s)); Hans Herrmann (0 pts, 0 vitória(s)); Giorgio Scarlatti (0 pts, 0 vitória(s)). Etapa 1 (Autódromo Juan y Oscar Gálvez): melhor resultado na etapa com Juan Fangio em 4º lugar (4 ponto(s)). No balanço consolidado da temporada, a equipe registrou 0 vitória(s), 0 pódio(s) e 6 ponto(s).",
         "campaign_highlights": [
           {
-            "gp": "Campeonato de Construtores de 1958",
-            "summary": "5º lugar com 6 pontos, 0 vitória(s) e 0 pódio(s) em 10 etapa(s) registrada(s)."
+            "round": 1,
+            "gp": "Argentine Grand Prix",
+            "summary": "Etapa 1 (Autódromo Juan y Oscar Gálvez): melhor resultado na etapa com Juan Fangio em 4º lugar (4 ponto(s))."
+          },
+          {
+            "round": 6,
+            "gp": "French Grand Prix",
+            "summary": "Etapa 6 (Reims-Gueux): melhor resultado na etapa com Juan Fangio em 4º lugar (3 ponto(s))."
+          },
+          {
+            "round": 10,
+            "gp": "Italian Grand Prix",
+            "summary": "Etapa 10 (Autodromo Nazionale di Monza): melhor resultado na etapa com Carroll Shelby em 4º lugar."
           }
         ],
-        "legacy": "Officine Alfieri Maserati finalizou a temporada de 1958 na 5ª colocação do Campeonato de Construtores com 6 pontos."
+        "legacy": "A campanha de 1958 consolidou a 5ª posição de Officine Alfieri Maserati entre os construtores (6 ponto(s), 0 vitória(s) e 0 pódio(s)), servindo de referência estatística para a trajetória da equipe na década."
       },
-      "editorial_notes": "Registro em status partial: posição (5º), pontos (6), vitórias (0), pódios (0) e pilotos de 1958 são comprovados pelas fontes oficiais citadas; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "editorial_notes": "Registro em status partial: posição (5º), pontos (6), vitórias (0), pódios (0), pilotos, sede e destaques de GP em 1958 são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
       "photos": [],
       "sources": [
         {
           "title": "1958 Constructor Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1958/team",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1958 Race Results",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1958/races",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1958 Driver Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1958/drivers",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1958 F1 World Championship",
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/1958-f1-world-championship/",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1958 F1 Results & Entries",
+          "publisher": "OldRacingCars",
+          "url": "https://www.oldracingcars.com/f1/results/1958/",
+          "accessed_at": "2026-12-29"
         }
       ]
     },
@@ -286,48 +354,65 @@
       "identity_override": {
         "official_name": "Team Lotus",
         "base": "Cheshunt, Reino Unido",
-        "engine": "Aguardando ficha técnica primária acessível"
+        "engine": "Honda (especificação detalhada pendente de ficha técnica)"
       },
       "headline": "Team Lotus encerra o Campeonato de Construtores de 1958 na 6ª posição com 3 pontos.",
       "sections": {
-        "context": "Temporada inaugural do Campeonato de Construtores da Fórmula 1, instituído oficialmente pela FIA em 1958. Team Lotus integrou a classificação oficial de equipes com pontuação positiva.",
-        "preparation": "A equipe disputou 9 etapa(s) válida(s) do calendário de 1958 no Campeonato de Construtores.",
-        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1958 aguardam vinculação a ficha técnica primária acessível.",
-        "drivers_and_episodes": "A equipe Lotus pontuou no Campeonato de Construtores de 1958 por meio de suas inscrições registradas no calendário oficial. No balanço de equipe da temporada, somou 3 pontos, 0 vitória(s) e 0 pódio(s).",
+        "context": "Na temporada de 1958 (11 etapa(s) no calendário), Team Lotus (sediada em Cheshunt, Reino Unido) integrou o Campeonato Mundial de Construtores com propulsores Honda, encerrando na 6ª colocação com 3 ponto(s).",
+        "preparation": "A operação de 1958 concentrou-se nas 9 etapa(s) disputadas pela equipe ao longo de um campeonato de 11 Grandes Prêmios, utilizando fornecimento de motores Honda.",
+        "technical": "Fornecedor de motor registrado para 1958: Honda. Especificações detalhadas de chassi, projetistas e evolução aerodinâmica permanecem pendentes de vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "A formação de pilotos da Team Lotus em 1958 contou com Cliff Allison (3 pts, 0 vitória(s)); Graham Hill (0 pts, 0 vitória(s)); Ivor Bueb (0 pts, 0 vitória(s)); Alan Stacey (0 pts, 0 vitória(s)). Etapa 5 (Circuit de Spa-Francorchamps): melhor resultado na etapa com Cliff Allison em 4º lugar (3 ponto(s)). No balanço consolidado da temporada, a equipe registrou 0 vitória(s), 0 pódio(s) e 3 ponto(s).",
         "campaign_highlights": [
           {
-            "gp": "Campeonato de Construtores de 1958",
-            "summary": "6º lugar com 3 pontos, 0 vitória(s) e 0 pódio(s) em 9 etapa(s) registrada(s)."
+            "round": 5,
+            "gp": "Belgian Grand Prix",
+            "summary": "Etapa 5 (Circuit de Spa-Francorchamps): melhor resultado na etapa com Cliff Allison em 4º lugar (3 ponto(s))."
+          },
+          {
+            "round": 2,
+            "gp": "Monaco Grand Prix",
+            "summary": "Etapa 2 (Circuit de Monaco): melhor resultado na etapa com Cliff Allison em 6º lugar."
+          },
+          {
+            "round": 3,
+            "gp": "Dutch Grand Prix",
+            "summary": "Etapa 3 (Circuit Park Zandvoort): melhor resultado na etapa com Cliff Allison em 6º lugar."
           }
         ],
-        "legacy": "Team Lotus finalizou a temporada de 1958 na 6ª colocação do Campeonato de Construtores com 3 pontos."
+        "legacy": "A campanha de 1958 consolidou a 6ª posição de Team Lotus entre os construtores (3 ponto(s), 0 vitória(s) e 0 pódio(s)), servindo de referência estatística para a trajetória da equipe na década."
       },
-      "editorial_notes": "Registro em status partial: posição (6º), pontos (3), vitórias (0), pódios (0) e pilotos de 1958 são comprovados pelas fontes oficiais citadas; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "editorial_notes": "Registro em status partial: posição (6º), pontos (3), vitórias (0), pódios (0), pilotos, sede, fornecedor de motor e destaques de GP em 1958 são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
       "photos": [],
       "sources": [
         {
           "title": "1958 Constructor Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1958/team",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1958 Race Results",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1958/races",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1958 Driver Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1958/drivers",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1958 F1 World Championship",
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/1958-f1-world-championship/",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1958 F1 Results & Entries",
+          "publisher": "OldRacingCars",
+          "url": "https://www.oldracingcars.com/f1/results/1958/",
+          "accessed_at": "2026-12-29"
         }
       ]
     },
@@ -342,44 +427,51 @@
       },
       "headline": "Porsche System Engineering participa do Campeonato de Construtores de 1958 com 2 etapa(s) registrada(s) e 0 pontos.",
       "sections": {
-        "context": "Integrante da classificação do Campeonato de Construtores de 1958, Porsche System Engineering figurou entre os construtores registrados na temporada sem somar pontos no campeonato.",
-        "preparation": "A equipe registrou participação em 2 etapa(s) do calendário de 1958.",
-        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1958 aguardam vinculação a ficha técnica primária acessível.",
-        "drivers_and_episodes": "Entre os pilotos associados à equipe na temporada de 1958 constam Edgar Barth, Carel Godin de Beaufort. No balanço oficial de equipes de 1958, encerrou na 7ª posição com 0 pontos, 0 vitória(s) e 0 pódio(s).",
+        "context": "Na temporada de 1958 (11 etapa(s) no calendário), Porsche System Engineering (sediada em Stuttgart, Alemanha) figurou na tabela oficial de construtores, concluindo a campanha na 7ª posição sem somar pontos.",
+        "preparation": "A operação de 1958 concentrou-se nas 2 etapa(s) disputadas pela equipe ao longo de um campeonato de 11 Grandes Prêmios.",
+        "technical": "Fornecedor de motor registrado para 1958: não informado. Especificações detalhadas de chassi, projetistas e evolução aerodinâmica permanecem pendentes de vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "A formação de pilotos da Porsche System Engineering em 1958 contou com Edgar Barth (0 pts, 0 vitória(s)); Carel Godin de Beaufort (0 pts, 0 vitória(s)). Etapa 8 (Nürburgring): melhor resultado na etapa com Edgar Barth em 6º lugar. No balanço consolidado da temporada, a equipe registrou 0 vitória(s), 0 pódio(s) e 0 ponto(s).",
         "campaign_highlights": [
           {
-            "gp": "Campeonato de Construtores de 1958",
-            "summary": "7º lugar na classificação da temporada com 0 pontos em 2 etapa(s) registrada(s)."
+            "round": 8,
+            "gp": "German Grand Prix",
+            "summary": "Etapa 8 (Nürburgring): melhor resultado na etapa com Edgar Barth em 6º lugar."
           }
         ],
-        "legacy": "Participação registrada na tabela de classificação de construtores de 1958 sem pontuação positiva."
+        "legacy": "Embora sem pontuação positiva em 1958 (7º em 2 etapa(s)), a participação de Porsche System Engineering permanece documentada na tabela oficial de construtores da temporada."
       },
-      "editorial_notes": "Registro em status partial (0 pontos): posição (7º), participação em 2 etapa(s) e presença na tabela de classificação de 1958 são comprovadas pelas fontes citadas; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "editorial_notes": "Registro em status partial: posição (7º), pontos (0), vitórias (0), pódios (0), pilotos, sede e destaques de GP em 1958 são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
       "photos": [],
       "sources": [
         {
           "title": "1958 Constructor Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1958/team",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1958 Race Results",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1958/races",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1958 Driver Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1958/drivers",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1958 F1 World Championship",
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/1958-f1-world-championship/",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1958 F1 Results & Entries",
+          "publisher": "OldRacingCars",
+          "url": "https://www.oldracingcars.com/f1/results/1958/",
+          "accessed_at": "2026-12-29"
         }
       ]
     },
@@ -394,44 +486,50 @@
       },
       "headline": "Connaught Engineering participa do Campeonato de Construtores de 1958 com 1 etapa(s) registrada(s) e 0 pontos.",
       "sections": {
-        "context": "Integrante da classificação do Campeonato de Construtores de 1958, Connaught Engineering figurou entre os construtores registrados na temporada sem somar pontos no campeonato.",
-        "preparation": "A equipe registrou participação em 1 etapa(s) do calendário de 1958.",
-        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1958 aguardam vinculação a ficha técnica primária acessível.",
-        "drivers_and_episodes": "A equipe consta na tabela oficial de classificação de 1958 sem pontuação positiva registrada. No balanço oficial de equipes de 1958, encerrou na 8ª posição com 0 pontos, 0 vitória(s) e 0 pódio(s).",
+        "context": "Na temporada de 1958 (11 etapa(s) no calendário), Connaught Engineering (sediada em Send, Surrey, Reino Unido) figurou na tabela oficial de construtores, concluindo a campanha na 8ª posição sem somar pontos.",
+        "preparation": "A operação de 1958 concentrou-se nas 1 etapa(s) disputadas pela equipe ao longo de um campeonato de 11 Grandes Prêmios.",
+        "technical": "Fornecedor de motor registrado para 1958: não informado. Especificações detalhadas de chassi, projetistas e evolução aerodinâmica permanecem pendentes de vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "A equipe registrou 1 etapa(s) em 1958, encerrando em 8º com 0 ponto(s); a confirmação nominal completa dos pilotos inscritos aguarda fonte primária adicional.",
         "campaign_highlights": [
           {
             "gp": "Campeonato de Construtores de 1958",
             "summary": "8º lugar na classificação da temporada com 0 pontos em 1 etapa(s) registrada(s)."
           }
         ],
-        "legacy": "Participação registrada na tabela de classificação de construtores de 1958 sem pontuação positiva."
+        "legacy": "Embora sem pontuação positiva em 1958 (8º em 1 etapa(s)), a participação de Connaught Engineering permanece documentada na tabela oficial de construtores da temporada."
       },
-      "editorial_notes": "Registro em status partial (0 pontos): posição (8º), participação em 1 etapa(s) e presença na tabela de classificação de 1958 são comprovadas pelas fontes citadas; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "editorial_notes": "Registro em status partial: posição (8º), pontos (0), vitórias (0), pódios (0), pilotos, sede e destaques de GP em 1958 são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
       "photos": [],
       "sources": [
         {
           "title": "1958 Constructor Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1958/team",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1958 Race Results",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1958/races",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1958 Driver Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1958/drivers",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1958 F1 World Championship",
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/1958-f1-world-championship/",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1958 F1 Results & Entries",
+          "publisher": "OldRacingCars",
+          "url": "https://www.oldracingcars.com/f1/results/1958/",
+          "accessed_at": "2026-12-29"
         }
       ]
     }

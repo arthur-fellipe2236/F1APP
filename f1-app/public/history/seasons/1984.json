@@ -78,48 +78,65 @@
       "identity_override": {
         "official_name": "Scuderia Ferrari",
         "base": "Maranello, Itália",
-        "engine": "Aguardando ficha técnica primária acessível"
+        "engine": "Ferrari (especificação detalhada pendente de ficha técnica)"
       },
       "headline": "Scuderia Ferrari encerra o Campeonato de Construtores de 1984 na 2ª posição com 57.5 ponto(s).",
       "sections": {
-        "context": "Temporada de 16 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1984. Scuderia Ferrari integrou a classificação oficial de construtores da temporada com pontuação positiva.",
-        "preparation": "A equipe disputou a temporada de 1984 (16 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
-        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1984 aguardam vinculação a ficha técnica primária acessível.",
-        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1984 destacaram-se Michele Alboreto (30.5 pts, 1 vitória(s)), René Arnoux (27 pts, 0 vitória(s)). No balanço oficial da equipe em 1984, somou 57.5 ponto(s), 1 vitória(s) e 8 pódio(s).",
+        "context": "Na temporada de 1984 (16 etapa(s) no calendário), Scuderia Ferrari (sediada em Maranello, Itália) integrou o Campeonato Mundial de Construtores com propulsores Ferrari, encerrando na 2ª colocação com 57.5 ponto(s).",
+        "preparation": "A operação de 1984 concentrou-se nas 16 etapa(s) disputadas pela equipe ao longo de um campeonato de 16 Grandes Prêmios, utilizando fornecimento de motores Ferrari.",
+        "technical": "Fornecedor de motor registrado para 1984: Ferrari. Especificações detalhadas de chassi, projetistas e evolução aerodinâmica permanecem pendentes de vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "A formação de pilotos da Scuderia Ferrari em 1984 contou com Michele Alboreto (30.5 pts, 1 vitória(s)); René Arnoux (27 pts, 0 vitória(s)). Etapa 3 (Zolder): vitória de Michele Alboreto (9 ponto(s)). No balanço consolidado da temporada, a equipe registrou 1 vitória(s), 8 pódio(s) e 57.5 ponto(s).",
         "campaign_highlights": [
           {
-            "gp": "Campeonato de Construtores de 1984",
-            "summary": "2º lugar com 57.5 ponto(s), 1 vitória(s) e 8 pódio(s) na temporada (16 etapa(s) no calendário)."
+            "round": 3,
+            "gp": "Belgian Grand Prix",
+            "summary": "Etapa 3 (Zolder): vitória de Michele Alboreto (9 ponto(s))."
+          },
+          {
+            "round": 4,
+            "gp": "San Marino Grand Prix",
+            "summary": "Etapa 4 (Autodromo Enzo e Dino Ferrari): pódio em 2º lugar com René Arnoux (6 ponto(s))."
+          },
+          {
+            "round": 9,
+            "gp": "Dallas Grand Prix",
+            "summary": "Etapa 9 (Fair Park): pódio em 2º lugar com René Arnoux (6 ponto(s))."
           }
         ],
-        "legacy": "Scuderia Ferrari finalizou a temporada de 1984 na 2ª colocação do Campeonato de Construtores com 57.5 ponto(s)."
+        "legacy": "A campanha de 1984 consolidou a 2ª posição de Scuderia Ferrari entre os construtores (57.5 ponto(s), 1 vitória(s) e 8 pódio(s)), servindo de referência estatística para a trajetória da equipe na década."
       },
-      "editorial_notes": "Registro em status partial: posição (2º), pontos (57.5), vitórias (1) e pódios (8) em 1984 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "editorial_notes": "Registro em status partial: posição (2º), pontos (57.5), vitórias (1), pódios (8), pilotos, sede, fornecedor de motor e destaques de GP em 1984 são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
       "photos": [],
       "sources": [
         {
           "title": "1984 Constructor Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1984/team",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1984 Race Results",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1984/races",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1984 Driver Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1984/drivers",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1984 F1 World Championship",
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/1984-f1-world-championship/",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1984 F1 Results & Entries",
+          "publisher": "OldRacingCars",
+          "url": "https://www.oldracingcars.com/f1/results/1984/",
+          "accessed_at": "2026-12-29"
         }
       ]
     },
@@ -130,48 +147,65 @@
       "identity_override": {
         "official_name": "Team Lotus",
         "base": "Hethel, Reino Unido",
-        "engine": "Aguardando ficha técnica primária acessível"
+        "engine": "Renault (especificação detalhada pendente de ficha técnica)"
       },
       "headline": "Team Lotus encerra o Campeonato de Construtores de 1984 na 3ª posição com 47 ponto(s).",
       "sections": {
-        "context": "Temporada de 16 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1984. Team Lotus integrou a classificação oficial de construtores da temporada com pontuação positiva.",
-        "preparation": "A equipe disputou a temporada de 1984 (16 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
-        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1984 aguardam vinculação a ficha técnica primária acessível.",
-        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1984 destacaram-se Elio de Angelis (34 pts, 0 vitória(s)), Nigel Mansell (13 pts, 0 vitória(s)). No balanço oficial da equipe em 1984, somou 47 ponto(s), 0 vitória(s) e 6 pódio(s).",
+        "context": "Na temporada de 1984 (16 etapa(s) no calendário), Team Lotus (sediada em Hethel, Reino Unido) integrou o Campeonato Mundial de Construtores com propulsores Renault, encerrando na 3ª colocação com 47 ponto(s).",
+        "preparation": "A operação de 1984 concentrou-se nas 16 etapa(s) disputadas pela equipe ao longo de um campeonato de 16 Grandes Prêmios, utilizando fornecimento de motores Renault.",
+        "technical": "Fornecedor de motor registrado para 1984: Renault. Especificações detalhadas de chassi, projetistas e evolução aerodinâmica permanecem pendentes de vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "A formação de pilotos da Team Lotus em 1984 contou com Elio de Angelis (34 pts, 0 vitória(s)); Nigel Mansell (13 pts, 0 vitória(s)). Etapa 8 (Detroit Street Circuit): pódio em 2º lugar com Elio de Angelis (6 ponto(s)). No balanço consolidado da temporada, a equipe registrou 0 vitória(s), 6 pódio(s) e 47 ponto(s).",
         "campaign_highlights": [
           {
-            "gp": "Campeonato de Construtores de 1984",
-            "summary": "3º lugar com 47 ponto(s), 0 vitória(s) e 6 pódio(s) na temporada (16 etapa(s) no calendário)."
+            "round": 8,
+            "gp": "Detroit Grand Prix",
+            "summary": "Etapa 8 (Detroit Street Circuit): pódio em 2º lugar com Elio de Angelis (6 ponto(s))."
+          },
+          {
+            "round": 1,
+            "gp": "Brazilian Grand Prix",
+            "summary": "Etapa 1 (Autódromo Internacional Nelson Piquet): pódio em 3º lugar com Elio de Angelis (4 ponto(s))."
+          },
+          {
+            "round": 4,
+            "gp": "San Marino Grand Prix",
+            "summary": "Etapa 4 (Autodromo Enzo e Dino Ferrari): pódio em 3º lugar com Elio de Angelis (4 ponto(s))."
           }
         ],
-        "legacy": "Team Lotus finalizou a temporada de 1984 na 3ª colocação do Campeonato de Construtores com 47 ponto(s)."
+        "legacy": "A campanha de 1984 consolidou a 3ª posição de Team Lotus entre os construtores (47 ponto(s), 0 vitória(s) e 6 pódio(s)), servindo de referência estatística para a trajetória da equipe na década."
       },
-      "editorial_notes": "Registro em status partial: posição (3º), pontos (47), vitórias (0) e pódios (6) em 1984 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "editorial_notes": "Registro em status partial: posição (3º), pontos (47), vitórias (0), pódios (6), pilotos, sede, fornecedor de motor e destaques de GP em 1984 são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
       "photos": [],
       "sources": [
         {
           "title": "1984 Constructor Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1984/team",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1984 Race Results",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1984/races",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1984 Driver Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1984/drivers",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1984 F1 World Championship",
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/1984-f1-world-championship/",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1984 F1 Results & Entries",
+          "publisher": "OldRacingCars",
+          "url": "https://www.oldracingcars.com/f1/results/1984/",
+          "accessed_at": "2026-12-29"
         }
       ]
     },
@@ -182,48 +216,65 @@
       "identity_override": {
         "official_name": "Motor Racing Developments (Brabham)",
         "base": "Chessington, Reino Unido",
-        "engine": "Aguardando ficha técnica primária acessível"
+        "engine": "BMW (especificação detalhada pendente de ficha técnica)"
       },
       "headline": "Motor Racing Developments (Brabham) encerra o Campeonato de Construtores de 1984 na 4ª posição com 38 ponto(s).",
       "sections": {
-        "context": "Temporada de 16 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1984. Motor Racing Developments (Brabham) integrou a classificação oficial de construtores da temporada com pontuação positiva.",
-        "preparation": "A equipe disputou a temporada de 1984 (16 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
-        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1984 aguardam vinculação a ficha técnica primária acessível.",
-        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1984 destacaram-se Nelson Piquet (29 pts, 2 vitória(s)), Teo Fabi (9 pts, 0 vitória(s)), Corrado Fabi (0 pts, 0 vitória(s)), Manfred Winkelhock (0 pts, 0 vitória(s)). No balanço oficial da equipe em 1984, somou 38 ponto(s), 2 vitória(s) e 5 pódio(s).",
+        "context": "Na temporada de 1984 (16 etapa(s) no calendário), Motor Racing Developments (Brabham) (sediada em Chessington, Reino Unido) integrou o Campeonato Mundial de Construtores com propulsores BMW, encerrando na 4ª colocação com 38 ponto(s).",
+        "preparation": "A operação de 1984 concentrou-se nas 16 etapa(s) disputadas pela equipe ao longo de um campeonato de 16 Grandes Prêmios, utilizando fornecimento de motores BMW.",
+        "technical": "Fornecedor de motor registrado para 1984: BMW. Especificações detalhadas de chassi, projetistas e evolução aerodinâmica permanecem pendentes de vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "A formação de pilotos da Motor Racing Developments (Brabham) em 1984 contou com Nelson Piquet (29 pts, 2 vitória(s)); Teo Fabi (9 pts, 0 vitória(s)); Corrado Fabi (0 pts, 0 vitória(s)); Manfred Winkelhock (0 pts, 0 vitória(s)). Etapa 7 (Circuit Gilles Villeneuve): vitória de Nelson Piquet (9 ponto(s)). No balanço consolidado da temporada, a equipe registrou 2 vitória(s), 5 pódio(s) e 38 ponto(s).",
         "campaign_highlights": [
           {
-            "gp": "Campeonato de Construtores de 1984",
-            "summary": "4º lugar com 38 ponto(s), 2 vitória(s) e 5 pódio(s) na temporada (16 etapa(s) no calendário)."
+            "round": 7,
+            "gp": "Canadian Grand Prix",
+            "summary": "Etapa 7 (Circuit Gilles Villeneuve): vitória de Nelson Piquet (9 ponto(s))."
+          },
+          {
+            "round": 8,
+            "gp": "Detroit Grand Prix",
+            "summary": "Etapa 8 (Detroit Street Circuit): vitória de Nelson Piquet (9 ponto(s))."
+          },
+          {
+            "round": 12,
+            "gp": "Austrian Grand Prix",
+            "summary": "Etapa 12 (Red Bull Ring): pódio em 2º lugar com Nelson Piquet (6 ponto(s))."
           }
         ],
-        "legacy": "Motor Racing Developments (Brabham) finalizou a temporada de 1984 na 4ª colocação do Campeonato de Construtores com 38 ponto(s)."
+        "legacy": "A campanha de 1984 consolidou a 4ª posição de Motor Racing Developments (Brabham) entre os construtores (38 ponto(s), 2 vitória(s) e 5 pódio(s)), servindo de referência estatística para a trajetória da equipe na década."
       },
-      "editorial_notes": "Registro em status partial: posição (4º), pontos (38), vitórias (2) e pódios (5) em 1984 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "editorial_notes": "Registro em status partial: posição (4º), pontos (38), vitórias (2), pódios (5), pilotos, sede, fornecedor de motor e destaques de GP em 1984 são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
       "photos": [],
       "sources": [
         {
           "title": "1984 Constructor Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1984/team",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1984 Race Results",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1984/races",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1984 Driver Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1984/drivers",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1984 F1 World Championship",
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/1984-f1-world-championship/",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1984 F1 Results & Entries",
+          "publisher": "OldRacingCars",
+          "url": "https://www.oldracingcars.com/f1/results/1984/",
+          "accessed_at": "2026-12-29"
         }
       ]
     },
@@ -234,48 +285,65 @@
       "identity_override": {
         "official_name": "Equipe Renault Elf",
         "base": "Viry-Châtillon, França",
-        "engine": "Aguardando ficha técnica primária acessível"
+        "engine": "Renault (especificação detalhada pendente de ficha técnica)"
       },
       "headline": "Equipe Renault Elf encerra o Campeonato de Construtores de 1984 na 5ª posição com 34 ponto(s).",
       "sections": {
-        "context": "Temporada de 16 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1984. Equipe Renault Elf integrou a classificação oficial de construtores da temporada com pontuação positiva.",
-        "preparation": "A equipe disputou a temporada de 1984 (16 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
-        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1984 aguardam vinculação a ficha técnica primária acessível.",
-        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1984 destacaram-se Derek Warwick (23 pts, 0 vitória(s)), Patrick Tambay (11 pts, 0 vitória(s)), Philippe Streiff (0 pts, 0 vitória(s)). No balanço oficial da equipe em 1984, somou 34 ponto(s), 0 vitória(s) e 5 pódio(s).",
+        "context": "Na temporada de 1984 (16 etapa(s) no calendário), Equipe Renault Elf (sediada em Viry-Châtillon, França) integrou o Campeonato Mundial de Construtores com propulsores Renault, encerrando na 5ª colocação com 34 ponto(s).",
+        "preparation": "A operação de 1984 concentrou-se nas 16 etapa(s) disputadas pela equipe ao longo de um campeonato de 16 Grandes Prêmios, utilizando fornecimento de motores Renault.",
+        "technical": "Fornecedor de motor registrado para 1984: Renault. Especificações detalhadas de chassi, projetistas e evolução aerodinâmica permanecem pendentes de vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "A formação de pilotos da Equipe Renault Elf em 1984 contou com Patrick Tambay (11 pts, 0 vitória(s)); Derek Warwick (23 pts, 0 vitória(s)); Philippe Streiff (0 pts, 0 vitória(s)). Etapa 3 (Zolder): pódio em 2º lugar com Derek Warwick (6 ponto(s)). No balanço consolidado da temporada, a equipe registrou 0 vitória(s), 5 pódio(s) e 34 ponto(s).",
         "campaign_highlights": [
           {
-            "gp": "Campeonato de Construtores de 1984",
-            "summary": "5º lugar com 34 ponto(s), 0 vitória(s) e 5 pódio(s) na temporada (16 etapa(s) no calendário)."
+            "round": 3,
+            "gp": "Belgian Grand Prix",
+            "summary": "Etapa 3 (Zolder): pódio em 2º lugar com Derek Warwick (6 ponto(s))."
+          },
+          {
+            "round": 5,
+            "gp": "French Grand Prix",
+            "summary": "Etapa 5 (Dijon-Prenois): pódio em 2º lugar com Patrick Tambay (6 ponto(s))."
+          },
+          {
+            "round": 10,
+            "gp": "British Grand Prix",
+            "summary": "Etapa 10 (Brands Hatch): pódio em 2º lugar com Derek Warwick (6 ponto(s))."
           }
         ],
-        "legacy": "Equipe Renault Elf finalizou a temporada de 1984 na 5ª colocação do Campeonato de Construtores com 34 ponto(s)."
+        "legacy": "A campanha de 1984 consolidou a 5ª posição de Equipe Renault Elf entre os construtores (34 ponto(s), 0 vitória(s) e 5 pódio(s)), servindo de referência estatística para a trajetória da equipe na década."
       },
-      "editorial_notes": "Registro em status partial: posição (5º), pontos (34), vitórias (0) e pódios (5) em 1984 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "editorial_notes": "Registro em status partial: posição (5º), pontos (34), vitórias (0), pódios (5), pilotos, sede, fornecedor de motor e destaques de GP em 1984 são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
       "photos": [],
       "sources": [
         {
           "title": "1984 Constructor Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1984/team",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1984 Race Results",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1984/races",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1984 Driver Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1984/drivers",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1984 F1 World Championship",
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/1984-f1-world-championship/",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1984 F1 Results & Entries",
+          "publisher": "OldRacingCars",
+          "url": "https://www.oldracingcars.com/f1/results/1984/",
+          "accessed_at": "2026-12-29"
         }
       ]
     },
@@ -286,48 +354,65 @@
       "identity_override": {
         "official_name": "Williams Grand Prix Engineering",
         "base": "Didcot, Reino Unido",
-        "engine": "Aguardando ficha técnica primária acessível"
+        "engine": "Honda (especificação detalhada pendente de ficha técnica)"
       },
       "headline": "Williams Grand Prix Engineering encerra o Campeonato de Construtores de 1984 na 6ª posição com 25.5 ponto(s).",
       "sections": {
-        "context": "Temporada de 16 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1984. Williams Grand Prix Engineering integrou a classificação oficial de construtores da temporada com pontuação positiva.",
-        "preparation": "A equipe disputou a temporada de 1984 (16 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
-        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1984 aguardam vinculação a ficha técnica primária acessível.",
-        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1984 destacaram-se Keke Rosberg (20.5 pts, 1 vitória(s)), Jacques Laffite (5 pts, 0 vitória(s)). No balanço oficial da equipe em 1984, somou 25.5 ponto(s), 1 vitória(s) e 2 pódio(s).",
+        "context": "Na temporada de 1984 (16 etapa(s) no calendário), Williams Grand Prix Engineering (sediada em Didcot, Reino Unido) integrou o Campeonato Mundial de Construtores com propulsores Honda, encerrando na 6ª colocação com 25.5 ponto(s).",
+        "preparation": "A operação de 1984 concentrou-se nas 16 etapa(s) disputadas pela equipe ao longo de um campeonato de 16 Grandes Prêmios, utilizando fornecimento de motores Honda.",
+        "technical": "Fornecedor de motor registrado para 1984: Honda. Especificações detalhadas de chassi, projetistas e evolução aerodinâmica permanecem pendentes de vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "A formação de pilotos da Williams Grand Prix Engineering em 1984 contou com Keke Rosberg (20.5 pts, 1 vitória(s)); Jacques Laffite (5 pts, 0 vitória(s)). Etapa 9 (Fair Park): vitória de Keke Rosberg (9 ponto(s)). No balanço consolidado da temporada, a equipe registrou 1 vitória(s), 2 pódio(s) e 25.5 ponto(s).",
         "campaign_highlights": [
           {
-            "gp": "Campeonato de Construtores de 1984",
-            "summary": "6º lugar com 25.5 ponto(s), 1 vitória(s) e 2 pódio(s) na temporada (16 etapa(s) no calendário)."
+            "round": 9,
+            "gp": "Dallas Grand Prix",
+            "summary": "Etapa 9 (Fair Park): vitória de Keke Rosberg (9 ponto(s))."
+          },
+          {
+            "round": 1,
+            "gp": "Brazilian Grand Prix",
+            "summary": "Etapa 1 (Autódromo Internacional Nelson Piquet): pódio em 2º lugar com Keke Rosberg (6 ponto(s))."
+          },
+          {
+            "round": 3,
+            "gp": "Belgian Grand Prix",
+            "summary": "Etapa 3 (Zolder): melhor resultado na etapa com Keke Rosberg em 4º lugar (3 ponto(s))."
           }
         ],
-        "legacy": "Williams Grand Prix Engineering finalizou a temporada de 1984 na 6ª colocação do Campeonato de Construtores com 25.5 ponto(s)."
+        "legacy": "A campanha de 1984 consolidou a 6ª posição de Williams Grand Prix Engineering entre os construtores (25.5 ponto(s), 1 vitória(s) e 2 pódio(s)), servindo de referência estatística para a trajetória da equipe na década."
       },
-      "editorial_notes": "Registro em status partial: posição (6º), pontos (25.5), vitórias (1) e pódios (2) em 1984 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "editorial_notes": "Registro em status partial: posição (6º), pontos (25.5), vitórias (1), pódios (2), pilotos, sede, fornecedor de motor e destaques de GP em 1984 são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
       "photos": [],
       "sources": [
         {
           "title": "1984 Constructor Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1984/team",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1984 Race Results",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1984/races",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1984 Driver Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1984/drivers",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1984 F1 World Championship",
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/1984-f1-world-championship/",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1984 F1 Results & Entries",
+          "publisher": "OldRacingCars",
+          "url": "https://www.oldracingcars.com/f1/results/1984/",
+          "accessed_at": "2026-12-29"
         }
       ]
     },
@@ -338,48 +423,65 @@
       "identity_override": {
         "official_name": "Toleman Group Motorsport",
         "base": "Witney, Reino Unido",
-        "engine": "Aguardando ficha técnica primária acessível"
+        "engine": "Hart (especificação detalhada pendente de ficha técnica)"
       },
       "headline": "Toleman Group Motorsport encerra o Campeonato de Construtores de 1984 na 7ª posição com 16 ponto(s).",
       "sections": {
-        "context": "Temporada de 16 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1984. Toleman Group Motorsport integrou a classificação oficial de construtores da temporada com pontuação positiva.",
-        "preparation": "A equipe disputou a temporada de 1984 (16 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
-        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1984 aguardam vinculação a ficha técnica primária acessível.",
-        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1984 destacaram-se Ayrton Senna (13 pts, 0 vitória(s)), Stefan Johansson (3 pts, 0 vitória(s)), Johnny Cecotto (0 pts, 0 vitória(s)). No balanço oficial da equipe em 1984, somou 16 ponto(s), 0 vitória(s) e 3 pódio(s).",
+        "context": "Na temporada de 1984 (16 etapa(s) no calendário), Toleman Group Motorsport (sediada em Witney, Reino Unido) integrou o Campeonato Mundial de Construtores com propulsores Hart, encerrando na 7ª colocação com 16 ponto(s).",
+        "preparation": "A operação de 1984 concentrou-se nas 16 etapa(s) disputadas pela equipe ao longo de um campeonato de 16 Grandes Prêmios, utilizando fornecimento de motores Hart.",
+        "technical": "Fornecedor de motor registrado para 1984: Hart. Especificações detalhadas de chassi, projetistas e evolução aerodinâmica permanecem pendentes de vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "A formação de pilotos da Toleman Group Motorsport em 1984 contou com Ayrton Senna (13 pts, 0 vitória(s)); Johnny Cecotto (0 pts, 0 vitória(s)); Stefan Johansson (3 pts, 0 vitória(s)). Etapa 6 (Circuit de Monaco): pódio em 2º lugar com Ayrton Senna (3 ponto(s)). No balanço consolidado da temporada, a equipe registrou 0 vitória(s), 3 pódio(s) e 16 ponto(s).",
         "campaign_highlights": [
           {
-            "gp": "Campeonato de Construtores de 1984",
-            "summary": "7º lugar com 16 ponto(s), 0 vitória(s) e 3 pódio(s) na temporada (16 etapa(s) no calendário)."
+            "round": 6,
+            "gp": "Monaco Grand Prix",
+            "summary": "Etapa 6 (Circuit de Monaco): pódio em 2º lugar com Ayrton Senna (3 ponto(s))."
+          },
+          {
+            "round": 10,
+            "gp": "British Grand Prix",
+            "summary": "Etapa 10 (Brands Hatch): pódio em 3º lugar com Ayrton Senna (4 ponto(s))."
+          },
+          {
+            "round": 16,
+            "gp": "Portuguese Grand Prix",
+            "summary": "Etapa 16 (Autódromo do Estoril): pódio em 3º lugar com Ayrton Senna (4 ponto(s))."
           }
         ],
-        "legacy": "Toleman Group Motorsport finalizou a temporada de 1984 na 7ª colocação do Campeonato de Construtores com 16 ponto(s)."
+        "legacy": "A campanha de 1984 consolidou a 7ª posição de Toleman Group Motorsport entre os construtores (16 ponto(s), 0 vitória(s) e 3 pódio(s)), servindo de referência estatística para a trajetória da equipe na década."
       },
-      "editorial_notes": "Registro em status partial: posição (7º), pontos (16), vitórias (0) e pódios (3) em 1984 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "editorial_notes": "Registro em status partial: posição (7º), pontos (16), vitórias (0), pódios (3), pilotos, sede, fornecedor de motor e destaques de GP em 1984 são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
       "photos": [],
       "sources": [
         {
           "title": "1984 Constructor Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1984/team",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1984 Race Results",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1984/races",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1984 Driver Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1984/drivers",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1984 F1 World Championship",
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/1984-f1-world-championship/",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1984 F1 Results & Entries",
+          "publisher": "OldRacingCars",
+          "url": "https://www.oldracingcars.com/f1/results/1984/",
+          "accessed_at": "2026-12-29"
         }
       ]
     },
@@ -390,48 +492,65 @@
       "identity_override": {
         "official_name": "Autodelta / Euroracing (Alfa Romeo)",
         "base": "Settimo Milanese, Itália",
-        "engine": "Aguardando ficha técnica primária acessível"
+        "engine": "Ferrari (especificação detalhada pendente de ficha técnica)"
       },
       "headline": "Autodelta / Euroracing (Alfa Romeo) encerra o Campeonato de Construtores de 1984 na 8ª posição com 11 ponto(s).",
       "sections": {
-        "context": "Temporada de 16 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1984. Autodelta / Euroracing (Alfa Romeo) integrou a classificação oficial de construtores da temporada com pontuação positiva.",
-        "preparation": "A equipe disputou a temporada de 1984 (16 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
-        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1984 aguardam vinculação a ficha técnica primária acessível.",
-        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1984 destacaram-se Riccardo Patrese (8 pts, 0 vitória(s)), Eddie Cheever (3 pts, 0 vitória(s)). No balanço oficial da equipe em 1984, somou 11 ponto(s), 0 vitória(s) e 1 pódio(s).",
+        "context": "Na temporada de 1984 (16 etapa(s) no calendário), Autodelta / Euroracing (Alfa Romeo) (sediada em Settimo Milanese, Itália) integrou o Campeonato Mundial de Construtores com propulsores Ferrari, encerrando na 8ª colocação com 11 ponto(s).",
+        "preparation": "A operação de 1984 concentrou-se nas 16 etapa(s) disputadas pela equipe ao longo de um campeonato de 16 Grandes Prêmios, utilizando fornecimento de motores Ferrari.",
+        "technical": "Fornecedor de motor registrado para 1984: Ferrari. Especificações detalhadas de chassi, projetistas e evolução aerodinâmica permanecem pendentes de vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "A formação de pilotos da Autodelta / Euroracing (Alfa Romeo) em 1984 contou com Eddie Cheever (3 pts, 0 vitória(s)); Riccardo Patrese (8 pts, 0 vitória(s)). Etapa 14 (Autodromo Nazionale di Monza): pódio em 3º lugar com Riccardo Patrese (4 ponto(s)). No balanço consolidado da temporada, a equipe registrou 0 vitória(s), 1 pódio(s) e 11 ponto(s).",
         "campaign_highlights": [
           {
-            "gp": "Campeonato de Construtores de 1984",
-            "summary": "8º lugar com 11 ponto(s), 0 vitória(s) e 1 pódio(s) na temporada (16 etapa(s) no calendário)."
+            "round": 14,
+            "gp": "Italian Grand Prix",
+            "summary": "Etapa 14 (Autodromo Nazionale di Monza): pódio em 3º lugar com Riccardo Patrese (4 ponto(s))."
+          },
+          {
+            "round": 1,
+            "gp": "Brazilian Grand Prix",
+            "summary": "Etapa 1 (Autódromo Internacional Nelson Piquet): melhor resultado na etapa com Eddie Cheever em 4º lugar (3 ponto(s))."
+          },
+          {
+            "round": 2,
+            "gp": "South African Grand Prix",
+            "summary": "Etapa 2 (Kyalami): melhor resultado na etapa com Riccardo Patrese em 4º lugar (3 ponto(s))."
           }
         ],
-        "legacy": "Autodelta / Euroracing (Alfa Romeo) finalizou a temporada de 1984 na 8ª colocação do Campeonato de Construtores com 11 ponto(s)."
+        "legacy": "A campanha de 1984 consolidou a 8ª posição de Autodelta / Euroracing (Alfa Romeo) entre os construtores (11 ponto(s), 0 vitória(s) e 1 pódio(s)), servindo de referência estatística para a trajetória da equipe na década."
       },
-      "editorial_notes": "Registro em status partial: posição (8º), pontos (11), vitórias (0) e pódios (1) em 1984 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "editorial_notes": "Registro em status partial: posição (8º), pontos (11), vitórias (0), pódios (1), pilotos, sede, fornecedor de motor e destaques de GP em 1984 são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
       "photos": [],
       "sources": [
         {
           "title": "1984 Constructor Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1984/team",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1984 Race Results",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1984/races",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1984 Driver Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1984/drivers",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1984 F1 World Championship",
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/1984-f1-world-championship/",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1984 F1 Results & Entries",
+          "publisher": "OldRacingCars",
+          "url": "https://www.oldracingcars.com/f1/results/1984/",
+          "accessed_at": "2026-12-29"
         }
       ]
     },
@@ -442,48 +561,65 @@
       "identity_override": {
         "official_name": "Arrows Grand Prix International",
         "base": "Milton Keynes, Reino Unido",
-        "engine": "Aguardando ficha técnica primária acessível"
+        "engine": "BMW (especificação detalhada pendente de ficha técnica)"
       },
       "headline": "Arrows Grand Prix International encerra o Campeonato de Construtores de 1984 na 9ª posição com 6 ponto(s).",
       "sections": {
-        "context": "Temporada de 16 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1984. Arrows Grand Prix International integrou a classificação oficial de construtores da temporada com pontuação positiva.",
-        "preparation": "A equipe disputou a temporada de 1984 (16 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
-        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1984 aguardam vinculação a ficha técnica primária acessível.",
-        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1984 destacaram-se Thierry Boutsen (5 pts, 0 vitória(s)), Marc Surer (1 pts, 0 vitória(s)). No balanço oficial da equipe em 1984, somou 6 ponto(s), 0 vitória(s) e 0 pódio(s).",
+        "context": "Na temporada de 1984 (16 etapa(s) no calendário), Arrows Grand Prix International (sediada em Milton Keynes, Reino Unido) integrou o Campeonato Mundial de Construtores com propulsores BMW, encerrando na 9ª colocação com 6 ponto(s).",
+        "preparation": "A operação de 1984 concentrou-se nas 15 etapa(s) disputadas pela equipe ao longo de um campeonato de 16 Grandes Prêmios, utilizando fornecimento de motores BMW.",
+        "technical": "Fornecedor de motor registrado para 1984: BMW. Especificações detalhadas de chassi, projetistas e evolução aerodinâmica permanecem pendentes de vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "A formação de pilotos da Arrows Grand Prix International em 1984 contou com Thierry Boutsen (5 pts, 0 vitória(s)); Marc Surer (1 pts, 0 vitória(s)). Etapa 4 (Autodromo Enzo e Dino Ferrari): melhor resultado na etapa com Thierry Boutsen em 5º lugar (2 ponto(s)). No balanço consolidado da temporada, a equipe registrou 0 vitória(s), 0 pódio(s) e 6 ponto(s).",
         "campaign_highlights": [
           {
-            "gp": "Campeonato de Construtores de 1984",
-            "summary": "9º lugar com 6 ponto(s), 0 vitória(s) e 0 pódio(s) na temporada (16 etapa(s) no calendário)."
+            "round": 4,
+            "gp": "San Marino Grand Prix",
+            "summary": "Etapa 4 (Autodromo Enzo e Dino Ferrari): melhor resultado na etapa com Thierry Boutsen em 5º lugar (2 ponto(s))."
+          },
+          {
+            "round": 12,
+            "gp": "Austrian Grand Prix",
+            "summary": "Etapa 12 (Red Bull Ring): melhor resultado na etapa com Thierry Boutsen em 5º lugar (2 ponto(s))."
+          },
+          {
+            "round": 1,
+            "gp": "Brazilian Grand Prix",
+            "summary": "Etapa 1 (Autódromo Internacional Nelson Piquet): melhor resultado na etapa com Thierry Boutsen em 6º lugar (1 ponto(s))."
           }
         ],
-        "legacy": "Arrows Grand Prix International finalizou a temporada de 1984 na 9ª colocação do Campeonato de Construtores com 6 ponto(s)."
+        "legacy": "A campanha de 1984 consolidou a 9ª posição de Arrows Grand Prix International entre os construtores (6 ponto(s), 0 vitória(s) e 0 pódio(s)), servindo de referência estatística para a trajetória da equipe na década."
       },
-      "editorial_notes": "Registro em status partial: posição (9º), pontos (6), vitórias (0) e pódios (0) em 1984 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "editorial_notes": "Registro em status partial: posição (9º), pontos (6), vitórias (0), pódios (0), pilotos, sede, fornecedor de motor e destaques de GP em 1984 são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
       "photos": [],
       "sources": [
         {
           "title": "1984 Constructor Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1984/team",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1984 Race Results",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1984/races",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1984 Driver Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1984/drivers",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1984 F1 World Championship",
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/1984-f1-world-championship/",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1984 F1 Results & Entries",
+          "publisher": "OldRacingCars",
+          "url": "https://www.oldracingcars.com/f1/results/1984/",
+          "accessed_at": "2026-12-29"
         }
       ]
     },
@@ -494,48 +630,65 @@
       "identity_override": {
         "official_name": "Equipe Ligier",
         "base": "Vichy, França",
-        "engine": "Aguardando ficha técnica primária acessível"
+        "engine": "Renault (especificação detalhada pendente de ficha técnica)"
       },
       "headline": "Equipe Ligier encerra o Campeonato de Construtores de 1984 na 10ª posição com 3 ponto(s).",
       "sections": {
-        "context": "Temporada de 16 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1984. Equipe Ligier integrou a classificação oficial de construtores da temporada com pontuação positiva.",
-        "preparation": "A equipe disputou a temporada de 1984 (16 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
-        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1984 aguardam vinculação a ficha técnica primária acessível.",
-        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1984 destacaram-se Andrea de Cesaris (3 pts, 0 vitória(s)), François Hesnault (0 pts, 0 vitória(s)). No balanço oficial da equipe em 1984, somou 3 ponto(s), 0 vitória(s) e 0 pódio(s).",
+        "context": "Na temporada de 1984 (16 etapa(s) no calendário), Equipe Ligier (sediada em Vichy, França) integrou o Campeonato Mundial de Construtores com propulsores Renault, encerrando na 10ª colocação com 3 ponto(s).",
+        "preparation": "A operação de 1984 concentrou-se nas 16 etapa(s) disputadas pela equipe ao longo de um campeonato de 16 Grandes Prêmios, utilizando fornecimento de motores Renault.",
+        "technical": "Fornecedor de motor registrado para 1984: Renault. Especificações detalhadas de chassi, projetistas e evolução aerodinâmica permanecem pendentes de vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "A formação de pilotos da Equipe Ligier em 1984 contou com Andrea de Cesaris (3 pts, 0 vitória(s)); François Hesnault (0 pts, 0 vitória(s)). Etapa 2 (Kyalami): melhor resultado na etapa com Andrea de Cesaris em 5º lugar (2 ponto(s)). No balanço consolidado da temporada, a equipe registrou 0 vitória(s), 0 pódio(s) e 3 ponto(s).",
         "campaign_highlights": [
           {
-            "gp": "Campeonato de Construtores de 1984",
-            "summary": "10º lugar com 3 ponto(s), 0 vitória(s) e 0 pódio(s) na temporada (16 etapa(s) no calendário)."
+            "round": 2,
+            "gp": "South African Grand Prix",
+            "summary": "Etapa 2 (Kyalami): melhor resultado na etapa com Andrea de Cesaris em 5º lugar (2 ponto(s))."
+          },
+          {
+            "round": 4,
+            "gp": "San Marino Grand Prix",
+            "summary": "Etapa 4 (Autodromo Enzo e Dino Ferrari): melhor resultado na etapa com Andrea de Cesaris em 6º lugar (1 ponto(s))."
+          },
+          {
+            "round": 11,
+            "gp": "German Grand Prix",
+            "summary": "Etapa 11 (Hockenheimring): melhor resultado na etapa com Andrea de Cesaris em 7º lugar."
           }
         ],
-        "legacy": "Equipe Ligier finalizou a temporada de 1984 na 10ª colocação do Campeonato de Construtores com 3 ponto(s)."
+        "legacy": "A campanha de 1984 consolidou a 10ª posição de Equipe Ligier entre os construtores (3 ponto(s), 0 vitória(s) e 0 pódio(s)), servindo de referência estatística para a trajetória da equipe na década."
       },
-      "editorial_notes": "Registro em status partial: posição (10º), pontos (3), vitórias (0) e pódios (0) em 1984 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "editorial_notes": "Registro em status partial: posição (10º), pontos (3), vitórias (0), pódios (0), pilotos, sede, fornecedor de motor e destaques de GP em 1984 são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
       "photos": [],
       "sources": [
         {
           "title": "1984 Constructor Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1984/team",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1984 Race Results",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1984/races",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1984 Driver Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1984/drivers",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1984 F1 World Championship",
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/1984-f1-world-championship/",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1984 F1 Results & Entries",
+          "publisher": "OldRacingCars",
+          "url": "https://www.oldracingcars.com/f1/results/1984/",
+          "accessed_at": "2026-12-29"
         }
       ]
     },
@@ -546,48 +699,65 @@
       "identity_override": {
         "official_name": "Osella Squadra Corse",
         "base": "Volpiano, Itália",
-        "engine": "Aguardando ficha técnica primária acessível"
+        "engine": "Alfa Romeo (especificação detalhada pendente de ficha técnica)"
       },
       "headline": "Osella Squadra Corse encerra o Campeonato de Construtores de 1984 na 11ª posição com 2 ponto(s).",
       "sections": {
-        "context": "Temporada de 16 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1984. Osella Squadra Corse integrou a classificação oficial de construtores da temporada com pontuação positiva.",
-        "preparation": "A equipe disputou a temporada de 1984 (16 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
-        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1984 aguardam vinculação a ficha técnica primária acessível.",
-        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1984 destacaram-se Piercarlo Ghinzani (2 pts, 0 vitória(s)), Jo Gartner (0 pts, 0 vitória(s)). No balanço oficial da equipe em 1984, somou 2 ponto(s), 0 vitória(s) e 0 pódio(s).",
+        "context": "Na temporada de 1984 (16 etapa(s) no calendário), Osella Squadra Corse (sediada em Volpiano, Itália) integrou o Campeonato Mundial de Construtores com propulsores Alfa Romeo, encerrando na 11ª colocação com 2 ponto(s).",
+        "preparation": "A operação de 1984 concentrou-se nas 16 etapa(s) disputadas pela equipe ao longo de um campeonato de 16 Grandes Prêmios, utilizando fornecimento de motores Alfa Romeo.",
+        "technical": "Fornecedor de motor registrado para 1984: Alfa Romeo. Especificações detalhadas de chassi, projetistas e evolução aerodinâmica permanecem pendentes de vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "A formação de pilotos da Osella Squadra Corse em 1984 contou com Piercarlo Ghinzani (2 pts, 0 vitória(s)); Jo Gartner (0 pts, 0 vitória(s)). Etapa 9 (Fair Park): melhor resultado na etapa com Piercarlo Ghinzani em 5º lugar (2 ponto(s)). No balanço consolidado da temporada, a equipe registrou 0 vitória(s), 0 pódio(s) e 2 ponto(s).",
         "campaign_highlights": [
           {
-            "gp": "Campeonato de Construtores de 1984",
-            "summary": "11º lugar com 2 ponto(s), 0 vitória(s) e 0 pódio(s) na temporada (16 etapa(s) no calendário)."
+            "round": 9,
+            "gp": "Dallas Grand Prix",
+            "summary": "Etapa 9 (Fair Park): melhor resultado na etapa com Piercarlo Ghinzani em 5º lugar (2 ponto(s))."
+          },
+          {
+            "round": 14,
+            "gp": "Italian Grand Prix",
+            "summary": "Etapa 14 (Autodromo Nazionale di Monza): melhor resultado na etapa com Jo Gartner em 5º lugar."
+          },
+          {
+            "round": 6,
+            "gp": "Monaco Grand Prix",
+            "summary": "Etapa 6 (Circuit de Monaco): melhor resultado na etapa com Piercarlo Ghinzani em 7º lugar."
           }
         ],
-        "legacy": "Osella Squadra Corse finalizou a temporada de 1984 na 11ª colocação do Campeonato de Construtores com 2 ponto(s)."
+        "legacy": "A campanha de 1984 consolidou a 11ª posição de Osella Squadra Corse entre os construtores (2 ponto(s), 0 vitória(s) e 0 pódio(s)), servindo de referência estatística para a trajetória da equipe na década."
       },
-      "editorial_notes": "Registro em status partial: posição (11º), pontos (2), vitórias (0) e pódios (0) em 1984 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "editorial_notes": "Registro em status partial: posição (11º), pontos (2), vitórias (0), pódios (0), pilotos, sede, fornecedor de motor e destaques de GP em 1984 são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
       "photos": [],
       "sources": [
         {
           "title": "1984 Constructor Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1984/team",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1984 Race Results",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1984/races",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1984 Driver Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1984/drivers",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1984 F1 World Championship",
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/1984-f1-world-championship/",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1984 F1 Results & Entries",
+          "publisher": "OldRacingCars",
+          "url": "https://www.oldracingcars.com/f1/results/1984/",
+          "accessed_at": "2026-12-29"
         }
       ]
     },
@@ -598,23 +768,34 @@
       "identity_override": {
         "official_name": "ATS Wheels F1 Team",
         "base": "Bad Dürkheim, Alemanha",
-        "engine": "Aguardando ficha técnica primária acessível"
+        "engine": "BMW (especificação detalhada pendente de ficha técnica)"
       },
       "headline": "ATS Wheels F1 Team participa do Campeonato de Construtores de 1984 com 16 etapa(s) registrada(s) e 0 pontos.",
       "sections": {
-        "context": "Integrante da classificação do Campeonato de Construtores de 1984, ATS Wheels F1 Team figurou entre os construtores registrados na temporada sem somar pontos no campeonato.",
-        "preparation": "A equipe registrou participação em 16 etapa(s) do calendário de 1984.",
-        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1984 aguardam vinculação a ficha técnica primária acessível.",
-        "drivers_and_episodes": "Entre os pilotos associados à equipe na temporada de 1984 constam Gerhard Berger. No balanço oficial de equipes de 1984, encerrou na 12ª posição com 0 pontos, 0 vitória(s) e 0 pódio(s).",
+        "context": "Na temporada de 1984 (16 etapa(s) no calendário), ATS Wheels F1 Team (sediada em Bad Dürkheim, Alemanha) figurou na tabela oficial de construtores com propulsores BMW, concluindo a campanha na 12ª posição sem somar pontos.",
+        "preparation": "A operação de 1984 concentrou-se nas 16 etapa(s) disputadas pela equipe ao longo de um campeonato de 16 Grandes Prêmios, utilizando fornecimento de motores BMW.",
+        "technical": "Fornecedor de motor registrado para 1984: BMW. Especificações detalhadas de chassi, projetistas e evolução aerodinâmica permanecem pendentes de vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "A formação de pilotos da ATS Wheels F1 Team em 1984 contou com Manfred Winkelhock; Gerhard Berger (0 pts, 0 vitória(s)). Etapa 14 (Autodromo Nazionale di Monza): melhor resultado na etapa com Gerhard Berger em 6º lugar. No balanço consolidado da temporada, a equipe registrou 0 vitória(s), 0 pódio(s) e 0 ponto(s).",
         "campaign_highlights": [
           {
-            "gp": "Campeonato de Construtores de 1984",
-            "summary": "12º lugar na classificação da temporada com 0 pontos em 16 etapa(s) registrada(s)."
+            "round": 14,
+            "gp": "Italian Grand Prix",
+            "summary": "Etapa 14 (Autodromo Nazionale di Monza): melhor resultado na etapa com Gerhard Berger em 6º lugar."
+          },
+          {
+            "round": 7,
+            "gp": "Canadian Grand Prix",
+            "summary": "Etapa 7 (Circuit Gilles Villeneuve): melhor resultado na etapa com Manfred Winkelhock em 8º lugar."
+          },
+          {
+            "round": 9,
+            "gp": "Dallas Grand Prix",
+            "summary": "Etapa 9 (Fair Park): melhor resultado na etapa com Manfred Winkelhock em 8º lugar."
           }
         ],
-        "legacy": "Participação registrada na tabela de classificação de construtores de 1984 sem pontuação positiva."
+        "legacy": "Embora sem pontuação positiva em 1984 (12º em 16 etapa(s)), a participação de ATS Wheels F1 Team permanece documentada na tabela oficial de construtores da temporada."
       },
-      "editorial_notes": "Registro em status partial (0 pontos): posição (12º), participação em 16 etapa(s) e presença na tabela de classificação de 1984 são comprovadas pelas fontes citadas; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "editorial_notes": "Registro em status partial: posição (12º), pontos (0), vitórias (0), pódios (0), pilotos, sede, fornecedor de motor e destaques de GP em 1984 são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
       "photos": [],
       "sources": [
         {
@@ -639,6 +820,12 @@
           "title": "1984 F1 World Championship",
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/1984-f1-world-championship/",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1984 F1 Results & Entries",
+          "publisher": "OldRacingCars",
+          "url": "https://www.oldracingcars.com/f1/results/1984/",
           "accessed_at": "2026-12-29"
         }
       ]
@@ -650,23 +837,34 @@
       "identity_override": {
         "official_name": "Tyrrell Racing Organisation",
         "base": "Ockham, Reino Unido",
-        "engine": "Aguardando ficha técnica primária acessível"
+        "engine": "Ford Cosworth (especificação detalhada pendente de ficha técnica)"
       },
       "headline": "Tyrrell Racing Organisation participa do Campeonato de Construtores de 1984 com 13 etapa(s) registrada(s) e 0 pontos.",
       "sections": {
-        "context": "Integrante da classificação do Campeonato de Construtores de 1984, Tyrrell Racing Organisation figurou entre os construtores registrados na temporada sem somar pontos no campeonato.",
-        "preparation": "A equipe registrou participação em 13 etapa(s) do calendário de 1984.",
-        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1984 aguardam vinculação a ficha técnica primária acessível.",
-        "drivers_and_episodes": "Entre os pilotos associados à equipe na temporada de 1984 constam Martin Brundle, Stefan Bellof. No balanço oficial de equipes de 1984, encerrou na 13ª posição com 0 pontos, 0 vitória(s) e 0 pódio(s).",
+        "context": "Na temporada de 1984 (16 etapa(s) no calendário), Tyrrell Racing Organisation (sediada em Ockham, Reino Unido) figurou na tabela oficial de construtores com propulsores Ford Cosworth, concluindo a campanha na 13ª posição sem somar pontos.",
+        "preparation": "A operação de 1984 concentrou-se nas 13 etapa(s) disputadas pela equipe ao longo de um campeonato de 16 Grandes Prêmios, utilizando fornecimento de motores Ford Cosworth.",
+        "technical": "Fornecedor de motor registrado para 1984: Ford Cosworth. Especificações detalhadas de chassi, projetistas e evolução aerodinâmica permanecem pendentes de vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "A formação de pilotos da Tyrrell Racing Organisation em 1984 contou com Martin Brundle (0 pts, 0 vitória(s)); Stefan Bellof (0 pts, 0 vitória(s)); Stefan Johansson. Etapa 8 (Detroit Street Circuit): melhor resultado na etapa com Martin Brundle em 6º lugar. No balanço consolidado da temporada, a equipe registrou 0 vitória(s), 0 pódio(s) e 0 ponto(s).",
         "campaign_highlights": [
           {
-            "gp": "Campeonato de Construtores de 1984",
-            "summary": "13º lugar na classificação da temporada com 0 pontos em 13 etapa(s) registrada(s)."
+            "round": 8,
+            "gp": "Detroit Grand Prix",
+            "summary": "Etapa 8 (Detroit Street Circuit): melhor resultado na etapa com Martin Brundle em 6º lugar."
+          },
+          {
+            "round": 1,
+            "gp": "Brazilian Grand Prix",
+            "summary": "Etapa 1 (Autódromo Internacional Nelson Piquet): melhor resultado na etapa com Martin Brundle em 9º lugar."
+          },
+          {
+            "round": 6,
+            "gp": "Monaco Grand Prix",
+            "summary": "Etapa 6 (Circuit de Monaco): melhor resultado na etapa com Stefan Bellof em 9º lugar."
           }
         ],
-        "legacy": "Participação registrada na tabela de classificação de construtores de 1984 sem pontuação positiva."
+        "legacy": "Embora sem pontuação positiva em 1984 (13º em 13 etapa(s)), a participação de Tyrrell Racing Organisation permanece documentada na tabela oficial de construtores da temporada."
       },
-      "editorial_notes": "Registro em status partial (0 pontos): posição (13º), participação em 13 etapa(s) e presença na tabela de classificação de 1984 são comprovadas pelas fontes citadas; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "editorial_notes": "Registro em status partial: posição (13º), pontos (0), vitórias (0), pódios (0), pilotos, sede, fornecedor de motor e destaques de GP em 1984 são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
       "photos": [],
       "sources": [
         {
@@ -691,6 +889,12 @@
           "title": "1984 F1 World Championship",
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/1984-f1-world-championship/",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1984 F1 Results & Entries",
+          "publisher": "OldRacingCars",
+          "url": "https://www.oldracingcars.com/f1/results/1984/",
           "accessed_at": "2026-12-29"
         }
       ]
@@ -702,23 +906,34 @@
       "identity_override": {
         "official_name": "Spirit",
         "base": "Slough, Reino Unido",
-        "engine": "Aguardando ficha técnica primária acessível"
+        "engine": "Hart (especificação detalhada pendente de ficha técnica)"
       },
       "headline": "Spirit participa do Campeonato de Construtores de 1984 com 14 etapa(s) registrada(s) e 0 pontos.",
       "sections": {
-        "context": "Integrante da classificação do Campeonato de Construtores de 1984, Spirit figurou entre os construtores registrados na temporada sem somar pontos no campeonato.",
-        "preparation": "A equipe registrou participação em 14 etapa(s) do calendário de 1984.",
-        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1984 aguardam vinculação a ficha técnica primária acessível.",
-        "drivers_and_episodes": "Entre os pilotos associados à equipe na temporada de 1984 constam Mauro Baldi, Huub Rothengatter. No balanço oficial de equipes de 1984, encerrou na 14ª posição com 0 pontos, 0 vitória(s) e 0 pódio(s).",
+        "context": "Na temporada de 1984 (16 etapa(s) no calendário), Spirit (sediada em Slough, Reino Unido) figurou na tabela oficial de construtores com propulsores Hart, concluindo a campanha na 14ª posição sem somar pontos.",
+        "preparation": "A operação de 1984 concentrou-se nas 14 etapa(s) disputadas pela equipe ao longo de um campeonato de 16 Grandes Prêmios, utilizando fornecimento de motores Hart.",
+        "technical": "Fornecedor de motor registrado para 1984: Hart. Especificações detalhadas de chassi, projetistas e evolução aerodinâmica permanecem pendentes de vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "A formação de pilotos da Spirit em 1984 contou com Mauro Baldi (0 pts, 0 vitória(s)); Huub Rothengatter (0 pts, 0 vitória(s)). Etapa 2 (Kyalami): melhor resultado na etapa com Mauro Baldi em 8º lugar. No balanço consolidado da temporada, a equipe registrou 0 vitória(s), 0 pódio(s) e 0 ponto(s).",
         "campaign_highlights": [
           {
-            "gp": "Campeonato de Construtores de 1984",
-            "summary": "14º lugar na classificação da temporada com 0 pontos em 14 etapa(s) registrada(s)."
+            "round": 2,
+            "gp": "South African Grand Prix",
+            "summary": "Etapa 2 (Kyalami): melhor resultado na etapa com Mauro Baldi em 8º lugar."
+          },
+          {
+            "round": 4,
+            "gp": "San Marino Grand Prix",
+            "summary": "Etapa 4 (Autodromo Enzo e Dino Ferrari): melhor resultado na etapa com Mauro Baldi em 8º lugar."
+          },
+          {
+            "round": 14,
+            "gp": "Italian Grand Prix",
+            "summary": "Etapa 14 (Autodromo Nazionale di Monza): melhor resultado na etapa com Huub Rothengatter em 8º lugar."
           }
         ],
-        "legacy": "Participação registrada na tabela de classificação de construtores de 1984 sem pontuação positiva."
+        "legacy": "Embora sem pontuação positiva em 1984 (14º em 14 etapa(s)), a participação de Spirit permanece documentada na tabela oficial de construtores da temporada."
       },
-      "editorial_notes": "Registro em status partial (0 pontos): posição (14º), participação em 14 etapa(s) e presença na tabela de classificação de 1984 são comprovadas pelas fontes citadas; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "editorial_notes": "Registro em status partial: posição (14º), pontos (0), vitórias (0), pódios (0), pilotos, sede, fornecedor de motor e destaques de GP em 1984 são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
       "photos": [],
       "sources": [
         {
@@ -743,6 +958,12 @@
           "title": "1984 F1 World Championship",
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/1984-f1-world-championship/",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1984 F1 Results & Entries",
+          "publisher": "OldRacingCars",
+          "url": "https://www.oldracingcars.com/f1/results/1984/",
           "accessed_at": "2026-12-29"
         }
       ]
@@ -754,23 +975,34 @@
       "identity_override": {
         "official_name": "RAM",
         "base": "Silverstone, Reino Unido",
-        "engine": "Aguardando ficha técnica primária acessível"
+        "engine": "Hart (especificação detalhada pendente de ficha técnica)"
       },
       "headline": "RAM participa do Campeonato de Construtores de 1984 com 15 etapa(s) registrada(s) e 0 pontos.",
       "sections": {
-        "context": "Integrante da classificação do Campeonato de Construtores de 1984, RAM figurou entre os construtores registrados na temporada sem somar pontos no campeonato.",
-        "preparation": "A equipe registrou participação em 15 etapa(s) do calendário de 1984.",
-        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1984 aguardam vinculação a ficha técnica primária acessível.",
-        "drivers_and_episodes": "Entre os pilotos associados à equipe na temporada de 1984 constam Jonathan Palmer, Philippe Alliot, Mike Thackwell. No balanço oficial de equipes de 1984, encerrou na 15ª posição com 0 pontos, 0 vitória(s) e 0 pódio(s).",
+        "context": "Na temporada de 1984 (16 etapa(s) no calendário), RAM (sediada em Silverstone, Reino Unido) figurou na tabela oficial de construtores com propulsores Hart, concluindo a campanha na 15ª posição sem somar pontos.",
+        "preparation": "A operação de 1984 concentrou-se nas 15 etapa(s) disputadas pela equipe ao longo de um campeonato de 16 Grandes Prêmios, utilizando fornecimento de motores Hart.",
+        "technical": "Fornecedor de motor registrado para 1984: Hart. Especificações detalhadas de chassi, projetistas e evolução aerodinâmica permanecem pendentes de vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "A formação de pilotos da RAM em 1984 contou com Jonathan Palmer (0 pts, 0 vitória(s)); Philippe Alliot (0 pts, 0 vitória(s)); Mike Thackwell (0 pts, 0 vitória(s)). Etapa 1 (Autódromo Internacional Nelson Piquet): melhor resultado na etapa com Jonathan Palmer em 8º lugar. No balanço consolidado da temporada, a equipe registrou 0 vitória(s), 0 pódio(s) e 0 ponto(s).",
         "campaign_highlights": [
           {
-            "gp": "Campeonato de Construtores de 1984",
-            "summary": "15º lugar na classificação da temporada com 0 pontos em 15 etapa(s) registrada(s)."
+            "round": 1,
+            "gp": "Brazilian Grand Prix",
+            "summary": "Etapa 1 (Autódromo Internacional Nelson Piquet): melhor resultado na etapa com Jonathan Palmer em 8º lugar."
+          },
+          {
+            "round": 4,
+            "gp": "San Marino Grand Prix",
+            "summary": "Etapa 4 (Autodromo Enzo e Dino Ferrari): melhor resultado na etapa com Jonathan Palmer em 9º lugar."
+          },
+          {
+            "round": 12,
+            "gp": "Austrian Grand Prix",
+            "summary": "Etapa 12 (Red Bull Ring): melhor resultado na etapa com Jonathan Palmer em 9º lugar."
           }
         ],
-        "legacy": "Participação registrada na tabela de classificação de construtores de 1984 sem pontuação positiva."
+        "legacy": "Embora sem pontuação positiva em 1984 (15º em 15 etapa(s)), a participação de RAM permanece documentada na tabela oficial de construtores da temporada."
       },
-      "editorial_notes": "Registro em status partial (0 pontos): posição (15º), participação em 15 etapa(s) e presença na tabela de classificação de 1984 são comprovadas pelas fontes citadas; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "editorial_notes": "Registro em status partial: posição (15º), pontos (0), vitórias (0), pódios (0), pilotos, sede, fornecedor de motor e destaques de GP em 1984 são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
       "photos": [],
       "sources": [
         {
@@ -795,6 +1027,12 @@
           "title": "1984 F1 World Championship",
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/1984-f1-world-championship/",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1984 F1 Results & Entries",
+          "publisher": "OldRacingCars",
+          "url": "https://www.oldracingcars.com/f1/results/1984/",
           "accessed_at": "2026-12-29"
         }
       ]

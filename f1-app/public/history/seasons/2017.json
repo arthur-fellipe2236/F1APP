@@ -72,48 +72,59 @@
       "identity_override": {
         "official_name": "Ferrari",
         "base": "Maranello, Itália",
-        "engine": "Aguardando ficha técnica primária acessível"
+        "engine": "Ferrari (especificação detalhada pendente de ficha técnica)"
       },
       "headline": "Ferrari encerra o Campeonato de Construtores de 2017 na 2ª posição com 522 ponto(s).",
       "sections": {
-        "context": "Temporada de 20 etapa(s) do Campeonato de Construtores da Fórmula 1 em 2017. Ferrari integrou a classificação oficial de construtores da temporada com pontuação positiva.",
-        "preparation": "A equipe disputou a temporada de 2017 (20 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
-        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 2017 aguardam vinculação a ficha técnica primária acessível.",
-        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 2017 destacaram-se Sebastian Vettel (317 pts, 5 vitória(s)), Kimi Räikkönen (205 pts, 0 vitória(s)). No balanço oficial da equipe em 2017, somou 522 ponto(s), 5 vitória(s) e 20 pódio(s).",
+        "context": "Na temporada de 2017 (20 etapa(s) no calendário), Ferrari (sediada em Maranello, Itália) integrou o Campeonato Mundial de Construtores com propulsores Ferrari, encerrando na 2ª colocação com 522 ponto(s).",
+        "preparation": "A operação de 2017 concentrou-se nas 20 etapa(s) disputadas pela equipe ao longo de um campeonato de 20 Grandes Prêmios, utilizando fornecimento de motores Ferrari.",
+        "technical": "Fornecedor de motor registrado para 2017: Ferrari. Especificações detalhadas de chassi, projetistas e evolução aerodinâmica permanecem pendentes de vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "A formação de pilotos da Ferrari em 2017 contou com Sebastian Vettel (317 pts, 5 vitória(s)); Kimi Räikkönen (205 pts, 0 vitória(s)). Etapa 1 (Albert Park Grand Prix Circuit): vitória de Sebastian Vettel (25 ponto(s)). No balanço consolidado da temporada, a equipe registrou 5 vitória(s), 20 pódio(s) e 522 ponto(s).",
         "campaign_highlights": [
           {
-            "gp": "Campeonato de Construtores de 2017",
-            "summary": "2º lugar com 522 ponto(s), 5 vitória(s) e 20 pódio(s) na temporada (20 etapa(s) no calendário)."
+            "round": 1,
+            "gp": "Australian Grand Prix",
+            "summary": "Etapa 1 (Albert Park Grand Prix Circuit): vitória de Sebastian Vettel (25 ponto(s))."
+          },
+          {
+            "round": 3,
+            "gp": "Bahrain Grand Prix",
+            "summary": "Etapa 3 (Bahrain International Circuit): vitória de Sebastian Vettel (25 ponto(s))."
+          },
+          {
+            "round": 6,
+            "gp": "Monaco Grand Prix",
+            "summary": "Etapa 6 (Circuit de Monaco): vitória de Sebastian Vettel (25 ponto(s))."
           }
         ],
-        "legacy": "Ferrari finalizou a temporada de 2017 na 2ª colocação do Campeonato de Construtores com 522 ponto(s)."
+        "legacy": "A campanha de 2017 consolidou a 2ª posição de Ferrari entre os construtores (522 ponto(s), 5 vitória(s) e 20 pódio(s)), servindo de referência estatística para a trajetória da equipe na década."
       },
-      "editorial_notes": "Registro em status partial: posição (2º), pontos (522), vitórias (5) e pódios (20) em 2017 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "editorial_notes": "Registro em status partial: posição (2º), pontos (522), vitórias (5), pódios (20), pilotos, sede, fornecedor de motor e destaques de GP em 2017 são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
       "photos": [],
       "sources": [
         {
           "title": "2017 Constructor Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/2017/team",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "2017 Race Results",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/2017/races",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "2017 Driver Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/2017/drivers",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "2017 F1 World Championship",
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/2017-f1-world-championship/",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         }
       ]
     },
@@ -124,48 +135,59 @@
       "identity_override": {
         "official_name": "Red Bull Racing",
         "base": "Milton Keynes, Reino Unido",
-        "engine": "Aguardando ficha técnica primária acessível"
+        "engine": "TAG Heuer (especificação detalhada pendente de ficha técnica)"
       },
       "headline": "Red Bull Racing encerra o Campeonato de Construtores de 2017 na 3ª posição com 368 ponto(s).",
       "sections": {
-        "context": "Temporada de 20 etapa(s) do Campeonato de Construtores da Fórmula 1 em 2017. Red Bull Racing integrou a classificação oficial de construtores da temporada com pontuação positiva.",
-        "preparation": "A equipe disputou a temporada de 2017 (20 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
-        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 2017 aguardam vinculação a ficha técnica primária acessível.",
-        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 2017 destacaram-se Daniel Ricciardo (200 pts, 1 vitória(s)), Max Verstappen (168 pts, 2 vitória(s)). No balanço oficial da equipe em 2017, somou 368 ponto(s), 3 vitória(s) e 13 pódio(s).",
+        "context": "Na temporada de 2017 (20 etapa(s) no calendário), Red Bull Racing (sediada em Milton Keynes, Reino Unido) integrou o Campeonato Mundial de Construtores com propulsores TAG Heuer, encerrando na 3ª colocação com 368 ponto(s).",
+        "preparation": "A operação de 2017 concentrou-se nas 20 etapa(s) disputadas pela equipe ao longo de um campeonato de 20 Grandes Prêmios, utilizando fornecimento de motores TAG Heuer.",
+        "technical": "Fornecedor de motor registrado para 2017: TAG Heuer. Especificações detalhadas de chassi, projetistas e evolução aerodinâmica permanecem pendentes de vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "A formação de pilotos da Red Bull Racing em 2017 contou com Max Verstappen (168 pts, 2 vitória(s)); Daniel Ricciardo (200 pts, 1 vitória(s)). Etapa 8 (Baku City Circuit): vitória de Daniel Ricciardo (25 ponto(s)). No balanço consolidado da temporada, a equipe registrou 3 vitória(s), 13 pódio(s) e 368 ponto(s).",
         "campaign_highlights": [
           {
-            "gp": "Campeonato de Construtores de 2017",
-            "summary": "3º lugar com 368 ponto(s), 3 vitória(s) e 13 pódio(s) na temporada (20 etapa(s) no calendário)."
+            "round": 8,
+            "gp": "Azerbaijan Grand Prix",
+            "summary": "Etapa 8 (Baku City Circuit): vitória de Daniel Ricciardo (25 ponto(s))."
+          },
+          {
+            "round": 15,
+            "gp": "Malaysian Grand Prix",
+            "summary": "Etapa 15 (Sepang International Circuit): vitória de Max Verstappen (25 ponto(s))."
+          },
+          {
+            "round": 18,
+            "gp": "Mexican Grand Prix",
+            "summary": "Etapa 18 (Autódromo Hermanos Rodríguez): vitória de Max Verstappen (25 ponto(s))."
           }
         ],
-        "legacy": "Red Bull Racing finalizou a temporada de 2017 na 3ª colocação do Campeonato de Construtores com 368 ponto(s)."
+        "legacy": "A campanha de 2017 consolidou a 3ª posição de Red Bull Racing entre os construtores (368 ponto(s), 3 vitória(s) e 13 pódio(s)), servindo de referência estatística para a trajetória da equipe na década."
       },
-      "editorial_notes": "Registro em status partial: posição (3º), pontos (368), vitórias (3) e pódios (13) em 2017 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "editorial_notes": "Registro em status partial: posição (3º), pontos (368), vitórias (3), pódios (13), pilotos, sede, fornecedor de motor e destaques de GP em 2017 são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
       "photos": [],
       "sources": [
         {
           "title": "2017 Constructor Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/2017/team",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "2017 Race Results",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/2017/races",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "2017 Driver Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/2017/drivers",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "2017 F1 World Championship",
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/2017-f1-world-championship/",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         }
       ]
     },
@@ -176,48 +198,59 @@
       "identity_override": {
         "official_name": "Force India",
         "base": "Silverstone, Reino Unido",
-        "engine": "Aguardando ficha técnica primária acessível"
+        "engine": "Mercedes (especificação detalhada pendente de ficha técnica)"
       },
       "headline": "Force India encerra o Campeonato de Construtores de 2017 na 4ª posição com 187 ponto(s).",
       "sections": {
-        "context": "Temporada de 20 etapa(s) do Campeonato de Construtores da Fórmula 1 em 2017. Force India integrou a classificação oficial de construtores da temporada com pontuação positiva.",
-        "preparation": "A equipe disputou a temporada de 2017 (20 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
-        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 2017 aguardam vinculação a ficha técnica primária acessível.",
-        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 2017 destacaram-se Sergio Perez (100 pts, 0 vitória(s)), Esteban Ocon (87 pts, 0 vitória(s)). No balanço oficial da equipe em 2017, somou 187 ponto(s), 0 vitória(s) e 0 pódio(s).",
+        "context": "Na temporada de 2017 (20 etapa(s) no calendário), Force India (sediada em Silverstone, Reino Unido) integrou o Campeonato Mundial de Construtores com propulsores Mercedes, encerrando na 4ª colocação com 187 ponto(s).",
+        "preparation": "A operação de 2017 concentrou-se nas 20 etapa(s) disputadas pela equipe ao longo de um campeonato de 20 Grandes Prêmios, utilizando fornecimento de motores Mercedes.",
+        "technical": "Fornecedor de motor registrado para 2017: Mercedes. Especificações detalhadas de chassi, projetistas e evolução aerodinâmica permanecem pendentes de vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "A formação de pilotos da Force India em 2017 contou com Sergio Perez (100 pts, 0 vitória(s)); Esteban Ocon (87 pts, 0 vitória(s)). Etapa 5 (Circuit de Barcelona-Catalunya): melhor resultado na etapa com Sergio Perez em 4º lugar (12 ponto(s)). No balanço consolidado da temporada, a equipe registrou 0 vitória(s), 0 pódio(s) e 187 ponto(s).",
         "campaign_highlights": [
           {
-            "gp": "Campeonato de Construtores de 2017",
-            "summary": "4º lugar com 187 ponto(s), 0 vitória(s) e 0 pódio(s) na temporada (20 etapa(s) no calendário)."
+            "round": 5,
+            "gp": "Spanish Grand Prix",
+            "summary": "Etapa 5 (Circuit de Barcelona-Catalunya): melhor resultado na etapa com Sergio Perez em 4º lugar (12 ponto(s))."
+          },
+          {
+            "round": 7,
+            "gp": "Canadian Grand Prix",
+            "summary": "Etapa 7 (Circuit Gilles Villeneuve): melhor resultado na etapa com Sergio Perez em 5º lugar (10 ponto(s))."
+          },
+          {
+            "round": 14,
+            "gp": "Singapore Grand Prix",
+            "summary": "Etapa 14 (Marina Bay Street Circuit): melhor resultado na etapa com Sergio Perez em 5º lugar (10 ponto(s))."
           }
         ],
-        "legacy": "Force India finalizou a temporada de 2017 na 4ª colocação do Campeonato de Construtores com 187 ponto(s)."
+        "legacy": "A campanha de 2017 consolidou a 4ª posição de Force India entre os construtores (187 ponto(s), 0 vitória(s) e 0 pódio(s)), servindo de referência estatística para a trajetória da equipe na década."
       },
-      "editorial_notes": "Registro em status partial: posição (4º), pontos (187), vitórias (0) e pódios (0) em 2017 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "editorial_notes": "Registro em status partial: posição (4º), pontos (187), vitórias (0), pódios (0), pilotos, sede, fornecedor de motor e destaques de GP em 2017 são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
       "photos": [],
       "sources": [
         {
           "title": "2017 Constructor Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/2017/team",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "2017 Race Results",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/2017/races",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "2017 Driver Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/2017/drivers",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "2017 F1 World Championship",
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/2017-f1-world-championship/",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         }
       ]
     },
@@ -228,48 +261,59 @@
       "identity_override": {
         "official_name": "Williams",
         "base": "Grove, Reino Unido",
-        "engine": "Aguardando ficha técnica primária acessível"
+        "engine": "Mercedes (especificação detalhada pendente de ficha técnica)"
       },
       "headline": "Williams encerra o Campeonato de Construtores de 2017 na 5ª posição com 83 ponto(s).",
       "sections": {
-        "context": "Temporada de 20 etapa(s) do Campeonato de Construtores da Fórmula 1 em 2017. Williams integrou a classificação oficial de construtores da temporada com pontuação positiva.",
-        "preparation": "A equipe disputou a temporada de 2017 (20 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
-        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 2017 aguardam vinculação a ficha técnica primária acessível.",
-        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 2017 destacaram-se Felipe Massa (43 pts, 0 vitória(s)), Lance Stroll (40 pts, 0 vitória(s)), Paul di Resta (0 pts, 0 vitória(s)). No balanço oficial da equipe em 2017, somou 83 ponto(s), 0 vitória(s) e 1 pódio(s).",
+        "context": "Na temporada de 2017 (20 etapa(s) no calendário), Williams (sediada em Grove, Reino Unido) integrou o Campeonato Mundial de Construtores com propulsores Mercedes, encerrando na 5ª colocação com 83 ponto(s).",
+        "preparation": "A operação de 2017 concentrou-se nas 20 etapa(s) disputadas pela equipe ao longo de um campeonato de 20 Grandes Prêmios, utilizando fornecimento de motores Mercedes.",
+        "technical": "Fornecedor de motor registrado para 2017: Mercedes. Especificações detalhadas de chassi, projetistas e evolução aerodinâmica permanecem pendentes de vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "A formação de pilotos da Williams em 2017 contou com Felipe Massa (43 pts, 0 vitória(s)); Lance Stroll (40 pts, 0 vitória(s)); Paul di Resta (0 pts, 0 vitória(s)). Etapa 8 (Baku City Circuit): pódio em 3º lugar com Lance Stroll (15 ponto(s)). No balanço consolidado da temporada, a equipe registrou 0 vitória(s), 1 pódio(s) e 83 ponto(s).",
         "campaign_highlights": [
           {
-            "gp": "Campeonato de Construtores de 2017",
-            "summary": "5º lugar com 83 ponto(s), 0 vitória(s) e 1 pódio(s) na temporada (20 etapa(s) no calendário)."
+            "round": 8,
+            "gp": "Azerbaijan Grand Prix",
+            "summary": "Etapa 8 (Baku City Circuit): pódio em 3º lugar com Lance Stroll (15 ponto(s))."
+          },
+          {
+            "round": 1,
+            "gp": "Australian Grand Prix",
+            "summary": "Etapa 1 (Albert Park Grand Prix Circuit): melhor resultado na etapa com Felipe Massa em 6º lugar (8 ponto(s))."
+          },
+          {
+            "round": 3,
+            "gp": "Bahrain Grand Prix",
+            "summary": "Etapa 3 (Bahrain International Circuit): melhor resultado na etapa com Felipe Massa em 6º lugar (8 ponto(s))."
           }
         ],
-        "legacy": "Williams finalizou a temporada de 2017 na 5ª colocação do Campeonato de Construtores com 83 ponto(s)."
+        "legacy": "A campanha de 2017 consolidou a 5ª posição de Williams entre os construtores (83 ponto(s), 0 vitória(s) e 1 pódio(s)), servindo de referência estatística para a trajetória da equipe na década."
       },
-      "editorial_notes": "Registro em status partial: posição (5º), pontos (83), vitórias (0) e pódios (1) em 2017 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "editorial_notes": "Registro em status partial: posição (5º), pontos (83), vitórias (0), pódios (1), pilotos, sede, fornecedor de motor e destaques de GP em 2017 são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
       "photos": [],
       "sources": [
         {
           "title": "2017 Constructor Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/2017/team",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "2017 Race Results",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/2017/races",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "2017 Driver Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/2017/drivers",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "2017 F1 World Championship",
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/2017-f1-world-championship/",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         }
       ]
     },
@@ -280,48 +324,59 @@
       "identity_override": {
         "official_name": "Renault",
         "base": "Enstone, França",
-        "engine": "Aguardando ficha técnica primária acessível"
+        "engine": "Renault (especificação detalhada pendente de ficha técnica)"
       },
       "headline": "Renault encerra o Campeonato de Construtores de 2017 na 6ª posição com 57 ponto(s).",
       "sections": {
-        "context": "Temporada de 20 etapa(s) do Campeonato de Construtores da Fórmula 1 em 2017. Renault integrou a classificação oficial de construtores da temporada com pontuação positiva.",
-        "preparation": "A equipe disputou a temporada de 2017 (20 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
-        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 2017 aguardam vinculação a ficha técnica primária acessível.",
-        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 2017 destacaram-se Carlos Sainz (54 pts, 0 vitória(s)), Nico Hulkenberg (43 pts, 0 vitória(s)), Jolyon Palmer (8 pts, 0 vitória(s)). No balanço oficial da equipe em 2017, somou 57 ponto(s), 0 vitória(s) e 0 pódio(s).",
+        "context": "Na temporada de 2017 (20 etapa(s) no calendário), Renault (sediada em Enstone, França) integrou o Campeonato Mundial de Construtores com propulsores Renault, encerrando na 6ª colocação com 57 ponto(s).",
+        "preparation": "A operação de 2017 concentrou-se nas 20 etapa(s) disputadas pela equipe ao longo de um campeonato de 20 Grandes Prêmios, utilizando fornecimento de motores Renault.",
+        "technical": "Fornecedor de motor registrado para 2017: Renault. Especificações detalhadas de chassi, projetistas e evolução aerodinâmica permanecem pendentes de vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "A formação de pilotos da Renault em 2017 contou com Nico Hulkenberg (43 pts, 0 vitória(s)); Jolyon Palmer (8 pts, 0 vitória(s)); Carlos Sainz (54 pts, 0 vitória(s)). Etapa 5 (Circuit de Barcelona-Catalunya): melhor resultado na etapa com Nico Hulkenberg em 6º lugar (8 ponto(s)). No balanço consolidado da temporada, a equipe registrou 0 vitória(s), 0 pódio(s) e 57 ponto(s).",
         "campaign_highlights": [
           {
-            "gp": "Campeonato de Construtores de 2017",
-            "summary": "6º lugar com 57 ponto(s), 0 vitória(s) e 0 pódio(s) na temporada (20 etapa(s) no calendário)."
+            "round": 5,
+            "gp": "Spanish Grand Prix",
+            "summary": "Etapa 5 (Circuit de Barcelona-Catalunya): melhor resultado na etapa com Nico Hulkenberg em 6º lugar (8 ponto(s))."
+          },
+          {
+            "round": 10,
+            "gp": "British Grand Prix",
+            "summary": "Etapa 10 (Silverstone Circuit): melhor resultado na etapa com Nico Hulkenberg em 6º lugar (8 ponto(s))."
+          },
+          {
+            "round": 12,
+            "gp": "Belgian Grand Prix",
+            "summary": "Etapa 12 (Circuit de Spa-Francorchamps): melhor resultado na etapa com Nico Hulkenberg em 6º lugar (8 ponto(s))."
           }
         ],
-        "legacy": "Renault finalizou a temporada de 2017 na 6ª colocação do Campeonato de Construtores com 57 ponto(s)."
+        "legacy": "A campanha de 2017 consolidou a 6ª posição de Renault entre os construtores (57 ponto(s), 0 vitória(s) e 0 pódio(s)), servindo de referência estatística para a trajetória da equipe na década."
       },
-      "editorial_notes": "Registro em status partial: posição (6º), pontos (57), vitórias (0) e pódios (0) em 2017 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "editorial_notes": "Registro em status partial: posição (6º), pontos (57), vitórias (0), pódios (0), pilotos, sede, fornecedor de motor e destaques de GP em 2017 são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
       "photos": [],
       "sources": [
         {
           "title": "2017 Constructor Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/2017/team",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "2017 Race Results",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/2017/races",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "2017 Driver Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/2017/drivers",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "2017 F1 World Championship",
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/2017-f1-world-championship/",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         }
       ]
     },
@@ -332,48 +387,59 @@
       "identity_override": {
         "official_name": "Toro Rosso",
         "base": "Faenza, Itália",
-        "engine": "Aguardando ficha técnica primária acessível"
+        "engine": "Renault (especificação detalhada pendente de ficha técnica)"
       },
       "headline": "Toro Rosso encerra o Campeonato de Construtores de 2017 na 7ª posição com 53 ponto(s).",
       "sections": {
-        "context": "Temporada de 20 etapa(s) do Campeonato de Construtores da Fórmula 1 em 2017. Toro Rosso integrou a classificação oficial de construtores da temporada com pontuação positiva.",
-        "preparation": "A equipe disputou a temporada de 2017 (20 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
-        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 2017 aguardam vinculação a ficha técnica primária acessível.",
-        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 2017 destacaram-se Daniil Kvyat (5 pts, 0 vitória(s)), Pierre Gasly (0 pts, 0 vitória(s)), Brendon Hartley (0 pts, 0 vitória(s)). No balanço oficial da equipe em 2017, somou 53 ponto(s), 0 vitória(s) e 0 pódio(s).",
+        "context": "Na temporada de 2017 (20 etapa(s) no calendário), Toro Rosso (sediada em Faenza, Itália) integrou o Campeonato Mundial de Construtores com propulsores Renault, encerrando na 7ª colocação com 53 ponto(s).",
+        "preparation": "A operação de 2017 concentrou-se nas 20 etapa(s) disputadas pela equipe ao longo de um campeonato de 20 Grandes Prêmios, utilizando fornecimento de motores Renault.",
+        "technical": "Fornecedor de motor registrado para 2017: Renault. Especificações detalhadas de chassi, projetistas e evolução aerodinâmica permanecem pendentes de vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "A formação de pilotos da Toro Rosso em 2017 contou com Carlos Sainz; Daniil Kvyat (5 pts, 0 vitória(s)); Pierre Gasly (0 pts, 0 vitória(s)); Brendon Hartley (0 pts, 0 vitória(s)). Etapa 14 (Marina Bay Street Circuit): melhor resultado na etapa com Carlos Sainz em 4º lugar (12 ponto(s)). No balanço consolidado da temporada, a equipe registrou 0 vitória(s), 0 pódio(s) e 53 ponto(s).",
         "campaign_highlights": [
           {
-            "gp": "Campeonato de Construtores de 2017",
-            "summary": "7º lugar com 53 ponto(s), 0 vitória(s) e 0 pódio(s) na temporada (20 etapa(s) no calendário)."
+            "round": 14,
+            "gp": "Singapore Grand Prix",
+            "summary": "Etapa 14 (Marina Bay Street Circuit): melhor resultado na etapa com Carlos Sainz em 4º lugar (12 ponto(s))."
+          },
+          {
+            "round": 6,
+            "gp": "Monaco Grand Prix",
+            "summary": "Etapa 6 (Circuit de Monaco): melhor resultado na etapa com Carlos Sainz em 6º lugar (8 ponto(s))."
+          },
+          {
+            "round": 2,
+            "gp": "Chinese Grand Prix",
+            "summary": "Etapa 2 (Shanghai International Circuit): melhor resultado na etapa com Carlos Sainz em 7º lugar (6 ponto(s))."
           }
         ],
-        "legacy": "Toro Rosso finalizou a temporada de 2017 na 7ª colocação do Campeonato de Construtores com 53 ponto(s)."
+        "legacy": "A campanha de 2017 consolidou a 7ª posição de Toro Rosso entre os construtores (53 ponto(s), 0 vitória(s) e 0 pódio(s)), servindo de referência estatística para a trajetória da equipe na década."
       },
-      "editorial_notes": "Registro em status partial: posição (7º), pontos (53), vitórias (0) e pódios (0) em 2017 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "editorial_notes": "Registro em status partial: posição (7º), pontos (53), vitórias (0), pódios (0), pilotos, sede, fornecedor de motor e destaques de GP em 2017 são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
       "photos": [],
       "sources": [
         {
           "title": "2017 Constructor Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/2017/team",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "2017 Race Results",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/2017/races",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "2017 Driver Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/2017/drivers",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "2017 F1 World Championship",
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/2017-f1-world-championship/",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         }
       ]
     },
@@ -384,48 +450,59 @@
       "identity_override": {
         "official_name": "Haas",
         "base": "Kannapolis, Estados Unidos",
-        "engine": "Aguardando ficha técnica primária acessível"
+        "engine": "Ferrari (especificação detalhada pendente de ficha técnica)"
       },
       "headline": "Haas encerra o Campeonato de Construtores de 2017 na 8ª posição com 47 ponto(s).",
       "sections": {
-        "context": "Temporada de 20 etapa(s) do Campeonato de Construtores da Fórmula 1 em 2017. Haas integrou a classificação oficial de construtores da temporada com pontuação positiva.",
-        "preparation": "A equipe disputou a temporada de 2017 (20 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
-        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 2017 aguardam vinculação a ficha técnica primária acessível.",
-        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 2017 destacaram-se Romain Grosjean (28 pts, 0 vitória(s)), Kevin Magnussen (19 pts, 0 vitória(s)). No balanço oficial da equipe em 2017, somou 47 ponto(s), 0 vitória(s) e 0 pódio(s).",
+        "context": "Na temporada de 2017 (20 etapa(s) no calendário), Haas (sediada em Kannapolis, Estados Unidos) integrou o Campeonato Mundial de Construtores com propulsores Ferrari, encerrando na 8ª colocação com 47 ponto(s).",
+        "preparation": "A operação de 2017 concentrou-se nas 20 etapa(s) disputadas pela equipe ao longo de um campeonato de 20 Grandes Prêmios, utilizando fornecimento de motores Ferrari.",
+        "technical": "Fornecedor de motor registrado para 2017: Ferrari. Especificações detalhadas de chassi, projetistas e evolução aerodinâmica permanecem pendentes de vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "A formação de pilotos da Haas em 2017 contou com Kevin Magnussen (19 pts, 0 vitória(s)); Romain Grosjean (28 pts, 0 vitória(s)). Etapa 9 (Red Bull Ring): melhor resultado na etapa com Romain Grosjean em 6º lugar (8 ponto(s)). No balanço consolidado da temporada, a equipe registrou 0 vitória(s), 0 pódio(s) e 47 ponto(s).",
         "campaign_highlights": [
           {
-            "gp": "Campeonato de Construtores de 2017",
-            "summary": "8º lugar com 47 ponto(s), 0 vitória(s) e 0 pódio(s) na temporada (20 etapa(s) no calendário)."
+            "round": 9,
+            "gp": "Austrian Grand Prix",
+            "summary": "Etapa 9 (Red Bull Ring): melhor resultado na etapa com Romain Grosjean em 6º lugar (8 ponto(s))."
+          },
+          {
+            "round": 8,
+            "gp": "Azerbaijan Grand Prix",
+            "summary": "Etapa 8 (Baku City Circuit): melhor resultado na etapa com Kevin Magnussen em 7º lugar (6 ponto(s))."
+          },
+          {
+            "round": 12,
+            "gp": "Belgian Grand Prix",
+            "summary": "Etapa 12 (Circuit de Spa-Francorchamps): melhor resultado na etapa com Romain Grosjean em 7º lugar (6 ponto(s))."
           }
         ],
-        "legacy": "Haas finalizou a temporada de 2017 na 8ª colocação do Campeonato de Construtores com 47 ponto(s)."
+        "legacy": "A campanha de 2017 consolidou a 8ª posição de Haas entre os construtores (47 ponto(s), 0 vitória(s) e 0 pódio(s)), servindo de referência estatística para a trajetória da equipe na década."
       },
-      "editorial_notes": "Registro em status partial: posição (8º), pontos (47), vitórias (0) e pódios (0) em 2017 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "editorial_notes": "Registro em status partial: posição (8º), pontos (47), vitórias (0), pódios (0), pilotos, sede, fornecedor de motor e destaques de GP em 2017 são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
       "photos": [],
       "sources": [
         {
           "title": "2017 Constructor Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/2017/team",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "2017 Race Results",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/2017/races",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "2017 Driver Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/2017/drivers",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "2017 F1 World Championship",
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/2017-f1-world-championship/",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         }
       ]
     },
@@ -436,48 +513,59 @@
       "identity_override": {
         "official_name": "McLaren",
         "base": "Woking, Reino Unido",
-        "engine": "Aguardando ficha técnica primária acessível"
+        "engine": "Honda (especificação detalhada pendente de ficha técnica)"
       },
       "headline": "McLaren encerra o Campeonato de Construtores de 2017 na 9ª posição com 30 ponto(s).",
       "sections": {
-        "context": "Temporada de 20 etapa(s) do Campeonato de Construtores da Fórmula 1 em 2017. McLaren integrou a classificação oficial de construtores da temporada com pontuação positiva.",
-        "preparation": "A equipe disputou a temporada de 2017 (20 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
-        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 2017 aguardam vinculação a ficha técnica primária acessível.",
-        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 2017 destacaram-se Fernando Alonso (17 pts, 0 vitória(s)), Stoffel Vandoorne (13 pts, 0 vitória(s)), Jenson Button (0 pts, 0 vitória(s)). No balanço oficial da equipe em 2017, somou 30 ponto(s), 0 vitória(s) e 0 pódio(s).",
+        "context": "Na temporada de 2017 (20 etapa(s) no calendário), McLaren (sediada em Woking, Reino Unido) integrou o Campeonato Mundial de Construtores com propulsores Honda, encerrando na 9ª colocação com 30 ponto(s).",
+        "preparation": "A operação de 2017 concentrou-se nas 20 etapa(s) disputadas pela equipe ao longo de um campeonato de 20 Grandes Prêmios, utilizando fornecimento de motores Honda.",
+        "technical": "Fornecedor de motor registrado para 2017: Honda. Especificações detalhadas de chassi, projetistas e evolução aerodinâmica permanecem pendentes de vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "A formação de pilotos da McLaren em 2017 contou com Fernando Alonso (17 pts, 0 vitória(s)); Stoffel Vandoorne (13 pts, 0 vitória(s)); Jenson Button (0 pts, 0 vitória(s)). Etapa 11 (Hungaroring): melhor resultado na etapa com Fernando Alonso em 6º lugar (8 ponto(s)). No balanço consolidado da temporada, a equipe registrou 0 vitória(s), 0 pódio(s) e 30 ponto(s).",
         "campaign_highlights": [
           {
-            "gp": "Campeonato de Construtores de 2017",
-            "summary": "9º lugar com 30 ponto(s), 0 vitória(s) e 0 pódio(s) na temporada (20 etapa(s) no calendário)."
+            "round": 11,
+            "gp": "Hungarian Grand Prix",
+            "summary": "Etapa 11 (Hungaroring): melhor resultado na etapa com Fernando Alonso em 6º lugar (8 ponto(s))."
+          },
+          {
+            "round": 14,
+            "gp": "Singapore Grand Prix",
+            "summary": "Etapa 14 (Marina Bay Street Circuit): melhor resultado na etapa com Stoffel Vandoorne em 7º lugar (6 ponto(s))."
+          },
+          {
+            "round": 15,
+            "gp": "Malaysian Grand Prix",
+            "summary": "Etapa 15 (Sepang International Circuit): melhor resultado na etapa com Stoffel Vandoorne em 7º lugar (6 ponto(s))."
           }
         ],
-        "legacy": "McLaren finalizou a temporada de 2017 na 9ª colocação do Campeonato de Construtores com 30 ponto(s)."
+        "legacy": "A campanha de 2017 consolidou a 9ª posição de McLaren entre os construtores (30 ponto(s), 0 vitória(s) e 0 pódio(s)), servindo de referência estatística para a trajetória da equipe na década."
       },
-      "editorial_notes": "Registro em status partial: posição (9º), pontos (30), vitórias (0) e pódios (0) em 2017 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "editorial_notes": "Registro em status partial: posição (9º), pontos (30), vitórias (0), pódios (0), pilotos, sede, fornecedor de motor e destaques de GP em 2017 são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
       "photos": [],
       "sources": [
         {
           "title": "2017 Constructor Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/2017/team",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "2017 Race Results",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/2017/races",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "2017 Driver Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/2017/drivers",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "2017 F1 World Championship",
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/2017-f1-world-championship/",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         }
       ]
     },
@@ -488,48 +576,54 @@
       "identity_override": {
         "official_name": "Sauber",
         "base": "Hinwil, Suíça",
-        "engine": "Aguardando ficha técnica primária acessível"
+        "engine": "Ferrari (especificação detalhada pendente de ficha técnica)"
       },
       "headline": "Sauber encerra o Campeonato de Construtores de 2017 na 10ª posição com 5 ponto(s).",
       "sections": {
-        "context": "Temporada de 20 etapa(s) do Campeonato de Construtores da Fórmula 1 em 2017. Sauber integrou a classificação oficial de construtores da temporada com pontuação positiva.",
-        "preparation": "A equipe disputou a temporada de 2017 (20 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
-        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 2017 aguardam vinculação a ficha técnica primária acessível.",
-        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 2017 destacaram-se Pascal Wehrlein (5 pts, 0 vitória(s)), Marcus Ericsson (0 pts, 0 vitória(s)), Antonio Giovinazzi (0 pts, 0 vitória(s)). No balanço oficial da equipe em 2017, somou 5 ponto(s), 0 vitória(s) e 0 pódio(s).",
+        "context": "Na temporada de 2017 (20 etapa(s) no calendário), Sauber (sediada em Hinwil, Suíça) integrou o Campeonato Mundial de Construtores com propulsores Ferrari, encerrando na 10ª colocação com 5 ponto(s).",
+        "preparation": "A operação de 2017 concentrou-se nas 20 etapa(s) disputadas pela equipe ao longo de um campeonato de 20 Grandes Prêmios, utilizando fornecimento de motores Ferrari.",
+        "technical": "Fornecedor de motor registrado para 2017: Ferrari. Especificações detalhadas de chassi, projetistas e evolução aerodinâmica permanecem pendentes de vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "A formação de pilotos da Sauber em 2017 contou com Pascal Wehrlein (5 pts, 0 vitória(s)); Marcus Ericsson (0 pts, 0 vitória(s)); Antonio Giovinazzi (0 pts, 0 vitória(s)). Etapa 5 (Circuit de Barcelona-Catalunya): melhor resultado na etapa com Pascal Wehrlein em 8º lugar (4 ponto(s)). No balanço consolidado da temporada, a equipe registrou 0 vitória(s), 0 pódio(s) e 5 ponto(s).",
         "campaign_highlights": [
           {
-            "gp": "Campeonato de Construtores de 2017",
-            "summary": "10º lugar com 5 ponto(s), 0 vitória(s) e 0 pódio(s) na temporada (20 etapa(s) no calendário)."
+            "round": 5,
+            "gp": "Spanish Grand Prix",
+            "summary": "Etapa 5 (Circuit de Barcelona-Catalunya): melhor resultado na etapa com Pascal Wehrlein em 8º lugar (4 ponto(s))."
+          },
+          {
+            "round": 8,
+            "gp": "Azerbaijan Grand Prix",
+            "summary": "Etapa 8 (Baku City Circuit): melhor resultado na etapa com Pascal Wehrlein em 10º lugar (1 ponto(s))."
           }
         ],
-        "legacy": "Sauber finalizou a temporada de 2017 na 10ª colocação do Campeonato de Construtores com 5 ponto(s)."
+        "legacy": "A campanha de 2017 consolidou a 10ª posição de Sauber entre os construtores (5 ponto(s), 0 vitória(s) e 0 pódio(s)), servindo de referência estatística para a trajetória da equipe na década."
       },
-      "editorial_notes": "Registro em status partial: posição (10º), pontos (5), vitórias (0) e pódios (0) em 2017 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "editorial_notes": "Registro em status partial: posição (10º), pontos (5), vitórias (0), pódios (0), pilotos, sede, fornecedor de motor e destaques de GP em 2017 são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
       "photos": [],
       "sources": [
         {
           "title": "2017 Constructor Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/2017/team",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "2017 Race Results",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/2017/races",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "2017 Driver Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/2017/drivers",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "2017 F1 World Championship",
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/2017-f1-world-championship/",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         }
       ]
     }

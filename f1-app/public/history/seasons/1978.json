@@ -78,48 +78,65 @@
       "identity_override": {
         "official_name": "Scuderia Ferrari",
         "base": "Maranello, Itália",
-        "engine": "Aguardando ficha técnica primária acessível"
+        "engine": "Ferrari (especificação detalhada pendente de ficha técnica)"
       },
       "headline": "Scuderia Ferrari encerra o Campeonato de Construtores de 1978 na 2ª posição com 58 ponto(s).",
       "sections": {
-        "context": "Temporada de 16 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1978. Scuderia Ferrari integrou a classificação oficial de construtores da temporada com pontuação positiva.",
-        "preparation": "A equipe disputou a temporada de 1978 (16 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
-        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1978 aguardam vinculação a ficha técnica primária acessível.",
-        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1978 destacaram-se Carlos Reutemann (48 pts, 4 vitória(s)), Gilles Villeneuve (17 pts, 1 vitória(s)). No balanço oficial da equipe em 1978, somou 58 ponto(s), 5 vitória(s) e 9 pódio(s).",
+        "context": "Na temporada de 1978 (16 etapa(s) no calendário), Scuderia Ferrari (sediada em Maranello, Itália) integrou o Campeonato Mundial de Construtores com propulsores Ferrari, encerrando na 2ª colocação com 58 ponto(s).",
+        "preparation": "A operação de 1978 concentrou-se nas 16 etapa(s) disputadas pela equipe ao longo de um campeonato de 16 Grandes Prêmios, utilizando fornecimento de motores Ferrari.",
+        "technical": "Fornecedor de motor registrado para 1978: Ferrari. Especificações detalhadas de chassi, projetistas e evolução aerodinâmica permanecem pendentes de vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "A formação de pilotos da Scuderia Ferrari em 1978 contou com Carlos Reutemann (48 pts, 4 vitória(s)); Gilles Villeneuve (17 pts, 1 vitória(s)). Etapa 2 (Autódromo Internacional Nelson Piquet): vitória de Carlos Reutemann (9 ponto(s)). No balanço consolidado da temporada, a equipe registrou 5 vitória(s), 9 pódio(s) e 58 ponto(s).",
         "campaign_highlights": [
           {
-            "gp": "Campeonato de Construtores de 1978",
-            "summary": "2º lugar com 58 ponto(s), 5 vitória(s) e 9 pódio(s) na temporada (16 etapa(s) no calendário)."
+            "round": 2,
+            "gp": "Brazilian Grand Prix",
+            "summary": "Etapa 2 (Autódromo Internacional Nelson Piquet): vitória de Carlos Reutemann (9 ponto(s))."
+          },
+          {
+            "round": 4,
+            "gp": "United States Grand Prix West",
+            "summary": "Etapa 4 (Long Beach): vitória de Carlos Reutemann (9 ponto(s))."
+          },
+          {
+            "round": 10,
+            "gp": "British Grand Prix",
+            "summary": "Etapa 10 (Brands Hatch): vitória de Carlos Reutemann (9 ponto(s))."
           }
         ],
-        "legacy": "Scuderia Ferrari finalizou a temporada de 1978 na 2ª colocação do Campeonato de Construtores com 58 ponto(s)."
+        "legacy": "A campanha de 1978 consolidou a 2ª posição de Scuderia Ferrari entre os construtores (58 ponto(s), 5 vitória(s) e 9 pódio(s)), servindo de referência estatística para a trajetória da equipe na década."
       },
-      "editorial_notes": "Registro em status partial: posição (2º), pontos (58), vitórias (5) e pódios (9) em 1978 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "editorial_notes": "Registro em status partial: posição (2º), pontos (58), vitórias (5), pódios (9), pilotos, sede, fornecedor de motor e destaques de GP em 1978 são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
       "photos": [],
       "sources": [
         {
           "title": "1978 Constructor Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1978/team",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1978 Race Results",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1978/races",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1978 Driver Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1978/drivers",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1978 F1 World Championship",
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/1978-f1-world-championship/",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1978 F1 Results & Entries",
+          "publisher": "OldRacingCars",
+          "url": "https://www.oldracingcars.com/f1/results/1978/",
+          "accessed_at": "2026-12-29"
         }
       ]
     },
@@ -130,48 +147,65 @@
       "identity_override": {
         "official_name": "Motor Racing Developments (Brabham)",
         "base": "Chessington, Reino Unido",
-        "engine": "Aguardando ficha técnica primária acessível"
+        "engine": "BMW (especificação detalhada pendente de ficha técnica)"
       },
       "headline": "Motor Racing Developments (Brabham) encerra o Campeonato de Construtores de 1978 na 3ª posição com 53 ponto(s).",
       "sections": {
-        "context": "Temporada de 16 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1978. Motor Racing Developments (Brabham) integrou a classificação oficial de construtores da temporada com pontuação positiva.",
-        "preparation": "A equipe disputou a temporada de 1978 (16 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
-        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1978 aguardam vinculação a ficha técnica primária acessível.",
-        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1978 destacaram-se Niki Lauda (44 pts, 2 vitória(s)), John Watson (25 pts, 0 vitória(s)), Nelson Piquet (0 pts, 0 vitória(s)). No balanço oficial da equipe em 1978, somou 53 ponto(s), 2 vitória(s) e 10 pódio(s).",
+        "context": "Na temporada de 1978 (16 etapa(s) no calendário), Motor Racing Developments (Brabham) (sediada em Chessington, Reino Unido) integrou o Campeonato Mundial de Construtores com propulsores BMW, encerrando na 3ª colocação com 53 ponto(s).",
+        "preparation": "A operação de 1978 concentrou-se nas 16 etapa(s) disputadas pela equipe ao longo de um campeonato de 16 Grandes Prêmios, utilizando fornecimento de motores BMW.",
+        "technical": "Fornecedor de motor registrado para 1978: BMW. Especificações detalhadas de chassi, projetistas e evolução aerodinâmica permanecem pendentes de vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "A formação de pilotos da Motor Racing Developments (Brabham) em 1978 contou com Niki Lauda (44 pts, 2 vitória(s)); John Watson (25 pts, 0 vitória(s)); Nelson Piquet (0 pts, 0 vitória(s)). Etapa 8 (Scandinavian Raceway): vitória de Niki Lauda (9 ponto(s)). No balanço consolidado da temporada, a equipe registrou 2 vitória(s), 10 pódio(s) e 53 ponto(s).",
         "campaign_highlights": [
           {
-            "gp": "Campeonato de Construtores de 1978",
-            "summary": "3º lugar com 53 ponto(s), 2 vitória(s) e 10 pódio(s) na temporada (16 etapa(s) no calendário)."
+            "round": 8,
+            "gp": "Swedish Grand Prix",
+            "summary": "Etapa 8 (Scandinavian Raceway): vitória de Niki Lauda (9 ponto(s))."
+          },
+          {
+            "round": 14,
+            "gp": "Italian Grand Prix",
+            "summary": "Etapa 14 (Autodromo Nazionale di Monza): vitória de Niki Lauda (9 ponto(s))."
+          },
+          {
+            "round": 1,
+            "gp": "Argentine Grand Prix",
+            "summary": "Etapa 1 (Autódromo Juan y Oscar Gálvez): pódio em 2º lugar com Niki Lauda (6 ponto(s))."
           }
         ],
-        "legacy": "Motor Racing Developments (Brabham) finalizou a temporada de 1978 na 3ª colocação do Campeonato de Construtores com 53 ponto(s)."
+        "legacy": "A campanha de 1978 consolidou a 3ª posição de Motor Racing Developments (Brabham) entre os construtores (53 ponto(s), 2 vitória(s) e 10 pódio(s)), servindo de referência estatística para a trajetória da equipe na década."
       },
-      "editorial_notes": "Registro em status partial: posição (3º), pontos (53), vitórias (2) e pódios (10) em 1978 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "editorial_notes": "Registro em status partial: posição (3º), pontos (53), vitórias (2), pódios (10), pilotos, sede, fornecedor de motor e destaques de GP em 1978 são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
       "photos": [],
       "sources": [
         {
           "title": "1978 Constructor Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1978/team",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1978 Race Results",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1978/races",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1978 Driver Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1978/drivers",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1978 F1 World Championship",
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/1978-f1-world-championship/",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1978 F1 Results & Entries",
+          "publisher": "OldRacingCars",
+          "url": "https://www.oldracingcars.com/f1/results/1978/",
+          "accessed_at": "2026-12-29"
         }
       ]
     },
@@ -182,48 +216,65 @@
       "identity_override": {
         "official_name": "Tyrrell Racing Organisation",
         "base": "Ockham, Reino Unido",
-        "engine": "Aguardando ficha técnica primária acessível"
+        "engine": "Ford Cosworth (especificação detalhada pendente de ficha técnica)"
       },
       "headline": "Tyrrell Racing Organisation encerra o Campeonato de Construtores de 1978 na 4ª posição com 38 ponto(s).",
       "sections": {
-        "context": "Temporada de 16 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1978. Tyrrell Racing Organisation integrou a classificação oficial de construtores da temporada com pontuação positiva.",
-        "preparation": "A equipe disputou a temporada de 1978 (16 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
-        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1978 aguardam vinculação a ficha técnica primária acessível.",
-        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1978 destacaram-se Patrick Depailler (34 pts, 1 vitória(s)), Didier Pironi (7 pts, 0 vitória(s)). No balanço oficial da equipe em 1978, somou 38 ponto(s), 1 vitória(s) e 5 pódio(s).",
+        "context": "Na temporada de 1978 (16 etapa(s) no calendário), Tyrrell Racing Organisation (sediada em Ockham, Reino Unido) integrou o Campeonato Mundial de Construtores com propulsores Ford Cosworth, encerrando na 4ª colocação com 38 ponto(s).",
+        "preparation": "A operação de 1978 concentrou-se nas 16 etapa(s) disputadas pela equipe ao longo de um campeonato de 16 Grandes Prêmios, utilizando fornecimento de motores Ford Cosworth.",
+        "technical": "Fornecedor de motor registrado para 1978: Ford Cosworth. Especificações detalhadas de chassi, projetistas e evolução aerodinâmica permanecem pendentes de vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "A formação de pilotos da Tyrrell Racing Organisation em 1978 contou com Patrick Depailler (34 pts, 1 vitória(s)); Didier Pironi (7 pts, 0 vitória(s)). Etapa 5 (Circuit de Monaco): vitória de Patrick Depailler (9 ponto(s)). No balanço consolidado da temporada, a equipe registrou 1 vitória(s), 5 pódio(s) e 38 ponto(s).",
         "campaign_highlights": [
           {
-            "gp": "Campeonato de Construtores de 1978",
-            "summary": "4º lugar com 38 ponto(s), 1 vitória(s) e 5 pódio(s) na temporada (16 etapa(s) no calendário)."
+            "round": 5,
+            "gp": "Monaco Grand Prix",
+            "summary": "Etapa 5 (Circuit de Monaco): vitória de Patrick Depailler (9 ponto(s))."
+          },
+          {
+            "round": 3,
+            "gp": "South African Grand Prix",
+            "summary": "Etapa 3 (Kyalami): pódio em 2º lugar com Patrick Depailler (6 ponto(s))."
+          },
+          {
+            "round": 12,
+            "gp": "Austrian Grand Prix",
+            "summary": "Etapa 12 (Red Bull Ring): pódio em 2º lugar com Patrick Depailler (6 ponto(s))."
           }
         ],
-        "legacy": "Tyrrell Racing Organisation finalizou a temporada de 1978 na 4ª colocação do Campeonato de Construtores com 38 ponto(s)."
+        "legacy": "A campanha de 1978 consolidou a 4ª posição de Tyrrell Racing Organisation entre os construtores (38 ponto(s), 1 vitória(s) e 5 pódio(s)), servindo de referência estatística para a trajetória da equipe na década."
       },
-      "editorial_notes": "Registro em status partial: posição (4º), pontos (38), vitórias (1) e pódios (5) em 1978 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "editorial_notes": "Registro em status partial: posição (4º), pontos (38), vitórias (1), pódios (5), pilotos, sede, fornecedor de motor e destaques de GP em 1978 são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
       "photos": [],
       "sources": [
         {
           "title": "1978 Constructor Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1978/team",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1978 Race Results",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1978/races",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1978 Driver Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1978/drivers",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1978 F1 World Championship",
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/1978-f1-world-championship/",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1978 F1 Results & Entries",
+          "publisher": "OldRacingCars",
+          "url": "https://www.oldracingcars.com/f1/results/1978/",
+          "accessed_at": "2026-12-29"
         }
       ]
     },
@@ -234,48 +285,65 @@
       "identity_override": {
         "official_name": "Walter Wolf Racing",
         "base": "Reading, Reino Unido",
-        "engine": "Aguardando ficha técnica primária acessível"
+        "engine": "Ford Cosworth (especificação detalhada pendente de ficha técnica)"
       },
       "headline": "Walter Wolf Racing encerra o Campeonato de Construtores de 1978 na 5ª posição com 24 ponto(s).",
       "sections": {
-        "context": "Temporada de 16 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1978. Walter Wolf Racing integrou a classificação oficial de construtores da temporada com pontuação positiva.",
-        "preparation": "A equipe disputou a temporada de 1978 (16 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
-        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1978 aguardam vinculação a ficha técnica primária acessível.",
-        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1978 destacaram-se Jody Scheckter (24 pts, 0 vitória(s)), Bobby Rahal (0 pts, 0 vitória(s)). No balanço oficial da equipe em 1978, somou 24 ponto(s), 0 vitória(s) e 4 pódio(s).",
+        "context": "Na temporada de 1978 (16 etapa(s) no calendário), Walter Wolf Racing (sediada em Reading, Reino Unido) integrou o Campeonato Mundial de Construtores com propulsores Ford Cosworth, encerrando na 5ª colocação com 24 ponto(s).",
+        "preparation": "A operação de 1978 concentrou-se nas 16 etapa(s) disputadas pela equipe ao longo de um campeonato de 16 Grandes Prêmios, utilizando fornecimento de motores Ford Cosworth.",
+        "technical": "Fornecedor de motor registrado para 1978: Ford Cosworth. Especificações detalhadas de chassi, projetistas e evolução aerodinâmica permanecem pendentes de vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "A formação de pilotos da Walter Wolf Racing em 1978 contou com Jody Scheckter (24 pts, 0 vitória(s)); Keke Rosberg; Bobby Rahal (0 pts, 0 vitória(s)). Etapa 11 (Hockenheimring): pódio em 2º lugar com Jody Scheckter (6 ponto(s)). No balanço consolidado da temporada, a equipe registrou 0 vitória(s), 4 pódio(s) e 24 ponto(s).",
         "campaign_highlights": [
           {
-            "gp": "Campeonato de Construtores de 1978",
-            "summary": "5º lugar com 24 ponto(s), 0 vitória(s) e 4 pódio(s) na temporada (16 etapa(s) no calendário)."
+            "round": 11,
+            "gp": "German Grand Prix",
+            "summary": "Etapa 11 (Hockenheimring): pódio em 2º lugar com Jody Scheckter (6 ponto(s))."
+          },
+          {
+            "round": 16,
+            "gp": "Canadian Grand Prix",
+            "summary": "Etapa 16 (Circuit Gilles Villeneuve): pódio em 2º lugar com Jody Scheckter (6 ponto(s))."
+          },
+          {
+            "round": 5,
+            "gp": "Monaco Grand Prix",
+            "summary": "Etapa 5 (Circuit de Monaco): pódio em 3º lugar com Jody Scheckter (4 ponto(s))."
           }
         ],
-        "legacy": "Walter Wolf Racing finalizou a temporada de 1978 na 5ª colocação do Campeonato de Construtores com 24 ponto(s)."
+        "legacy": "A campanha de 1978 consolidou a 5ª posição de Walter Wolf Racing entre os construtores (24 ponto(s), 0 vitória(s) e 4 pódio(s)), servindo de referência estatística para a trajetória da equipe na década."
       },
-      "editorial_notes": "Registro em status partial: posição (5º), pontos (24), vitórias (0) e pódios (4) em 1978 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "editorial_notes": "Registro em status partial: posição (5º), pontos (24), vitórias (0), pódios (4), pilotos, sede, fornecedor de motor e destaques de GP em 1978 são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
       "photos": [],
       "sources": [
         {
           "title": "1978 Constructor Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1978/team",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1978 Race Results",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1978/races",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1978 Driver Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1978/drivers",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1978 F1 World Championship",
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/1978-f1-world-championship/",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1978 F1 Results & Entries",
+          "publisher": "OldRacingCars",
+          "url": "https://www.oldracingcars.com/f1/results/1978/",
+          "accessed_at": "2026-12-29"
         }
       ]
     },
@@ -286,48 +354,65 @@
       "identity_override": {
         "official_name": "Equipe Ligier",
         "base": "Vichy, França",
-        "engine": "Aguardando ficha técnica primária acessível"
+        "engine": "Renault (especificação detalhada pendente de ficha técnica)"
       },
       "headline": "Equipe Ligier encerra o Campeonato de Construtores de 1978 na 6ª posição com 19 ponto(s).",
       "sections": {
-        "context": "Temporada de 16 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1978. Equipe Ligier integrou a classificação oficial de construtores da temporada com pontuação positiva.",
-        "preparation": "A equipe disputou a temporada de 1978 (16 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
-        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1978 aguardam vinculação a ficha técnica primária acessível.",
-        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1978 destacaram-se Jacques Laffite (19 pts, 0 vitória(s)). No balanço oficial da equipe em 1978, somou 19 ponto(s), 0 vitória(s) e 2 pódio(s).",
+        "context": "Na temporada de 1978 (16 etapa(s) no calendário), Equipe Ligier (sediada em Vichy, França) integrou o Campeonato Mundial de Construtores com propulsores Renault, encerrando na 6ª colocação com 19 ponto(s).",
+        "preparation": "A operação de 1978 concentrou-se nas 16 etapa(s) disputadas pela equipe ao longo de um campeonato de 16 Grandes Prêmios, utilizando fornecimento de motores Renault.",
+        "technical": "Fornecedor de motor registrado para 1978: Renault. Especificações detalhadas de chassi, projetistas e evolução aerodinâmica permanecem pendentes de vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "A formação de pilotos da Equipe Ligier em 1978 contou com Jacques Laffite (19 pts, 0 vitória(s)). Etapa 7 (Jarama): pódio em 3º lugar com Jacques Laffite (4 ponto(s)). No balanço consolidado da temporada, a equipe registrou 0 vitória(s), 2 pódio(s) e 19 ponto(s).",
         "campaign_highlights": [
           {
-            "gp": "Campeonato de Construtores de 1978",
-            "summary": "6º lugar com 19 ponto(s), 0 vitória(s) e 2 pódio(s) na temporada (16 etapa(s) no calendário)."
+            "round": 7,
+            "gp": "Spanish Grand Prix",
+            "summary": "Etapa 7 (Jarama): pódio em 3º lugar com Jacques Laffite (4 ponto(s))."
+          },
+          {
+            "round": 11,
+            "gp": "German Grand Prix",
+            "summary": "Etapa 11 (Hockenheimring): pódio em 3º lugar com Jacques Laffite (4 ponto(s))."
+          },
+          {
+            "round": 14,
+            "gp": "Italian Grand Prix",
+            "summary": "Etapa 14 (Autodromo Nazionale di Monza): melhor resultado na etapa com Jacques Laffite em 4º lugar (3 ponto(s))."
           }
         ],
-        "legacy": "Equipe Ligier finalizou a temporada de 1978 na 6ª colocação do Campeonato de Construtores com 19 ponto(s)."
+        "legacy": "A campanha de 1978 consolidou a 6ª posição de Equipe Ligier entre os construtores (19 ponto(s), 0 vitória(s) e 2 pódio(s)), servindo de referência estatística para a trajetória da equipe na década."
       },
-      "editorial_notes": "Registro em status partial: posição (6º), pontos (19), vitórias (0) e pódios (2) em 1978 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "editorial_notes": "Registro em status partial: posição (6º), pontos (19), vitórias (0), pódios (2), pilotos, sede, fornecedor de motor e destaques de GP em 1978 são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
       "photos": [],
       "sources": [
         {
           "title": "1978 Constructor Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1978/team",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1978 Race Results",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1978/races",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1978 Driver Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1978/drivers",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1978 F1 World Championship",
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/1978-f1-world-championship/",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1978 F1 Results & Entries",
+          "publisher": "OldRacingCars",
+          "url": "https://www.oldracingcars.com/f1/results/1978/",
+          "accessed_at": "2026-12-29"
         }
       ]
     },
@@ -338,48 +423,65 @@
       "identity_override": {
         "official_name": "Fittipaldi Automotive",
         "base": "São Paulo, Brasil / Reading, Reino Unido",
-        "engine": "Aguardando ficha técnica primária acessível"
+        "engine": "Ford Cosworth (especificação detalhada pendente de ficha técnica)"
       },
       "headline": "Fittipaldi Automotive encerra o Campeonato de Construtores de 1978 na 7ª posição com 17 ponto(s).",
       "sections": {
-        "context": "Temporada de 16 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1978. Fittipaldi Automotive integrou a classificação oficial de construtores da temporada com pontuação positiva.",
-        "preparation": "A equipe disputou a temporada de 1978 (16 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
-        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1978 aguardam vinculação a ficha técnica primária acessível.",
-        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1978 destacaram-se Emerson Fittipaldi (17 pts, 0 vitória(s)). No balanço oficial da equipe em 1978, somou 17 ponto(s), 0 vitória(s) e 1 pódio(s).",
+        "context": "Na temporada de 1978 (16 etapa(s) no calendário), Fittipaldi Automotive (sediada em São Paulo, Brasil / Reading, Reino Unido) integrou o Campeonato Mundial de Construtores com propulsores Ford Cosworth, encerrando na 7ª colocação com 17 ponto(s).",
+        "preparation": "A operação de 1978 concentrou-se nas 16 etapa(s) disputadas pela equipe ao longo de um campeonato de 16 Grandes Prêmios, utilizando fornecimento de motores Ford Cosworth.",
+        "technical": "Fornecedor de motor registrado para 1978: Ford Cosworth. Especificações detalhadas de chassi, projetistas e evolução aerodinâmica permanecem pendentes de vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "A formação de pilotos da Fittipaldi Automotive em 1978 contou com Emerson Fittipaldi (17 pts, 0 vitória(s)). Etapa 2 (Autódromo Internacional Nelson Piquet): pódio em 2º lugar com Emerson Fittipaldi (6 ponto(s)). No balanço consolidado da temporada, a equipe registrou 0 vitória(s), 1 pódio(s) e 17 ponto(s).",
         "campaign_highlights": [
           {
-            "gp": "Campeonato de Construtores de 1978",
-            "summary": "7º lugar com 17 ponto(s), 0 vitória(s) e 1 pódio(s) na temporada (16 etapa(s) no calendário)."
+            "round": 2,
+            "gp": "Brazilian Grand Prix",
+            "summary": "Etapa 2 (Autódromo Internacional Nelson Piquet): pódio em 2º lugar com Emerson Fittipaldi (6 ponto(s))."
+          },
+          {
+            "round": 11,
+            "gp": "German Grand Prix",
+            "summary": "Etapa 11 (Hockenheimring): melhor resultado na etapa com Emerson Fittipaldi em 4º lugar (3 ponto(s))."
+          },
+          {
+            "round": 12,
+            "gp": "Austrian Grand Prix",
+            "summary": "Etapa 12 (Red Bull Ring): melhor resultado na etapa com Emerson Fittipaldi em 4º lugar (3 ponto(s))."
           }
         ],
-        "legacy": "Fittipaldi Automotive finalizou a temporada de 1978 na 7ª colocação do Campeonato de Construtores com 17 ponto(s)."
+        "legacy": "A campanha de 1978 consolidou a 7ª posição de Fittipaldi Automotive entre os construtores (17 ponto(s), 0 vitória(s) e 1 pódio(s)), servindo de referência estatística para a trajetória da equipe na década."
       },
-      "editorial_notes": "Registro em status partial: posição (7º), pontos (17), vitórias (0) e pódios (1) em 1978 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "editorial_notes": "Registro em status partial: posição (7º), pontos (17), vitórias (0), pódios (1), pilotos, sede, fornecedor de motor e destaques de GP em 1978 são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
       "photos": [],
       "sources": [
         {
           "title": "1978 Constructor Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1978/team",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1978 Race Results",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1978/races",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1978 Driver Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1978/drivers",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1978 F1 World Championship",
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/1978-f1-world-championship/",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1978 F1 Results & Entries",
+          "publisher": "OldRacingCars",
+          "url": "https://www.oldracingcars.com/f1/results/1978/",
+          "accessed_at": "2026-12-29"
         }
       ]
     },
@@ -390,48 +492,65 @@
       "identity_override": {
         "official_name": "McLaren Racing",
         "base": "Colnbrook / Woking, Reino Unido",
-        "engine": "Aguardando ficha técnica primária acessível"
+        "engine": "Mercedes (especificação detalhada pendente de ficha técnica)"
       },
       "headline": "McLaren Racing encerra o Campeonato de Construtores de 1978 na 8ª posição com 15 ponto(s).",
       "sections": {
-        "context": "Temporada de 16 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1978. McLaren Racing integrou a classificação oficial de construtores da temporada com pontuação positiva.",
-        "preparation": "A equipe disputou a temporada de 1978 (16 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
-        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1978 aguardam vinculação a ficha técnica primária acessível.",
-        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1978 destacaram-se James Hunt (8 pts, 0 vitória(s)), Patrick Tambay (8 pts, 0 vitória(s)), Bruno Giacomelli (0 pts, 0 vitória(s)). No balanço oficial da equipe em 1978, somou 15 ponto(s), 0 vitória(s) e 1 pódio(s).",
+        "context": "Na temporada de 1978 (16 etapa(s) no calendário), McLaren Racing (sediada em Colnbrook / Woking, Reino Unido) integrou o Campeonato Mundial de Construtores com propulsores Mercedes, encerrando na 8ª colocação com 15 ponto(s).",
+        "preparation": "A operação de 1978 concentrou-se nas 16 etapa(s) disputadas pela equipe ao longo de um campeonato de 16 Grandes Prêmios, utilizando fornecimento de motores Mercedes.",
+        "technical": "Fornecedor de motor registrado para 1978: Mercedes. Especificações detalhadas de chassi, projetistas e evolução aerodinâmica permanecem pendentes de vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "A formação de pilotos da McLaren Racing em 1978 contou com James Hunt (8 pts, 0 vitória(s)); Patrick Tambay (8 pts, 0 vitória(s)); Brett Lunger; Bruno Giacomelli (0 pts, 0 vitória(s)); Nelson Piquet. Etapa 9 (Circuit Paul Ricard): pódio em 3º lugar com James Hunt (4 ponto(s)). No balanço consolidado da temporada, a equipe registrou 0 vitória(s), 1 pódio(s) e 15 ponto(s).",
         "campaign_highlights": [
           {
-            "gp": "Campeonato de Construtores de 1978",
-            "summary": "8º lugar com 15 ponto(s), 0 vitória(s) e 1 pódio(s) na temporada (16 etapa(s) no calendário)."
+            "round": 9,
+            "gp": "French Grand Prix",
+            "summary": "Etapa 9 (Circuit Paul Ricard): pódio em 3º lugar com James Hunt (4 ponto(s))."
+          },
+          {
+            "round": 1,
+            "gp": "Argentine Grand Prix",
+            "summary": "Etapa 1 (Autódromo Juan y Oscar Gálvez): melhor resultado na etapa com James Hunt em 4º lugar (3 ponto(s))."
+          },
+          {
+            "round": 8,
+            "gp": "Swedish Grand Prix",
+            "summary": "Etapa 8 (Scandinavian Raceway): melhor resultado na etapa com Patrick Tambay em 4º lugar (3 ponto(s))."
           }
         ],
-        "legacy": "McLaren Racing finalizou a temporada de 1978 na 8ª colocação do Campeonato de Construtores com 15 ponto(s)."
+        "legacy": "A campanha de 1978 consolidou a 8ª posição de McLaren Racing entre os construtores (15 ponto(s), 0 vitória(s) e 1 pódio(s)), servindo de referência estatística para a trajetória da equipe na década."
       },
-      "editorial_notes": "Registro em status partial: posição (8º), pontos (15), vitórias (0) e pódios (1) em 1978 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "editorial_notes": "Registro em status partial: posição (8º), pontos (15), vitórias (0), pódios (1), pilotos, sede, fornecedor de motor e destaques de GP em 1978 são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
       "photos": [],
       "sources": [
         {
           "title": "1978 Constructor Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1978/team",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1978 Race Results",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1978/races",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1978 Driver Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1978/drivers",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1978 F1 World Championship",
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/1978-f1-world-championship/",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1978 F1 Results & Entries",
+          "publisher": "OldRacingCars",
+          "url": "https://www.oldracingcars.com/f1/results/1978/",
+          "accessed_at": "2026-12-29"
         }
       ]
     },
@@ -442,48 +561,65 @@
       "identity_override": {
         "official_name": "Williams Grand Prix Engineering",
         "base": "Didcot, Reino Unido",
-        "engine": "Aguardando ficha técnica primária acessível"
+        "engine": "Mercedes (especificação detalhada pendente de ficha técnica)"
       },
       "headline": "Williams Grand Prix Engineering encerra o Campeonato de Construtores de 1978 na 9ª posição com 11 ponto(s).",
       "sections": {
-        "context": "Temporada de 16 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1978. Williams Grand Prix Engineering integrou a classificação oficial de construtores da temporada com pontuação positiva.",
-        "preparation": "A equipe disputou a temporada de 1978 (16 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
-        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1978 aguardam vinculação a ficha técnica primária acessível.",
-        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1978 destacaram-se Alan Jones (11 pts, 0 vitória(s)). No balanço oficial da equipe em 1978, somou 11 ponto(s), 0 vitória(s) e 1 pódio(s).",
+        "context": "Na temporada de 1978 (16 etapa(s) no calendário), Williams Grand Prix Engineering (sediada em Didcot, Reino Unido) integrou o Campeonato Mundial de Construtores com propulsores Mercedes, encerrando na 9ª colocação com 11 ponto(s).",
+        "preparation": "A operação de 1978 concentrou-se nas 16 etapa(s) disputadas pela equipe ao longo de um campeonato de 16 Grandes Prêmios, utilizando fornecimento de motores Mercedes.",
+        "technical": "Fornecedor de motor registrado para 1978: Mercedes. Especificações detalhadas de chassi, projetistas e evolução aerodinâmica permanecem pendentes de vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "A formação de pilotos da Williams Grand Prix Engineering em 1978 contou com Alan Jones (11 pts, 0 vitória(s)). Etapa 15 (Watkins Glen): pódio em 2º lugar com Alan Jones (6 ponto(s)). No balanço consolidado da temporada, a equipe registrou 0 vitória(s), 1 pódio(s) e 11 ponto(s).",
         "campaign_highlights": [
           {
-            "gp": "Campeonato de Construtores de 1978",
-            "summary": "9º lugar com 11 ponto(s), 0 vitória(s) e 1 pódio(s) na temporada (16 etapa(s) no calendário)."
+            "round": 15,
+            "gp": "United States Grand Prix",
+            "summary": "Etapa 15 (Watkins Glen): pódio em 2º lugar com Alan Jones (6 ponto(s))."
+          },
+          {
+            "round": 3,
+            "gp": "South African Grand Prix",
+            "summary": "Etapa 3 (Kyalami): melhor resultado na etapa com Alan Jones em 4º lugar (3 ponto(s))."
+          },
+          {
+            "round": 9,
+            "gp": "French Grand Prix",
+            "summary": "Etapa 9 (Circuit Paul Ricard): melhor resultado na etapa com Alan Jones em 5º lugar (2 ponto(s))."
           }
         ],
-        "legacy": "Williams Grand Prix Engineering finalizou a temporada de 1978 na 9ª colocação do Campeonato de Construtores com 11 ponto(s)."
+        "legacy": "A campanha de 1978 consolidou a 9ª posição de Williams Grand Prix Engineering entre os construtores (11 ponto(s), 0 vitória(s) e 1 pódio(s)), servindo de referência estatística para a trajetória da equipe na década."
       },
-      "editorial_notes": "Registro em status partial: posição (9º), pontos (11), vitórias (0) e pódios (1) em 1978 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "editorial_notes": "Registro em status partial: posição (9º), pontos (11), vitórias (0), pódios (1), pilotos, sede, fornecedor de motor e destaques de GP em 1978 são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
       "photos": [],
       "sources": [
         {
           "title": "1978 Constructor Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1978/team",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1978 Race Results",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1978/races",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1978 Driver Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1978/drivers",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1978 F1 World Championship",
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/1978-f1-world-championship/",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1978 F1 Results & Entries",
+          "publisher": "OldRacingCars",
+          "url": "https://www.oldracingcars.com/f1/results/1978/",
+          "accessed_at": "2026-12-29"
         }
       ]
     },
@@ -494,48 +630,65 @@
       "identity_override": {
         "official_name": "Arrows Grand Prix International",
         "base": "Milton Keynes, Reino Unido",
-        "engine": "Aguardando ficha técnica primária acessível"
+        "engine": "Ford Cosworth (especificação detalhada pendente de ficha técnica)"
       },
       "headline": "Arrows Grand Prix International encerra o Campeonato de Construtores de 1978 na 10ª posição com 11 ponto(s).",
       "sections": {
-        "context": "Temporada de 16 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1978. Arrows Grand Prix International integrou a classificação oficial de construtores da temporada com pontuação positiva.",
-        "preparation": "A equipe disputou a temporada de 1978 (16 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
-        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1978 aguardam vinculação a ficha técnica primária acessível.",
-        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1978 destacaram-se Riccardo Patrese (11 pts, 0 vitória(s)), Rolf Stommelen (0 pts, 0 vitória(s)). No balanço oficial da equipe em 1978, somou 11 ponto(s), 0 vitória(s) e 1 pódio(s).",
+        "context": "Na temporada de 1978 (16 etapa(s) no calendário), Arrows Grand Prix International (sediada em Milton Keynes, Reino Unido) integrou o Campeonato Mundial de Construtores com propulsores Ford Cosworth, encerrando na 10ª colocação com 11 ponto(s).",
+        "preparation": "A operação de 1978 concentrou-se nas 15 etapa(s) disputadas pela equipe ao longo de um campeonato de 16 Grandes Prêmios, utilizando fornecimento de motores Ford Cosworth.",
+        "technical": "Fornecedor de motor registrado para 1978: Ford Cosworth. Especificações detalhadas de chassi, projetistas e evolução aerodinâmica permanecem pendentes de vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "A formação de pilotos da Arrows Grand Prix International em 1978 contou com Riccardo Patrese (11 pts, 0 vitória(s)); Rolf Stommelen (0 pts, 0 vitória(s)). Etapa 8 (Scandinavian Raceway): pódio em 2º lugar com Riccardo Patrese (6 ponto(s)). No balanço consolidado da temporada, a equipe registrou 0 vitória(s), 1 pódio(s) e 11 ponto(s).",
         "campaign_highlights": [
           {
-            "gp": "Campeonato de Construtores de 1978",
-            "summary": "10º lugar com 11 ponto(s), 0 vitória(s) e 1 pódio(s) na temporada (16 etapa(s) no calendário)."
+            "round": 8,
+            "gp": "Swedish Grand Prix",
+            "summary": "Etapa 8 (Scandinavian Raceway): pódio em 2º lugar com Riccardo Patrese (6 ponto(s))."
+          },
+          {
+            "round": 16,
+            "gp": "Canadian Grand Prix",
+            "summary": "Etapa 16 (Circuit Gilles Villeneuve): melhor resultado na etapa com Riccardo Patrese em 4º lugar (3 ponto(s))."
+          },
+          {
+            "round": 4,
+            "gp": "United States Grand Prix West",
+            "summary": "Etapa 4 (Long Beach): melhor resultado na etapa com Riccardo Patrese em 6º lugar (1 ponto(s))."
           }
         ],
-        "legacy": "Arrows Grand Prix International finalizou a temporada de 1978 na 10ª colocação do Campeonato de Construtores com 11 ponto(s)."
+        "legacy": "A campanha de 1978 consolidou a 10ª posição de Arrows Grand Prix International entre os construtores (11 ponto(s), 0 vitória(s) e 1 pódio(s)), servindo de referência estatística para a trajetória da equipe na década."
       },
-      "editorial_notes": "Registro em status partial: posição (10º), pontos (11), vitórias (0) e pódios (1) em 1978 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "editorial_notes": "Registro em status partial: posição (10º), pontos (11), vitórias (0), pódios (1), pilotos, sede, fornecedor de motor e destaques de GP em 1978 são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
       "photos": [],
       "sources": [
         {
           "title": "1978 Constructor Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1978/team",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1978 Race Results",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1978/races",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1978 Driver Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1978/drivers",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1978 F1 World Championship",
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/1978-f1-world-championship/",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1978 F1 Results & Entries",
+          "publisher": "OldRacingCars",
+          "url": "https://www.oldracingcars.com/f1/results/1978/",
+          "accessed_at": "2026-12-29"
         }
       ]
     },
@@ -546,48 +699,65 @@
       "identity_override": {
         "official_name": "Shadow Racing Cars",
         "base": "Northampton, Reino Unido",
-        "engine": "Aguardando ficha técnica primária acessível"
+        "engine": "Ford Cosworth (especificação detalhada pendente de ficha técnica)"
       },
       "headline": "Shadow Racing Cars encerra o Campeonato de Construtores de 1978 na 11ª posição com 6 ponto(s).",
       "sections": {
-        "context": "Temporada de 16 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1978. Shadow Racing Cars integrou a classificação oficial de construtores da temporada com pontuação positiva.",
-        "preparation": "A equipe disputou a temporada de 1978 (16 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
-        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1978 aguardam vinculação a ficha técnica primária acessível.",
-        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1978 destacaram-se Clay Regazzoni (4 pts, 0 vitória(s)), Hans-Joachim Stuck (2 pts, 0 vitória(s)). No balanço oficial da equipe em 1978, somou 6 ponto(s), 0 vitória(s) e 0 pódio(s).",
+        "context": "Na temporada de 1978 (16 etapa(s) no calendário), Shadow Racing Cars (sediada em Northampton, Reino Unido) integrou o Campeonato Mundial de Construtores com propulsores Ford Cosworth, encerrando na 11ª colocação com 6 ponto(s).",
+        "preparation": "A operação de 1978 concentrou-se nas 15 etapa(s) disputadas pela equipe ao longo de um campeonato de 16 Grandes Prêmios, utilizando fornecimento de motores Ford Cosworth.",
+        "technical": "Fornecedor de motor registrado para 1978: Ford Cosworth. Especificações detalhadas de chassi, projetistas e evolução aerodinâmica permanecem pendentes de vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "A formação de pilotos da Shadow Racing Cars em 1978 contou com Clay Regazzoni (4 pts, 0 vitória(s)); Hans-Joachim Stuck (2 pts, 0 vitória(s)). Etapa 2 (Autódromo Internacional Nelson Piquet): melhor resultado na etapa com Clay Regazzoni em 5º lugar (2 ponto(s)). No balanço consolidado da temporada, a equipe registrou 0 vitória(s), 0 pódio(s) e 6 ponto(s).",
         "campaign_highlights": [
           {
-            "gp": "Campeonato de Construtores de 1978",
-            "summary": "11º lugar com 6 ponto(s), 0 vitória(s) e 0 pódio(s) na temporada (16 etapa(s) no calendário)."
+            "round": 2,
+            "gp": "Brazilian Grand Prix",
+            "summary": "Etapa 2 (Autódromo Internacional Nelson Piquet): melhor resultado na etapa com Clay Regazzoni em 5º lugar (2 ponto(s))."
+          },
+          {
+            "round": 8,
+            "gp": "Swedish Grand Prix",
+            "summary": "Etapa 8 (Scandinavian Raceway): melhor resultado na etapa com Clay Regazzoni em 5º lugar (2 ponto(s))."
+          },
+          {
+            "round": 10,
+            "gp": "British Grand Prix",
+            "summary": "Etapa 10 (Brands Hatch): melhor resultado na etapa com Hans-Joachim Stuck em 5º lugar (2 ponto(s))."
           }
         ],
-        "legacy": "Shadow Racing Cars finalizou a temporada de 1978 na 11ª colocação do Campeonato de Construtores com 6 ponto(s)."
+        "legacy": "A campanha de 1978 consolidou a 11ª posição de Shadow Racing Cars entre os construtores (6 ponto(s), 0 vitória(s) e 0 pódio(s)), servindo de referência estatística para a trajetória da equipe na década."
       },
-      "editorial_notes": "Registro em status partial: posição (11º), pontos (6), vitórias (0) e pódios (0) em 1978 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "editorial_notes": "Registro em status partial: posição (11º), pontos (6), vitórias (0), pódios (0), pilotos, sede, fornecedor de motor e destaques de GP em 1978 são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
       "photos": [],
       "sources": [
         {
           "title": "1978 Constructor Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1978/team",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1978 Race Results",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1978/races",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1978 Driver Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1978/drivers",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1978 F1 World Championship",
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/1978-f1-world-championship/",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1978 F1 Results & Entries",
+          "publisher": "OldRacingCars",
+          "url": "https://www.oldracingcars.com/f1/results/1978/",
+          "accessed_at": "2026-12-29"
         }
       ]
     },
@@ -598,48 +768,60 @@
       "identity_override": {
         "official_name": "Equipe Renault Elf",
         "base": "Viry-Châtillon, França",
-        "engine": "Aguardando ficha técnica primária acessível"
+        "engine": "Renault (especificação detalhada pendente de ficha técnica)"
       },
       "headline": "Equipe Renault Elf encerra o Campeonato de Construtores de 1978 na 12ª posição com 3 ponto(s).",
       "sections": {
-        "context": "Temporada de 16 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1978. Equipe Renault Elf integrou a classificação oficial de construtores da temporada com pontuação positiva.",
-        "preparation": "A equipe disputou a temporada de 1978 (16 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
-        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1978 aguardam vinculação a ficha técnica primária acessível.",
-        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1978 destacaram-se Jean-Pierre Jabouille (3 pts, 0 vitória(s)). No balanço oficial da equipe em 1978, somou 3 ponto(s), 0 vitória(s) e 0 pódio(s).",
+        "context": "Na temporada de 1978 (16 etapa(s) no calendário), Equipe Renault Elf (sediada em Viry-Châtillon, França) integrou o Campeonato Mundial de Construtores com propulsores Renault, encerrando na 12ª colocação com 3 ponto(s).",
+        "preparation": "A operação de 1978 concentrou-se nas 14 etapa(s) disputadas pela equipe ao longo de um campeonato de 16 Grandes Prêmios, utilizando fornecimento de motores Renault.",
+        "technical": "Fornecedor de motor registrado para 1978: Renault. Especificações detalhadas de chassi, projetistas e evolução aerodinâmica permanecem pendentes de vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "A formação de pilotos da Equipe Renault Elf em 1978 contou com Jean-Pierre Jabouille (3 pts, 0 vitória(s)). Etapa 15 (Watkins Glen): melhor resultado na etapa com Jean-Pierre Jabouille em 4º lugar (3 ponto(s)). No balanço consolidado da temporada, a equipe registrou 0 vitória(s), 0 pódio(s) e 3 ponto(s).",
         "campaign_highlights": [
           {
-            "gp": "Campeonato de Construtores de 1978",
-            "summary": "12º lugar com 3 ponto(s), 0 vitória(s) e 0 pódio(s) na temporada (16 etapa(s) no calendário)."
+            "round": 15,
+            "gp": "United States Grand Prix",
+            "summary": "Etapa 15 (Watkins Glen): melhor resultado na etapa com Jean-Pierre Jabouille em 4º lugar (3 ponto(s))."
+          },
+          {
+            "round": 5,
+            "gp": "Monaco Grand Prix",
+            "summary": "Etapa 5 (Circuit de Monaco): melhor resultado na etapa com Jean-Pierre Jabouille em 10º lugar."
           }
         ],
-        "legacy": "Equipe Renault Elf finalizou a temporada de 1978 na 12ª colocação do Campeonato de Construtores com 3 ponto(s)."
+        "legacy": "A campanha de 1978 consolidou a 12ª posição de Equipe Renault Elf entre os construtores (3 ponto(s), 0 vitória(s) e 0 pódio(s)), servindo de referência estatística para a trajetória da equipe na década."
       },
-      "editorial_notes": "Registro em status partial: posição (12º), pontos (3), vitórias (0) e pódios (0) em 1978 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "editorial_notes": "Registro em status partial: posição (12º), pontos (3), vitórias (0), pódios (0), pilotos, sede, fornecedor de motor e destaques de GP em 1978 são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
       "photos": [],
       "sources": [
         {
           "title": "1978 Constructor Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1978/team",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1978 Race Results",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1978/races",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1978 Driver Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1978/drivers",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1978 F1 World Championship",
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/1978-f1-world-championship/",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1978 F1 Results & Entries",
+          "publisher": "OldRacingCars",
+          "url": "https://www.oldracingcars.com/f1/results/1978/",
+          "accessed_at": "2026-12-29"
         }
       ]
     },
@@ -650,48 +832,65 @@
       "identity_override": {
         "official_name": "Team Surtees",
         "base": "Edenbridge, Reino Unido",
-        "engine": "Aguardando ficha técnica primária acessível"
+        "engine": "Ford Cosworth (especificação detalhada pendente de ficha técnica)"
       },
       "headline": "Team Surtees encerra o Campeonato de Construtores de 1978 na 13ª posição com 1 ponto(s).",
       "sections": {
-        "context": "Temporada de 16 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1978. Team Surtees integrou a classificação oficial de construtores da temporada com pontuação positiva.",
-        "preparation": "A equipe disputou a temporada de 1978 (16 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
-        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1978 aguardam vinculação a ficha técnica primária acessível.",
-        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1978 destacaram-se Vittorio Brambilla (1 pts, 0 vitória(s)), René Arnoux (0 pts, 0 vitória(s)), Rupert Keegan (0 pts, 0 vitória(s)). No balanço oficial da equipe em 1978, somou 1 ponto(s), 0 vitória(s) e 0 pódio(s).",
+        "context": "Na temporada de 1978 (16 etapa(s) no calendário), Team Surtees (sediada em Edenbridge, Reino Unido) integrou o Campeonato Mundial de Construtores com propulsores Ford Cosworth, encerrando na 13ª colocação com 1 ponto(s).",
+        "preparation": "A operação de 1978 concentrou-se nas 15 etapa(s) disputadas pela equipe ao longo de um campeonato de 16 Grandes Prêmios, utilizando fornecimento de motores Ford Cosworth.",
+        "technical": "Fornecedor de motor registrado para 1978: Ford Cosworth. Especificações detalhadas de chassi, projetistas e evolução aerodinâmica permanecem pendentes de vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "A formação de pilotos da Team Surtees em 1978 contou com Vittorio Brambilla (1 pts, 0 vitória(s)); René Arnoux (0 pts, 0 vitória(s)); Rupert Keegan (0 pts, 0 vitória(s)). Etapa 12 (Red Bull Ring): melhor resultado na etapa com Vittorio Brambilla em 6º lugar (1 ponto(s)). No balanço consolidado da temporada, a equipe registrou 0 vitória(s), 0 pódio(s) e 1 ponto(s).",
         "campaign_highlights": [
           {
-            "gp": "Campeonato de Construtores de 1978",
-            "summary": "13º lugar com 1 ponto(s), 0 vitória(s) e 0 pódio(s) na temporada (16 etapa(s) no calendário)."
+            "round": 12,
+            "gp": "Austrian Grand Prix",
+            "summary": "Etapa 12 (Red Bull Ring): melhor resultado na etapa com Vittorio Brambilla em 6º lugar (1 ponto(s))."
+          },
+          {
+            "round": 7,
+            "gp": "Spanish Grand Prix",
+            "summary": "Etapa 7 (Jarama): melhor resultado na etapa com Vittorio Brambilla em 7º lugar."
+          },
+          {
+            "round": 10,
+            "gp": "British Grand Prix",
+            "summary": "Etapa 10 (Brands Hatch): melhor resultado na etapa com Vittorio Brambilla em 9º lugar."
           }
         ],
-        "legacy": "Team Surtees finalizou a temporada de 1978 na 13ª colocação do Campeonato de Construtores com 1 ponto(s)."
+        "legacy": "A campanha de 1978 consolidou a 13ª posição de Team Surtees entre os construtores (1 ponto(s), 0 vitória(s) e 0 pódio(s)), servindo de referência estatística para a trajetória da equipe na década."
       },
-      "editorial_notes": "Registro em status partial: posição (13º), pontos (1), vitórias (0) e pódios (0) em 1978 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "editorial_notes": "Registro em status partial: posição (13º), pontos (1), vitórias (0), pódios (0), pilotos, sede, fornecedor de motor e destaques de GP em 1978 são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
       "photos": [],
       "sources": [
         {
           "title": "1978 Constructor Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1978/team",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1978 Race Results",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1978/races",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1978 Driver Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1978/drivers",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1978 F1 World Championship",
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/1978-f1-world-championship/",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1978 F1 Results & Entries",
+          "publisher": "OldRacingCars",
+          "url": "https://www.oldracingcars.com/f1/results/1978/",
+          "accessed_at": "2026-12-29"
         }
       ]
     },
@@ -702,48 +901,65 @@
       "identity_override": {
         "official_name": "Team Ensign",
         "base": "Walsall, Reino Unido",
-        "engine": "Aguardando ficha técnica primária acessível"
+        "engine": "Ford Cosworth (especificação detalhada pendente de ficha técnica)"
       },
       "headline": "Team Ensign encerra o Campeonato de Construtores de 1978 na 14ª posição com 1 ponto(s).",
       "sections": {
-        "context": "Temporada de 16 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1978. Team Ensign integrou a classificação oficial de construtores da temporada com pontuação positiva.",
-        "preparation": "A equipe disputou a temporada de 1978 (16 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
-        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1978 aguardam vinculação a ficha técnica primária acessível.",
-        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1978 destacaram-se Derek Daly (1 pts, 0 vitória(s)), Brett Lunger (0 pts, 0 vitória(s)), Harald Ertl (0 pts, 0 vitória(s)), Jacky Ickx (0 pts, 0 vitória(s)). No balanço oficial da equipe em 1978, somou 1 ponto(s), 0 vitória(s) e 0 pódio(s).",
+        "context": "Na temporada de 1978 (16 etapa(s) no calendário), Team Ensign (sediada em Walsall, Reino Unido) integrou o Campeonato Mundial de Construtores com propulsores Ford Cosworth, encerrando na 14ª colocação com 1 ponto(s).",
+        "preparation": "A operação de 1978 concentrou-se nas 12 etapa(s) disputadas pela equipe ao longo de um campeonato de 16 Grandes Prêmios, utilizando fornecimento de motores Ford Cosworth.",
+        "technical": "Fornecedor de motor registrado para 1978: Ford Cosworth. Especificações detalhadas de chassi, projetistas e evolução aerodinâmica permanecem pendentes de vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "A formação de pilotos da Team Ensign em 1978 contou com Derek Daly (1 pts, 0 vitória(s)); Brett Lunger (0 pts, 0 vitória(s)); Harald Ertl (0 pts, 0 vitória(s)); Jacky Ickx (0 pts, 0 vitória(s)); Danny Ongais (0 pts, 0 vitória(s)); Lamberto Leoni (0 pts, 0 vitória(s)). Etapa 16 (Circuit Gilles Villeneuve): melhor resultado na etapa com Derek Daly em 6º lugar (1 ponto(s)). No balanço consolidado da temporada, a equipe registrou 0 vitória(s), 0 pódio(s) e 1 ponto(s).",
         "campaign_highlights": [
           {
-            "gp": "Campeonato de Construtores de 1978",
-            "summary": "14º lugar com 1 ponto(s), 0 vitória(s) e 0 pódio(s) na temporada (16 etapa(s) no calendário)."
+            "round": 16,
+            "gp": "Canadian Grand Prix",
+            "summary": "Etapa 16 (Circuit Gilles Villeneuve): melhor resultado na etapa com Derek Daly em 6º lugar (1 ponto(s))."
+          },
+          {
+            "round": 15,
+            "gp": "United States Grand Prix",
+            "summary": "Etapa 15 (Watkins Glen): melhor resultado na etapa com Derek Daly em 8º lugar."
+          },
+          {
+            "round": 14,
+            "gp": "Italian Grand Prix",
+            "summary": "Etapa 14 (Autodromo Nazionale di Monza): melhor resultado na etapa com Derek Daly em 10º lugar."
           }
         ],
-        "legacy": "Team Ensign finalizou a temporada de 1978 na 14ª colocação do Campeonato de Construtores com 1 ponto(s)."
+        "legacy": "A campanha de 1978 consolidou a 14ª posição de Team Ensign entre os construtores (1 ponto(s), 0 vitória(s) e 0 pódio(s)), servindo de referência estatística para a trajetória da equipe na década."
       },
-      "editorial_notes": "Registro em status partial: posição (14º), pontos (1), vitórias (0) e pódios (0) em 1978 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "editorial_notes": "Registro em status partial: posição (14º), pontos (1), vitórias (0), pódios (0), pilotos, sede, fornecedor de motor e destaques de GP em 1978 são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
       "photos": [],
       "sources": [
         {
           "title": "1978 Constructor Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1978/team",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1978 Race Results",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1978/races",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1978 Driver Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1978/drivers",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1978 F1 World Championship",
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/1978-f1-world-championship/",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1978 F1 Results & Entries",
+          "publisher": "OldRacingCars",
+          "url": "https://www.oldracingcars.com/f1/results/1978/",
+          "accessed_at": "2026-12-29"
         }
       ]
     },
@@ -754,23 +970,34 @@
       "identity_override": {
         "official_name": "ATS Wheels F1 Team",
         "base": "Bad Dürkheim, Alemanha",
-        "engine": "Aguardando ficha técnica primária acessível"
+        "engine": "Ford Cosworth (especificação detalhada pendente de ficha técnica)"
       },
       "headline": "ATS Wheels F1 Team participa do Campeonato de Construtores de 1978 com 12 etapa(s) registrada(s) e 0 pontos.",
       "sections": {
-        "context": "Integrante da classificação do Campeonato de Construtores de 1978, ATS Wheels F1 Team figurou entre os construtores registrados na temporada sem somar pontos no campeonato.",
-        "preparation": "A equipe registrou participação em 12 etapa(s) do calendário de 1978.",
-        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1978 aguardam vinculação a ficha técnica primária acessível.",
-        "drivers_and_episodes": "Entre os pilotos associados à equipe na temporada de 1978 constam Jochen Mass, Keke Rosberg, Michael Bleekemolen. No balanço oficial de equipes de 1978, encerrou na 15ª posição com 0 pontos, 0 vitória(s) e 0 pódio(s).",
+        "context": "Na temporada de 1978 (16 etapa(s) no calendário), ATS Wheels F1 Team (sediada em Bad Dürkheim, Alemanha) figurou na tabela oficial de construtores com propulsores Ford Cosworth, concluindo a campanha na 15ª posição sem somar pontos.",
+        "preparation": "A operação de 1978 concentrou-se nas 12 etapa(s) disputadas pela equipe ao longo de um campeonato de 16 Grandes Prêmios, utilizando fornecimento de motores Ford Cosworth.",
+        "technical": "Fornecedor de motor registrado para 1978: Ford Cosworth. Especificações detalhadas de chassi, projetistas e evolução aerodinâmica permanecem pendentes de vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "A formação de pilotos da ATS Wheels F1 Team em 1978 contou com Jochen Mass (0 pts, 0 vitória(s)); Jean-Pierre Jarier; Keke Rosberg (0 pts, 0 vitória(s)); Michael Bleekemolen (0 pts, 0 vitória(s)). Etapa 2 (Autódromo Internacional Nelson Piquet): melhor resultado na etapa com Jochen Mass em 7º lugar. No balanço consolidado da temporada, a equipe registrou 0 vitória(s), 0 pódio(s) e 0 ponto(s).",
         "campaign_highlights": [
           {
-            "gp": "Campeonato de Construtores de 1978",
-            "summary": "15º lugar na classificação da temporada com 0 pontos em 12 etapa(s) registrada(s)."
+            "round": 2,
+            "gp": "Brazilian Grand Prix",
+            "summary": "Etapa 2 (Autódromo Internacional Nelson Piquet): melhor resultado na etapa com Jochen Mass em 7º lugar."
+          },
+          {
+            "round": 3,
+            "gp": "South African Grand Prix",
+            "summary": "Etapa 3 (Kyalami): melhor resultado na etapa com Jean-Pierre Jarier em 8º lugar."
+          },
+          {
+            "round": 7,
+            "gp": "Spanish Grand Prix",
+            "summary": "Etapa 7 (Jarama): melhor resultado na etapa com Jochen Mass em 9º lugar."
           }
         ],
-        "legacy": "Participação registrada na tabela de classificação de construtores de 1978 sem pontuação positiva."
+        "legacy": "Embora sem pontuação positiva em 1978 (15º em 12 etapa(s)), a participação de ATS Wheels F1 Team permanece documentada na tabela oficial de construtores da temporada."
       },
-      "editorial_notes": "Registro em status partial (0 pontos): posição (15º), participação em 12 etapa(s) e presença na tabela de classificação de 1978 são comprovadas pelas fontes citadas; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "editorial_notes": "Registro em status partial: posição (15º), pontos (0), vitórias (0), pódios (0), pilotos, sede, fornecedor de motor e destaques de GP em 1978 são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
       "photos": [],
       "sources": [
         {
@@ -795,6 +1022,12 @@
           "title": "1978 F1 World Championship",
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/1978-f1-world-championship/",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1978 F1 Results & Entries",
+          "publisher": "OldRacingCars",
+          "url": "https://www.oldracingcars.com/f1/results/1978/",
           "accessed_at": "2026-12-29"
         }
       ]
@@ -806,23 +1039,34 @@
       "identity_override": {
         "official_name": "Martini",
         "base": "Aguardando ficha técnica primária acessível",
-        "engine": "Aguardando ficha técnica primária acessível"
+        "engine": "Ford Cosworth (especificação detalhada pendente de ficha técnica)"
       },
       "headline": "Martini participa do Campeonato de Construtores de 1978 com 5 etapa(s) registrada(s) e 0 pontos.",
       "sections": {
-        "context": "Integrante da classificação do Campeonato de Construtores de 1978, Martini figurou entre os construtores registrados na temporada sem somar pontos no campeonato.",
-        "preparation": "A equipe registrou participação em 5 etapa(s) do calendário de 1978.",
-        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1978 aguardam vinculação a ficha técnica primária acessível.",
-        "drivers_and_episodes": "Os registros detalhados de pilotos inscritos por etapa aguardam vinculação documental primária. No balanço oficial de equipes de 1978, encerrou na 16ª posição com 0 pontos, 0 vitória(s) e 0 pódio(s).",
+        "context": "Na temporada de 1978 (16 etapa(s) no calendário), Martini (sediada em Aguardando ficha técnica primária acessível) figurou na tabela oficial de construtores com propulsores Ford Cosworth, concluindo a campanha na 16ª posição sem somar pontos.",
+        "preparation": "A operação de 1978 concentrou-se nas 5 etapa(s) disputadas pela equipe ao longo de um campeonato de 16 Grandes Prêmios, utilizando fornecimento de motores Ford Cosworth.",
+        "technical": "Fornecedor de motor registrado para 1978: Ford Cosworth. Especificações detalhadas de chassi, projetistas e evolução aerodinâmica permanecem pendentes de vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "A formação de pilotos da Martini em 1978 contou com René Arnoux. Etapa 6 (Zolder): melhor resultado na etapa com René Arnoux em 9º lugar. No balanço consolidado da temporada, a equipe registrou 0 vitória(s), 0 pódio(s) e 0 ponto(s).",
         "campaign_highlights": [
           {
-            "gp": "Campeonato de Construtores de 1978",
-            "summary": "16º lugar na classificação da temporada com 0 pontos em 5 etapa(s) registrada(s)."
+            "round": 6,
+            "gp": "Belgian Grand Prix",
+            "summary": "Etapa 6 (Zolder): melhor resultado na etapa com René Arnoux em 9º lugar."
+          },
+          {
+            "round": 12,
+            "gp": "Austrian Grand Prix",
+            "summary": "Etapa 12 (Red Bull Ring): melhor resultado na etapa com René Arnoux em 9º lugar."
+          },
+          {
+            "round": 15,
+            "gp": "United States Grand Prix",
+            "summary": "Etapa 15 (Watkins Glen): melhor resultado na etapa com René Arnoux em 9º lugar."
           }
         ],
-        "legacy": "Participação registrada na tabela de classificação de construtores de 1978 sem pontuação positiva."
+        "legacy": "Embora sem pontuação positiva em 1978 (16º em 5 etapa(s)), a participação de Martini permanece documentada na tabela oficial de construtores da temporada."
       },
-      "editorial_notes": "Registro em status partial (0 pontos): posição (16º), participação em 5 etapa(s) e presença na tabela de classificação de 1978 são comprovadas pelas fontes citadas; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "editorial_notes": "Registro em status partial: posição (16º), pontos (0), vitórias (0), pódios (0), pilotos, sede, fornecedor de motor e destaques de GP em 1978 são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
       "photos": [],
       "sources": [
         {
@@ -847,6 +1091,12 @@
           "title": "1978 F1 World Championship",
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/1978-f1-world-championship/",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1978 F1 Results & Entries",
+          "publisher": "OldRacingCars",
+          "url": "https://www.oldracingcars.com/f1/results/1978/",
           "accessed_at": "2026-12-29"
         }
       ]
@@ -858,23 +1108,23 @@
       "identity_override": {
         "official_name": "Merzario",
         "base": "Aguardando ficha técnica primária acessível",
-        "engine": "Aguardando ficha técnica primária acessível"
+        "engine": "Ford Cosworth (especificação detalhada pendente de ficha técnica)"
       },
       "headline": "Merzario participa do Campeonato de Construtores de 1978 com 8 etapa(s) registrada(s) e 0 pontos.",
       "sections": {
-        "context": "Integrante da classificação do Campeonato de Construtores de 1978, Merzario figurou entre os construtores registrados na temporada sem somar pontos no campeonato.",
-        "preparation": "A equipe registrou participação em 8 etapa(s) do calendário de 1978.",
-        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1978 aguardam vinculação a ficha técnica primária acessível.",
-        "drivers_and_episodes": "Entre os pilotos associados à equipe na temporada de 1978 constam Arturo Merzario. No balanço oficial de equipes de 1978, encerrou na 17ª posição com 0 pontos, 0 vitória(s) e 0 pódio(s).",
+        "context": "Na temporada de 1978 (16 etapa(s) no calendário), Merzario (sediada em Aguardando ficha técnica primária acessível) figurou na tabela oficial de construtores com propulsores Ford Cosworth, concluindo a campanha na 17ª posição sem somar pontos.",
+        "preparation": "A operação de 1978 concentrou-se nas 8 etapa(s) disputadas pela equipe ao longo de um campeonato de 16 Grandes Prêmios, utilizando fornecimento de motores Ford Cosworth.",
+        "technical": "Fornecedor de motor registrado para 1978: Ford Cosworth. Especificações detalhadas de chassi, projetistas e evolução aerodinâmica permanecem pendentes de vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "A formação de pilotos da Merzario em 1978 contou com Arturo Merzario (0 pts, 0 vitória(s)). 17º lugar na classificação da temporada com 0 pontos em 8 etapa(s) registrada(s). No balanço consolidado da temporada, a equipe registrou 0 vitória(s), 0 pódio(s) e 0 ponto(s).",
         "campaign_highlights": [
           {
             "gp": "Campeonato de Construtores de 1978",
             "summary": "17º lugar na classificação da temporada com 0 pontos em 8 etapa(s) registrada(s)."
           }
         ],
-        "legacy": "Participação registrada na tabela de classificação de construtores de 1978 sem pontuação positiva."
+        "legacy": "Embora sem pontuação positiva em 1978 (17º em 8 etapa(s)), a participação de Merzario permanece documentada na tabela oficial de construtores da temporada."
       },
-      "editorial_notes": "Registro em status partial (0 pontos): posição (17º), participação em 8 etapa(s) e presença na tabela de classificação de 1978 são comprovadas pelas fontes citadas; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "editorial_notes": "Registro em status partial: posição (17º), pontos (0), vitórias (0), pódios (0), pilotos, sede, fornecedor de motor e destaques de GP em 1978 são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
       "photos": [],
       "sources": [
         {
@@ -899,6 +1149,12 @@
           "title": "1978 F1 World Championship",
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/1978-f1-world-championship/",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1978 F1 Results & Entries",
+          "publisher": "OldRacingCars",
+          "url": "https://www.oldracingcars.com/f1/results/1978/",
           "accessed_at": "2026-12-29"
         }
       ]
@@ -910,23 +1166,23 @@
       "identity_override": {
         "official_name": "Theodore Racing",
         "base": "Hong Kong, Hong Kong",
-        "engine": "Aguardando ficha técnica primária acessível"
+        "engine": "Ford Cosworth (especificação detalhada pendente de ficha técnica)"
       },
       "headline": "Theodore Racing participa do Campeonato de Construtores de 1978 com 1 etapa(s) registrada(s) e 0 pontos.",
       "sections": {
-        "context": "Integrante da classificação do Campeonato de Construtores de 1978, Theodore Racing figurou entre os construtores registrados na temporada sem somar pontos no campeonato.",
-        "preparation": "A equipe registrou participação em 1 etapa(s) do calendário de 1978.",
-        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1978 aguardam vinculação a ficha técnica primária acessível.",
-        "drivers_and_episodes": "Os registros detalhados de pilotos inscritos por etapa aguardam vinculação documental primária. No balanço oficial de equipes de 1978, encerrou na 18ª posição com 0 pontos, 0 vitória(s) e 0 pódio(s).",
+        "context": "Na temporada de 1978 (16 etapa(s) no calendário), Theodore Racing (sediada em Hong Kong, Hong Kong) figurou na tabela oficial de construtores com propulsores Ford Cosworth, concluindo a campanha na 18ª posição sem somar pontos.",
+        "preparation": "A operação de 1978 concentrou-se nas 1 etapa(s) disputadas pela equipe ao longo de um campeonato de 16 Grandes Prêmios, utilizando fornecimento de motores Ford Cosworth.",
+        "technical": "Fornecedor de motor registrado para 1978: Ford Cosworth. Especificações detalhadas de chassi, projetistas e evolução aerodinâmica permanecem pendentes de vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "A equipe registrou 1 etapa(s) em 1978, encerrando em 18º com 0 ponto(s); a confirmação nominal completa dos pilotos inscritos aguarda fonte primária adicional.",
         "campaign_highlights": [
           {
             "gp": "Campeonato de Construtores de 1978",
             "summary": "18º lugar na classificação da temporada com 0 pontos em 1 etapa(s) registrada(s)."
           }
         ],
-        "legacy": "Participação registrada na tabela de classificação de construtores de 1978 sem pontuação positiva."
+        "legacy": "Embora sem pontuação positiva em 1978 (18º em 1 etapa(s)), a participação de Theodore Racing permanece documentada na tabela oficial de construtores da temporada."
       },
-      "editorial_notes": "Registro em status partial (0 pontos): posição (18º), participação em 1 etapa(s) e presença na tabela de classificação de 1978 são comprovadas pelas fontes citadas; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "editorial_notes": "Registro em status partial: posição (18º), pontos (0), vitórias (0), pódios (0), pilotos, sede, fornecedor de motor e destaques de GP em 1978 são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
       "photos": [],
       "sources": [
         {
@@ -951,6 +1207,12 @@
           "title": "1978 F1 World Championship",
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/1978-f1-world-championship/",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1978 F1 Results & Entries",
+          "publisher": "OldRacingCars",
+          "url": "https://www.oldracingcars.com/f1/results/1978/",
           "accessed_at": "2026-12-29"
         }
       ]
@@ -962,23 +1224,23 @@
       "identity_override": {
         "official_name": "Hesketh Racing",
         "base": "Aguardando ficha técnica primária acessível",
-        "engine": "Aguardando ficha técnica primária acessível"
+        "engine": "Ford Cosworth (especificação detalhada pendente de ficha técnica)"
       },
       "headline": "Hesketh Racing participa do Campeonato de Construtores de 1978 com 1 etapa(s) registrada(s) e 0 pontos.",
       "sections": {
-        "context": "Integrante da classificação do Campeonato de Construtores de 1978, Hesketh Racing figurou entre os construtores registrados na temporada sem somar pontos no campeonato.",
-        "preparation": "A equipe registrou participação em 1 etapa(s) do calendário de 1978.",
-        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1978 aguardam vinculação a ficha técnica primária acessível.",
-        "drivers_and_episodes": "Entre os pilotos associados à equipe na temporada de 1978 constam Eddie Cheever. No balanço oficial de equipes de 1978, encerrou na 19ª posição com 0 pontos, 0 vitória(s) e 0 pódio(s).",
+        "context": "Na temporada de 1978 (16 etapa(s) no calendário), Hesketh Racing (sediada em Aguardando ficha técnica primária acessível) figurou na tabela oficial de construtores com propulsores Ford Cosworth, concluindo a campanha na 19ª posição sem somar pontos.",
+        "preparation": "A operação de 1978 concentrou-se nas 1 etapa(s) disputadas pela equipe ao longo de um campeonato de 16 Grandes Prêmios, utilizando fornecimento de motores Ford Cosworth.",
+        "technical": "Fornecedor de motor registrado para 1978: Ford Cosworth. Especificações detalhadas de chassi, projetistas e evolução aerodinâmica permanecem pendentes de vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "A formação de pilotos da Hesketh Racing em 1978 contou com Eddie Cheever (0 pts, 0 vitória(s)). 19º lugar na classificação da temporada com 0 pontos em 1 etapa(s) registrada(s). No balanço consolidado da temporada, a equipe registrou 0 vitória(s), 0 pódio(s) e 0 ponto(s).",
         "campaign_highlights": [
           {
             "gp": "Campeonato de Construtores de 1978",
             "summary": "19º lugar na classificação da temporada com 0 pontos em 1 etapa(s) registrada(s)."
           }
         ],
-        "legacy": "Participação registrada na tabela de classificação de construtores de 1978 sem pontuação positiva."
+        "legacy": "Embora sem pontuação positiva em 1978 (19º em 1 etapa(s)), a participação de Hesketh Racing permanece documentada na tabela oficial de construtores da temporada."
       },
-      "editorial_notes": "Registro em status partial (0 pontos): posição (19º), participação em 1 etapa(s) e presença na tabela de classificação de 1978 são comprovadas pelas fontes citadas; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "editorial_notes": "Registro em status partial: posição (19º), pontos (0), vitórias (0), pódios (0), pilotos, sede, fornecedor de motor e destaques de GP em 1978 são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
       "photos": [],
       "sources": [
         {
@@ -1003,6 +1265,12 @@
           "title": "1978 F1 World Championship",
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/1978-f1-world-championship/",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1978 F1 Results & Entries",
+          "publisher": "OldRacingCars",
+          "url": "https://www.oldracingcars.com/f1/results/1978/",
           "accessed_at": "2026-12-29"
         }
       ]

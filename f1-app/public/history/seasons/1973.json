@@ -78,48 +78,65 @@
       "identity_override": {
         "official_name": "Tyrrell Racing Organisation",
         "base": "Ockham, Reino Unido",
-        "engine": "Aguardando ficha técnica primária acessível"
+        "engine": "Ford Cosworth (especificação detalhada pendente de ficha técnica)"
       },
       "headline": "Tyrrell Racing Organisation encerra o Campeonato de Construtores de 1973 na 2ª posição com 82 ponto(s).",
       "sections": {
-        "context": "Temporada de 15 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1973. Tyrrell Racing Organisation integrou a classificação oficial de construtores da temporada com pontuação positiva.",
-        "preparation": "A equipe disputou a temporada de 1973 (15 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
-        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1973 aguardam vinculação a ficha técnica primária acessível.",
-        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1973 destacaram-se Jackie Stewart (71 pts, 5 vitória(s)), François Cevert (47 pts, 0 vitória(s)), Chris Amon (1 pts, 0 vitória(s)), Eddie Keizan (0 pts, 0 vitória(s)). No balanço oficial da equipe em 1973, somou 82 ponto(s), 5 vitória(s) e 15 pódio(s).",
+        "context": "Na temporada de 1973 (15 etapa(s) no calendário), Tyrrell Racing Organisation (sediada em Ockham, Reino Unido) integrou o Campeonato Mundial de Construtores com propulsores Ford Cosworth, encerrando na 2ª colocação com 82 ponto(s).",
+        "preparation": "A operação de 1973 concentrou-se nas 15 etapa(s) disputadas pela equipe ao longo de um campeonato de 15 Grandes Prêmios, utilizando fornecimento de motores Ford Cosworth.",
+        "technical": "Fornecedor de motor registrado para 1973: Ford Cosworth. Especificações detalhadas de chassi, projetistas e evolução aerodinâmica permanecem pendentes de vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "A formação de pilotos da Tyrrell Racing Organisation em 1973 contou com François Cevert (47 pts, 0 vitória(s)); Jackie Stewart (71 pts, 5 vitória(s)); Chris Amon (1 pts, 0 vitória(s)); Eddie Keizan (0 pts, 0 vitória(s)). Etapa 3 (Kyalami): vitória de Jackie Stewart (9 ponto(s)). No balanço consolidado da temporada, a equipe registrou 5 vitória(s), 15 pódio(s) e 82 ponto(s).",
         "campaign_highlights": [
           {
-            "gp": "Campeonato de Construtores de 1973",
-            "summary": "2º lugar com 82 ponto(s), 5 vitória(s) e 15 pódio(s) na temporada (15 etapa(s) no calendário)."
+            "round": 3,
+            "gp": "South African Grand Prix",
+            "summary": "Etapa 3 (Kyalami): vitória de Jackie Stewart (9 ponto(s))."
+          },
+          {
+            "round": 5,
+            "gp": "Belgian Grand Prix",
+            "summary": "Etapa 5 (Zolder): vitória de Jackie Stewart (9 ponto(s))."
+          },
+          {
+            "round": 6,
+            "gp": "Monaco Grand Prix",
+            "summary": "Etapa 6 (Circuit de Monaco): vitória de Jackie Stewart (9 ponto(s))."
           }
         ],
-        "legacy": "Tyrrell Racing Organisation finalizou a temporada de 1973 na 2ª colocação do Campeonato de Construtores com 82 ponto(s)."
+        "legacy": "A campanha de 1973 consolidou a 2ª posição de Tyrrell Racing Organisation entre os construtores (82 ponto(s), 5 vitória(s) e 15 pódio(s)), servindo de referência estatística para a trajetória da equipe na década."
       },
-      "editorial_notes": "Registro em status partial: posição (2º), pontos (82), vitórias (5) e pódios (15) em 1973 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "editorial_notes": "Registro em status partial: posição (2º), pontos (82), vitórias (5), pódios (15), pilotos, sede, fornecedor de motor e destaques de GP em 1973 são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
       "photos": [],
       "sources": [
         {
           "title": "1973 Constructor Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1973/team",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1973 Race Results",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1973/races",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1973 Driver Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1973/drivers",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1973 F1 World Championship",
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/1973-f1-world-championship/",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1973 F1 Results & Entries",
+          "publisher": "OldRacingCars",
+          "url": "https://www.oldracingcars.com/f1/results/1973/",
+          "accessed_at": "2026-12-29"
         }
       ]
     },
@@ -130,48 +147,65 @@
       "identity_override": {
         "official_name": "Bruce McLaren Motor Racing",
         "base": "Colnbrook, Reino Unido",
-        "engine": "Aguardando ficha técnica primária acessível"
+        "engine": "Mercedes (especificação detalhada pendente de ficha técnica)"
       },
       "headline": "Bruce McLaren Motor Racing encerra o Campeonato de Construtores de 1973 na 3ª posição com 58 ponto(s).",
       "sections": {
-        "context": "Temporada de 15 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1973. Bruce McLaren Motor Racing integrou a classificação oficial de construtores da temporada com pontuação positiva.",
-        "preparation": "A equipe disputou a temporada de 1973 (15 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
-        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1973 aguardam vinculação a ficha técnica primária acessível.",
-        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1973 destacaram-se Peter Revson (38 pts, 2 vitória(s)), Denny Hulme (26 pts, 1 vitória(s)), Jody Scheckter (0 pts, 0 vitória(s)). No balanço oficial da equipe em 1973, somou 58 ponto(s), 3 vitória(s) e 8 pódio(s).",
+        "context": "Na temporada de 1973 (15 etapa(s) no calendário), Bruce McLaren Motor Racing (sediada em Colnbrook, Reino Unido) integrou o Campeonato Mundial de Construtores com propulsores Mercedes, encerrando na 3ª colocação com 58 ponto(s).",
+        "preparation": "A operação de 1973 concentrou-se nas 15 etapa(s) disputadas pela equipe ao longo de um campeonato de 15 Grandes Prêmios, utilizando fornecimento de motores Mercedes.",
+        "technical": "Fornecedor de motor registrado para 1973: Mercedes. Especificações detalhadas de chassi, projetistas e evolução aerodinâmica permanecem pendentes de vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "A formação de pilotos da Bruce McLaren Motor Racing em 1973 contou com Denny Hulme (26 pts, 1 vitória(s)); Peter Revson (38 pts, 2 vitória(s)); Jody Scheckter (0 pts, 0 vitória(s)); Jacky Ickx. Etapa 7 (Scandinavian Raceway): vitória de Denny Hulme (9 ponto(s)). No balanço consolidado da temporada, a equipe registrou 3 vitória(s), 8 pódio(s) e 58 ponto(s).",
         "campaign_highlights": [
           {
-            "gp": "Campeonato de Construtores de 1973",
-            "summary": "3º lugar com 58 ponto(s), 3 vitória(s) e 8 pódio(s) na temporada (15 etapa(s) no calendário)."
+            "round": 7,
+            "gp": "Swedish Grand Prix",
+            "summary": "Etapa 7 (Scandinavian Raceway): vitória de Denny Hulme (9 ponto(s))."
+          },
+          {
+            "round": 9,
+            "gp": "British Grand Prix",
+            "summary": "Etapa 9 (Silverstone Circuit): vitória de Peter Revson (9 ponto(s))."
+          },
+          {
+            "round": 14,
+            "gp": "Canadian Grand Prix",
+            "summary": "Etapa 14 (Mosport International Raceway): vitória de Peter Revson (9 ponto(s))."
           }
         ],
-        "legacy": "Bruce McLaren Motor Racing finalizou a temporada de 1973 na 3ª colocação do Campeonato de Construtores com 58 ponto(s)."
+        "legacy": "A campanha de 1973 consolidou a 3ª posição de Bruce McLaren Motor Racing entre os construtores (58 ponto(s), 3 vitória(s) e 8 pódio(s)), servindo de referência estatística para a trajetória da equipe na década."
       },
-      "editorial_notes": "Registro em status partial: posição (3º), pontos (58), vitórias (3) e pódios (8) em 1973 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "editorial_notes": "Registro em status partial: posição (3º), pontos (58), vitórias (3), pódios (8), pilotos, sede, fornecedor de motor e destaques de GP em 1973 são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
       "photos": [],
       "sources": [
         {
           "title": "1973 Constructor Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1973/team",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1973 Race Results",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1973/races",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1973 Driver Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1973/drivers",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1973 F1 World Championship",
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/1973-f1-world-championship/",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1973 F1 Results & Entries",
+          "publisher": "OldRacingCars",
+          "url": "https://www.oldracingcars.com/f1/results/1973/",
+          "accessed_at": "2026-12-29"
         }
       ]
     },
@@ -182,48 +216,65 @@
       "identity_override": {
         "official_name": "Motor Racing Developments (Brabham)",
         "base": "Chessington, Reino Unido",
-        "engine": "Aguardando ficha técnica primária acessível"
+        "engine": "BMW (especificação detalhada pendente de ficha técnica)"
       },
       "headline": "Motor Racing Developments (Brabham) encerra o Campeonato de Construtores de 1973 na 4ª posição com 22 ponto(s).",
       "sections": {
-        "context": "Temporada de 15 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1973. Motor Racing Developments (Brabham) integrou a classificação oficial de construtores da temporada com pontuação positiva.",
-        "preparation": "A equipe disputou a temporada de 1973 (15 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
-        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1973 aguardam vinculação a ficha técnica primária acessível.",
-        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1973 destacaram-se Carlos Reutemann (16 pts, 0 vitória(s)), Andrea de Adamich (3 pts, 0 vitória(s)), Wilson Fittipaldi (3 pts, 0 vitória(s)), Rolf Stommelen (0 pts, 0 vitória(s)). No balanço oficial da equipe em 1973, somou 22 ponto(s), 0 vitória(s) e 2 pódio(s).",
+        "context": "Na temporada de 1973 (15 etapa(s) no calendário), Motor Racing Developments (Brabham) (sediada em Chessington, Reino Unido) integrou o Campeonato Mundial de Construtores com propulsores BMW, encerrando na 4ª colocação com 22 ponto(s).",
+        "preparation": "A operação de 1973 concentrou-se nas 15 etapa(s) disputadas pela equipe ao longo de um campeonato de 15 Grandes Prêmios, utilizando fornecimento de motores BMW.",
+        "technical": "Fornecedor de motor registrado para 1973: BMW. Especificações detalhadas de chassi, projetistas e evolução aerodinâmica permanecem pendentes de vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "A formação de pilotos da Motor Racing Developments (Brabham) em 1973 contou com Wilson Fittipaldi (3 pts, 0 vitória(s)); Carlos Reutemann (16 pts, 0 vitória(s)); Andrea de Adamich (3 pts, 0 vitória(s)); Rolf Stommelen (0 pts, 0 vitória(s)); John Watson (0 pts, 0 vitória(s)). Etapa 8 (Circuit Paul Ricard): pódio em 3º lugar com Carlos Reutemann (4 ponto(s)). No balanço consolidado da temporada, a equipe registrou 0 vitória(s), 2 pódio(s) e 22 ponto(s).",
         "campaign_highlights": [
           {
-            "gp": "Campeonato de Construtores de 1973",
-            "summary": "4º lugar com 22 ponto(s), 0 vitória(s) e 2 pódio(s) na temporada (15 etapa(s) no calendário)."
+            "round": 8,
+            "gp": "French Grand Prix",
+            "summary": "Etapa 8 (Circuit Paul Ricard): pódio em 3º lugar com Carlos Reutemann (4 ponto(s))."
+          },
+          {
+            "round": 15,
+            "gp": "United States Grand Prix",
+            "summary": "Etapa 15 (Watkins Glen): pódio em 3º lugar com Carlos Reutemann (4 ponto(s))."
+          },
+          {
+            "round": 5,
+            "gp": "Belgian Grand Prix",
+            "summary": "Etapa 5 (Zolder): melhor resultado na etapa com Andrea de Adamich em 4º lugar (3 ponto(s))."
           }
         ],
-        "legacy": "Motor Racing Developments (Brabham) finalizou a temporada de 1973 na 4ª colocação do Campeonato de Construtores com 22 ponto(s)."
+        "legacy": "A campanha de 1973 consolidou a 4ª posição de Motor Racing Developments (Brabham) entre os construtores (22 ponto(s), 0 vitória(s) e 2 pódio(s)), servindo de referência estatística para a trajetória da equipe na década."
       },
-      "editorial_notes": "Registro em status partial: posição (4º), pontos (22), vitórias (0) e pódios (2) em 1973 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "editorial_notes": "Registro em status partial: posição (4º), pontos (22), vitórias (0), pódios (2), pilotos, sede, fornecedor de motor e destaques de GP em 1973 são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
       "photos": [],
       "sources": [
         {
           "title": "1973 Constructor Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1973/team",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1973 Race Results",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1973/races",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1973 Driver Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1973/drivers",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1973 F1 World Championship",
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/1973-f1-world-championship/",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1973 F1 Results & Entries",
+          "publisher": "OldRacingCars",
+          "url": "https://www.oldracingcars.com/f1/results/1973/",
+          "accessed_at": "2026-12-29"
         }
       ]
     },
@@ -234,48 +285,65 @@
       "identity_override": {
         "official_name": "March Engineering",
         "base": "Bicester, Reino Unido",
-        "engine": "Aguardando ficha técnica primária acessível"
+        "engine": "Judd (especificação detalhada pendente de ficha técnica)"
       },
       "headline": "March Engineering encerra o Campeonato de Construtores de 1973 na 5ª posição com 14 ponto(s).",
       "sections": {
-        "context": "Temporada de 15 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1973. March Engineering integrou a classificação oficial de construtores da temporada com pontuação positiva.",
-        "preparation": "A equipe disputou a temporada de 1973 (15 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
-        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1973 aguardam vinculação a ficha técnica primária acessível.",
-        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1973 destacaram-se James Hunt (14 pts, 0 vitória(s)), Mike Beuttler (0 pts, 0 vitória(s)), David Purley (0 pts, 0 vitória(s)), Jean-Pierre Jarier (0 pts, 0 vitória(s)). No balanço oficial da equipe em 1973, somou 14 ponto(s), 0 vitória(s) e 2 pódio(s).",
+        "context": "Na temporada de 1973 (15 etapa(s) no calendário), March Engineering (sediada em Bicester, Reino Unido) integrou o Campeonato Mundial de Construtores com propulsores Judd, encerrando na 5ª colocação com 14 ponto(s).",
+        "preparation": "A operação de 1973 concentrou-se nas 15 etapa(s) disputadas pela equipe ao longo de um campeonato de 15 Grandes Prêmios, utilizando fornecimento de motores Judd.",
+        "technical": "Fornecedor de motor registrado para 1973: Judd. Especificações detalhadas de chassi, projetistas e evolução aerodinâmica permanecem pendentes de vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "A formação de pilotos da March Engineering em 1973 contou com Mike Beuttler (0 pts, 0 vitória(s)); Henri Pescarolo; James Hunt (14 pts, 0 vitória(s)); David Purley (0 pts, 0 vitória(s)); Jean-Pierre Jarier (0 pts, 0 vitória(s)); Roger Williamson (0 pts, 0 vitória(s)); Reine Wisell (0 pts, 0 vitória(s)). Etapa 15 (Watkins Glen): pódio em 2º lugar com James Hunt (6 ponto(s)). No balanço consolidado da temporada, a equipe registrou 0 vitória(s), 2 pódio(s) e 14 ponto(s).",
         "campaign_highlights": [
           {
-            "gp": "Campeonato de Construtores de 1973",
-            "summary": "5º lugar com 14 ponto(s), 0 vitória(s) e 2 pódio(s) na temporada (15 etapa(s) no calendário)."
+            "round": 15,
+            "gp": "United States Grand Prix",
+            "summary": "Etapa 15 (Watkins Glen): pódio em 2º lugar com James Hunt (6 ponto(s))."
+          },
+          {
+            "round": 10,
+            "gp": "Dutch Grand Prix",
+            "summary": "Etapa 10 (Circuit Park Zandvoort): pódio em 3º lugar com James Hunt (4 ponto(s))."
+          },
+          {
+            "round": 9,
+            "gp": "British Grand Prix",
+            "summary": "Etapa 9 (Silverstone Circuit): melhor resultado na etapa com James Hunt em 4º lugar (3 ponto(s))."
           }
         ],
-        "legacy": "March Engineering finalizou a temporada de 1973 na 5ª colocação do Campeonato de Construtores com 14 ponto(s)."
+        "legacy": "A campanha de 1973 consolidou a 5ª posição de March Engineering entre os construtores (14 ponto(s), 0 vitória(s) e 2 pódio(s)), servindo de referência estatística para a trajetória da equipe na década."
       },
-      "editorial_notes": "Registro em status partial: posição (5º), pontos (14), vitórias (0) e pódios (2) em 1973 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "editorial_notes": "Registro em status partial: posição (5º), pontos (14), vitórias (0), pódios (2), pilotos, sede, fornecedor de motor e destaques de GP em 1973 são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
       "photos": [],
       "sources": [
         {
           "title": "1973 Constructor Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1973/team",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1973 Race Results",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1973/races",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1973 Driver Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1973/drivers",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1973 F1 World Championship",
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/1973-f1-world-championship/",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1973 F1 Results & Entries",
+          "publisher": "OldRacingCars",
+          "url": "https://www.oldracingcars.com/f1/results/1973/",
+          "accessed_at": "2026-12-29"
         }
       ]
     },
@@ -286,48 +354,65 @@
       "identity_override": {
         "official_name": "Scuderia Ferrari",
         "base": "Maranello, Itália",
-        "engine": "Aguardando ficha técnica primária acessível"
+        "engine": "Ferrari (especificação detalhada pendente de ficha técnica)"
       },
       "headline": "Scuderia Ferrari encerra o Campeonato de Construtores de 1973 na 6ª posição com 12 ponto(s).",
       "sections": {
-        "context": "Temporada de 15 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1973. Scuderia Ferrari integrou a classificação oficial de construtores da temporada com pontuação positiva.",
-        "preparation": "A equipe disputou a temporada de 1973 (15 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
-        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1973 aguardam vinculação a ficha técnica primária acessível.",
-        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1973 destacaram-se Arturo Merzario (6 pts, 0 vitória(s)). No balanço oficial da equipe em 1973, somou 12 ponto(s), 0 vitória(s) e 0 pódio(s).",
+        "context": "Na temporada de 1973 (15 etapa(s) no calendário), Scuderia Ferrari (sediada em Maranello, Itália) integrou o Campeonato Mundial de Construtores com propulsores Ferrari, encerrando na 6ª colocação com 12 ponto(s).",
+        "preparation": "A operação de 1973 concentrou-se nas 13 etapa(s) disputadas pela equipe ao longo de um campeonato de 15 Grandes Prêmios, utilizando fornecimento de motores Ferrari.",
+        "technical": "Fornecedor de motor registrado para 1973: Ferrari. Especificações detalhadas de chassi, projetistas e evolução aerodinâmica permanecem pendentes de vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "A formação de pilotos da Scuderia Ferrari em 1973 contou com Jacky Ickx; Arturo Merzario (6 pts, 0 vitória(s)). Etapa 1 (Autódromo Juan y Oscar Gálvez): melhor resultado na etapa com Jacky Ickx em 4º lugar (3 ponto(s)). No balanço consolidado da temporada, a equipe registrou 0 vitória(s), 0 pódio(s) e 12 ponto(s).",
         "campaign_highlights": [
           {
-            "gp": "Campeonato de Construtores de 1973",
-            "summary": "6º lugar com 12 ponto(s), 0 vitória(s) e 0 pódio(s) na temporada (15 etapa(s) no calendário)."
+            "round": 1,
+            "gp": "Argentine Grand Prix",
+            "summary": "Etapa 1 (Autódromo Juan y Oscar Gálvez): melhor resultado na etapa com Jacky Ickx em 4º lugar (3 ponto(s))."
+          },
+          {
+            "round": 2,
+            "gp": "Brazilian Grand Prix",
+            "summary": "Etapa 2 (Autódromo José Carlos Pace): melhor resultado na etapa com Arturo Merzario em 4º lugar (3 ponto(s))."
+          },
+          {
+            "round": 3,
+            "gp": "South African Grand Prix",
+            "summary": "Etapa 3 (Kyalami): melhor resultado na etapa com Arturo Merzario em 4º lugar (3 ponto(s))."
           }
         ],
-        "legacy": "Scuderia Ferrari finalizou a temporada de 1973 na 6ª colocação do Campeonato de Construtores com 12 ponto(s)."
+        "legacy": "A campanha de 1973 consolidou a 6ª posição de Scuderia Ferrari entre os construtores (12 ponto(s), 0 vitória(s) e 0 pódio(s)), servindo de referência estatística para a trajetória da equipe na década."
       },
-      "editorial_notes": "Registro em status partial: posição (6º), pontos (12), vitórias (0) e pódios (0) em 1973 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "editorial_notes": "Registro em status partial: posição (6º), pontos (12), vitórias (0), pódios (0), pilotos, sede, fornecedor de motor e destaques de GP em 1973 são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
       "photos": [],
       "sources": [
         {
           "title": "1973 Constructor Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1973/team",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1973 Race Results",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1973/races",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1973 Driver Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1973/drivers",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1973 F1 World Championship",
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/1973-f1-world-championship/",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1973 F1 Results & Entries",
+          "publisher": "OldRacingCars",
+          "url": "https://www.oldracingcars.com/f1/results/1973/",
+          "accessed_at": "2026-12-29"
         }
       ]
     },
@@ -338,48 +423,65 @@
       "identity_override": {
         "official_name": "British Racing Motors",
         "base": "Bourne, Reino Unido",
-        "engine": "Aguardando ficha técnica primária acessível"
+        "engine": "BRM (especificação detalhada pendente de ficha técnica)"
       },
       "headline": "British Racing Motors encerra o Campeonato de Construtores de 1973 na 7ª posição com 12 ponto(s).",
       "sections": {
-        "context": "Temporada de 15 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1973. British Racing Motors integrou a classificação oficial de construtores da temporada com pontuação positiva.",
-        "preparation": "A equipe disputou a temporada de 1973 (15 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
-        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1973 aguardam vinculação a ficha técnica primária acessível.",
-        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1973 destacaram-se Jean-Pierre Beltoise (9 pts, 0 vitória(s)), Niki Lauda (2 pts, 0 vitória(s)), Clay Regazzoni (2 pts, 0 vitória(s)), Peter Gethin (0 pts, 0 vitória(s)). No balanço oficial da equipe em 1973, somou 12 ponto(s), 0 vitória(s) e 0 pódio(s).",
+        "context": "Na temporada de 1973 (15 etapa(s) no calendário), British Racing Motors (sediada em Bourne, Reino Unido) integrou o Campeonato Mundial de Construtores com propulsores BRM, encerrando na 7ª colocação com 12 ponto(s).",
+        "preparation": "A operação de 1973 concentrou-se nas 15 etapa(s) disputadas pela equipe ao longo de um campeonato de 15 Grandes Prêmios, utilizando fornecimento de motores BRM.",
+        "technical": "Fornecedor de motor registrado para 1973: BRM. Especificações detalhadas de chassi, projetistas e evolução aerodinâmica permanecem pendentes de vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "A formação de pilotos da British Racing Motors em 1973 contou com Clay Regazzoni (2 pts, 0 vitória(s)); Niki Lauda (2 pts, 0 vitória(s)); Jean-Pierre Beltoise (9 pts, 0 vitória(s)); Peter Gethin (0 pts, 0 vitória(s)). Etapa 14 (Mosport International Raceway): melhor resultado na etapa com Jean-Pierre Beltoise em 4º lugar (3 ponto(s)). No balanço consolidado da temporada, a equipe registrou 0 vitória(s), 0 pódio(s) e 12 ponto(s).",
         "campaign_highlights": [
           {
-            "gp": "Campeonato de Construtores de 1973",
-            "summary": "7º lugar com 12 ponto(s), 0 vitória(s) e 0 pódio(s) na temporada (15 etapa(s) no calendário)."
+            "round": 14,
+            "gp": "Canadian Grand Prix",
+            "summary": "Etapa 14 (Mosport International Raceway): melhor resultado na etapa com Jean-Pierre Beltoise em 4º lugar (3 ponto(s))."
+          },
+          {
+            "round": 4,
+            "gp": "Spanish Grand Prix",
+            "summary": "Etapa 4 (Circuit de Barcelona-Catalunya): melhor resultado na etapa com Jean-Pierre Beltoise em 5º lugar (2 ponto(s))."
+          },
+          {
+            "round": 5,
+            "gp": "Belgian Grand Prix",
+            "summary": "Etapa 5 (Zolder): melhor resultado na etapa com Niki Lauda em 5º lugar (2 ponto(s))."
           }
         ],
-        "legacy": "British Racing Motors finalizou a temporada de 1973 na 7ª colocação do Campeonato de Construtores com 12 ponto(s)."
+        "legacy": "A campanha de 1973 consolidou a 7ª posição de British Racing Motors entre os construtores (12 ponto(s), 0 vitória(s) e 0 pódio(s)), servindo de referência estatística para a trajetória da equipe na década."
       },
-      "editorial_notes": "Registro em status partial: posição (7º), pontos (12), vitórias (0) e pódios (0) em 1973 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "editorial_notes": "Registro em status partial: posição (7º), pontos (12), vitórias (0), pódios (0), pilotos, sede, fornecedor de motor e destaques de GP em 1973 são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
       "photos": [],
       "sources": [
         {
           "title": "1973 Constructor Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1973/team",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1973 Race Results",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1973/races",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1973 Driver Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1973/drivers",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1973 F1 World Championship",
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/1973-f1-world-championship/",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1973 F1 Results & Entries",
+          "publisher": "OldRacingCars",
+          "url": "https://www.oldracingcars.com/f1/results/1973/",
+          "accessed_at": "2026-12-29"
         }
       ]
     },
@@ -390,48 +492,65 @@
       "identity_override": {
         "official_name": "Shadow Racing Cars",
         "base": "Northampton, Reino Unido",
-        "engine": "Aguardando ficha técnica primária acessível"
+        "engine": "Ford Cosworth (especificação detalhada pendente de ficha técnica)"
       },
       "headline": "Shadow Racing Cars encerra o Campeonato de Construtores de 1973 na 8ª posição com 9 ponto(s).",
       "sections": {
-        "context": "Temporada de 15 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1973. Shadow Racing Cars integrou a classificação oficial de construtores da temporada com pontuação positiva.",
-        "preparation": "A equipe disputou a temporada de 1973 (15 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
-        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1973 aguardam vinculação a ficha técnica primária acessível.",
-        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1973 destacaram-se George Follmer (5 pts, 0 vitória(s)), Jackie Oliver (4 pts, 0 vitória(s)), Graham Hill (0 pts, 0 vitória(s)), Brian Redman (0 pts, 0 vitória(s)). No balanço oficial da equipe em 1973, somou 9 ponto(s), 0 vitória(s) e 2 pódio(s).",
+        "context": "Na temporada de 1973 (15 etapa(s) no calendário), Shadow Racing Cars (sediada em Northampton, Reino Unido) integrou o Campeonato Mundial de Construtores com propulsores Ford Cosworth, encerrando na 8ª colocação com 9 ponto(s).",
+        "preparation": "A operação de 1973 concentrou-se nas 13 etapa(s) disputadas pela equipe ao longo de um campeonato de 15 Grandes Prêmios, utilizando fornecimento de motores Ford Cosworth.",
+        "technical": "Fornecedor de motor registrado para 1973: Ford Cosworth. Especificações detalhadas de chassi, projetistas e evolução aerodinâmica permanecem pendentes de vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "A formação de pilotos da Shadow Racing Cars em 1973 contou com George Follmer (5 pts, 0 vitória(s)); Graham Hill (0 pts, 0 vitória(s)); Jackie Oliver (4 pts, 0 vitória(s)); Brian Redman (0 pts, 0 vitória(s)). Etapa 4 (Circuit de Barcelona-Catalunya): pódio em 3º lugar com George Follmer (4 ponto(s)). No balanço consolidado da temporada, a equipe registrou 0 vitória(s), 2 pódio(s) e 9 ponto(s).",
         "campaign_highlights": [
           {
-            "gp": "Campeonato de Construtores de 1973",
-            "summary": "8º lugar com 9 ponto(s), 0 vitória(s) e 2 pódio(s) na temporada (15 etapa(s) no calendário)."
+            "round": 4,
+            "gp": "Spanish Grand Prix",
+            "summary": "Etapa 4 (Circuit de Barcelona-Catalunya): pódio em 3º lugar com George Follmer (4 ponto(s))."
+          },
+          {
+            "round": 14,
+            "gp": "Canadian Grand Prix",
+            "summary": "Etapa 14 (Mosport International Raceway): pódio em 3º lugar com Jackie Oliver (4 ponto(s))."
+          },
+          {
+            "round": 3,
+            "gp": "South African Grand Prix",
+            "summary": "Etapa 3 (Kyalami): melhor resultado na etapa com George Follmer em 6º lugar (1 ponto(s))."
           }
         ],
-        "legacy": "Shadow Racing Cars finalizou a temporada de 1973 na 8ª colocação do Campeonato de Construtores com 9 ponto(s)."
+        "legacy": "A campanha de 1973 consolidou a 8ª posição de Shadow Racing Cars entre os construtores (9 ponto(s), 0 vitória(s) e 2 pódio(s)), servindo de referência estatística para a trajetória da equipe na década."
       },
-      "editorial_notes": "Registro em status partial: posição (8º), pontos (9), vitórias (0) e pódios (2) em 1973 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "editorial_notes": "Registro em status partial: posição (8º), pontos (9), vitórias (0), pódios (2), pilotos, sede, fornecedor de motor e destaques de GP em 1973 são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
       "photos": [],
       "sources": [
         {
           "title": "1973 Constructor Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1973/team",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1973 Race Results",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1973/races",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1973 Driver Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1973/drivers",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1973 F1 World Championship",
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/1973-f1-world-championship/",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1973 F1 Results & Entries",
+          "publisher": "OldRacingCars",
+          "url": "https://www.oldracingcars.com/f1/results/1973/",
+          "accessed_at": "2026-12-29"
         }
       ]
     },
@@ -442,48 +561,65 @@
       "identity_override": {
         "official_name": "Team Surtees",
         "base": "Edenbridge, Reino Unido",
-        "engine": "Aguardando ficha técnica primária acessível"
+        "engine": "Ford Cosworth (especificação detalhada pendente de ficha técnica)"
       },
       "headline": "Team Surtees encerra o Campeonato de Construtores de 1973 na 9ª posição com 7 ponto(s).",
       "sections": {
-        "context": "Temporada de 15 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1973. Team Surtees integrou a classificação oficial de construtores da temporada com pontuação positiva.",
-        "preparation": "A equipe disputou a temporada de 1973 (15 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
-        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1973 aguardam vinculação a ficha técnica primária acessível.",
-        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1973 destacaram-se Carlos Pace (7 pts, 0 vitória(s)), Mike Hailwood (0 pts, 0 vitória(s)), Jochen Mass (0 pts, 0 vitória(s)), Luiz Bueno (0 pts, 0 vitória(s)). No balanço oficial da equipe em 1973, somou 7 ponto(s), 0 vitória(s) e 1 pódio(s).",
+        "context": "Na temporada de 1973 (15 etapa(s) no calendário), Team Surtees (sediada em Edenbridge, Reino Unido) integrou o Campeonato Mundial de Construtores com propulsores Ford Cosworth, encerrando na 9ª colocação com 7 ponto(s).",
+        "preparation": "A operação de 1973 concentrou-se nas 15 etapa(s) disputadas pela equipe ao longo de um campeonato de 15 Grandes Prêmios, utilizando fornecimento de motores Ford Cosworth.",
+        "technical": "Fornecedor de motor registrado para 1973: Ford Cosworth. Especificações detalhadas de chassi, projetistas e evolução aerodinâmica permanecem pendentes de vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "A formação de pilotos da Team Surtees em 1973 contou com Andrea de Adamich; Carlos Pace (7 pts, 0 vitória(s)); Mike Hailwood (0 pts, 0 vitória(s)); Jochen Mass (0 pts, 0 vitória(s)); Luiz Bueno (0 pts, 0 vitória(s)). Etapa 12 (Red Bull Ring): pódio em 3º lugar com Carlos Pace (4 ponto(s)). No balanço consolidado da temporada, a equipe registrou 0 vitória(s), 1 pódio(s) e 7 ponto(s).",
         "campaign_highlights": [
           {
-            "gp": "Campeonato de Construtores de 1973",
-            "summary": "9º lugar com 7 ponto(s), 0 vitória(s) e 1 pódio(s) na temporada (15 etapa(s) no calendário)."
+            "round": 12,
+            "gp": "Austrian Grand Prix",
+            "summary": "Etapa 12 (Red Bull Ring): pódio em 3º lugar com Carlos Pace (4 ponto(s))."
+          },
+          {
+            "round": 11,
+            "gp": "German Grand Prix",
+            "summary": "Etapa 11 (Nürburgring): melhor resultado na etapa com Carlos Pace em 4º lugar (3 ponto(s))."
+          },
+          {
+            "round": 10,
+            "gp": "Dutch Grand Prix",
+            "summary": "Etapa 10 (Circuit Park Zandvoort): melhor resultado na etapa com Carlos Pace em 7º lugar."
           }
         ],
-        "legacy": "Team Surtees finalizou a temporada de 1973 na 9ª colocação do Campeonato de Construtores com 7 ponto(s)."
+        "legacy": "A campanha de 1973 consolidou a 9ª posição de Team Surtees entre os construtores (7 ponto(s), 0 vitória(s) e 1 pódio(s)), servindo de referência estatística para a trajetória da equipe na década."
       },
-      "editorial_notes": "Registro em status partial: posição (9º), pontos (7), vitórias (0) e pódios (1) em 1973 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "editorial_notes": "Registro em status partial: posição (9º), pontos (7), vitórias (0), pódios (1), pilotos, sede, fornecedor de motor e destaques de GP em 1973 são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
       "photos": [],
       "sources": [
         {
           "title": "1973 Constructor Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1973/team",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1973 Race Results",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1973/races",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1973 Driver Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1973/drivers",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1973 F1 World Championship",
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/1973-f1-world-championship/",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1973 F1 Results & Entries",
+          "publisher": "OldRacingCars",
+          "url": "https://www.oldracingcars.com/f1/results/1973/",
+          "accessed_at": "2026-12-29"
         }
       ]
     },
@@ -494,48 +630,65 @@
       "identity_override": {
         "official_name": "Frank Williams Racing Cars (Iso Marlboro)",
         "base": "Reading, Reino Unido",
-        "engine": "Aguardando ficha técnica primária acessível"
+        "engine": "Ford Cosworth (especificação detalhada pendente de ficha técnica)"
       },
       "headline": "Frank Williams Racing Cars (Iso Marlboro) encerra o Campeonato de Construtores de 1973 na 10ª posição com 2 ponto(s).",
       "sections": {
-        "context": "Temporada de 15 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1973. Frank Williams Racing Cars (Iso Marlboro) integrou a classificação oficial de construtores da temporada com pontuação positiva.",
-        "preparation": "A equipe disputou a temporada de 1973 (15 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
-        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1973 aguardam vinculação a ficha técnica primária acessível.",
-        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1973 destacaram-se Jacky Ickx (12 pts, 0 vitória(s)), Howden Ganley (1 pts, 0 vitória(s)), Gijs van Lennep (1 pts, 0 vitória(s)), Henri Pescarolo (0 pts, 0 vitória(s)). No balanço oficial da equipe em 1973, somou 2 ponto(s), 0 vitória(s) e 0 pódio(s).",
+        "context": "Na temporada de 1973 (15 etapa(s) no calendário), Frank Williams Racing Cars (Iso Marlboro) (sediada em Reading, Reino Unido) integrou o Campeonato Mundial de Construtores com propulsores Ford Cosworth, encerrando na 10ª colocação com 2 ponto(s).",
+        "preparation": "A operação de 1973 concentrou-se nas 15 etapa(s) disputadas pela equipe ao longo de um campeonato de 15 Grandes Prêmios, utilizando fornecimento de motores Ford Cosworth.",
+        "technical": "Fornecedor de motor registrado para 1973: Ford Cosworth. Especificações detalhadas de chassi, projetistas e evolução aerodinâmica permanecem pendentes de vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "A formação de pilotos da Frank Williams Racing Cars (Iso Marlboro) em 1973 contou com Howden Ganley (1 pts, 0 vitória(s)); Nanni Galli (0 pts, 0 vitória(s)); Gijs van Lennep (1 pts, 0 vitória(s)); Henri Pescarolo (0 pts, 0 vitória(s)); Jacky Ickx (12 pts, 0 vitória(s)); Tim Schenken (0 pts, 0 vitória(s)); Jackie Pretorius (0 pts, 0 vitória(s)); Graham McRae (0 pts, 0 vitória(s)). Etapa 10 (Circuit Park Zandvoort): melhor resultado na etapa com Gijs van Lennep em 6º lugar (1 ponto(s)). No balanço consolidado da temporada, a equipe registrou 0 vitória(s), 0 pódio(s) e 2 ponto(s).",
         "campaign_highlights": [
           {
-            "gp": "Campeonato de Construtores de 1973",
-            "summary": "10º lugar com 2 ponto(s), 0 vitória(s) e 0 pódio(s) na temporada (15 etapa(s) no calendário)."
+            "round": 10,
+            "gp": "Dutch Grand Prix",
+            "summary": "Etapa 10 (Circuit Park Zandvoort): melhor resultado na etapa com Gijs van Lennep em 6º lugar (1 ponto(s))."
+          },
+          {
+            "round": 14,
+            "gp": "Canadian Grand Prix",
+            "summary": "Etapa 14 (Mosport International Raceway): melhor resultado na etapa com Howden Ganley em 6º lugar (1 ponto(s))."
+          },
+          {
+            "round": 2,
+            "gp": "Brazilian Grand Prix",
+            "summary": "Etapa 2 (Autódromo José Carlos Pace): melhor resultado na etapa com Howden Ganley em 7º lugar."
           }
         ],
-        "legacy": "Frank Williams Racing Cars (Iso Marlboro) finalizou a temporada de 1973 na 10ª colocação do Campeonato de Construtores com 2 ponto(s)."
+        "legacy": "A campanha de 1973 consolidou a 10ª posição de Frank Williams Racing Cars (Iso Marlboro) entre os construtores (2 ponto(s), 0 vitória(s) e 0 pódio(s)), servindo de referência estatística para a trajetória da equipe na década."
       },
-      "editorial_notes": "Registro em status partial: posição (10º), pontos (2), vitórias (0) e pódios (0) em 1973 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "editorial_notes": "Registro em status partial: posição (10º), pontos (2), vitórias (0), pódios (0), pilotos, sede, fornecedor de motor e destaques de GP em 1973 são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
       "photos": [],
       "sources": [
         {
           "title": "1973 Constructor Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1973/team",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1973 Race Results",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1973/races",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1973 Driver Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1973/drivers",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1973 F1 World Championship",
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/1973-f1-world-championship/",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1973 F1 Results & Entries",
+          "publisher": "OldRacingCars",
+          "url": "https://www.oldracingcars.com/f1/results/1973/",
+          "accessed_at": "2026-12-29"
         }
       ]
     },
@@ -546,48 +699,55 @@
       "identity_override": {
         "official_name": "Tecno",
         "base": "Bolonha, Itália",
-        "engine": "Aguardando ficha técnica primária acessível"
+        "engine": "Tecno (especificação detalhada pendente de ficha técnica)"
       },
       "headline": "Tecno encerra o Campeonato de Construtores de 1973 na 11ª posição com 1 ponto(s).",
       "sections": {
-        "context": "Temporada de 15 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1973. Tecno integrou a classificação oficial de construtores da temporada com pontuação positiva.",
-        "preparation": "A equipe disputou a temporada de 1973 (15 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
-        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1973 aguardam vinculação a ficha técnica primária acessível.",
-        "drivers_and_episodes": "No balanço oficial da equipe em 1973, somou 1 ponto(s), 0 vitória(s) e 0 pódio(s).",
+        "context": "Na temporada de 1973 (15 etapa(s) no calendário), Tecno (sediada em Bolonha, Itália) integrou o Campeonato Mundial de Construtores com propulsores Tecno, encerrando na 11ª colocação com 1 ponto(s).",
+        "preparation": "A operação de 1973 concentrou-se nas 4 etapa(s) disputadas pela equipe ao longo de um campeonato de 15 Grandes Prêmios, utilizando fornecimento de motores Tecno.",
+        "technical": "Fornecedor de motor registrado para 1973: Tecno. Especificações detalhadas de chassi, projetistas e evolução aerodinâmica permanecem pendentes de vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "A formação de pilotos da Tecno em 1973 contou com Chris Amon. Etapa 5 (Zolder): melhor resultado na etapa com Chris Amon em 6º lugar (1 ponto(s)). No balanço consolidado da temporada, a equipe registrou 0 vitória(s), 0 pódio(s) e 1 ponto(s).",
         "campaign_highlights": [
           {
-            "gp": "Campeonato de Construtores de 1973",
-            "summary": "11º lugar com 1 ponto(s), 0 vitória(s) e 0 pódio(s) na temporada (15 etapa(s) no calendário)."
+            "round": 5,
+            "gp": "Belgian Grand Prix",
+            "summary": "Etapa 5 (Zolder): melhor resultado na etapa com Chris Amon em 6º lugar (1 ponto(s))."
           }
         ],
-        "legacy": "Tecno finalizou a temporada de 1973 na 11ª colocação do Campeonato de Construtores com 1 ponto(s)."
+        "legacy": "A campanha de 1973 consolidou a 11ª posição de Tecno entre os construtores (1 ponto(s), 0 vitória(s) e 0 pódio(s)), servindo de referência estatística para a trajetória da equipe na década."
       },
-      "editorial_notes": "Registro em status partial: posição (11º), pontos (1), vitórias (0) e pódios (0) em 1973 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "editorial_notes": "Registro em status partial: posição (11º), pontos (1), vitórias (0), pódios (0), pilotos, sede, fornecedor de motor e destaques de GP em 1973 são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
       "photos": [],
       "sources": [
         {
           "title": "1973 Constructor Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1973/team",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1973 Race Results",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1973/races",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1973 Driver Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1973/drivers",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1973 F1 World Championship",
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/1973-f1-world-championship/",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1973 F1 Results & Entries",
+          "publisher": "OldRacingCars",
+          "url": "https://www.oldracingcars.com/f1/results/1973/",
+          "accessed_at": "2026-12-29"
         }
       ]
     },
@@ -598,23 +758,23 @@
       "identity_override": {
         "official_name": "Team Ensign",
         "base": "Burntwood, Reino Unido",
-        "engine": "Aguardando ficha técnica primária acessível"
+        "engine": "Ford Cosworth (especificação detalhada pendente de ficha técnica)"
       },
       "headline": "Team Ensign participa do Campeonato de Construtores de 1973 com 7 etapa(s) registrada(s) e 0 pontos.",
       "sections": {
-        "context": "Integrante da classificação do Campeonato de Construtores de 1973, Team Ensign figurou entre os construtores registrados na temporada sem somar pontos no campeonato.",
-        "preparation": "A equipe registrou participação em 7 etapa(s) do calendário de 1973.",
-        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1973 aguardam vinculação a ficha técnica primária acessível.",
-        "drivers_and_episodes": "Entre os pilotos associados à equipe na temporada de 1973 constam Rikky von Opel. No balanço oficial de equipes de 1973, encerrou na 12ª posição com 0 pontos, 0 vitória(s) e 0 pódio(s).",
+        "context": "Na temporada de 1973 (15 etapa(s) no calendário), Team Ensign (sediada em Burntwood, Reino Unido) figurou na tabela oficial de construtores com propulsores Ford Cosworth, concluindo a campanha na 12ª posição sem somar pontos.",
+        "preparation": "A operação de 1973 concentrou-se nas 7 etapa(s) disputadas pela equipe ao longo de um campeonato de 15 Grandes Prêmios, utilizando fornecimento de motores Ford Cosworth.",
+        "technical": "Fornecedor de motor registrado para 1973: Ford Cosworth. Especificações detalhadas de chassi, projetistas e evolução aerodinâmica permanecem pendentes de vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "A formação de pilotos da Team Ensign em 1973 contou com Rikky von Opel (0 pts, 0 vitória(s)). 12º lugar na classificação da temporada com 0 pontos em 7 etapa(s) registrada(s). No balanço consolidado da temporada, a equipe registrou 0 vitória(s), 0 pódio(s) e 0 ponto(s).",
         "campaign_highlights": [
           {
             "gp": "Campeonato de Construtores de 1973",
             "summary": "12º lugar na classificação da temporada com 0 pontos em 7 etapa(s) registrada(s)."
           }
         ],
-        "legacy": "Participação registrada na tabela de classificação de construtores de 1973 sem pontuação positiva."
+        "legacy": "Embora sem pontuação positiva em 1973 (12º em 7 etapa(s)), a participação de Team Ensign permanece documentada na tabela oficial de construtores da temporada."
       },
-      "editorial_notes": "Registro em status partial (0 pontos): posição (12º), participação em 7 etapa(s) e presença na tabela de classificação de 1973 são comprovadas pelas fontes citadas; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "editorial_notes": "Registro em status partial: posição (12º), pontos (0), vitórias (0), pódios (0), pilotos, sede, fornecedor de motor e destaques de GP em 1973 são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
       "photos": [],
       "sources": [
         {
@@ -639,6 +799,12 @@
           "title": "1973 F1 World Championship",
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/1973-f1-world-championship/",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1973 F1 Results & Entries",
+          "publisher": "OldRacingCars",
+          "url": "https://www.oldracingcars.com/f1/results/1973/",
           "accessed_at": "2026-12-29"
         }
       ]
