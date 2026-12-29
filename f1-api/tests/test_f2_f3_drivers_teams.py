@@ -179,3 +179,18 @@ def test_individual_endpoints_and_series_disambiguation(client):
 
     assert client.get("/api/v1/drivers/9999999").status_code == 404
     assert client.get("/api/v1/teams/9999999").status_code == 404
+
+
+def test_f2_f3_fallback_never_uses_generic_or_other_season_driver_photos():
+    """Fallback estático não deve exibir placeholder ou retrato de temporada diferente."""
+    from app.f2_f3_roster import _fallback_snapshot
+
+    for series in ("f2", "f3"):
+        snapshot = _fallback_snapshot(series)
+        assert snapshot["season"] == 2026
+        assert all(driver["headshot_url"] is None for driver in snapshot["drivers"])
+        assert all(driver["name"].strip() == driver["name"] for driver in snapshot["drivers"])
+        assert all(
+            not driver["code"] or driver["code"].strip() == driver["code"]
+            for driver in snapshot["drivers"]
+        )

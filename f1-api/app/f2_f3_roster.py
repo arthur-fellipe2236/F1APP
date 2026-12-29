@@ -220,7 +220,13 @@ def _parse_teams_and_drivers(
             driver_ref = ""
             if img_match:
                 candidate_url = img_match.group(1)
-                if "fallbackdriver" not in candidate_url.split("/")[-1]:
+                candidate_lower = candidate_url.lower()
+                is_generic_fallback = (
+                    "fallbackdriver" in candidate_lower
+                    or "fallback:driver" in candidate_lower
+                )
+                is_season_asset = f"/common/{series}/{season}/" in candidate_lower
+                if not is_generic_fallback and is_season_asset:
                     headshot_url = candidate_url
                 ref_match = re.search(r"/([a-z]{6}\d{2})/", candidate_url)
                 if ref_match:
@@ -315,7 +321,19 @@ def _fallback_snapshot(series: str) -> Dict[str, Any]:
     drivers = []
     for d in raw_drivers:
         item = dict(d)
-        item["name"] = f"{d['first_name']} {d['last_name']}"
+        photo_url = item.get("headshot_url")
+        photo_lower = (photo_url or "").lower()
+        if (
+            not photo_url
+            or "fallbackdriver" in photo_lower
+            or "fallback:driver" in photo_lower
+            or f"/common/{series}/{FALLBACK_SEASON}/" not in photo_lower
+        ):
+            item["headshot_url"] = None
+        item["code"] = re.sub(r"\s+", "", str(item.get("code") or "")).upper() or None
+        item["first_name"] = str(item.get("first_name") or "").strip()
+        item["last_name"] = str(item.get("last_name") or "").strip()
+        item["name"] = f"{item['first_name']} {item['last_name']}".strip()
         item["series"] = series
         item["season"] = FALLBACK_SEASON
         item["team_id"] = team_map.get(d.get("team_name"))

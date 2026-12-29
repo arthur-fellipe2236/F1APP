@@ -171,7 +171,11 @@ def test_2026_ocon_camara_and_full_2027_grid_haas_only_camara(client, app):
         for d_id, fn, ln, code, num, nat, t_name in full_grid_2026:
             _get_or_create_driver(d_id, fn, ln, code=code, permanent_number=num, nationality=nat, team_id=teams[t_name].id)
 
-        camara = _get_or_create_driver(826, "Rafael", "Camara", code="CAM", permanent_number=50, nationality="Brazilian", team_id=teams["Haas"].id)
+        camara = _get_or_create_driver(
+            826, "Rafael", "Camara", code="CAM", permanent_number=50,
+            nationality="Brazilian", team_id=teams["Haas"].id,
+            headshot_url="https://media.formula1.com/image/upload/v1740000001/common/f1/2026/haas/rafcam01/2026haasrafcam01right.webp",
+        )
 
         r1 = Race(name="GP 1 Test", season=2026, round=91, series="f1", date=date(2026, 3, 8))
         r2 = Race(name="GP 2 Test", season=2026, round=92, series="f1", date=date(2026, 3, 15))
@@ -184,13 +188,13 @@ def test_2026_ocon_camara_and_full_2027_grid_haas_only_camara(client, app):
         db.session.commit()
         haas_id = teams["Haas"].id
 
-    # 2026 standings preserva Ocon e Rafael Camara
+    # 2026 standings preserva Ocon e Rafael Camara; Camara ainda nao tem retrato confirmado com o macacao de 2026.
     st_2026 = client.get("/api/v1/standings/drivers?series=f1&season=2026")
     assert st_2026.status_code == 200
     st_ids = {row["driver_id"]: row for row in st_2026.get_json()["data"]}
     assert 27 in st_ids and 826 in st_ids
     assert "2026haasestoco01right.webp" in st_ids[27]["headshot_url"]
-    assert "2026haasrafcam01right.webp" in st_ids[826]["headshot_url"]
+    assert st_ids[826]["headshot_url"] is None
 
     # 2027 grid completo: 20 pilotos das demais equipes + Rafael Camara (21 no total), sem Ocon
     resp_2027 = client.get("/api/v1/drivers?series=f1&season=2027&per_page=50")
@@ -209,7 +213,7 @@ def test_2026_ocon_camara_and_full_2027_grid_haas_only_camara(client, app):
     haas_2027 = resp_2027_haas.get_json()["data"]
     assert len(haas_2027) == 1
     assert haas_2027[0]["id"] == 826
-    assert "2026haasrafcam01right.webp" in haas_2027[0]["headshot_url"]
+    assert haas_2027[0]["headshot_url"] is None
 
 
 def test_2026_replaces_14_thumbnail_urls_with_official_highres_portraits(client, app):
@@ -235,6 +239,7 @@ def test_2026_replaces_14_thumbnail_urls_with_official_highres_portraits(client,
             (34, "Lando", "Norris", "NOR", 1, "British", "McLaren", "2026mclarenlannor01right.webp"),
             (39, "Oscar", "Piastri", "PIA", 81, "Australian", "McLaren", "2026mclarenoscpia01right.webp"),
             (36, "George", "Russell", "RUS", 63, "British", "Mercedes", "2026mercedesgeorus01right.webp"),
+            (238, "Andrea Kimi", "Antonelli", "ANT", 12, "Italian", "Mercedes", "2026mercedesandant01right.webp"),
             (13, "Max", "Verstappen", "VER", 3, "Dutch", "Red Bull Racing", "2026redbullracingmaxver01right.webp"),
             (32, "Charles", "Leclerc", "LEC", 16, "Monegasque", "Ferrari", "2026ferrarichalec01right.webp"),
             (1, "Lewis", "Hamilton", "HAM", 44, "British", "Ferrari", "2026ferrarilewham01right.webp"),
