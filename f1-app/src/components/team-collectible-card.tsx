@@ -16,6 +16,7 @@ interface TeamCollectibleCardProps {
   team: Team & { color_hex?: string | null }
   season?: number
   series: string
+  isChampion?: boolean
 }
 
 function teamInitials(name: string): string {
@@ -43,6 +44,7 @@ export function TeamCollectibleCard({
   team,
   season,
   series,
+  isChampion = false,
 }: TeamCollectibleCardProps) {
   const [logoBroken, setLogoBroken] = useState(false)
 
@@ -88,6 +90,7 @@ export function TeamCollectibleCard({
       edition={edition.key}
       bezelGradient={edition.bezelGradient}
       accentColor={accentColor}
+      isChampion={isChampion}
       dataEdition={edition.key}
       className="h-full"
       innerClassName="flex h-full flex-col justify-between gap-3 p-3.5 sm:p-4"

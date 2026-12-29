@@ -24,6 +24,9 @@ export const APEX_STEEL_BEZEL =
 export const APEX_HERITAGE_BEZEL =
   "linear-gradient(135deg, #f3dc93 0%, #6e5114 34%, #d4af37 68%, #2a1e07 100%)"
 
+export const APEX_CHAMPION_BEZEL =
+  "linear-gradient(135deg, #fef08a 0%, #b45309 28%, #f59e0b 54%, #fde047 78%, #78350f 100%)"
+
 export function resolveTeamEdition(
   driverName: string,
   teamName: string | null | undefined,
@@ -406,6 +409,7 @@ export interface ApexCardShellProps {
   edition: TeamEditionKey
   bezelGradient: string
   accentColor?: string
+  isChampion?: boolean
   showArtwork?: boolean
   artworkPreserveAspectRatio?: string
   artworkClassName?: string
@@ -420,6 +424,7 @@ export function ApexCardShell({
   edition,
   bezelGradient,
   accentColor = "var(--theme-primary)",
+  isChampion = false,
   showArtwork = true,
   artworkPreserveAspectRatio = "xMidYMid meet",
   artworkClassName,
@@ -432,13 +437,19 @@ export function ApexCardShell({
   return (
     <div
       data-edition={dataEdition}
+      data-champion={isChampion ? "true" : undefined}
       style={{
-        background: bezelGradient,
-        boxShadow:
-          "0 20px 38px -16px rgba(0,0,0,0.65), 0 2px 6px rgba(0,0,0,0.28), inset 0 1.5px 0 rgba(255,255,255,0.62), inset 0 -2px 0 rgba(0,0,0,0.45)",
+        background: isChampion ? APEX_CHAMPION_BEZEL : bezelGradient,
+        boxShadow: isChampion
+          ? "0 20px 38px -14px rgba(212,175,55,0.48), 0 0 0 2px rgba(245,158,11,0.88), inset 0 1.5px 0 rgba(254,240,138,0.85), inset 0 -2px 0 rgba(120,53,15,0.65)"
+          : "0 20px 38px -16px rgba(0,0,0,0.65), 0 2px 6px rgba(0,0,0,0.28), inset 0 1.5px 0 rgba(255,255,255,0.62), inset 0 -2px 0 rgba(0,0,0,0.45)",
         ...style,
       }}
-      className={cn("relative flex flex-col rounded-[12px] p-[8px]", className)}
+      className={cn(
+        "relative flex flex-col rounded-[12px] p-[8px]",
+        isChampion && "ring-2 ring-amber-400/90",
+        className,
+      )}
     >
       {/* Rebites metálicos */}
       <span

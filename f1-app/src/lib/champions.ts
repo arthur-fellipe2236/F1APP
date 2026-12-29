@@ -572,3 +572,125 @@ export function formatTitleYears(
 
   return segments.join(", ")
 }
+
+export interface ConfirmedSeasonChampions {
+  isSeasonEnded: boolean
+  driverChampionName: string | null
+  constructorChampionName: string | null
+}
+
+function resolveSeasonCompletionFlag(
+  season: number,
+  driverStandings: Standings<DriverStanding> | null | undefined,
+  teamStandings: Standings<TeamStanding> | null | undefined,
+  currentSeason: number,
+): boolean | undefined {
+  if (driverStandings?.official === false) return false
+  if (season >= FIRST_CONSTRUCTORS_CHAMPIONSHIP_SEASON && teamStandings?.official === false) {
+    return false
+  }
+  if (driverStandings?.pending_results === true || teamStandings?.pending_results === true) {
+    return false
+  }
+
+  const totalRaces = Math.max(
+    driverStandings?.total_races ?? 0,
+    teamStandings?.total_races ?? 0,
+  )
+  const completedRaces = Math.max(
+    driverStandings?.completed_races ?? 0,
+    teamStandings?.completed_races ?? 0,
+  )
+
+  if (season >= currentSeason) {
+    const explicitlyConfirmed =
+      driverStandings?.official === true ||
+      (season >= FIRST_CONSTRUCTORS_CHAMPIONSHIP_SEASON && teamStandings?.official === true)
+    if (!explicitlyConfirmed) return false
+    if (totalRaces > 0 && completedRaces < totalRaces) return false
+    return true
+  }
+
+  if (totalRaces > 0) {
+    return completedRaces >= totalRaces
+  }
+
+  return undefined
+}
+
+/**
+ * Resolve os campeões oficiais confirmados apenas quando a temporada está
+ * oficialmente encerrada e sem pendências de resultados.
+ */
+export function resolveConfirmedChampionsForSeason({
+  season,
+  driverStandings,
+  teamStandings,
+  currentSeason = new Date().getUTCFullYear(),
+}: {
+  season: number | null | undefined
+  driverStandings?: Standings<DriverStanding> | null
+  teamStandings?: Standings<TeamStanding> | null
+  currentSeason?: number
+}): ConfirmedSeasonChampions {
+  if (typeof season !== "number" || !Number.isInteger(season) || season < 1950) {
+    return {
+      isSeasonEnded: false,
+      driverChampionName: null,
+      constructorChampionName: null,
+    }
+  }
+
+  const completionFlag = resolveSeasonCompletionFlag(
+    season,
+    driverStandings,
+    teamStandings,
+    currentSeason,
+  )
+
+  const hall = buildHallSeasonData(season, driverStandings, teamStandings, {
+    currentSeason,
+    isSeasonCompleted: completionFlag,
+    resultsPending:
+      driverStandings?.pending_results === true || teamStandings?.pending_results === true,
+  })
+
+  const driverChampionName =
+    hall.driver.status === "confirmed" ? hall.driver.driverName : null
+  const constructorChampionName =
+    hall.constructor.status === "confirmed" ? hall.constructor.teamName : null
+
+  return {
+    isSeasonEnded: driverChampionName !== null || constructorChampionName !== null,
+    driverChampionName,
+    constructorChampionName,
+  }
+}
+
+function normalizeChampionName(value: string | null | undefined): string {
+  return (value ?? "").trim().toLowerCase()
+}
+
+export function isDriverSeasonChampion(
+  driverName: string | null | undefined,
+  standing: (Pick<DriverStanding, "driver_name" | "position"> & SanctionAwareRow) | null | undefined,
+  confirmedDriverChampionName: string | null | undefined,
+): boolean {
+  if (!confirmedDriverChampionName) return false
+  if (standing && isRowExcluded(standing)) return false
+  const target = normalizeChampionName(confirmedDriverChampionName)
+  const candidate = normalizeChampionName(standing?.driver_name ?? driverName)
+  return Boolean(target && candidate && target === candidate)
+}
+
+export function isTeamSeasonChampion(
+  teamName: string | null | undefined,
+  standing: (Pick<TeamStanding, "team_name" | "position"> & SanctionAwareRow) | null | undefined,
+  confirmedConstructorChampionName: string | null | undefined,
+): boolean {
+  if (!confirmedConstructorChampionName) return false
+  if (standing && isRowExcluded(standing)) return false
+  const target = normalizeChampionName(confirmedConstructorChampionName)
+  const candidate = normalizeChampionName(standing?.team_name ?? teamName)
+  return Boolean(target && candidate && target === candidate)
+}
