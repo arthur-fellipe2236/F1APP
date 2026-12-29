@@ -677,6 +677,318 @@
           "accessed_at": "2026-12-28"
         }
       ]
+    },
+    "Surtees": {
+      "team_key": "Surtees",
+      "season": 1975,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Surtees Racing Organisation",
+        "base": "Aguardando ficha técnica primária acessível",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Surtees Racing Organisation participa do Campeonato de Construtores de 1975 com 11 etapa(s) registrada(s) e 0 pontos.",
+      "sections": {
+        "context": "Integrante da classificação do Campeonato de Construtores de 1975, Surtees Racing Organisation figurou entre os construtores registrados na temporada sem somar pontos no campeonato.",
+        "preparation": "A equipe registrou participação em 11 etapa(s) do calendário de 1975.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1975 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos associados à equipe na temporada de 1975 constam Dave Morgan. No balanço oficial de equipes de 1975, encerrou na 14ª posição com 0 pontos, 0 vitória(s) e 0 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 1975",
+            "summary": "14º lugar na classificação da temporada com 0 pontos em 11 etapa(s) registrada(s)."
+          }
+        ],
+        "legacy": "Participação registrada na tabela de classificação de construtores de 1975 sem pontuação positiva."
+      },
+      "editorial_notes": "Registro em status partial (0 pontos): posição (14º), participação em 11 etapa(s) e presença na tabela de classificação de 1975 são comprovadas pelas fontes citadas; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1975 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1975/team",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1975 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1975/races",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1975 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1975/drivers",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1975 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1975-f1-world-championship/",
+          "accessed_at": "2026-12-29"
+        }
+      ]
+    },
+    "BRM": {
+      "team_key": "BRM",
+      "season": 1975,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Stanley BRM",
+        "base": "Aguardando ficha técnica primária acessível",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Stanley BRM participa do Campeonato de Construtores de 1975 com 10 etapa(s) registrada(s) e 0 pontos.",
+      "sections": {
+        "context": "Integrante da classificação do Campeonato de Construtores de 1975, Stanley BRM figurou entre os construtores registrados na temporada sem somar pontos no campeonato.",
+        "preparation": "A equipe registrou participação em 10 etapa(s) do calendário de 1975.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1975 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos associados à equipe na temporada de 1975 constam Bob Evans, Mike Wilds. No balanço oficial de equipes de 1975, encerrou na 15ª posição com 0 pontos, 0 vitória(s) e 0 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 1975",
+            "summary": "15º lugar na classificação da temporada com 0 pontos em 10 etapa(s) registrada(s)."
+          }
+        ],
+        "legacy": "Participação registrada na tabela de classificação de construtores de 1975 sem pontuação positiva."
+      },
+      "editorial_notes": "Registro em status partial (0 pontos): posição (15º), participação em 10 etapa(s) e presença na tabela de classificação de 1975 são comprovadas pelas fontes citadas; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1975 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1975/team",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1975 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1975/races",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1975 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1975/drivers",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1975 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1975-f1-world-championship/",
+          "accessed_at": "2026-12-29"
+        }
+      ]
+    },
+    "Lola": {
+      "team_key": "Lola",
+      "season": 1975,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Lola",
+        "base": "Huntingdon, Reino Unido",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Lola participa do Campeonato de Construtores de 1975 com 3 etapa(s) registrada(s) e 0 pontos.",
+      "sections": {
+        "context": "Integrante da classificação do Campeonato de Construtores de 1975, Lola figurou entre os construtores registrados na temporada sem somar pontos no campeonato.",
+        "preparation": "A equipe registrou participação em 3 etapa(s) do calendário de 1975.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1975 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos associados à equipe na temporada de 1975 constam Graham Hill. No balanço oficial de equipes de 1975, encerrou na 16ª posição com 0 pontos, 0 vitória(s) e 0 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 1975",
+            "summary": "16º lugar na classificação da temporada com 0 pontos em 3 etapa(s) registrada(s)."
+          }
+        ],
+        "legacy": "Participação registrada na tabela de classificação de construtores de 1975 sem pontuação positiva."
+      },
+      "editorial_notes": "Registro em status partial (0 pontos): posição (16º), participação em 3 etapa(s) e presença na tabela de classificação de 1975 são comprovadas pelas fontes citadas; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1975 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1975/team",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1975 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1975/races",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1975 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1975/drivers",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1975 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1975-f1-world-championship/",
+          "accessed_at": "2026-12-29"
+        }
+      ]
+    },
+    "Fittipaldi": {
+      "team_key": "Fittipaldi",
+      "season": 1975,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Copersucar-Fittipaldi",
+        "base": "Reading, Brasil",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Copersucar-Fittipaldi participa do Campeonato de Construtores de 1975 com 11 etapa(s) registrada(s) e 0 pontos.",
+      "sections": {
+        "context": "Integrante da classificação do Campeonato de Construtores de 1975, Copersucar-Fittipaldi figurou entre os construtores registrados na temporada sem somar pontos no campeonato.",
+        "preparation": "A equipe registrou participação em 11 etapa(s) do calendário de 1975.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1975 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos associados à equipe na temporada de 1975 constam Wilson Fittipaldi, Arturo Merzario. No balanço oficial de equipes de 1975, encerrou na 17ª posição com 0 pontos, 0 vitória(s) e 0 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 1975",
+            "summary": "17º lugar na classificação da temporada com 0 pontos em 11 etapa(s) registrada(s)."
+          }
+        ],
+        "legacy": "Participação registrada na tabela de classificação de construtores de 1975 sem pontuação positiva."
+      },
+      "editorial_notes": "Registro em status partial (0 pontos): posição (17º), participação em 11 etapa(s) e presença na tabela de classificação de 1975 são comprovadas pelas fontes citadas; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1975 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1975/team",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1975 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1975/races",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1975 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1975/drivers",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1975 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1975-f1-world-championship/",
+          "accessed_at": "2026-12-29"
+        }
+      ]
+    },
+    "Lyncar": {
+      "team_key": "Lyncar",
+      "season": 1975,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Lyncar",
+        "base": "Aguardando ficha técnica primária acessível",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Lyncar participa do Campeonato de Construtores de 1975 com 1 etapa(s) registrada(s) e 0 pontos.",
+      "sections": {
+        "context": "Integrante da classificação do Campeonato de Construtores de 1975, Lyncar figurou entre os construtores registrados na temporada sem somar pontos no campeonato.",
+        "preparation": "A equipe registrou participação em 1 etapa(s) do calendário de 1975.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1975 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos associados à equipe na temporada de 1975 constam John Nicholson. No balanço oficial de equipes de 1975, encerrou na 18ª posição com 0 pontos, 0 vitória(s) e 0 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 1975",
+            "summary": "18º lugar na classificação da temporada com 0 pontos em 1 etapa(s) registrada(s)."
+          }
+        ],
+        "legacy": "Participação registrada na tabela de classificação de construtores de 1975 sem pontuação positiva."
+      },
+      "editorial_notes": "Registro em status partial (0 pontos): posição (18º), participação em 1 etapa(s) e presença na tabela de classificação de 1975 são comprovadas pelas fontes citadas; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1975 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1975/team",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1975 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1975/races",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1975 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1975/drivers",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1975 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1975-f1-world-championship/",
+          "accessed_at": "2026-12-29"
+        }
+      ]
+    },
+    "Maki": {
+      "team_key": "Maki",
+      "season": 1975,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Maki",
+        "base": "Aguardando ficha técnica primária acessível",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Maki participa do Campeonato de Construtores de 1975 com 1 etapa(s) registrada(s) e 0 pontos.",
+      "sections": {
+        "context": "Integrante da classificação do Campeonato de Construtores de 1975, Maki figurou entre os construtores registrados na temporada sem somar pontos no campeonato.",
+        "preparation": "A equipe registrou participação em 1 etapa(s) do calendário de 1975.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1975 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos associados à equipe na temporada de 1975 constam Hiroshi Fushida. No balanço oficial de equipes de 1975, encerrou na 19ª posição com 0 pontos, 0 vitória(s) e 0 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 1975",
+            "summary": "19º lugar na classificação da temporada com 0 pontos em 1 etapa(s) registrada(s)."
+          }
+        ],
+        "legacy": "Participação registrada na tabela de classificação de construtores de 1975 sem pontuação positiva."
+      },
+      "editorial_notes": "Registro em status partial (0 pontos): posição (19º), participação em 1 etapa(s) e presença na tabela de classificação de 1975 são comprovadas pelas fontes citadas; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1975 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1975/team",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1975 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1975/races",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1975 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1975/drivers",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1975 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1975-f1-world-championship/",
+          "accessed_at": "2026-12-29"
+        }
+      ]
     }
   }
 }

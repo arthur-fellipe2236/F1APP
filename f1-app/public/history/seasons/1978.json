@@ -729,6 +729,266 @@
           "accessed_at": "2026-12-28"
         }
       ]
+    },
+    "ATS": {
+      "team_key": "ATS",
+      "season": 1978,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "ATS Wheels F1 Team",
+        "base": "Bad Dürkheim, Alemanha",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "ATS Wheels F1 Team participa do Campeonato de Construtores de 1978 com 12 etapa(s) registrada(s) e 0 pontos.",
+      "sections": {
+        "context": "Integrante da classificação do Campeonato de Construtores de 1978, ATS Wheels F1 Team figurou entre os construtores registrados na temporada sem somar pontos no campeonato.",
+        "preparation": "A equipe registrou participação em 12 etapa(s) do calendário de 1978.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1978 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos associados à equipe na temporada de 1978 constam Jochen Mass, Keke Rosberg, Michael Bleekemolen. No balanço oficial de equipes de 1978, encerrou na 15ª posição com 0 pontos, 0 vitória(s) e 0 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 1978",
+            "summary": "15º lugar na classificação da temporada com 0 pontos em 12 etapa(s) registrada(s)."
+          }
+        ],
+        "legacy": "Participação registrada na tabela de classificação de construtores de 1978 sem pontuação positiva."
+      },
+      "editorial_notes": "Registro em status partial (0 pontos): posição (15º), participação em 12 etapa(s) e presença na tabela de classificação de 1978 são comprovadas pelas fontes citadas; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1978 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1978/team",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1978 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1978/races",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1978 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1978/drivers",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1978 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1978-f1-world-championship/",
+          "accessed_at": "2026-12-29"
+        }
+      ]
+    },
+    "Martini": {
+      "team_key": "Martini",
+      "season": 1978,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Martini",
+        "base": "Aguardando ficha técnica primária acessível",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Martini participa do Campeonato de Construtores de 1978 com 5 etapa(s) registrada(s) e 0 pontos.",
+      "sections": {
+        "context": "Integrante da classificação do Campeonato de Construtores de 1978, Martini figurou entre os construtores registrados na temporada sem somar pontos no campeonato.",
+        "preparation": "A equipe registrou participação em 5 etapa(s) do calendário de 1978.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1978 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Os registros detalhados de pilotos inscritos por etapa aguardam vinculação documental primária. No balanço oficial de equipes de 1978, encerrou na 16ª posição com 0 pontos, 0 vitória(s) e 0 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 1978",
+            "summary": "16º lugar na classificação da temporada com 0 pontos em 5 etapa(s) registrada(s)."
+          }
+        ],
+        "legacy": "Participação registrada na tabela de classificação de construtores de 1978 sem pontuação positiva."
+      },
+      "editorial_notes": "Registro em status partial (0 pontos): posição (16º), participação em 5 etapa(s) e presença na tabela de classificação de 1978 são comprovadas pelas fontes citadas; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1978 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1978/team",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1978 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1978/races",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1978 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1978/drivers",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1978 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1978-f1-world-championship/",
+          "accessed_at": "2026-12-29"
+        }
+      ]
+    },
+    "Merzario": {
+      "team_key": "Merzario",
+      "season": 1978,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Merzario",
+        "base": "Aguardando ficha técnica primária acessível",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Merzario participa do Campeonato de Construtores de 1978 com 8 etapa(s) registrada(s) e 0 pontos.",
+      "sections": {
+        "context": "Integrante da classificação do Campeonato de Construtores de 1978, Merzario figurou entre os construtores registrados na temporada sem somar pontos no campeonato.",
+        "preparation": "A equipe registrou participação em 8 etapa(s) do calendário de 1978.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1978 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos associados à equipe na temporada de 1978 constam Arturo Merzario. No balanço oficial de equipes de 1978, encerrou na 17ª posição com 0 pontos, 0 vitória(s) e 0 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 1978",
+            "summary": "17º lugar na classificação da temporada com 0 pontos em 8 etapa(s) registrada(s)."
+          }
+        ],
+        "legacy": "Participação registrada na tabela de classificação de construtores de 1978 sem pontuação positiva."
+      },
+      "editorial_notes": "Registro em status partial (0 pontos): posição (17º), participação em 8 etapa(s) e presença na tabela de classificação de 1978 são comprovadas pelas fontes citadas; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1978 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1978/team",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1978 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1978/races",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1978 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1978/drivers",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1978 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1978-f1-world-championship/",
+          "accessed_at": "2026-12-29"
+        }
+      ]
+    },
+    "Theodore": {
+      "team_key": "Theodore",
+      "season": 1978,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Theodore Racing",
+        "base": "Hong Kong, Hong Kong",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Theodore Racing participa do Campeonato de Construtores de 1978 com 1 etapa(s) registrada(s) e 0 pontos.",
+      "sections": {
+        "context": "Integrante da classificação do Campeonato de Construtores de 1978, Theodore Racing figurou entre os construtores registrados na temporada sem somar pontos no campeonato.",
+        "preparation": "A equipe registrou participação em 1 etapa(s) do calendário de 1978.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1978 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Os registros detalhados de pilotos inscritos por etapa aguardam vinculação documental primária. No balanço oficial de equipes de 1978, encerrou na 18ª posição com 0 pontos, 0 vitória(s) e 0 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 1978",
+            "summary": "18º lugar na classificação da temporada com 0 pontos em 1 etapa(s) registrada(s)."
+          }
+        ],
+        "legacy": "Participação registrada na tabela de classificação de construtores de 1978 sem pontuação positiva."
+      },
+      "editorial_notes": "Registro em status partial (0 pontos): posição (18º), participação em 1 etapa(s) e presença na tabela de classificação de 1978 são comprovadas pelas fontes citadas; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1978 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1978/team",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1978 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1978/races",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1978 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1978/drivers",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1978 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1978-f1-world-championship/",
+          "accessed_at": "2026-12-29"
+        }
+      ]
+    },
+    "Hesketh": {
+      "team_key": "Hesketh",
+      "season": 1978,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Hesketh Racing",
+        "base": "Aguardando ficha técnica primária acessível",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Hesketh Racing participa do Campeonato de Construtores de 1978 com 1 etapa(s) registrada(s) e 0 pontos.",
+      "sections": {
+        "context": "Integrante da classificação do Campeonato de Construtores de 1978, Hesketh Racing figurou entre os construtores registrados na temporada sem somar pontos no campeonato.",
+        "preparation": "A equipe registrou participação em 1 etapa(s) do calendário de 1978.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1978 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos associados à equipe na temporada de 1978 constam Eddie Cheever. No balanço oficial de equipes de 1978, encerrou na 19ª posição com 0 pontos, 0 vitória(s) e 0 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 1978",
+            "summary": "19º lugar na classificação da temporada com 0 pontos em 1 etapa(s) registrada(s)."
+          }
+        ],
+        "legacy": "Participação registrada na tabela de classificação de construtores de 1978 sem pontuação positiva."
+      },
+      "editorial_notes": "Registro em status partial (0 pontos): posição (19º), participação em 1 etapa(s) e presença na tabela de classificação de 1978 são comprovadas pelas fontes citadas; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1978 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1978/team",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1978 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1978/races",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1978 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1978/drivers",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1978 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1978-f1-world-championship/",
+          "accessed_at": "2026-12-29"
+        }
+      ]
     }
   }
 }

@@ -677,6 +677,162 @@
           "accessed_at": "2026-12-28"
         }
       ]
+    },
+    "Minardi": {
+      "team_key": "Minardi",
+      "season": 1987,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Minardi F1 Team",
+        "base": "Faenza, Itália",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Minardi F1 Team participa do Campeonato de Construtores de 1987 com 16 etapa(s) registrada(s) e 0 pontos.",
+      "sections": {
+        "context": "Integrante da classificação do Campeonato de Construtores de 1987, Minardi F1 Team figurou entre os construtores registrados na temporada sem somar pontos no campeonato.",
+        "preparation": "A equipe registrou participação em 16 etapa(s) do calendário de 1987.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1987 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos associados à equipe na temporada de 1987 constam Adrián Campos, Alessandro Nannini. No balanço oficial de equipes de 1987, encerrou na 14ª posição com 0 pontos, 0 vitória(s) e 0 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 1987",
+            "summary": "14º lugar na classificação da temporada com 0 pontos em 16 etapa(s) registrada(s)."
+          }
+        ],
+        "legacy": "Participação registrada na tabela de classificação de construtores de 1987 sem pontuação positiva."
+      },
+      "editorial_notes": "Registro em status partial (0 pontos): posição (14º), participação em 16 etapa(s) e presença na tabela de classificação de 1987 são comprovadas pelas fontes citadas; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1987 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1987/team",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1987 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1987/races",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1987 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1987/drivers",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1987 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1987-f1-world-championship/",
+          "accessed_at": "2026-12-29"
+        }
+      ]
+    },
+    "Osella": {
+      "team_key": "Osella",
+      "season": 1987,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Osella Squadra Corse",
+        "base": "Volpiano, Itália",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Osella Squadra Corse participa do Campeonato de Construtores de 1987 com 14 etapa(s) registrada(s) e 0 pontos.",
+      "sections": {
+        "context": "Integrante da classificação do Campeonato de Construtores de 1987, Osella Squadra Corse figurou entre os construtores registrados na temporada sem somar pontos no campeonato.",
+        "preparation": "A equipe registrou participação em 14 etapa(s) do calendário de 1987.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1987 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos associados à equipe na temporada de 1987 constam Alex Caffi, Franco Forini, Gabriele Tarquini. No balanço oficial de equipes de 1987, encerrou na 15ª posição com 0 pontos, 0 vitória(s) e 0 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 1987",
+            "summary": "15º lugar na classificação da temporada com 0 pontos em 14 etapa(s) registrada(s)."
+          }
+        ],
+        "legacy": "Participação registrada na tabela de classificação de construtores de 1987 sem pontuação positiva."
+      },
+      "editorial_notes": "Registro em status partial (0 pontos): posição (15º), participação em 14 etapa(s) e presença na tabela de classificação de 1987 são comprovadas pelas fontes citadas; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1987 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1987/team",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1987 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1987/races",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1987 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1987/drivers",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1987 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1987-f1-world-championship/",
+          "accessed_at": "2026-12-29"
+        }
+      ]
+    },
+    "Coloni": {
+      "team_key": "Coloni",
+      "season": 1987,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Coloni Racing",
+        "base": "Passignano sul Trasimeno, Itália",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Coloni Racing participa do Campeonato de Construtores de 1987 com 1 etapa(s) registrada(s) e 0 pontos.",
+      "sections": {
+        "context": "Integrante da classificação do Campeonato de Construtores de 1987, Coloni Racing figurou entre os construtores registrados na temporada sem somar pontos no campeonato.",
+        "preparation": "A equipe registrou participação em 1 etapa(s) do calendário de 1987.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1987 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos associados à equipe na temporada de 1987 constam Nicola Larini. No balanço oficial de equipes de 1987, encerrou na 16ª posição com 0 pontos, 0 vitória(s) e 0 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 1987",
+            "summary": "16º lugar na classificação da temporada com 0 pontos em 1 etapa(s) registrada(s)."
+          }
+        ],
+        "legacy": "Participação registrada na tabela de classificação de construtores de 1987 sem pontuação positiva."
+      },
+      "editorial_notes": "Registro em status partial (0 pontos): posição (16º), participação em 1 etapa(s) e presença na tabela de classificação de 1987 são comprovadas pelas fontes citadas; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1987 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1987/team",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1987 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1987/races",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1987 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1987/drivers",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1987 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1987-f1-world-championship/",
+          "accessed_at": "2026-12-29"
+        }
+      ]
     }
   }
 }

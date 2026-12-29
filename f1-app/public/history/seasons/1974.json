@@ -625,6 +625,318 @@
           "accessed_at": "2026-12-28"
         }
       ]
+    },
+    "Parnelli": {
+      "team_key": "Parnelli",
+      "season": 1974,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Parnelli",
+        "base": "Aguardando ficha técnica primária acessível",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Parnelli participa do Campeonato de Construtores de 1974 com 2 etapa(s) registrada(s) e 0 pontos.",
+      "sections": {
+        "context": "Integrante da classificação do Campeonato de Construtores de 1974, Parnelli figurou entre os construtores registrados na temporada sem somar pontos no campeonato.",
+        "preparation": "A equipe registrou participação em 2 etapa(s) do calendário de 1974.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1974 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos associados à equipe na temporada de 1974 constam Mario Andretti. No balanço oficial de equipes de 1974, encerrou na 13ª posição com 0 pontos, 0 vitória(s) e 0 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 1974",
+            "summary": "13º lugar na classificação da temporada com 0 pontos em 2 etapa(s) registrada(s)."
+          }
+        ],
+        "legacy": "Participação registrada na tabela de classificação de construtores de 1974 sem pontuação positiva."
+      },
+      "editorial_notes": "Registro em status partial (0 pontos): posição (13º), participação em 2 etapa(s) e presença na tabela de classificação de 1974 são comprovadas pelas fontes citadas; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1974 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1974/team",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1974 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1974/races",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1974 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1974/drivers",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1974 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1974-f1-world-championship/",
+          "accessed_at": "2026-12-29"
+        }
+      ]
+    },
+    "Trojan": {
+      "team_key": "Trojan",
+      "season": 1974,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Trojan",
+        "base": "Aguardando ficha técnica primária acessível",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Trojan participa do Campeonato de Construtores de 1974 com 6 etapa(s) registrada(s) e 0 pontos.",
+      "sections": {
+        "context": "Integrante da classificação do Campeonato de Construtores de 1974, Trojan figurou entre os construtores registrados na temporada sem somar pontos no campeonato.",
+        "preparation": "A equipe registrou participação em 6 etapa(s) do calendário de 1974.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1974 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Os registros detalhados de pilotos inscritos por etapa aguardam vinculação documental primária. No balanço oficial de equipes de 1974, encerrou na 14ª posição com 0 pontos, 0 vitória(s) e 0 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 1974",
+            "summary": "14º lugar na classificação da temporada com 0 pontos em 6 etapa(s) registrada(s)."
+          }
+        ],
+        "legacy": "Participação registrada na tabela de classificação de construtores de 1974 sem pontuação positiva."
+      },
+      "editorial_notes": "Registro em status partial (0 pontos): posição (14º), participação em 6 etapa(s) e presença na tabela de classificação de 1974 são comprovadas pelas fontes citadas; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1974 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1974/team",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1974 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1974/races",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1974 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1974/drivers",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1974 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1974-f1-world-championship/",
+          "accessed_at": "2026-12-29"
+        }
+      ]
+    },
+    "Ensign": {
+      "team_key": "Ensign",
+      "season": 1974,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Team Ensign",
+        "base": "Burntwood, Reino Unido",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Team Ensign participa do Campeonato de Construtores de 1974 com 6 etapa(s) registrada(s) e 0 pontos.",
+      "sections": {
+        "context": "Integrante da classificação do Campeonato de Construtores de 1974, Team Ensign figurou entre os construtores registrados na temporada sem somar pontos no campeonato.",
+        "preparation": "A equipe registrou participação em 6 etapa(s) do calendário de 1974.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1974 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos associados à equipe na temporada de 1974 constam Vern Schuppan, Mike Wilds. No balanço oficial de equipes de 1974, encerrou na 15ª posição com 0 pontos, 0 vitória(s) e 0 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 1974",
+            "summary": "15º lugar na classificação da temporada com 0 pontos em 6 etapa(s) registrada(s)."
+          }
+        ],
+        "legacy": "Participação registrada na tabela de classificação de construtores de 1974 sem pontuação positiva."
+      },
+      "editorial_notes": "Registro em status partial (0 pontos): posição (15º), participação em 6 etapa(s) e presença na tabela de classificação de 1974 são comprovadas pelas fontes citadas; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1974 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1974/team",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1974 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1974/races",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1974 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1974/drivers",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1974 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1974-f1-world-championship/",
+          "accessed_at": "2026-12-29"
+        }
+      ]
+    },
+    "Penske": {
+      "team_key": "Penske",
+      "season": 1974,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Penske Cars",
+        "base": "Aguardando ficha técnica primária acessível",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Penske Cars participa do Campeonato de Construtores de 1974 com 2 etapa(s) registrada(s) e 0 pontos.",
+      "sections": {
+        "context": "Integrante da classificação do Campeonato de Construtores de 1974, Penske Cars figurou entre os construtores registrados na temporada sem somar pontos no campeonato.",
+        "preparation": "A equipe registrou participação em 2 etapa(s) do calendário de 1974.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1974 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos associados à equipe na temporada de 1974 constam Mark Donohue. No balanço oficial de equipes de 1974, encerrou na 16ª posição com 0 pontos, 0 vitória(s) e 0 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 1974",
+            "summary": "16º lugar na classificação da temporada com 0 pontos em 2 etapa(s) registrada(s)."
+          }
+        ],
+        "legacy": "Participação registrada na tabela de classificação de construtores de 1974 sem pontuação positiva."
+      },
+      "editorial_notes": "Registro em status partial (0 pontos): posição (16º), participação em 2 etapa(s) e presença na tabela de classificação de 1974 são comprovadas pelas fontes citadas; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1974 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1974/team",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1974 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1974/races",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1974 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1974/drivers",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1974 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1974-f1-world-championship/",
+          "accessed_at": "2026-12-29"
+        }
+      ]
+    },
+    "Token": {
+      "team_key": "Token",
+      "season": 1974,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Token",
+        "base": "Aguardando ficha técnica primária acessível",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Token participa do Campeonato de Construtores de 1974 com 3 etapa(s) registrada(s) e 0 pontos.",
+      "sections": {
+        "context": "Integrante da classificação do Campeonato de Construtores de 1974, Token figurou entre os construtores registrados na temporada sem somar pontos no campeonato.",
+        "preparation": "A equipe registrou participação em 3 etapa(s) do calendário de 1974.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1974 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos associados à equipe na temporada de 1974 constam Ian Ashley. No balanço oficial de equipes de 1974, encerrou na 17ª posição com 0 pontos, 0 vitória(s) e 0 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 1974",
+            "summary": "17º lugar na classificação da temporada com 0 pontos em 3 etapa(s) registrada(s)."
+          }
+        ],
+        "legacy": "Participação registrada na tabela de classificação de construtores de 1974 sem pontuação positiva."
+      },
+      "editorial_notes": "Registro em status partial (0 pontos): posição (17º), participação em 3 etapa(s) e presença na tabela de classificação de 1974 são comprovadas pelas fontes citadas; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1974 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1974/team",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1974 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1974/races",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1974 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1974/drivers",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1974 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1974-f1-world-championship/",
+          "accessed_at": "2026-12-29"
+        }
+      ]
+    },
+    "Amon": {
+      "team_key": "Amon",
+      "season": 1974,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Amon",
+        "base": "Aguardando ficha técnica primária acessível",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Amon participa do Campeonato de Construtores de 1974 com 2 etapa(s) registrada(s) e 0 pontos.",
+      "sections": {
+        "context": "Integrante da classificação do Campeonato de Construtores de 1974, Amon figurou entre os construtores registrados na temporada sem somar pontos no campeonato.",
+        "preparation": "A equipe registrou participação em 2 etapa(s) do calendário de 1974.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1974 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Os registros detalhados de pilotos inscritos por etapa aguardam vinculação documental primária. No balanço oficial de equipes de 1974, encerrou na 18ª posição com 0 pontos, 0 vitória(s) e 0 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 1974",
+            "summary": "18º lugar na classificação da temporada com 0 pontos em 2 etapa(s) registrada(s)."
+          }
+        ],
+        "legacy": "Participação registrada na tabela de classificação de construtores de 1974 sem pontuação positiva."
+      },
+      "editorial_notes": "Registro em status partial (0 pontos): posição (18º), participação em 2 etapa(s) e presença na tabela de classificação de 1974 são comprovadas pelas fontes citadas; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1974 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1974/team",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1974 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1974/races",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1974 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1974/drivers",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1974 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1974-f1-world-championship/",
+          "accessed_at": "2026-12-29"
+        }
+      ]
     }
   }
 }

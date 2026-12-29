@@ -469,6 +469,58 @@
           "accessed_at": "2026-12-28"
         }
       ]
+    },
+    "Bellasi": {
+      "team_key": "Bellasi",
+      "season": 1971,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Bellasi",
+        "base": "Aguardando ficha técnica primária acessível",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Bellasi participa do Campeonato de Construtores de 1971 com 1 etapa(s) registrada(s) e 0 pontos.",
+      "sections": {
+        "context": "Integrante da classificação do Campeonato de Construtores de 1971, Bellasi figurou entre os construtores registrados na temporada sem somar pontos no campeonato.",
+        "preparation": "A equipe registrou participação em 1 etapa(s) do calendário de 1971.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1971 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos associados à equipe na temporada de 1971 constam Silvio Moser. No balanço oficial de equipes de 1971, encerrou na 10ª posição com 0 pontos, 0 vitória(s) e 0 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 1971",
+            "summary": "10º lugar na classificação da temporada com 0 pontos em 1 etapa(s) registrada(s)."
+          }
+        ],
+        "legacy": "Participação registrada na tabela de classificação de construtores de 1971 sem pontuação positiva."
+      },
+      "editorial_notes": "Registro em status partial (0 pontos): posição (10º), participação em 1 etapa(s) e presença na tabela de classificação de 1971 são comprovadas pelas fontes citadas; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1971 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1971/team",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1971 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1971/races",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1971 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1971/drivers",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1971 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1971-f1-world-championship/",
+          "accessed_at": "2026-12-29"
+        }
+      ]
     }
   }
 }

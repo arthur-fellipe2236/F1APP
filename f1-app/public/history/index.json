@@ -342,7 +342,10 @@
       "McLaren",
       "BRM",
       "Matra",
-      "Surtees"
+      "Surtees",
+      "De Tomaso",
+      "Tyrrell",
+      "Bellasi"
     ],
     "1971": [
       "Tyrrell",
@@ -353,7 +356,8 @@
       "McLaren",
       "Matra",
       "Surtees",
-      "Brabham"
+      "Brabham",
+      "Bellasi"
     ],
     "1972": [
       "Lotus",
@@ -364,7 +368,10 @@
       "March",
       "BRM",
       "Matra",
-      "Brabham"
+      "Brabham",
+      "Tecno",
+      "Connew",
+      "Politoys"
     ],
     "1973": [
       "Lotus",
@@ -377,7 +384,8 @@
       "Shadow",
       "Surtees",
       "Iso Marlboro",
-      "Tecno"
+      "Tecno",
+      "Ensign"
     ],
     "1974": [
       "McLaren",
@@ -391,7 +399,13 @@
       "March",
       "Iso Marlboro",
       "Surtees",
-      "Lola"
+      "Lola",
+      "Parnelli",
+      "Trojan",
+      "Ensign",
+      "Penske",
+      "Token",
+      "Amon"
     ],
     "1975": [
       "Ferrari",
@@ -406,7 +420,13 @@
       "Parnelli",
       "Hill",
       "Penske",
-      "Ensign"
+      "Ensign",
+      "Surtees",
+      "BRM",
+      "Lola",
+      "Fittipaldi",
+      "Lyncar",
+      "Maki"
     ],
     "1976": [
       "Ferrari",
@@ -421,7 +441,13 @@
       "Surtees",
       "Fittipaldi",
       "Ensign",
-      "Parnelli"
+      "Parnelli",
+      "Hesketh",
+      "Wolf",
+      "Boro",
+      "Williams",
+      "Kojima",
+      "BRM"
     ],
     "1977": [
       "Ferrari",
@@ -435,7 +461,14 @@
       "Fittipaldi",
       "Ensign",
       "Surtees",
-      "Penske"
+      "Penske",
+      "March",
+      "Hesketh",
+      "Kojima",
+      "LEC",
+      "Boro",
+      "Renault",
+      "BRM"
     ],
     "1978": [
       "Lotus",
@@ -451,7 +484,12 @@
       "Shadow",
       "Renault",
       "Surtees",
-      "Ensign"
+      "Ensign",
+      "ATS",
+      "Martini",
+      "Merzario",
+      "Theodore",
+      "Hesketh"
     ],
     "1979": [
       "Ferrari",
@@ -465,7 +503,12 @@
       "Arrows",
       "Shadow",
       "ATS",
-      "Fittipaldi"
+      "Fittipaldi",
+      "Wolf",
+      "Ensign",
+      "Alfa Romeo",
+      "Rebaque",
+      "Merzario"
     ],
     "1980": [
       "Williams",
@@ -478,7 +521,11 @@
       "Fittipaldi",
       "McLaren",
       "Ferrari",
-      "Alfa Romeo"
+      "Alfa Romeo",
+      "ATS",
+      "Ensign",
+      "Osella",
+      "Shadow"
     ],
     "1981": [
       "Williams",
@@ -493,7 +540,11 @@
       "Tyrrell",
       "Ensign",
       "Theodore",
-      "ATS"
+      "ATS",
+      "March",
+      "Fittipaldi",
+      "Osella",
+      "Toleman"
     ],
     "1982": [
       "Ferrari",
@@ -508,7 +559,11 @@
       "Arrows",
       "ATS",
       "Osella",
-      "Fittipaldi"
+      "Fittipaldi",
+      "March",
+      "Toleman",
+      "Ensign",
+      "Theodore"
     ],
     "1983": [
       "Ferrari",
@@ -521,7 +576,12 @@
       "Lotus",
       "Toleman",
       "Arrows",
-      "Theodore"
+      "Theodore",
+      "Ligier",
+      "Spirit",
+      "ATS",
+      "Osella",
+      "RAM"
     ],
     "1984": [
       "McLaren",
@@ -534,7 +594,11 @@
       "Alfa Romeo",
       "Arrows",
       "Ligier",
-      "Osella"
+      "Osella",
+      "ATS",
+      "Tyrrell",
+      "Spirit",
+      "RAM"
     ],
     "1985": [
       "McLaren",
@@ -545,7 +609,15 @@
       "Ligier",
       "Renault",
       "Arrows",
-      "Tyrrell"
+      "Tyrrell",
+      "Osella",
+      "Minardi",
+      "Alfa Romeo",
+      "RAM",
+      "Zakspeed",
+      "Toleman",
+      "Spirit",
+      "Lola"
     ],
     "1986": [
       "Williams",
@@ -557,7 +629,11 @@
       "Tyrrell",
       "Lola",
       "Brabham",
-      "Arrows"
+      "Arrows",
+      "Zakspeed",
+      "Minardi",
+      "Osella",
+      "AGS"
     ],
     "1987": [
       "Williams",
@@ -572,7 +648,10 @@
       "Zakspeed",
       "Ligier",
       "AGS",
-      "March"
+      "March",
+      "Minardi",
+      "Osella",
+      "Coloni"
     ],
     "1988": [
       "McLaren",

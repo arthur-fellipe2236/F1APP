@@ -417,6 +417,162 @@
           "accessed_at": "2026-12-28"
         }
       ]
+    },
+    "De Tomaso": {
+      "team_key": "De Tomaso",
+      "season": 1970,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "De Tomaso",
+        "base": "Aguardando ficha técnica primária acessível",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "De Tomaso participa do Campeonato de Construtores de 1970 com 9 etapa(s) registrada(s) e 0 pontos.",
+      "sections": {
+        "context": "Integrante da classificação do Campeonato de Construtores de 1970, De Tomaso figurou entre os construtores registrados na temporada sem somar pontos no campeonato.",
+        "preparation": "A equipe registrou participação em 9 etapa(s) do calendário de 1970.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1970 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos associados à equipe na temporada de 1970 constam Piers Courage, Tim Schenken. No balanço oficial de equipes de 1970, encerrou na 9ª posição com 0 pontos, 0 vitória(s) e 0 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 1970",
+            "summary": "9º lugar na classificação da temporada com 0 pontos em 9 etapa(s) registrada(s)."
+          }
+        ],
+        "legacy": "Participação registrada na tabela de classificação de construtores de 1970 sem pontuação positiva."
+      },
+      "editorial_notes": "Registro em status partial (0 pontos): posição (9º), participação em 9 etapa(s) e presença na tabela de classificação de 1970 são comprovadas pelas fontes citadas; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1970 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1970/team",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1970 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1970/races",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1970 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1970/drivers",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1970 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1970-f1-world-championship/",
+          "accessed_at": "2026-12-29"
+        }
+      ]
+    },
+    "Tyrrell": {
+      "team_key": "Tyrrell",
+      "season": 1970,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Tyrrell Racing Organisation",
+        "base": "Ockham, Reino Unido",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Tyrrell Racing Organisation participa do Campeonato de Construtores de 1970 com 3 etapa(s) registrada(s) e 0 pontos.",
+      "sections": {
+        "context": "Integrante da classificação do Campeonato de Construtores de 1970, Tyrrell Racing Organisation figurou entre os construtores registrados na temporada sem somar pontos no campeonato.",
+        "preparation": "A equipe registrou participação em 3 etapa(s) do calendário de 1970.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1970 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos associados à equipe na temporada de 1970 constam Jackie Stewart. No balanço oficial de equipes de 1970, encerrou na 10ª posição com 0 pontos, 0 vitória(s) e 0 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 1970",
+            "summary": "10º lugar na classificação da temporada com 0 pontos em 3 etapa(s) registrada(s)."
+          }
+        ],
+        "legacy": "Participação registrada na tabela de classificação de construtores de 1970 sem pontuação positiva."
+      },
+      "editorial_notes": "Registro em status partial (0 pontos): posição (10º), participação em 3 etapa(s) e presença na tabela de classificação de 1970 são comprovadas pelas fontes citadas; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1970 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1970/team",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1970 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1970/races",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1970 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1970/drivers",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1970 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1970-f1-world-championship/",
+          "accessed_at": "2026-12-29"
+        }
+      ]
+    },
+    "Bellasi": {
+      "team_key": "Bellasi",
+      "season": 1970,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Bellasi",
+        "base": "Aguardando ficha técnica primária acessível",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Bellasi participa do Campeonato de Construtores de 1970 com 1 etapa(s) registrada(s) e 0 pontos.",
+      "sections": {
+        "context": "Integrante da classificação do Campeonato de Construtores de 1970, Bellasi figurou entre os construtores registrados na temporada sem somar pontos no campeonato.",
+        "preparation": "A equipe registrou participação em 1 etapa(s) do calendário de 1970.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1970 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos associados à equipe na temporada de 1970 constam Silvio Moser. No balanço oficial de equipes de 1970, encerrou na 11ª posição com 0 pontos, 0 vitória(s) e 0 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 1970",
+            "summary": "11º lugar na classificação da temporada com 0 pontos em 1 etapa(s) registrada(s)."
+          }
+        ],
+        "legacy": "Participação registrada na tabela de classificação de construtores de 1970 sem pontuação positiva."
+      },
+      "editorial_notes": "Registro em status partial (0 pontos): posição (11º), participação em 1 etapa(s) e presença na tabela de classificação de 1970 são comprovadas pelas fontes citadas; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1970 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1970/team",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1970 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1970/races",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1970 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1970/drivers",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1970 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1970-f1-world-championship/",
+          "accessed_at": "2026-12-29"
+        }
+      ]
     }
   }
 }

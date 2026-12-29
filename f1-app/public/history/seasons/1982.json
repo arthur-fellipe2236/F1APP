@@ -677,6 +677,214 @@
           "accessed_at": "2026-12-28"
         }
       ]
+    },
+    "March": {
+      "team_key": "March",
+      "season": 1982,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "March Engineering",
+        "base": "Bicester, Reino Unido",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "March Engineering participa do Campeonato de Construtores de 1982 com 13 etapa(s) registrada(s) e 0 pontos.",
+      "sections": {
+        "context": "Integrante da classificação do Campeonato de Construtores de 1982, March Engineering figurou entre os construtores registrados na temporada sem somar pontos no campeonato.",
+        "preparation": "A equipe registrou participação em 13 etapa(s) do calendário de 1982.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1982 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos associados à equipe na temporada de 1982 constam Jochen Mass, Raul Boesel, Rupert Keegan. No balanço oficial de equipes de 1982, encerrou na 14ª posição com 0 pontos, 0 vitória(s) e 0 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 1982",
+            "summary": "14º lugar na classificação da temporada com 0 pontos em 13 etapa(s) registrada(s)."
+          }
+        ],
+        "legacy": "Participação registrada na tabela de classificação de construtores de 1982 sem pontuação positiva."
+      },
+      "editorial_notes": "Registro em status partial (0 pontos): posição (14º), participação em 13 etapa(s) e presença na tabela de classificação de 1982 são comprovadas pelas fontes citadas; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1982 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1982/team",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1982 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1982/races",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1982 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1982/drivers",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1982 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1982-f1-world-championship/",
+          "accessed_at": "2026-12-29"
+        }
+      ]
+    },
+    "Toleman": {
+      "team_key": "Toleman",
+      "season": 1982,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Toleman Group Motorsport",
+        "base": "Witney, Reino Unido",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Toleman Group Motorsport participa do Campeonato de Construtores de 1982 com 11 etapa(s) registrada(s) e 0 pontos.",
+      "sections": {
+        "context": "Integrante da classificação do Campeonato de Construtores de 1982, Toleman Group Motorsport figurou entre os construtores registrados na temporada sem somar pontos no campeonato.",
+        "preparation": "A equipe registrou participação em 11 etapa(s) do calendário de 1982.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1982 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos associados à equipe na temporada de 1982 constam Teo Fabi, Derek Warwick. No balanço oficial de equipes de 1982, encerrou na 15ª posição com 0 pontos, 0 vitória(s) e 0 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 1982",
+            "summary": "15º lugar na classificação da temporada com 0 pontos em 11 etapa(s) registrada(s)."
+          }
+        ],
+        "legacy": "Participação registrada na tabela de classificação de construtores de 1982 sem pontuação positiva."
+      },
+      "editorial_notes": "Registro em status partial (0 pontos): posição (15º), participação em 11 etapa(s) e presença na tabela de classificação de 1982 são comprovadas pelas fontes citadas; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1982 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1982/team",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1982 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1982/races",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1982 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1982/drivers",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1982 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1982-f1-world-championship/",
+          "accessed_at": "2026-12-29"
+        }
+      ]
+    },
+    "Ensign": {
+      "team_key": "Ensign",
+      "season": 1982,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Team Ensign",
+        "base": "Burntwood, Reino Unido",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Team Ensign participa do Campeonato de Construtores de 1982 com 9 etapa(s) registrada(s) e 0 pontos.",
+      "sections": {
+        "context": "Integrante da classificação do Campeonato de Construtores de 1982, Team Ensign figurou entre os construtores registrados na temporada sem somar pontos no campeonato.",
+        "preparation": "A equipe registrou participação em 9 etapa(s) do calendário de 1982.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1982 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos associados à equipe na temporada de 1982 constam Roberto Guerrero. No balanço oficial de equipes de 1982, encerrou na 16ª posição com 0 pontos, 0 vitória(s) e 0 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 1982",
+            "summary": "16º lugar na classificação da temporada com 0 pontos em 9 etapa(s) registrada(s)."
+          }
+        ],
+        "legacy": "Participação registrada na tabela de classificação de construtores de 1982 sem pontuação positiva."
+      },
+      "editorial_notes": "Registro em status partial (0 pontos): posição (16º), participação em 9 etapa(s) e presença na tabela de classificação de 1982 são comprovadas pelas fontes citadas; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1982 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1982/team",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1982 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1982/races",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1982 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1982/drivers",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1982 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1982-f1-world-championship/",
+          "accessed_at": "2026-12-29"
+        }
+      ]
+    },
+    "Theodore": {
+      "team_key": "Theodore",
+      "season": 1982,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Theodore Racing",
+        "base": "Hong Kong, Hong Kong",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Theodore Racing participa do Campeonato de Construtores de 1982 com 7 etapa(s) registrada(s) e 0 pontos.",
+      "sections": {
+        "context": "Integrante da classificação do Campeonato de Construtores de 1982, Theodore Racing figurou entre os construtores registrados na temporada sem somar pontos no campeonato.",
+        "preparation": "A equipe registrou participação em 7 etapa(s) do calendário de 1982.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1982 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos associados à equipe na temporada de 1982 constam Tommy Byrne, Jan Lammers. No balanço oficial de equipes de 1982, encerrou na 17ª posição com 0 pontos, 0 vitória(s) e 0 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 1982",
+            "summary": "17º lugar na classificação da temporada com 0 pontos em 7 etapa(s) registrada(s)."
+          }
+        ],
+        "legacy": "Participação registrada na tabela de classificação de construtores de 1982 sem pontuação positiva."
+      },
+      "editorial_notes": "Registro em status partial (0 pontos): posição (17º), participação em 7 etapa(s) e presença na tabela de classificação de 1982 são comprovadas pelas fontes citadas; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1982 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1982/team",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1982 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1982/races",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1982 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1982/drivers",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1982 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1982-f1-world-championship/",
+          "accessed_at": "2026-12-29"
+        }
+      ]
     }
   }
 }
