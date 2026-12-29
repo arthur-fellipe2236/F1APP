@@ -256,33 +256,140 @@ test("6. Home sem destaque antes do encerramento + contrato dos componentes", ()
   assert.match(teamsPageSrc, /resolveConfirmedChampionsForSeason/)
 })
 
-test("7. Escopo exclusivo F1: vencedores de F2 e F3 não recebem destaque de campeões mundiais", () => {
-  const f2Drivers = makeDriversStandings(
-    [{ position: 1, driver_id: 501, driver_name: "Gabriel Bortoleto", driver_code: "BOR", nationality: "Brazilian", team_name: "Invicta Racing", points: 214, wins: 2, podiums: 8, races: 14 }],
-    { total_races: 14, completed_races: 14, pending_results: false, official: true },
+test("7. F2 e F3 2026: confirma campeões por progresso completo sem exigir official=true e bloqueia inconsistências", () => {
+  const f2Drivers2026 = makeDriversStandings(
+    [
+      { position: 1, driver_id: 501, driver_name: "Alexander Dunne", driver_code: "DUN", nationality: "Irish", team_name: "Rodin Motorsport", points: 245, wins: 5, podiums: 11, races: 14 },
+      { position: 2, driver_id: 502, driver_name: "Rafael Câmara", driver_code: "CAM", nationality: "Brazilian", team_name: "Campos Racing", points: 210, wins: 4, podiums: 9, races: 14 },
+    ],
+    { season: 2026, total_races: 14, completed_races: 14, pending_results: false },
   )
-  const f2Teams = makeTeamsStandings(
-    [{ position: 1, team_id: 601, team_name: "Invicta Racing", points: 288, wins: 3, podiums: 10, races: 14 }],
-    { total_races: 14, completed_races: 14, pending_results: false, official: true },
+  const f2Teams2026 = makeTeamsStandings(
+    [
+      { position: 1, team_id: 601, team_name: "Campos Racing", points: 360, wins: 6, podiums: 15, races: 14 },
+      { position: 2, team_id: 602, team_name: "Rodin Motorsport", points: 310, wins: 5, podiums: 12, races: 14 },
+    ],
+    { season: 2026, total_races: 14, completed_races: 14, pending_results: false },
   )
 
-  for (const s of ["f2", "F2", "f3", "F3"]) {
+  const resF2 = resolveConfirmedChampionsForSeason({
+    series: "f2",
+    season: 2026,
+    driverStandings: f2Drivers2026,
+    teamStandings: f2Teams2026,
+    currentSeason: 2026,
+  })
+  assert.equal(resF2.isSeasonEnded, true)
+  assert.equal(resF2.driverChampionName, "Alexander Dunne")
+  assert.equal(resF2.constructorChampionName, "Campos Racing")
+  assert.equal(isDriverSeasonChampion("Alexander Dunne", f2Drivers2026.data[0], resF2.driverChampionName), true)
+  assert.equal(isDriverSeasonChampion("Rafael Câmara", f2Drivers2026.data[1], resF2.driverChampionName), false)
+  assert.equal(isTeamSeasonChampion("Campos Racing", f2Teams2026.data[0], resF2.constructorChampionName), true)
+  assert.equal(isTeamSeasonChampion("Rodin Motorsport", f2Teams2026.data[1], resF2.constructorChampionName), false)
+
+  const f3Drivers2026 = makeDriversStandings(
+    [
+      { position: 1, driver_id: 701, driver_name: "Ugo Ugochukwu", driver_code: "UGO", nationality: "American", team_name: "Campos Racing", points: 185, wins: 4, podiums: 8, races: 10 },
+      { position: 2, driver_id: 702, driver_name: "Freddie Slater", driver_code: "SLA", nationality: "British", team_name: "PREMA Racing", points: 162, wins: 3, podiums: 7, races: 10 },
+    ],
+    { season: 2026, total_races: 10, completed_races: 10, pending_results: false },
+  )
+  const f3Teams2026 = makeTeamsStandings(
+    [
+      { position: 1, team_id: 801, team_name: "Campos Racing", points: 320, wins: 5, podiums: 12, races: 10 },
+      { position: 2, team_id: 802, team_name: "PREMA Racing", points: 290, wins: 4, podiums: 11, races: 10 },
+    ],
+    { season: 2026, total_races: 10, completed_races: 10, pending_results: false },
+  )
+
+  const resF3 = resolveConfirmedChampionsForSeason({
+    series: "F3",
+    season: 2026,
+    driverStandings: f3Drivers2026,
+    teamStandings: f3Teams2026,
+    currentSeason: 2026,
+  })
+  assert.equal(resF3.isSeasonEnded, true)
+  assert.equal(resF3.driverChampionName, "Ugo Ugochukwu")
+  assert.equal(resF3.constructorChampionName, "Campos Racing")
+  assert.equal(isDriverSeasonChampion("Ugo Ugochukwu", f3Drivers2026.data[0], resF3.driverChampionName), true)
+  assert.equal(isDriverSeasonChampion("Freddie Slater", f3Drivers2026.data[1], resF3.driverChampionName), false)
+  assert.equal(isTeamSeasonChampion("Campos Racing", f3Teams2026.data[0], resF3.constructorChampionName), true)
+  assert.equal(isTeamSeasonChampion("PREMA Racing", f3Teams2026.data[1], resF3.constructorChampionName), false)
+
+  // Desacoplamento F2/F3: validação independente de driverStandings e teamStandings
+  const driversOnly = resolveConfirmedChampionsForSeason({
+    series: "f2",
+    season: 2026,
+    driverStandings: f2Drivers2026,
+    teamStandings: null,
+    currentSeason: 2026,
+  })
+  assert.equal(driversOnly.driverChampionName, "Alexander Dunne")
+  assert.equal(driversOnly.constructorChampionName, null)
+  assert.equal(driversOnly.isSeasonEnded, false)
+
+  const teamsOnly = resolveConfirmedChampionsForSeason({
+    series: "f2",
+    season: 2026,
+    driverStandings: undefined,
+    teamStandings: f2Teams2026,
+    currentSeason: 2026,
+  })
+  assert.equal(teamsOnly.driverChampionName, null)
+  assert.equal(teamsOnly.constructorChampionName, "Campos Racing")
+  assert.equal(teamsOnly.isSeasonEnded, false)
+
+  const driversCompleteTeamsIncomplete = resolveConfirmedChampionsForSeason({
+    series: "f2",
+    season: 2026,
+    driverStandings: f2Drivers2026,
+    teamStandings: makeTeamsStandings(f2Teams2026.data, { season: 2026, total_races: 14, completed_races: 13, pending_results: false }),
+    currentSeason: 2026,
+  })
+  assert.equal(driversCompleteTeamsIncomplete.driverChampionName, "Alexander Dunne")
+  assert.equal(driversCompleteTeamsIncomplete.constructorChampionName, null)
+  assert.equal(driversCompleteTeamsIncomplete.isSeasonEnded, false)
+
+  const teamsCompleteDriversIncomplete = resolveConfirmedChampionsForSeason({
+    series: "f2",
+    season: 2026,
+    driverStandings: makeDriversStandings(f2Drivers2026.data, { season: 2026, total_races: 14, completed_races: 13, pending_results: false }),
+    teamStandings: f2Teams2026,
+    currentSeason: 2026,
+  })
+  assert.equal(teamsCompleteDriversIncomplete.driverChampionName, null)
+  assert.equal(teamsCompleteDriversIncomplete.constructorChampionName, "Campos Racing")
+  assert.equal(teamsCompleteDriversIncomplete.isSeasonEnded, false)
+
+  // Ambas inválidas / inconsistentes: nenhum título confirmado
+  const bothInvalidCases: Array<[string, Standings<DriverStanding> | null | undefined, Standings<TeamStanding> | null | undefined]> = [
+    ["ambas incompletas", makeDriversStandings(f2Drivers2026.data, { season: 2026, total_races: 14, completed_races: 13, pending_results: false }), makeTeamsStandings(f2Teams2026.data, { season: 2026, total_races: 14, completed_races: 13, pending_results: false })],
+    ["ambas com pending_results true", makeDriversStandings(f2Drivers2026.data, { season: 2026, total_races: 14, completed_races: 14, pending_results: true }), makeTeamsStandings(f2Teams2026.data, { season: 2026, total_races: 14, completed_races: 14, pending_results: true })],
+    ["ambas ausentes", undefined, null],
+    ["temporadas divergentes", makeDriversStandings(f2Drivers2026.data, { season: 2025, total_races: 14, completed_races: 14, pending_results: false }), makeTeamsStandings(f2Teams2026.data, { season: 2025, total_races: 14, completed_races: 14, pending_results: false })],
+    ["total_races ausente/zero", makeDriversStandings(f2Drivers2026.data, { season: 2026, total_races: 0, completed_races: 0, pending_results: false }), makeTeamsStandings(f2Teams2026.data, { season: 2026, total_races: 0, completed_races: 0, pending_results: false })],
+    ["pending_results ausente", makeDriversStandings(f2Drivers2026.data, { season: 2026, total_races: 14, completed_races: 14 }), makeTeamsStandings(f2Teams2026.data, { season: 2026, total_races: 14, completed_races: 14 })],
+  ]
+
+  for (const [label, d, t] of bothInvalidCases) {
     const res = resolveConfirmedChampionsForSeason({
-      series: s,
-      season: 2024,
-      driverStandings: f2Drivers,
-      teamStandings: f2Teams,
+      series: "f2",
+      season: 2026,
+      driverStandings: d,
+      teamStandings: t,
       currentSeason: 2026,
     })
-    assert.equal(res.isSeasonEnded, false)
-    assert.equal(res.driverChampionName, null)
-    assert.equal(res.constructorChampionName, null)
+    assert.equal(res.isSeasonEnded, false, `${label} must not end season`)
+    assert.equal(res.driverChampionName, null, `${label} driver must be null`)
+    assert.equal(res.constructorChampionName, null, `${label} constructor must be null`)
   }
 
+  // Isolamento da Home: dashboard.tsx só consome confirmedChampions quando series === "f1"
   const dashSrc = fs.readFileSync(path.resolve(__dirname, "../src/pages/dashboard.tsx"), "utf8")
   const driversPageSrc = fs.readFileSync(path.resolve(__dirname, "../src/pages/drivers.tsx"), "utf8")
   const teamsPageSrc = fs.readFileSync(path.resolve(__dirname, "../src/pages/teams.tsx"), "utf8")
-  assert.match(dashSrc, /resolveConfirmedChampionsForSeason\(\{\s*series,/)
+  assert.match(dashSrc, /series === "f1"\s*\?\s*resolveConfirmedChampionsForSeason/)
   assert.match(driversPageSrc, /resolveConfirmedChampionsForSeason\(\{\s*series,/)
   assert.match(teamsPageSrc, /resolveConfirmedChampionsForSeason\(\{\s*series,/)
 })
