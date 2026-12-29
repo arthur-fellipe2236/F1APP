@@ -78,48 +78,65 @@
       "identity_override": {
         "official_name": "Motor Racing Developments (Brabham)",
         "base": "Chessington, Reino Unido",
-        "engine": "Aguardando ficha técnica primária acessível"
+        "engine": "BMW (especificação detalhada pendente de ficha técnica)"
       },
       "headline": "Motor Racing Developments (Brabham) encerra o Campeonato de Construtores de 1975 na 2ª posição com 54 ponto(s).",
       "sections": {
-        "context": "Temporada de 14 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1975. Motor Racing Developments (Brabham) integrou a classificação oficial de construtores da temporada com pontuação positiva.",
-        "preparation": "A equipe disputou a temporada de 1975 (14 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
-        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1975 aguardam vinculação a ficha técnica primária acessível.",
-        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1975 destacaram-se Carlos Reutemann (37 pts, 1 vitória(s)), Carlos Pace (24 pts, 1 vitória(s)). No balanço oficial da equipe em 1975, somou 54 ponto(s), 2 vitória(s) e 9 pódio(s).",
+        "context": "Na temporada de 1975 (14 etapa(s) no calendário), Motor Racing Developments (Brabham) (sediada em Chessington, Reino Unido) integrou o Campeonato Mundial de Construtores com propulsores BMW, encerrando na 2ª colocação com 54 ponto(s).",
+        "preparation": "A operação de 1975 concentrou-se nas 14 etapa(s) disputadas pela equipe ao longo de um campeonato de 14 Grandes Prêmios, utilizando fornecimento de motores BMW.",
+        "technical": "Fornecedor de motor registrado para 1975: BMW. Especificações detalhadas de chassi, projetistas e evolução aerodinâmica permanecem pendentes de vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "A formação de pilotos da Motor Racing Developments (Brabham) em 1975 contou com Carlos Reutemann (37 pts, 1 vitória(s)); Carlos Pace (24 pts, 1 vitória(s)). Etapa 2 (Autódromo José Carlos Pace): vitória de Carlos Pace (9 ponto(s)). No balanço consolidado da temporada, a equipe registrou 2 vitória(s), 9 pódio(s) e 54 ponto(s).",
         "campaign_highlights": [
           {
-            "gp": "Campeonato de Construtores de 1975",
-            "summary": "2º lugar com 54 ponto(s), 2 vitória(s) e 9 pódio(s) na temporada (14 etapa(s) no calendário)."
+            "round": 2,
+            "gp": "Brazilian Grand Prix",
+            "summary": "Etapa 2 (Autódromo José Carlos Pace): vitória de Carlos Pace (9 ponto(s))."
+          },
+          {
+            "round": 11,
+            "gp": "German Grand Prix",
+            "summary": "Etapa 11 (Nürburgring): vitória de Carlos Reutemann (9 ponto(s))."
+          },
+          {
+            "round": 3,
+            "gp": "South African Grand Prix",
+            "summary": "Etapa 3 (Kyalami): pódio em 2º lugar com Carlos Reutemann (6 ponto(s))."
           }
         ],
-        "legacy": "Motor Racing Developments (Brabham) finalizou a temporada de 1975 na 2ª colocação do Campeonato de Construtores com 54 ponto(s)."
+        "legacy": "A campanha de 1975 consolidou a 2ª posição de Motor Racing Developments (Brabham) entre os construtores (54 ponto(s), 2 vitória(s) e 9 pódio(s)), servindo de referência estatística para a trajetória da equipe na década."
       },
-      "editorial_notes": "Registro em status partial: posição (2º), pontos (54), vitórias (2) e pódios (9) em 1975 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "editorial_notes": "Registro em status partial: posição (2º), pontos (54), vitórias (2), pódios (9), pilotos, sede, fornecedor de motor e destaques de GP em 1975 são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
       "photos": [],
       "sources": [
         {
           "title": "1975 Constructor Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1975/team",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1975 Race Results",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1975/races",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1975 Driver Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1975/drivers",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1975 F1 World Championship",
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/1975-f1-world-championship/",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1975 F1 Results & Entries",
+          "publisher": "OldRacingCars",
+          "url": "https://www.oldracingcars.com/f1/results/1975/",
+          "accessed_at": "2026-12-29"
         }
       ]
     },
@@ -130,48 +147,65 @@
       "identity_override": {
         "official_name": "Bruce McLaren Motor Racing",
         "base": "Colnbrook, Reino Unido",
-        "engine": "Aguardando ficha técnica primária acessível"
+        "engine": "Mercedes (especificação detalhada pendente de ficha técnica)"
       },
       "headline": "Bruce McLaren Motor Racing encerra o Campeonato de Construtores de 1975 na 3ª posição com 53 ponto(s).",
       "sections": {
-        "context": "Temporada de 14 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1975. Bruce McLaren Motor Racing integrou a classificação oficial de construtores da temporada com pontuação positiva.",
-        "preparation": "A equipe disputou a temporada de 1975 (14 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
-        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1975 aguardam vinculação a ficha técnica primária acessível.",
-        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1975 destacaram-se Emerson Fittipaldi (45 pts, 2 vitória(s)), Jochen Mass (20 pts, 1 vitória(s)), Dave Charlton (0 pts, 0 vitória(s)). No balanço oficial da equipe em 1975, somou 53 ponto(s), 3 vitória(s) e 10 pódio(s).",
+        "context": "Na temporada de 1975 (14 etapa(s) no calendário), Bruce McLaren Motor Racing (sediada em Colnbrook, Reino Unido) integrou o Campeonato Mundial de Construtores com propulsores Mercedes, encerrando na 3ª colocação com 53 ponto(s).",
+        "preparation": "A operação de 1975 concentrou-se nas 14 etapa(s) disputadas pela equipe ao longo de um campeonato de 14 Grandes Prêmios, utilizando fornecimento de motores Mercedes.",
+        "technical": "Fornecedor de motor registrado para 1975: Mercedes. Especificações detalhadas de chassi, projetistas e evolução aerodinâmica permanecem pendentes de vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "A formação de pilotos da Bruce McLaren Motor Racing em 1975 contou com Emerson Fittipaldi (45 pts, 2 vitória(s)); Jochen Mass (20 pts, 1 vitória(s)); Dave Charlton (0 pts, 0 vitória(s)). Etapa 1 (Autódromo Juan y Oscar Gálvez): vitória de Emerson Fittipaldi (9 ponto(s)). No balanço consolidado da temporada, a equipe registrou 3 vitória(s), 10 pódio(s) e 53 ponto(s).",
         "campaign_highlights": [
           {
-            "gp": "Campeonato de Construtores de 1975",
-            "summary": "3º lugar com 53 ponto(s), 3 vitória(s) e 10 pódio(s) na temporada (14 etapa(s) no calendário)."
+            "round": 1,
+            "gp": "Argentine Grand Prix",
+            "summary": "Etapa 1 (Autódromo Juan y Oscar Gálvez): vitória de Emerson Fittipaldi (9 ponto(s))."
+          },
+          {
+            "round": 4,
+            "gp": "Spanish Grand Prix",
+            "summary": "Etapa 4 (Circuit de Barcelona-Catalunya): vitória de Jochen Mass (4.5 ponto(s))."
+          },
+          {
+            "round": 10,
+            "gp": "British Grand Prix",
+            "summary": "Etapa 10 (Silverstone Circuit): vitória de Emerson Fittipaldi (9 ponto(s))."
           }
         ],
-        "legacy": "Bruce McLaren Motor Racing finalizou a temporada de 1975 na 3ª colocação do Campeonato de Construtores com 53 ponto(s)."
+        "legacy": "A campanha de 1975 consolidou a 3ª posição de Bruce McLaren Motor Racing entre os construtores (53 ponto(s), 3 vitória(s) e 10 pódio(s)), servindo de referência estatística para a trajetória da equipe na década."
       },
-      "editorial_notes": "Registro em status partial: posição (3º), pontos (53), vitórias (3) e pódios (10) em 1975 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "editorial_notes": "Registro em status partial: posição (3º), pontos (53), vitórias (3), pódios (10), pilotos, sede, fornecedor de motor e destaques de GP em 1975 são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
       "photos": [],
       "sources": [
         {
           "title": "1975 Constructor Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1975/team",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1975 Race Results",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1975/races",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1975 Driver Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1975/drivers",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1975 F1 World Championship",
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/1975-f1-world-championship/",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1975 F1 Results & Entries",
+          "publisher": "OldRacingCars",
+          "url": "https://www.oldracingcars.com/f1/results/1975/",
+          "accessed_at": "2026-12-29"
         }
       ]
     },
@@ -182,48 +216,65 @@
       "identity_override": {
         "official_name": "Hesketh Racing",
         "base": "Easton Neston, Reino Unido",
-        "engine": "Aguardando ficha técnica primária acessível"
+        "engine": "Ford Cosworth (especificação detalhada pendente de ficha técnica)"
       },
       "headline": "Hesketh Racing encerra o Campeonato de Construtores de 1975 na 4ª posição com 33 ponto(s).",
       "sections": {
-        "context": "Temporada de 14 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1975. Hesketh Racing integrou a classificação oficial de construtores da temporada com pontuação positiva.",
-        "preparation": "A equipe disputou a temporada de 1975 (14 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
-        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1975 aguardam vinculação a ficha técnica primária acessível.",
-        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1975 destacaram-se James Hunt (33 pts, 1 vitória(s)), Harald Ertl (0 pts, 0 vitória(s)), Brett Lunger (0 pts, 0 vitória(s)), Torsten Palm (0 pts, 0 vitória(s)). No balanço oficial da equipe em 1975, somou 33 ponto(s), 1 vitória(s) e 4 pódio(s).",
+        "context": "Na temporada de 1975 (14 etapa(s) no calendário), Hesketh Racing (sediada em Easton Neston, Reino Unido) integrou o Campeonato Mundial de Construtores com propulsores Ford Cosworth, encerrando na 4ª colocação com 33 ponto(s).",
+        "preparation": "A operação de 1975 concentrou-se nas 14 etapa(s) disputadas pela equipe ao longo de um campeonato de 14 Grandes Prêmios, utilizando fornecimento de motores Ford Cosworth.",
+        "technical": "Fornecedor de motor registrado para 1975: Ford Cosworth. Especificações detalhadas de chassi, projetistas e evolução aerodinâmica permanecem pendentes de vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "A formação de pilotos da Hesketh Racing em 1975 contou com James Hunt (33 pts, 1 vitória(s)); Torsten Palm (0 pts, 0 vitória(s)); Harald Ertl (0 pts, 0 vitória(s)); Brett Lunger (0 pts, 0 vitória(s)). Etapa 8 (Circuit Park Zandvoort): vitória de James Hunt (9 ponto(s)). No balanço consolidado da temporada, a equipe registrou 1 vitória(s), 4 pódio(s) e 33 ponto(s).",
         "campaign_highlights": [
           {
-            "gp": "Campeonato de Construtores de 1975",
-            "summary": "4º lugar com 33 ponto(s), 1 vitória(s) e 4 pódio(s) na temporada (14 etapa(s) no calendário)."
+            "round": 8,
+            "gp": "Dutch Grand Prix",
+            "summary": "Etapa 8 (Circuit Park Zandvoort): vitória de James Hunt (9 ponto(s))."
+          },
+          {
+            "round": 1,
+            "gp": "Argentine Grand Prix",
+            "summary": "Etapa 1 (Autódromo Juan y Oscar Gálvez): pódio em 2º lugar com James Hunt (6 ponto(s))."
+          },
+          {
+            "round": 9,
+            "gp": "French Grand Prix",
+            "summary": "Etapa 9 (Circuit Paul Ricard): pódio em 2º lugar com James Hunt (6 ponto(s))."
           }
         ],
-        "legacy": "Hesketh Racing finalizou a temporada de 1975 na 4ª colocação do Campeonato de Construtores com 33 ponto(s)."
+        "legacy": "A campanha de 1975 consolidou a 4ª posição de Hesketh Racing entre os construtores (33 ponto(s), 1 vitória(s) e 4 pódio(s)), servindo de referência estatística para a trajetória da equipe na década."
       },
-      "editorial_notes": "Registro em status partial: posição (4º), pontos (33), vitórias (1) e pódios (4) em 1975 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "editorial_notes": "Registro em status partial: posição (4º), pontos (33), vitórias (1), pódios (4), pilotos, sede, fornecedor de motor e destaques de GP em 1975 são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
       "photos": [],
       "sources": [
         {
           "title": "1975 Constructor Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1975/team",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1975 Race Results",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1975/races",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1975 Driver Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1975/drivers",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1975 F1 World Championship",
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/1975-f1-world-championship/",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1975 F1 Results & Entries",
+          "publisher": "OldRacingCars",
+          "url": "https://www.oldracingcars.com/f1/results/1975/",
+          "accessed_at": "2026-12-29"
         }
       ]
     },
@@ -234,48 +285,65 @@
       "identity_override": {
         "official_name": "Tyrrell Racing Organisation",
         "base": "Ockham, Reino Unido",
-        "engine": "Aguardando ficha técnica primária acessível"
+        "engine": "Ford Cosworth (especificação detalhada pendente de ficha técnica)"
       },
       "headline": "Tyrrell Racing Organisation encerra o Campeonato de Construtores de 1975 na 5ª posição com 25 ponto(s).",
       "sections": {
-        "context": "Temporada de 14 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1975. Tyrrell Racing Organisation integrou a classificação oficial de construtores da temporada com pontuação positiva.",
-        "preparation": "A equipe disputou a temporada de 1975 (14 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
-        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1975 aguardam vinculação a ficha técnica primária acessível.",
-        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1975 destacaram-se Jody Scheckter (20 pts, 1 vitória(s)), Patrick Depailler (12 pts, 0 vitória(s)), Jean-Pierre Jabouille (0 pts, 0 vitória(s)), Michel Leclère (0 pts, 0 vitória(s)). No balanço oficial da equipe em 1975, somou 25 ponto(s), 1 vitória(s) e 4 pódio(s).",
+        "context": "Na temporada de 1975 (14 etapa(s) no calendário), Tyrrell Racing Organisation (sediada em Ockham, Reino Unido) integrou o Campeonato Mundial de Construtores com propulsores Ford Cosworth, encerrando na 5ª colocação com 25 ponto(s).",
+        "preparation": "A operação de 1975 concentrou-se nas 14 etapa(s) disputadas pela equipe ao longo de um campeonato de 14 Grandes Prêmios, utilizando fornecimento de motores Ford Cosworth.",
+        "technical": "Fornecedor de motor registrado para 1975: Ford Cosworth. Especificações detalhadas de chassi, projetistas e evolução aerodinâmica permanecem pendentes de vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "A formação de pilotos da Tyrrell Racing Organisation em 1975 contou com Patrick Depailler (12 pts, 0 vitória(s)); Jody Scheckter (20 pts, 1 vitória(s)); Jean-Pierre Jabouille (0 pts, 0 vitória(s)); Michel Leclère (0 pts, 0 vitória(s)). Etapa 3 (Kyalami): vitória de Jody Scheckter (9 ponto(s)). No balanço consolidado da temporada, a equipe registrou 1 vitória(s), 4 pódio(s) e 25 ponto(s).",
         "campaign_highlights": [
           {
-            "gp": "Campeonato de Construtores de 1975",
-            "summary": "5º lugar com 25 ponto(s), 1 vitória(s) e 4 pódio(s) na temporada (14 etapa(s) no calendário)."
+            "round": 3,
+            "gp": "South African Grand Prix",
+            "summary": "Etapa 3 (Kyalami): vitória de Jody Scheckter (9 ponto(s))."
+          },
+          {
+            "round": 6,
+            "gp": "Belgian Grand Prix",
+            "summary": "Etapa 6 (Zolder): pódio em 2º lugar com Jody Scheckter (6 ponto(s))."
+          },
+          {
+            "round": 10,
+            "gp": "British Grand Prix",
+            "summary": "Etapa 10 (Silverstone Circuit): pódio em 3º lugar com Jody Scheckter (4 ponto(s))."
           }
         ],
-        "legacy": "Tyrrell Racing Organisation finalizou a temporada de 1975 na 5ª colocação do Campeonato de Construtores com 25 ponto(s)."
+        "legacy": "A campanha de 1975 consolidou a 5ª posição de Tyrrell Racing Organisation entre os construtores (25 ponto(s), 1 vitória(s) e 4 pódio(s)), servindo de referência estatística para a trajetória da equipe na década."
       },
-      "editorial_notes": "Registro em status partial: posição (5º), pontos (25), vitórias (1) e pódios (4) em 1975 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "editorial_notes": "Registro em status partial: posição (5º), pontos (25), vitórias (1), pódios (4), pilotos, sede, fornecedor de motor e destaques de GP em 1975 são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
       "photos": [],
       "sources": [
         {
           "title": "1975 Constructor Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1975/team",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1975 Race Results",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1975/races",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1975 Driver Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1975/drivers",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1975 F1 World Championship",
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/1975-f1-world-championship/",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1975 F1 Results & Entries",
+          "publisher": "OldRacingCars",
+          "url": "https://www.oldracingcars.com/f1/results/1975/",
+          "accessed_at": "2026-12-29"
         }
       ]
     },
@@ -286,48 +354,65 @@
       "identity_override": {
         "official_name": "Shadow Racing Cars",
         "base": "Northampton, Reino Unido",
-        "engine": "Aguardando ficha técnica primária acessível"
+        "engine": "Ford Cosworth (especificação detalhada pendente de ficha técnica)"
       },
       "headline": "Shadow Racing Cars encerra o Campeonato de Construtores de 1975 na 6ª posição com 9.5 ponto(s).",
       "sections": {
-        "context": "Temporada de 14 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1975. Shadow Racing Cars integrou a classificação oficial de construtores da temporada com pontuação positiva.",
-        "preparation": "A equipe disputou a temporada de 1975 (14 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
-        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1975 aguardam vinculação a ficha técnica primária acessível.",
-        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1975 destacaram-se Tom Pryce (8 pts, 0 vitória(s)), Jean-Pierre Jarier (1.5 pts, 0 vitória(s)). No balanço oficial da equipe em 1975, somou 9.5 ponto(s), 0 vitória(s) e 1 pódio(s).",
+        "context": "Na temporada de 1975 (14 etapa(s) no calendário), Shadow Racing Cars (sediada em Northampton, Reino Unido) integrou o Campeonato Mundial de Construtores com propulsores Ford Cosworth, encerrando na 6ª colocação com 9.5 ponto(s).",
+        "preparation": "A operação de 1975 concentrou-se nas 14 etapa(s) disputadas pela equipe ao longo de um campeonato de 14 Grandes Prêmios, utilizando fornecimento de motores Ford Cosworth.",
+        "technical": "Fornecedor de motor registrado para 1975: Ford Cosworth. Especificações detalhadas de chassi, projetistas e evolução aerodinâmica permanecem pendentes de vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "A formação de pilotos da Shadow Racing Cars em 1975 contou com Tom Pryce (8 pts, 0 vitória(s)); Jean-Pierre Jarier (1.5 pts, 0 vitória(s)). Etapa 12 (Red Bull Ring): pódio em 3º lugar com Tom Pryce (2 ponto(s)). No balanço consolidado da temporada, a equipe registrou 0 vitória(s), 1 pódio(s) e 9.5 ponto(s).",
         "campaign_highlights": [
           {
-            "gp": "Campeonato de Construtores de 1975",
-            "summary": "6º lugar com 9.5 ponto(s), 0 vitória(s) e 1 pódio(s) na temporada (14 etapa(s) no calendário)."
+            "round": 12,
+            "gp": "Austrian Grand Prix",
+            "summary": "Etapa 12 (Red Bull Ring): pódio em 3º lugar com Tom Pryce (2 ponto(s))."
+          },
+          {
+            "round": 4,
+            "gp": "Spanish Grand Prix",
+            "summary": "Etapa 4 (Circuit de Barcelona-Catalunya): melhor resultado na etapa com Jean-Pierre Jarier em 4º lugar (1.5 ponto(s))."
+          },
+          {
+            "round": 11,
+            "gp": "German Grand Prix",
+            "summary": "Etapa 11 (Nürburgring): melhor resultado na etapa com Tom Pryce em 4º lugar (3 ponto(s))."
           }
         ],
-        "legacy": "Shadow Racing Cars finalizou a temporada de 1975 na 6ª colocação do Campeonato de Construtores com 9.5 ponto(s)."
+        "legacy": "A campanha de 1975 consolidou a 6ª posição de Shadow Racing Cars entre os construtores (9.5 ponto(s), 0 vitória(s) e 1 pódio(s)), servindo de referência estatística para a trajetória da equipe na década."
       },
-      "editorial_notes": "Registro em status partial: posição (6º), pontos (9.5), vitórias (0) e pódios (1) em 1975 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "editorial_notes": "Registro em status partial: posição (6º), pontos (9.5), vitórias (0), pódios (1), pilotos, sede, fornecedor de motor e destaques de GP em 1975 são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
       "photos": [],
       "sources": [
         {
           "title": "1975 Constructor Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1975/team",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1975 Race Results",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1975/races",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1975 Driver Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1975/drivers",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1975 F1 World Championship",
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/1975-f1-world-championship/",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1975 F1 Results & Entries",
+          "publisher": "OldRacingCars",
+          "url": "https://www.oldracingcars.com/f1/results/1975/",
+          "accessed_at": "2026-12-29"
         }
       ]
     },
@@ -338,48 +423,65 @@
       "identity_override": {
         "official_name": "Team Lotus",
         "base": "Hethel, Reino Unido",
-        "engine": "Aguardando ficha técnica primária acessível"
+        "engine": "Honda (especificação detalhada pendente de ficha técnica)"
       },
       "headline": "Team Lotus encerra o Campeonato de Construtores de 1975 na 7ª posição com 9 ponto(s).",
       "sections": {
-        "context": "Temporada de 14 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1975. Team Lotus integrou a classificação oficial de construtores da temporada com pontuação positiva.",
-        "preparation": "A equipe disputou a temporada de 1975 (14 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
-        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1975 aguardam vinculação a ficha técnica primária acessível.",
-        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1975 destacaram-se Ronnie Peterson (6 pts, 0 vitória(s)), Jacky Ickx (3 pts, 0 vitória(s)), Guy Tunmer (0 pts, 0 vitória(s)), Brian Henton (0 pts, 0 vitória(s)). No balanço oficial da equipe em 1975, somou 9 ponto(s), 0 vitória(s) e 1 pódio(s).",
+        "context": "Na temporada de 1975 (14 etapa(s) no calendário), Team Lotus (sediada em Hethel, Reino Unido) integrou o Campeonato Mundial de Construtores com propulsores Honda, encerrando na 7ª colocação com 9 ponto(s).",
+        "preparation": "A operação de 1975 concentrou-se nas 14 etapa(s) disputadas pela equipe ao longo de um campeonato de 14 Grandes Prêmios, utilizando fornecimento de motores Honda.",
+        "technical": "Fornecedor de motor registrado para 1975: Honda. Especificações detalhadas de chassi, projetistas e evolução aerodinâmica permanecem pendentes de vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "A formação de pilotos da Team Lotus em 1975 contou com Jacky Ickx (3 pts, 0 vitória(s)); Ronnie Peterson (6 pts, 0 vitória(s)); Guy Tunmer (0 pts, 0 vitória(s)); Brian Henton (0 pts, 0 vitória(s)); Jim Crawford (0 pts, 0 vitória(s)); Eddie Keizan (0 pts, 0 vitória(s)). Etapa 4 (Circuit de Barcelona-Catalunya): pódio em 2º lugar com Jacky Ickx (3 ponto(s)). No balanço consolidado da temporada, a equipe registrou 0 vitória(s), 1 pódio(s) e 9 ponto(s).",
         "campaign_highlights": [
           {
-            "gp": "Campeonato de Construtores de 1975",
-            "summary": "7º lugar com 9 ponto(s), 0 vitória(s) e 1 pódio(s) na temporada (14 etapa(s) no calendário)."
+            "round": 4,
+            "gp": "Spanish Grand Prix",
+            "summary": "Etapa 4 (Circuit de Barcelona-Catalunya): pódio em 2º lugar com Jacky Ickx (3 ponto(s))."
+          },
+          {
+            "round": 5,
+            "gp": "Monaco Grand Prix",
+            "summary": "Etapa 5 (Circuit de Monaco): melhor resultado na etapa com Ronnie Peterson em 4º lugar (3 ponto(s))."
+          },
+          {
+            "round": 12,
+            "gp": "Austrian Grand Prix",
+            "summary": "Etapa 12 (Red Bull Ring): melhor resultado na etapa com Ronnie Peterson em 5º lugar (1 ponto(s))."
           }
         ],
-        "legacy": "Team Lotus finalizou a temporada de 1975 na 7ª colocação do Campeonato de Construtores com 9 ponto(s)."
+        "legacy": "A campanha de 1975 consolidou a 7ª posição de Team Lotus entre os construtores (9 ponto(s), 0 vitória(s) e 1 pódio(s)), servindo de referência estatística para a trajetória da equipe na década."
       },
-      "editorial_notes": "Registro em status partial: posição (7º), pontos (9), vitórias (0) e pódios (1) em 1975 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "editorial_notes": "Registro em status partial: posição (7º), pontos (9), vitórias (0), pódios (1), pilotos, sede, fornecedor de motor e destaques de GP em 1975 são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
       "photos": [],
       "sources": [
         {
           "title": "1975 Constructor Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1975/team",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1975 Race Results",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1975/races",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1975 Driver Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1975/drivers",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1975 F1 World Championship",
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/1975-f1-world-championship/",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1975 F1 Results & Entries",
+          "publisher": "OldRacingCars",
+          "url": "https://www.oldracingcars.com/f1/results/1975/",
+          "accessed_at": "2026-12-29"
         }
       ]
     },
@@ -390,48 +492,65 @@
       "identity_override": {
         "official_name": "March Engineering",
         "base": "Bicester, Reino Unido",
-        "engine": "Aguardando ficha técnica primária acessível"
+        "engine": "Judd (especificação detalhada pendente de ficha técnica)"
       },
       "headline": "March Engineering encerra o Campeonato de Construtores de 1975 na 8ª posição com 7.5 ponto(s).",
       "sections": {
-        "context": "Temporada de 14 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1975. March Engineering integrou a classificação oficial de construtores da temporada com pontuação positiva.",
-        "preparation": "A equipe disputou a temporada de 1975 (14 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
-        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1975 aguardam vinculação a ficha técnica primária acessível.",
-        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1975 destacaram-se Vittorio Brambilla (6.5 pts, 1 vitória(s)), Mark Donohue (4 pts, 0 vitória(s)), Hans-Joachim Stuck (0 pts, 0 vitória(s)). No balanço oficial da equipe em 1975, somou 7.5 ponto(s), 1 vitória(s) e 1 pódio(s).",
+        "context": "Na temporada de 1975 (14 etapa(s) no calendário), March Engineering (sediada em Bicester, Reino Unido) integrou o Campeonato Mundial de Construtores com propulsores Judd, encerrando na 8ª colocação com 7.5 ponto(s).",
+        "preparation": "A operação de 1975 concentrou-se nas 14 etapa(s) disputadas pela equipe ao longo de um campeonato de 14 Grandes Prêmios, utilizando fornecimento de motores Judd.",
+        "technical": "Fornecedor de motor registrado para 1975: Judd. Especificações detalhadas de chassi, projetistas e evolução aerodinâmica permanecem pendentes de vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "A formação de pilotos da March Engineering em 1975 contou com Vittorio Brambilla (6.5 pts, 1 vitória(s)); Lella Lombardi; Mark Donohue (4 pts, 0 vitória(s)); Hans-Joachim Stuck (0 pts, 0 vitória(s)). Etapa 12 (Red Bull Ring): vitória de Vittorio Brambilla (4.5 ponto(s)). No balanço consolidado da temporada, a equipe registrou 1 vitória(s), 1 pódio(s) e 7.5 ponto(s).",
         "campaign_highlights": [
           {
-            "gp": "Campeonato de Construtores de 1975",
-            "summary": "8º lugar com 7.5 ponto(s), 1 vitória(s) e 1 pódio(s) na temporada (14 etapa(s) no calendário)."
+            "round": 12,
+            "gp": "Austrian Grand Prix",
+            "summary": "Etapa 12 (Red Bull Ring): vitória de Vittorio Brambilla (4.5 ponto(s))."
+          },
+          {
+            "round": 4,
+            "gp": "Spanish Grand Prix",
+            "summary": "Etapa 4 (Circuit de Barcelona-Catalunya): melhor resultado na etapa com Vittorio Brambilla em 5º lugar (1 ponto(s))."
+          },
+          {
+            "round": 10,
+            "gp": "British Grand Prix",
+            "summary": "Etapa 10 (Silverstone Circuit): melhor resultado na etapa com Mark Donohue em 5º lugar (2 ponto(s))."
           }
         ],
-        "legacy": "March Engineering finalizou a temporada de 1975 na 8ª colocação do Campeonato de Construtores com 7.5 ponto(s)."
+        "legacy": "A campanha de 1975 consolidou a 8ª posição de March Engineering entre os construtores (7.5 ponto(s), 1 vitória(s) e 1 pódio(s)), servindo de referência estatística para a trajetória da equipe na década."
       },
-      "editorial_notes": "Registro em status partial: posição (8º), pontos (7.5), vitórias (1) e pódios (1) em 1975 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "editorial_notes": "Registro em status partial: posição (8º), pontos (7.5), vitórias (1), pódios (1), pilotos, sede, fornecedor de motor e destaques de GP em 1975 são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
       "photos": [],
       "sources": [
         {
           "title": "1975 Constructor Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1975/team",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1975 Race Results",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1975/races",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1975 Driver Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1975/drivers",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1975 F1 World Championship",
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/1975-f1-world-championship/",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1975 F1 Results & Entries",
+          "publisher": "OldRacingCars",
+          "url": "https://www.oldracingcars.com/f1/results/1975/",
+          "accessed_at": "2026-12-29"
         }
       ]
     },
@@ -442,48 +561,60 @@
       "identity_override": {
         "official_name": "Frank Williams Racing Cars",
         "base": "Reading, Reino Unido",
-        "engine": "Aguardando ficha técnica primária acessível"
+        "engine": "Mercedes (especificação detalhada pendente de ficha técnica)"
       },
       "headline": "Frank Williams Racing Cars encerra o Campeonato de Construtores de 1975 na 9ª posição com 6 ponto(s).",
       "sections": {
-        "context": "Temporada de 14 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1975. Frank Williams Racing Cars integrou a classificação oficial de construtores da temporada com pontuação positiva.",
-        "preparation": "A equipe disputou a temporada de 1975 (14 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
-        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1975 aguardam vinculação a ficha técnica primária acessível.",
-        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1975 destacaram-se Jacques Laffite (6 pts, 0 vitória(s)), Lella Lombardi (0.5 pts, 0 vitória(s)), Ian Scheckter (0 pts, 0 vitória(s)), François Migault (0 pts, 0 vitória(s)). No balanço oficial da equipe em 1975, somou 6 ponto(s), 0 vitória(s) e 1 pódio(s).",
+        "context": "Na temporada de 1975 (14 etapa(s) no calendário), Frank Williams Racing Cars (sediada em Reading, Reino Unido) integrou o Campeonato Mundial de Construtores com propulsores Mercedes, encerrando na 9ª colocação com 6 ponto(s).",
+        "preparation": "A operação de 1975 concentrou-se nas 13 etapa(s) disputadas pela equipe ao longo de um campeonato de 14 Grandes Prêmios, utilizando fornecimento de motores Mercedes.",
+        "technical": "Fornecedor de motor registrado para 1975: Mercedes. Especificações detalhadas de chassi, projetistas e evolução aerodinâmica permanecem pendentes de vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "A formação de pilotos da Frank Williams Racing Cars em 1975 contou com Tony Brise; Jacques Laffite (6 pts, 0 vitória(s)); Lella Lombardi (0.5 pts, 0 vitória(s)); Ian Scheckter (0 pts, 0 vitória(s)); François Migault (0 pts, 0 vitória(s)); Renzo Zorzi (0 pts, 0 vitória(s)); Damien Magee (0 pts, 0 vitória(s)); Jo Vonlanthen (0 pts, 0 vitória(s)); Ian Ashley (0 pts, 0 vitória(s)). Etapa 11 (Nürburgring): pódio em 2º lugar com Jacques Laffite (6 ponto(s)). No balanço consolidado da temporada, a equipe registrou 0 vitória(s), 1 pódio(s) e 6 ponto(s).",
         "campaign_highlights": [
           {
-            "gp": "Campeonato de Construtores de 1975",
-            "summary": "9º lugar com 6 ponto(s), 0 vitória(s) e 1 pódio(s) na temporada (14 etapa(s) no calendário)."
+            "round": 11,
+            "gp": "German Grand Prix",
+            "summary": "Etapa 11 (Nürburgring): pódio em 2º lugar com Jacques Laffite (6 ponto(s))."
+          },
+          {
+            "round": 4,
+            "gp": "Spanish Grand Prix",
+            "summary": "Etapa 4 (Circuit de Barcelona-Catalunya): melhor resultado na etapa com Tony Brise em 7º lugar."
           }
         ],
-        "legacy": "Frank Williams Racing Cars finalizou a temporada de 1975 na 9ª colocação do Campeonato de Construtores com 6 ponto(s)."
+        "legacy": "A campanha de 1975 consolidou a 9ª posição de Frank Williams Racing Cars entre os construtores (6 ponto(s), 0 vitória(s) e 1 pódio(s)), servindo de referência estatística para a trajetória da equipe na década."
       },
-      "editorial_notes": "Registro em status partial: posição (9º), pontos (6), vitórias (0) e pódios (1) em 1975 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "editorial_notes": "Registro em status partial: posição (9º), pontos (6), vitórias (0), pódios (1), pilotos, sede, fornecedor de motor e destaques de GP em 1975 são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
       "photos": [],
       "sources": [
         {
           "title": "1975 Constructor Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1975/team",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1975 Race Results",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1975/races",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1975 Driver Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1975/drivers",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1975 F1 World Championship",
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/1975-f1-world-championship/",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1975 F1 Results & Entries",
+          "publisher": "OldRacingCars",
+          "url": "https://www.oldracingcars.com/f1/results/1975/",
+          "accessed_at": "2026-12-29"
         }
       ]
     },
@@ -494,48 +625,65 @@
       "identity_override": {
         "official_name": "Vel’s Parnelli Jones Racing",
         "base": "Torrance, EUA",
-        "engine": "Aguardando ficha técnica primária acessível"
+        "engine": "Ford Cosworth (especificação detalhada pendente de ficha técnica)"
       },
       "headline": "Vel’s Parnelli Jones Racing encerra o Campeonato de Construtores de 1975 na 10ª posição com 5 ponto(s).",
       "sections": {
-        "context": "Temporada de 14 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1975. Vel’s Parnelli Jones Racing integrou a classificação oficial de construtores da temporada com pontuação positiva.",
-        "preparation": "A equipe disputou a temporada de 1975 (14 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
-        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1975 aguardam vinculação a ficha técnica primária acessível.",
-        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1975 destacaram-se Mario Andretti (5 pts, 0 vitória(s)). No balanço oficial da equipe em 1975, somou 5 ponto(s), 0 vitória(s) e 0 pódio(s).",
+        "context": "Na temporada de 1975 (14 etapa(s) no calendário), Vel’s Parnelli Jones Racing (sediada em Torrance, EUA) integrou o Campeonato Mundial de Construtores com propulsores Ford Cosworth, encerrando na 10ª colocação com 5 ponto(s).",
+        "preparation": "A operação de 1975 concentrou-se nas 12 etapa(s) disputadas pela equipe ao longo de um campeonato de 14 Grandes Prêmios, utilizando fornecimento de motores Ford Cosworth.",
+        "technical": "Fornecedor de motor registrado para 1975: Ford Cosworth. Especificações detalhadas de chassi, projetistas e evolução aerodinâmica permanecem pendentes de vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "A formação de pilotos da Vel’s Parnelli Jones Racing em 1975 contou com Mario Andretti (5 pts, 0 vitória(s)). Etapa 7 (Scandinavian Raceway): melhor resultado na etapa com Mario Andretti em 4º lugar (3 ponto(s)). No balanço consolidado da temporada, a equipe registrou 0 vitória(s), 0 pódio(s) e 5 ponto(s).",
         "campaign_highlights": [
           {
-            "gp": "Campeonato de Construtores de 1975",
-            "summary": "10º lugar com 5 ponto(s), 0 vitória(s) e 0 pódio(s) na temporada (14 etapa(s) no calendário)."
+            "round": 7,
+            "gp": "Swedish Grand Prix",
+            "summary": "Etapa 7 (Scandinavian Raceway): melhor resultado na etapa com Mario Andretti em 4º lugar (3 ponto(s))."
+          },
+          {
+            "round": 9,
+            "gp": "French Grand Prix",
+            "summary": "Etapa 9 (Circuit Paul Ricard): melhor resultado na etapa com Mario Andretti em 5º lugar (2 ponto(s))."
+          },
+          {
+            "round": 2,
+            "gp": "Brazilian Grand Prix",
+            "summary": "Etapa 2 (Autódromo José Carlos Pace): melhor resultado na etapa com Mario Andretti em 7º lugar."
           }
         ],
-        "legacy": "Vel’s Parnelli Jones Racing finalizou a temporada de 1975 na 10ª colocação do Campeonato de Construtores com 5 ponto(s)."
+        "legacy": "A campanha de 1975 consolidou a 10ª posição de Vel’s Parnelli Jones Racing entre os construtores (5 ponto(s), 0 vitória(s) e 0 pódio(s)), servindo de referência estatística para a trajetória da equipe na década."
       },
-      "editorial_notes": "Registro em status partial: posição (10º), pontos (5), vitórias (0) e pódios (0) em 1975 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "editorial_notes": "Registro em status partial: posição (10º), pontos (5), vitórias (0), pódios (0), pilotos, sede, fornecedor de motor e destaques de GP em 1975 são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
       "photos": [],
       "sources": [
         {
           "title": "1975 Constructor Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1975/team",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1975 Race Results",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1975/races",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1975 Driver Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1975/drivers",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1975 F1 World Championship",
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/1975-f1-world-championship/",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1975 F1 Results & Entries",
+          "publisher": "OldRacingCars",
+          "url": "https://www.oldracingcars.com/f1/results/1975/",
+          "accessed_at": "2026-12-29"
         }
       ]
     },
@@ -546,48 +694,65 @@
       "identity_override": {
         "official_name": "Embassy Racing With Graham Hill",
         "base": "Reino Unido",
-        "engine": "Aguardando ficha técnica primária acessível"
+        "engine": "Ford Cosworth (especificação detalhada pendente de ficha técnica)"
       },
       "headline": "Embassy Racing With Graham Hill encerra o Campeonato de Construtores de 1975 na 11ª posição com 3 ponto(s).",
       "sections": {
-        "context": "Temporada de 14 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1975. Embassy Racing With Graham Hill integrou a classificação oficial de construtores da temporada com pontuação positiva.",
-        "preparation": "A equipe disputou a temporada de 1975 (14 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
-        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1975 aguardam vinculação a ficha técnica primária acessível.",
-        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1975 destacaram-se Alan Jones (2 pts, 0 vitória(s)), Tony Brise (1 pts, 0 vitória(s)), Rolf Stommelen (0 pts, 0 vitória(s)), Vern Schuppan (0 pts, 0 vitória(s)). No balanço oficial da equipe em 1975, somou 3 ponto(s), 0 vitória(s) e 0 pódio(s).",
+        "context": "Na temporada de 1975 (14 etapa(s) no calendário), Embassy Racing With Graham Hill (sediada em Reino Unido) integrou o Campeonato Mundial de Construtores com propulsores Ford Cosworth, encerrando na 11ª colocação com 3 ponto(s).",
+        "preparation": "A operação de 1975 concentrou-se nas 10 etapa(s) disputadas pela equipe ao longo de um campeonato de 14 Grandes Prêmios, utilizando fornecimento de motores Ford Cosworth.",
+        "technical": "Fornecedor de motor registrado para 1975: Ford Cosworth. Especificações detalhadas de chassi, projetistas e evolução aerodinâmica permanecem pendentes de vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "A formação de pilotos da Embassy Racing With Graham Hill em 1975 contou com Rolf Stommelen (0 pts, 0 vitória(s)); Tony Brise (1 pts, 0 vitória(s)); Alan Jones (2 pts, 0 vitória(s)); Vern Schuppan (0 pts, 0 vitória(s)). Etapa 11 (Nürburgring): melhor resultado na etapa com Alan Jones em 5º lugar (2 ponto(s)). No balanço consolidado da temporada, a equipe registrou 0 vitória(s), 0 pódio(s) e 3 ponto(s).",
         "campaign_highlights": [
           {
-            "gp": "Campeonato de Construtores de 1975",
-            "summary": "11º lugar com 3 ponto(s), 0 vitória(s) e 0 pódio(s) na temporada (14 etapa(s) no calendário)."
+            "round": 11,
+            "gp": "German Grand Prix",
+            "summary": "Etapa 11 (Nürburgring): melhor resultado na etapa com Alan Jones em 5º lugar (2 ponto(s))."
+          },
+          {
+            "round": 7,
+            "gp": "Swedish Grand Prix",
+            "summary": "Etapa 7 (Scandinavian Raceway): melhor resultado na etapa com Tony Brise em 6º lugar (1 ponto(s))."
+          },
+          {
+            "round": 3,
+            "gp": "South African Grand Prix",
+            "summary": "Etapa 3 (Kyalami): melhor resultado na etapa com Rolf Stommelen em 7º lugar."
           }
         ],
-        "legacy": "Embassy Racing With Graham Hill finalizou a temporada de 1975 na 11ª colocação do Campeonato de Construtores com 3 ponto(s)."
+        "legacy": "A campanha de 1975 consolidou a 11ª posição de Embassy Racing With Graham Hill entre os construtores (3 ponto(s), 0 vitória(s) e 0 pódio(s)), servindo de referência estatística para a trajetória da equipe na década."
       },
-      "editorial_notes": "Registro em status partial: posição (11º), pontos (3), vitórias (0) e pódios (0) em 1975 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "editorial_notes": "Registro em status partial: posição (11º), pontos (3), vitórias (0), pódios (0), pilotos, sede, fornecedor de motor e destaques de GP em 1975 são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
       "photos": [],
       "sources": [
         {
           "title": "1975 Constructor Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1975/team",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1975 Race Results",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1975/races",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1975 Driver Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1975/drivers",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1975 F1 World Championship",
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/1975-f1-world-championship/",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1975 F1 Results & Entries",
+          "publisher": "OldRacingCars",
+          "url": "https://www.oldracingcars.com/f1/results/1975/",
+          "accessed_at": "2026-12-29"
         }
       ]
     },
@@ -598,48 +763,65 @@
       "identity_override": {
         "official_name": "Penske Cars",
         "base": "Poole, Reino Unido / Reading, EUA",
-        "engine": "Aguardando ficha técnica primária acessível"
+        "engine": "Ford Cosworth (especificação detalhada pendente de ficha técnica)"
       },
       "headline": "Penske Cars encerra o Campeonato de Construtores de 1975 na 12ª posição com 2 ponto(s).",
       "sections": {
-        "context": "Temporada de 14 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1975. Penske Cars integrou a classificação oficial de construtores da temporada com pontuação positiva.",
-        "preparation": "A equipe disputou a temporada de 1975 (14 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
-        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1975 aguardam vinculação a ficha técnica primária acessível.",
-        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1975 destacaram-se John Watson (0 pts, 0 vitória(s)). No balanço oficial da equipe em 1975, somou 2 ponto(s), 0 vitória(s) e 0 pódio(s).",
+        "context": "Na temporada de 1975 (14 etapa(s) no calendário), Penske Cars (sediada em Poole, Reino Unido / Reading, EUA) integrou o Campeonato Mundial de Construtores com propulsores Ford Cosworth, encerrando na 12ª colocação com 2 ponto(s).",
+        "preparation": "A operação de 1975 concentrou-se nas 10 etapa(s) disputadas pela equipe ao longo de um campeonato de 14 Grandes Prêmios, utilizando fornecimento de motores Ford Cosworth.",
+        "technical": "Fornecedor de motor registrado para 1975: Ford Cosworth. Especificações detalhadas de chassi, projetistas e evolução aerodinâmica permanecem pendentes de vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "A formação de pilotos da Penske Cars em 1975 contou com Mark Donohue; John Watson (0 pts, 0 vitória(s)). Etapa 7 (Scandinavian Raceway): melhor resultado na etapa com Mark Donohue em 5º lugar (2 ponto(s)). No balanço consolidado da temporada, a equipe registrou 0 vitória(s), 0 pódio(s) e 2 ponto(s).",
         "campaign_highlights": [
           {
-            "gp": "Campeonato de Construtores de 1975",
-            "summary": "12º lugar com 2 ponto(s), 0 vitória(s) e 0 pódio(s) na temporada (14 etapa(s) no calendário)."
+            "round": 7,
+            "gp": "Swedish Grand Prix",
+            "summary": "Etapa 7 (Scandinavian Raceway): melhor resultado na etapa com Mark Donohue em 5º lugar (2 ponto(s))."
+          },
+          {
+            "round": 1,
+            "gp": "Argentine Grand Prix",
+            "summary": "Etapa 1 (Autódromo Juan y Oscar Gálvez): melhor resultado na etapa com Mark Donohue em 7º lugar."
+          },
+          {
+            "round": 3,
+            "gp": "South African Grand Prix",
+            "summary": "Etapa 3 (Kyalami): melhor resultado na etapa com Mark Donohue em 8º lugar."
           }
         ],
-        "legacy": "Penske Cars finalizou a temporada de 1975 na 12ª colocação do Campeonato de Construtores com 2 ponto(s)."
+        "legacy": "A campanha de 1975 consolidou a 12ª posição de Penske Cars entre os construtores (2 ponto(s), 0 vitória(s) e 0 pódio(s)), servindo de referência estatística para a trajetória da equipe na década."
       },
-      "editorial_notes": "Registro em status partial: posição (12º), pontos (2), vitórias (0) e pódios (0) em 1975 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "editorial_notes": "Registro em status partial: posição (12º), pontos (2), vitórias (0), pódios (0), pilotos, sede, fornecedor de motor e destaques de GP em 1975 são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
       "photos": [],
       "sources": [
         {
           "title": "1975 Constructor Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1975/team",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1975 Race Results",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1975/races",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1975 Driver Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1975/drivers",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1975 F1 World Championship",
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/1975-f1-world-championship/",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1975 F1 Results & Entries",
+          "publisher": "OldRacingCars",
+          "url": "https://www.oldracingcars.com/f1/results/1975/",
+          "accessed_at": "2026-12-29"
         }
       ]
     },
@@ -650,48 +832,60 @@
       "identity_override": {
         "official_name": "Team Ensign",
         "base": "Walsall, Reino Unido",
-        "engine": "Aguardando ficha técnica primária acessível"
+        "engine": "Ford Cosworth (especificação detalhada pendente de ficha técnica)"
       },
       "headline": "Team Ensign encerra o Campeonato de Construtores de 1975 na 13ª posição com 1 ponto(s).",
       "sections": {
-        "context": "Temporada de 14 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1975. Team Ensign integrou a classificação oficial de construtores da temporada com pontuação positiva.",
-        "preparation": "A equipe disputou a temporada de 1975 (14 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
-        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1975 aguardam vinculação a ficha técnica primária acessível.",
-        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1975 destacaram-se Gijs van Lennep (1 pts, 0 vitória(s)), Chris Amon (0 pts, 0 vitória(s)), Roelof Wunderink (0 pts, 0 vitória(s)). No balanço oficial da equipe em 1975, somou 1 ponto(s), 0 vitória(s) e 0 pódio(s).",
+        "context": "Na temporada de 1975 (14 etapa(s) no calendário), Team Ensign (sediada em Walsall, Reino Unido) integrou o Campeonato Mundial de Construtores com propulsores Ford Cosworth, encerrando na 13ª colocação com 1 ponto(s).",
+        "preparation": "A operação de 1975 concentrou-se nas 7 etapa(s) disputadas pela equipe ao longo de um campeonato de 14 Grandes Prêmios, utilizando fornecimento de motores Ford Cosworth.",
+        "technical": "Fornecedor de motor registrado para 1975: Ford Cosworth. Especificações detalhadas de chassi, projetistas e evolução aerodinâmica permanecem pendentes de vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "A formação de pilotos da Team Ensign em 1975 contou com Gijs van Lennep (1 pts, 0 vitória(s)); Chris Amon (0 pts, 0 vitória(s)); Roelof Wunderink (0 pts, 0 vitória(s)). Etapa 11 (Nürburgring): melhor resultado na etapa com Gijs van Lennep em 6º lugar (1 ponto(s)). No balanço consolidado da temporada, a equipe registrou 0 vitória(s), 0 pódio(s) e 1 ponto(s).",
         "campaign_highlights": [
           {
-            "gp": "Campeonato de Construtores de 1975",
-            "summary": "13º lugar com 1 ponto(s), 0 vitória(s) e 0 pódio(s) na temporada (14 etapa(s) no calendário)."
+            "round": 11,
+            "gp": "German Grand Prix",
+            "summary": "Etapa 11 (Nürburgring): melhor resultado na etapa com Gijs van Lennep em 6º lugar (1 ponto(s))."
+          },
+          {
+            "round": 8,
+            "gp": "Dutch Grand Prix",
+            "summary": "Etapa 8 (Circuit Park Zandvoort): melhor resultado na etapa com Gijs van Lennep em 10º lugar."
           }
         ],
-        "legacy": "Team Ensign finalizou a temporada de 1975 na 13ª colocação do Campeonato de Construtores com 1 ponto(s)."
+        "legacy": "A campanha de 1975 consolidou a 13ª posição de Team Ensign entre os construtores (1 ponto(s), 0 vitória(s) e 0 pódio(s)), servindo de referência estatística para a trajetória da equipe na década."
       },
-      "editorial_notes": "Registro em status partial: posição (13º), pontos (1), vitórias (0) e pódios (0) em 1975 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "editorial_notes": "Registro em status partial: posição (13º), pontos (1), vitórias (0), pódios (0), pilotos, sede, fornecedor de motor e destaques de GP em 1975 são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
       "photos": [],
       "sources": [
         {
           "title": "1975 Constructor Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1975/team",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1975 Race Results",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1975/races",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1975 Driver Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1975/drivers",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1975 F1 World Championship",
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/1975-f1-world-championship/",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1975 F1 Results & Entries",
+          "publisher": "OldRacingCars",
+          "url": "https://www.oldracingcars.com/f1/results/1975/",
+          "accessed_at": "2026-12-29"
         }
       ]
     },
@@ -702,23 +896,34 @@
       "identity_override": {
         "official_name": "Surtees Racing Organisation",
         "base": "Aguardando ficha técnica primária acessível",
-        "engine": "Aguardando ficha técnica primária acessível"
+        "engine": "Ford Cosworth (especificação detalhada pendente de ficha técnica)"
       },
       "headline": "Surtees Racing Organisation participa do Campeonato de Construtores de 1975 com 11 etapa(s) registrada(s) e 0 pontos.",
       "sections": {
-        "context": "Integrante da classificação do Campeonato de Construtores de 1975, Surtees Racing Organisation figurou entre os construtores registrados na temporada sem somar pontos no campeonato.",
-        "preparation": "A equipe registrou participação em 11 etapa(s) do calendário de 1975.",
-        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1975 aguardam vinculação a ficha técnica primária acessível.",
-        "drivers_and_episodes": "Entre os pilotos associados à equipe na temporada de 1975 constam Dave Morgan. No balanço oficial de equipes de 1975, encerrou na 14ª posição com 0 pontos, 0 vitória(s) e 0 pódio(s).",
+        "context": "Na temporada de 1975 (14 etapa(s) no calendário), Surtees Racing Organisation (sediada em Aguardando ficha técnica primária acessível) figurou na tabela oficial de construtores com propulsores Ford Cosworth, concluindo a campanha na 14ª posição sem somar pontos.",
+        "preparation": "A operação de 1975 concentrou-se nas 11 etapa(s) disputadas pela equipe ao longo de um campeonato de 14 Grandes Prêmios, utilizando fornecimento de motores Ford Cosworth.",
+        "technical": "Fornecedor de motor registrado para 1975: Ford Cosworth. Especificações detalhadas de chassi, projetistas e evolução aerodinâmica permanecem pendentes de vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "A formação de pilotos da Surtees Racing Organisation em 1975 contou com John Watson; Dave Morgan (0 pts, 0 vitória(s)). Etapa 4 (Circuit de Barcelona-Catalunya): melhor resultado na etapa com John Watson em 8º lugar. No balanço consolidado da temporada, a equipe registrou 0 vitória(s), 0 pódio(s) e 0 ponto(s).",
         "campaign_highlights": [
           {
-            "gp": "Campeonato de Construtores de 1975",
-            "summary": "14º lugar na classificação da temporada com 0 pontos em 11 etapa(s) registrada(s)."
+            "round": 4,
+            "gp": "Spanish Grand Prix",
+            "summary": "Etapa 4 (Circuit de Barcelona-Catalunya): melhor resultado na etapa com John Watson em 8º lugar."
+          },
+          {
+            "round": 2,
+            "gp": "Brazilian Grand Prix",
+            "summary": "Etapa 2 (Autódromo José Carlos Pace): melhor resultado na etapa com John Watson em 10º lugar."
+          },
+          {
+            "round": 6,
+            "gp": "Belgian Grand Prix",
+            "summary": "Etapa 6 (Zolder): melhor resultado na etapa com John Watson em 10º lugar."
           }
         ],
-        "legacy": "Participação registrada na tabela de classificação de construtores de 1975 sem pontuação positiva."
+        "legacy": "Embora sem pontuação positiva em 1975 (14º em 11 etapa(s)), a participação de Surtees Racing Organisation permanece documentada na tabela oficial de construtores da temporada."
       },
-      "editorial_notes": "Registro em status partial (0 pontos): posição (14º), participação em 11 etapa(s) e presença na tabela de classificação de 1975 são comprovadas pelas fontes citadas; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "editorial_notes": "Registro em status partial: posição (14º), pontos (0), vitórias (0), pódios (0), pilotos, sede, fornecedor de motor e destaques de GP em 1975 são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
       "photos": [],
       "sources": [
         {
@@ -743,6 +948,12 @@
           "title": "1975 F1 World Championship",
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/1975-f1-world-championship/",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1975 F1 Results & Entries",
+          "publisher": "OldRacingCars",
+          "url": "https://www.oldracingcars.com/f1/results/1975/",
           "accessed_at": "2026-12-29"
         }
       ]
@@ -754,23 +965,24 @@
       "identity_override": {
         "official_name": "Stanley BRM",
         "base": "Aguardando ficha técnica primária acessível",
-        "engine": "Aguardando ficha técnica primária acessível"
+        "engine": "BRM (especificação detalhada pendente de ficha técnica)"
       },
       "headline": "Stanley BRM participa do Campeonato de Construtores de 1975 com 10 etapa(s) registrada(s) e 0 pontos.",
       "sections": {
-        "context": "Integrante da classificação do Campeonato de Construtores de 1975, Stanley BRM figurou entre os construtores registrados na temporada sem somar pontos no campeonato.",
-        "preparation": "A equipe registrou participação em 10 etapa(s) do calendário de 1975.",
-        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1975 aguardam vinculação a ficha técnica primária acessível.",
-        "drivers_and_episodes": "Entre os pilotos associados à equipe na temporada de 1975 constam Bob Evans, Mike Wilds. No balanço oficial de equipes de 1975, encerrou na 15ª posição com 0 pontos, 0 vitória(s) e 0 pódio(s).",
+        "context": "Na temporada de 1975 (14 etapa(s) no calendário), Stanley BRM (sediada em Aguardando ficha técnica primária acessível) figurou na tabela oficial de construtores com propulsores BRM, concluindo a campanha na 15ª posição sem somar pontos.",
+        "preparation": "A operação de 1975 concentrou-se nas 10 etapa(s) disputadas pela equipe ao longo de um campeonato de 14 Grandes Prêmios, utilizando fornecimento de motores BRM.",
+        "technical": "Fornecedor de motor registrado para 1975: BRM. Especificações detalhadas de chassi, projetistas e evolução aerodinâmica permanecem pendentes de vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "A formação de pilotos da Stanley BRM em 1975 contou com Bob Evans (0 pts, 0 vitória(s)); Mike Wilds (0 pts, 0 vitória(s)). Etapa 6 (Zolder): melhor resultado na etapa com Bob Evans em 9º lugar. No balanço consolidado da temporada, a equipe registrou 0 vitória(s), 0 pódio(s) e 0 ponto(s).",
         "campaign_highlights": [
           {
-            "gp": "Campeonato de Construtores de 1975",
-            "summary": "15º lugar na classificação da temporada com 0 pontos em 10 etapa(s) registrada(s)."
+            "round": 6,
+            "gp": "Belgian Grand Prix",
+            "summary": "Etapa 6 (Zolder): melhor resultado na etapa com Bob Evans em 9º lugar."
           }
         ],
-        "legacy": "Participação registrada na tabela de classificação de construtores de 1975 sem pontuação positiva."
+        "legacy": "Embora sem pontuação positiva em 1975 (15º em 10 etapa(s)), a participação de Stanley BRM permanece documentada na tabela oficial de construtores da temporada."
       },
-      "editorial_notes": "Registro em status partial (0 pontos): posição (15º), participação em 10 etapa(s) e presença na tabela de classificação de 1975 são comprovadas pelas fontes citadas; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "editorial_notes": "Registro em status partial: posição (15º), pontos (0), vitórias (0), pódios (0), pilotos, sede, fornecedor de motor e destaques de GP em 1975 são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
       "photos": [],
       "sources": [
         {
@@ -795,6 +1007,12 @@
           "title": "1975 F1 World Championship",
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/1975-f1-world-championship/",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1975 F1 Results & Entries",
+          "publisher": "OldRacingCars",
+          "url": "https://www.oldracingcars.com/f1/results/1975/",
           "accessed_at": "2026-12-29"
         }
       ]
@@ -806,23 +1024,29 @@
       "identity_override": {
         "official_name": "Lola",
         "base": "Huntingdon, Reino Unido",
-        "engine": "Aguardando ficha técnica primária acessível"
+        "engine": "Ford Cosworth (especificação detalhada pendente de ficha técnica)"
       },
       "headline": "Lola participa do Campeonato de Construtores de 1975 com 3 etapa(s) registrada(s) e 0 pontos.",
       "sections": {
-        "context": "Integrante da classificação do Campeonato de Construtores de 1975, Lola figurou entre os construtores registrados na temporada sem somar pontos no campeonato.",
-        "preparation": "A equipe registrou participação em 3 etapa(s) do calendário de 1975.",
-        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1975 aguardam vinculação a ficha técnica primária acessível.",
-        "drivers_and_episodes": "Entre os pilotos associados à equipe na temporada de 1975 constam Graham Hill. No balanço oficial de equipes de 1975, encerrou na 16ª posição com 0 pontos, 0 vitória(s) e 0 pódio(s).",
+        "context": "Na temporada de 1975 (14 etapa(s) no calendário), Lola (sediada em Huntingdon, Reino Unido) figurou na tabela oficial de construtores com propulsores Ford Cosworth, concluindo a campanha na 16ª posição sem somar pontos.",
+        "preparation": "A operação de 1975 concentrou-se nas 3 etapa(s) disputadas pela equipe ao longo de um campeonato de 14 Grandes Prêmios, utilizando fornecimento de motores Ford Cosworth.",
+        "technical": "Fornecedor de motor registrado para 1975: Ford Cosworth. Especificações detalhadas de chassi, projetistas e evolução aerodinâmica permanecem pendentes de vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "A formação de pilotos da Lola em 1975 contou com Graham Hill (0 pts, 0 vitória(s)); Rolf Stommelen. Etapa 1 (Autódromo Juan y Oscar Gálvez): melhor resultado na etapa com Graham Hill em 10º lugar. No balanço consolidado da temporada, a equipe registrou 0 vitória(s), 0 pódio(s) e 0 ponto(s).",
         "campaign_highlights": [
           {
-            "gp": "Campeonato de Construtores de 1975",
-            "summary": "16º lugar na classificação da temporada com 0 pontos em 3 etapa(s) registrada(s)."
+            "round": 1,
+            "gp": "Argentine Grand Prix",
+            "summary": "Etapa 1 (Autódromo Juan y Oscar Gálvez): melhor resultado na etapa com Graham Hill em 10º lugar."
+          },
+          {
+            "round": 4,
+            "gp": "Spanish Grand Prix",
+            "summary": "Etapa 4 (Circuit de Barcelona-Catalunya): melhor resultado na etapa com Rolf Stommelen em 10º lugar."
           }
         ],
-        "legacy": "Participação registrada na tabela de classificação de construtores de 1975 sem pontuação positiva."
+        "legacy": "Embora sem pontuação positiva em 1975 (16º em 3 etapa(s)), a participação de Lola permanece documentada na tabela oficial de construtores da temporada."
       },
-      "editorial_notes": "Registro em status partial (0 pontos): posição (16º), participação em 3 etapa(s) e presença na tabela de classificação de 1975 são comprovadas pelas fontes citadas; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "editorial_notes": "Registro em status partial: posição (16º), pontos (0), vitórias (0), pódios (0), pilotos, sede, fornecedor de motor e destaques de GP em 1975 são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
       "photos": [],
       "sources": [
         {
@@ -847,6 +1071,12 @@
           "title": "1975 F1 World Championship",
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/1975-f1-world-championship/",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1975 F1 Results & Entries",
+          "publisher": "OldRacingCars",
+          "url": "https://www.oldracingcars.com/f1/results/1975/",
           "accessed_at": "2026-12-29"
         }
       ]
@@ -858,23 +1088,24 @@
       "identity_override": {
         "official_name": "Copersucar-Fittipaldi",
         "base": "Reading, Brasil",
-        "engine": "Aguardando ficha técnica primária acessível"
+        "engine": "Ford Cosworth (especificação detalhada pendente de ficha técnica)"
       },
       "headline": "Copersucar-Fittipaldi participa do Campeonato de Construtores de 1975 com 11 etapa(s) registrada(s) e 0 pontos.",
       "sections": {
-        "context": "Integrante da classificação do Campeonato de Construtores de 1975, Copersucar-Fittipaldi figurou entre os construtores registrados na temporada sem somar pontos no campeonato.",
-        "preparation": "A equipe registrou participação em 11 etapa(s) do calendário de 1975.",
-        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1975 aguardam vinculação a ficha técnica primária acessível.",
-        "drivers_and_episodes": "Entre os pilotos associados à equipe na temporada de 1975 constam Wilson Fittipaldi, Arturo Merzario. No balanço oficial de equipes de 1975, encerrou na 17ª posição com 0 pontos, 0 vitória(s) e 0 pódio(s).",
+        "context": "Na temporada de 1975 (14 etapa(s) no calendário), Copersucar-Fittipaldi (sediada em Reading, Brasil) figurou na tabela oficial de construtores com propulsores Ford Cosworth, concluindo a campanha na 17ª posição sem somar pontos.",
+        "preparation": "A operação de 1975 concentrou-se nas 11 etapa(s) disputadas pela equipe ao longo de um campeonato de 14 Grandes Prêmios, utilizando fornecimento de motores Ford Cosworth.",
+        "technical": "Fornecedor de motor registrado para 1975: Ford Cosworth. Especificações detalhadas de chassi, projetistas e evolução aerodinâmica permanecem pendentes de vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "A formação de pilotos da Copersucar-Fittipaldi em 1975 contou com Wilson Fittipaldi (0 pts, 0 vitória(s)); Arturo Merzario (0 pts, 0 vitória(s)). Etapa 14 (Watkins Glen): melhor resultado na etapa com Wilson Fittipaldi em 10º lugar. No balanço consolidado da temporada, a equipe registrou 0 vitória(s), 0 pódio(s) e 0 ponto(s).",
         "campaign_highlights": [
           {
-            "gp": "Campeonato de Construtores de 1975",
-            "summary": "17º lugar na classificação da temporada com 0 pontos em 11 etapa(s) registrada(s)."
+            "round": 14,
+            "gp": "United States Grand Prix",
+            "summary": "Etapa 14 (Watkins Glen): melhor resultado na etapa com Wilson Fittipaldi em 10º lugar."
           }
         ],
-        "legacy": "Participação registrada na tabela de classificação de construtores de 1975 sem pontuação positiva."
+        "legacy": "Embora sem pontuação positiva em 1975 (17º em 11 etapa(s)), a participação de Copersucar-Fittipaldi permanece documentada na tabela oficial de construtores da temporada."
       },
-      "editorial_notes": "Registro em status partial (0 pontos): posição (17º), participação em 11 etapa(s) e presença na tabela de classificação de 1975 são comprovadas pelas fontes citadas; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "editorial_notes": "Registro em status partial: posição (17º), pontos (0), vitórias (0), pódios (0), pilotos, sede, fornecedor de motor e destaques de GP em 1975 são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
       "photos": [],
       "sources": [
         {
@@ -899,6 +1130,12 @@
           "title": "1975 F1 World Championship",
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/1975-f1-world-championship/",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1975 F1 Results & Entries",
+          "publisher": "OldRacingCars",
+          "url": "https://www.oldracingcars.com/f1/results/1975/",
           "accessed_at": "2026-12-29"
         }
       ]
@@ -910,23 +1147,23 @@
       "identity_override": {
         "official_name": "Lyncar",
         "base": "Aguardando ficha técnica primária acessível",
-        "engine": "Aguardando ficha técnica primária acessível"
+        "engine": "Ford Cosworth (especificação detalhada pendente de ficha técnica)"
       },
       "headline": "Lyncar participa do Campeonato de Construtores de 1975 com 1 etapa(s) registrada(s) e 0 pontos.",
       "sections": {
-        "context": "Integrante da classificação do Campeonato de Construtores de 1975, Lyncar figurou entre os construtores registrados na temporada sem somar pontos no campeonato.",
-        "preparation": "A equipe registrou participação em 1 etapa(s) do calendário de 1975.",
-        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1975 aguardam vinculação a ficha técnica primária acessível.",
-        "drivers_and_episodes": "Entre os pilotos associados à equipe na temporada de 1975 constam John Nicholson. No balanço oficial de equipes de 1975, encerrou na 18ª posição com 0 pontos, 0 vitória(s) e 0 pódio(s).",
+        "context": "Na temporada de 1975 (14 etapa(s) no calendário), Lyncar (sediada em Aguardando ficha técnica primária acessível) figurou na tabela oficial de construtores com propulsores Ford Cosworth, concluindo a campanha na 18ª posição sem somar pontos.",
+        "preparation": "A operação de 1975 concentrou-se nas 1 etapa(s) disputadas pela equipe ao longo de um campeonato de 14 Grandes Prêmios, utilizando fornecimento de motores Ford Cosworth.",
+        "technical": "Fornecedor de motor registrado para 1975: Ford Cosworth. Especificações detalhadas de chassi, projetistas e evolução aerodinâmica permanecem pendentes de vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "A formação de pilotos da Lyncar em 1975 contou com John Nicholson (0 pts, 0 vitória(s)). 18º lugar na classificação da temporada com 0 pontos em 1 etapa(s) registrada(s). No balanço consolidado da temporada, a equipe registrou 0 vitória(s), 0 pódio(s) e 0 ponto(s).",
         "campaign_highlights": [
           {
             "gp": "Campeonato de Construtores de 1975",
             "summary": "18º lugar na classificação da temporada com 0 pontos em 1 etapa(s) registrada(s)."
           }
         ],
-        "legacy": "Participação registrada na tabela de classificação de construtores de 1975 sem pontuação positiva."
+        "legacy": "Embora sem pontuação positiva em 1975 (18º em 1 etapa(s)), a participação de Lyncar permanece documentada na tabela oficial de construtores da temporada."
       },
-      "editorial_notes": "Registro em status partial (0 pontos): posição (18º), participação em 1 etapa(s) e presença na tabela de classificação de 1975 são comprovadas pelas fontes citadas; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "editorial_notes": "Registro em status partial: posição (18º), pontos (0), vitórias (0), pódios (0), pilotos, sede, fornecedor de motor e destaques de GP em 1975 são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
       "photos": [],
       "sources": [
         {
@@ -951,6 +1188,12 @@
           "title": "1975 F1 World Championship",
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/1975-f1-world-championship/",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1975 F1 Results & Entries",
+          "publisher": "OldRacingCars",
+          "url": "https://www.oldracingcars.com/f1/results/1975/",
           "accessed_at": "2026-12-29"
         }
       ]
@@ -962,23 +1205,23 @@
       "identity_override": {
         "official_name": "Maki",
         "base": "Aguardando ficha técnica primária acessível",
-        "engine": "Aguardando ficha técnica primária acessível"
+        "engine": "Ford Cosworth (especificação detalhada pendente de ficha técnica)"
       },
       "headline": "Maki participa do Campeonato de Construtores de 1975 com 1 etapa(s) registrada(s) e 0 pontos.",
       "sections": {
-        "context": "Integrante da classificação do Campeonato de Construtores de 1975, Maki figurou entre os construtores registrados na temporada sem somar pontos no campeonato.",
-        "preparation": "A equipe registrou participação em 1 etapa(s) do calendário de 1975.",
-        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1975 aguardam vinculação a ficha técnica primária acessível.",
-        "drivers_and_episodes": "Entre os pilotos associados à equipe na temporada de 1975 constam Hiroshi Fushida. No balanço oficial de equipes de 1975, encerrou na 19ª posição com 0 pontos, 0 vitória(s) e 0 pódio(s).",
+        "context": "Na temporada de 1975 (14 etapa(s) no calendário), Maki (sediada em Aguardando ficha técnica primária acessível) figurou na tabela oficial de construtores com propulsores Ford Cosworth, concluindo a campanha na 19ª posição sem somar pontos.",
+        "preparation": "A operação de 1975 concentrou-se nas 1 etapa(s) disputadas pela equipe ao longo de um campeonato de 14 Grandes Prêmios, utilizando fornecimento de motores Ford Cosworth.",
+        "technical": "Fornecedor de motor registrado para 1975: Ford Cosworth. Especificações detalhadas de chassi, projetistas e evolução aerodinâmica permanecem pendentes de vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "A formação de pilotos da Maki em 1975 contou com Hiroshi Fushida (0 pts, 0 vitória(s)). 19º lugar na classificação da temporada com 0 pontos em 1 etapa(s) registrada(s). No balanço consolidado da temporada, a equipe registrou 0 vitória(s), 0 pódio(s) e 0 ponto(s).",
         "campaign_highlights": [
           {
             "gp": "Campeonato de Construtores de 1975",
             "summary": "19º lugar na classificação da temporada com 0 pontos em 1 etapa(s) registrada(s)."
           }
         ],
-        "legacy": "Participação registrada na tabela de classificação de construtores de 1975 sem pontuação positiva."
+        "legacy": "Embora sem pontuação positiva em 1975 (19º em 1 etapa(s)), a participação de Maki permanece documentada na tabela oficial de construtores da temporada."
       },
-      "editorial_notes": "Registro em status partial (0 pontos): posição (19º), participação em 1 etapa(s) e presença na tabela de classificação de 1975 são comprovadas pelas fontes citadas; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "editorial_notes": "Registro em status partial: posição (19º), pontos (0), vitórias (0), pódios (0), pilotos, sede, fornecedor de motor e destaques de GP em 1975 são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
       "photos": [],
       "sources": [
         {
@@ -1003,6 +1246,12 @@
           "title": "1975 F1 World Championship",
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/1975-f1-world-championship/",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1975 F1 Results & Entries",
+          "publisher": "OldRacingCars",
+          "url": "https://www.oldracingcars.com/f1/results/1975/",
           "accessed_at": "2026-12-29"
         }
       ]

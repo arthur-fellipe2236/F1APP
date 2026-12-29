@@ -72,48 +72,59 @@
       "identity_override": {
         "official_name": "Ferrari",
         "base": "Maranello, Itália",
-        "engine": "Aguardando ficha técnica primária acessível"
+        "engine": "Ferrari (especificação detalhada pendente de ficha técnica)"
       },
       "headline": "Ferrari encerra o Campeonato de Construtores de 2022 na 2ª posição com 554 ponto(s).",
       "sections": {
-        "context": "Temporada de 22 etapa(s) do Campeonato de Construtores da Fórmula 1 em 2022. Ferrari integrou a classificação oficial de construtores da temporada com pontuação positiva.",
-        "preparation": "A equipe disputou a temporada de 2022 (22 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
-        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 2022 aguardam vinculação a ficha técnica primária acessível.",
-        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 2022 destacaram-se Charles Leclerc (308 pts, 3 vitória(s)), Carlos Sainz (246 pts, 1 vitória(s)). No balanço oficial da equipe em 2022, somou 554 ponto(s), 4 vitória(s) e 20 pódio(s).",
+        "context": "Na temporada de 2022 (22 etapa(s) no calendário), Ferrari (sediada em Maranello, Itália) integrou o Campeonato Mundial de Construtores com propulsores Ferrari, encerrando na 2ª colocação com 554 ponto(s).",
+        "preparation": "A operação de 2022 concentrou-se nas 22 etapa(s) disputadas pela equipe ao longo de um campeonato de 22 Grandes Prêmios, utilizando fornecimento de motores Ferrari.",
+        "technical": "Fornecedor de motor registrado para 2022: Ferrari. Especificações detalhadas de chassi, projetistas e evolução aerodinâmica permanecem pendentes de vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "A formação de pilotos da Ferrari em 2022 contou com Charles Leclerc (308 pts, 3 vitória(s)); Carlos Sainz (246 pts, 1 vitória(s)). Etapa 1 (Bahrain International Circuit): vitória de Charles Leclerc (26 ponto(s)). No balanço consolidado da temporada, a equipe registrou 4 vitória(s), 20 pódio(s) e 554 ponto(s).",
         "campaign_highlights": [
           {
-            "gp": "Campeonato de Construtores de 2022",
-            "summary": "2º lugar com 554 ponto(s), 4 vitória(s) e 20 pódio(s) na temporada (22 etapa(s) no calendário)."
+            "round": 1,
+            "gp": "Bahrain Grand Prix",
+            "summary": "Etapa 1 (Bahrain International Circuit): vitória de Charles Leclerc (26 ponto(s))."
+          },
+          {
+            "round": 3,
+            "gp": "Australian Grand Prix",
+            "summary": "Etapa 3 (Albert Park Grand Prix Circuit): vitória de Charles Leclerc (26 ponto(s))."
+          },
+          {
+            "round": 10,
+            "gp": "British Grand Prix",
+            "summary": "Etapa 10 (Silverstone Circuit): vitória de Carlos Sainz (25 ponto(s))."
           }
         ],
-        "legacy": "Ferrari finalizou a temporada de 2022 na 2ª colocação do Campeonato de Construtores com 554 ponto(s)."
+        "legacy": "A campanha de 2022 consolidou a 2ª posição de Ferrari entre os construtores (554 ponto(s), 4 vitória(s) e 20 pódio(s)), servindo de referência estatística para a trajetória da equipe na década."
       },
-      "editorial_notes": "Registro em status partial: posição (2º), pontos (554), vitórias (4) e pódios (20) em 2022 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "editorial_notes": "Registro em status partial: posição (2º), pontos (554), vitórias (4), pódios (20), pilotos, sede, fornecedor de motor e destaques de GP em 2022 são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
       "photos": [],
       "sources": [
         {
           "title": "2022 Constructor Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/2022/team",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "2022 Race Results",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/2022/races",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "2022 Driver Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/2022/drivers",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "2022 F1 World Championship",
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/2022-f1-world-championship/",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         }
       ]
     },
@@ -124,48 +135,59 @@
       "identity_override": {
         "official_name": "Mercedes",
         "base": "Brackley, Alemanha",
-        "engine": "Aguardando ficha técnica primária acessível"
+        "engine": "Mercedes (especificação detalhada pendente de ficha técnica)"
       },
       "headline": "Mercedes encerra o Campeonato de Construtores de 2022 na 3ª posição com 515 ponto(s).",
       "sections": {
-        "context": "Temporada de 22 etapa(s) do Campeonato de Construtores da Fórmula 1 em 2022. Mercedes integrou a classificação oficial de construtores da temporada com pontuação positiva.",
-        "preparation": "A equipe disputou a temporada de 2022 (22 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
-        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 2022 aguardam vinculação a ficha técnica primária acessível.",
-        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 2022 destacaram-se George Russell (275 pts, 1 vitória(s)), Lewis Hamilton (240 pts, 0 vitória(s)). No balanço oficial da equipe em 2022, somou 515 ponto(s), 1 vitória(s) e 17 pódio(s).",
+        "context": "Na temporada de 2022 (22 etapa(s) no calendário), Mercedes (sediada em Brackley, Alemanha) integrou o Campeonato Mundial de Construtores com propulsores Mercedes, encerrando na 3ª colocação com 515 ponto(s).",
+        "preparation": "A operação de 2022 concentrou-se nas 22 etapa(s) disputadas pela equipe ao longo de um campeonato de 22 Grandes Prêmios, utilizando fornecimento de motores Mercedes.",
+        "technical": "Fornecedor de motor registrado para 2022: Mercedes. Especificações detalhadas de chassi, projetistas e evolução aerodinâmica permanecem pendentes de vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "A formação de pilotos da Mercedes em 2022 contou com Lewis Hamilton (240 pts, 0 vitória(s)); George Russell (275 pts, 1 vitória(s)). Etapa 21 (Autódromo José Carlos Pace): vitória de George Russell (26 ponto(s)). No balanço consolidado da temporada, a equipe registrou 1 vitória(s), 17 pódio(s) e 515 ponto(s).",
         "campaign_highlights": [
           {
-            "gp": "Campeonato de Construtores de 2022",
-            "summary": "3º lugar com 515 ponto(s), 1 vitória(s) e 17 pódio(s) na temporada (22 etapa(s) no calendário)."
+            "round": 21,
+            "gp": "São Paulo Grand Prix",
+            "summary": "Etapa 21 (Autódromo José Carlos Pace): vitória de George Russell (26 ponto(s))."
+          },
+          {
+            "round": 12,
+            "gp": "French Grand Prix",
+            "summary": "Etapa 12 (Circuit Paul Ricard): pódio em 2º lugar com Lewis Hamilton (18 ponto(s))."
+          },
+          {
+            "round": 13,
+            "gp": "Hungarian Grand Prix",
+            "summary": "Etapa 13 (Hungaroring): pódio em 2º lugar com Lewis Hamilton (19 ponto(s))."
           }
         ],
-        "legacy": "Mercedes finalizou a temporada de 2022 na 3ª colocação do Campeonato de Construtores com 515 ponto(s)."
+        "legacy": "A campanha de 2022 consolidou a 3ª posição de Mercedes entre os construtores (515 ponto(s), 1 vitória(s) e 17 pódio(s)), servindo de referência estatística para a trajetória da equipe na década."
       },
-      "editorial_notes": "Registro em status partial: posição (3º), pontos (515), vitórias (1) e pódios (17) em 2022 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "editorial_notes": "Registro em status partial: posição (3º), pontos (515), vitórias (1), pódios (17), pilotos, sede, fornecedor de motor e destaques de GP em 2022 são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
       "photos": [],
       "sources": [
         {
           "title": "2022 Constructor Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/2022/team",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "2022 Race Results",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/2022/races",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "2022 Driver Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/2022/drivers",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "2022 F1 World Championship",
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/2022-f1-world-championship/",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         }
       ]
     },
@@ -176,48 +198,59 @@
       "identity_override": {
         "official_name": "Alpine",
         "base": "Enstone, França",
-        "engine": "Aguardando ficha técnica primária acessível"
+        "engine": "Renault (especificação detalhada pendente de ficha técnica)"
       },
       "headline": "Alpine encerra o Campeonato de Construtores de 2022 na 4ª posição com 173 ponto(s).",
       "sections": {
-        "context": "Temporada de 22 etapa(s) do Campeonato de Construtores da Fórmula 1 em 2022. Alpine integrou a classificação oficial de construtores da temporada com pontuação positiva.",
-        "preparation": "A equipe disputou a temporada de 2022 (22 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
-        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 2022 aguardam vinculação a ficha técnica primária acessível.",
-        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 2022 destacaram-se Esteban Ocon (92 pts, 0 vitória(s)), Fernando Alonso (81 pts, 0 vitória(s)). No balanço oficial da equipe em 2022, somou 173 ponto(s), 0 vitória(s) e 0 pódio(s).",
+        "context": "Na temporada de 2022 (22 etapa(s) no calendário), Alpine (sediada em Enstone, França) integrou o Campeonato Mundial de Construtores com propulsores Renault, encerrando na 4ª colocação com 173 ponto(s).",
+        "preparation": "A operação de 2022 concentrou-se nas 22 etapa(s) disputadas pela equipe ao longo de um campeonato de 22 Grandes Prêmios, utilizando fornecimento de motores Renault.",
+        "technical": "Fornecedor de motor registrado para 2022: Renault. Especificações detalhadas de chassi, projetistas e evolução aerodinâmica permanecem pendentes de vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "A formação de pilotos da Alpine em 2022 contou com Esteban Ocon (92 pts, 0 vitória(s)); Fernando Alonso (81 pts, 0 vitória(s)). Etapa 18 (Suzuka Circuit): melhor resultado na etapa com Esteban Ocon em 4º lugar (12 ponto(s)). No balanço consolidado da temporada, a equipe registrou 0 vitória(s), 0 pódio(s) e 173 ponto(s).",
         "campaign_highlights": [
           {
-            "gp": "Campeonato de Construtores de 2022",
-            "summary": "4º lugar com 173 ponto(s), 0 vitória(s) e 0 pódio(s) na temporada (22 etapa(s) no calendário)."
+            "round": 18,
+            "gp": "Japanese Grand Prix",
+            "summary": "Etapa 18 (Suzuka Circuit): melhor resultado na etapa com Esteban Ocon em 4º lugar (12 ponto(s))."
+          },
+          {
+            "round": 10,
+            "gp": "British Grand Prix",
+            "summary": "Etapa 10 (Silverstone Circuit): melhor resultado na etapa com Fernando Alonso em 5º lugar (10 ponto(s))."
+          },
+          {
+            "round": 11,
+            "gp": "Austrian Grand Prix",
+            "summary": "Etapa 11 (Red Bull Ring): melhor resultado na etapa com Esteban Ocon em 5º lugar (10 ponto(s))."
           }
         ],
-        "legacy": "Alpine finalizou a temporada de 2022 na 4ª colocação do Campeonato de Construtores com 173 ponto(s)."
+        "legacy": "A campanha de 2022 consolidou a 4ª posição de Alpine entre os construtores (173 ponto(s), 0 vitória(s) e 0 pódio(s)), servindo de referência estatística para a trajetória da equipe na década."
       },
-      "editorial_notes": "Registro em status partial: posição (4º), pontos (173), vitórias (0) e pódios (0) em 2022 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "editorial_notes": "Registro em status partial: posição (4º), pontos (173), vitórias (0), pódios (0), pilotos, sede, fornecedor de motor e destaques de GP em 2022 são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
       "photos": [],
       "sources": [
         {
           "title": "2022 Constructor Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/2022/team",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "2022 Race Results",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/2022/races",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "2022 Driver Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/2022/drivers",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "2022 F1 World Championship",
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/2022-f1-world-championship/",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         }
       ]
     },
@@ -228,48 +261,59 @@
       "identity_override": {
         "official_name": "McLaren",
         "base": "Woking, Reino Unido",
-        "engine": "Aguardando ficha técnica primária acessível"
+        "engine": "Mercedes (especificação detalhada pendente de ficha técnica)"
       },
       "headline": "McLaren encerra o Campeonato de Construtores de 2022 na 5ª posição com 159 ponto(s).",
       "sections": {
-        "context": "Temporada de 22 etapa(s) do Campeonato de Construtores da Fórmula 1 em 2022. McLaren integrou a classificação oficial de construtores da temporada com pontuação positiva.",
-        "preparation": "A equipe disputou a temporada de 2022 (22 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
-        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 2022 aguardam vinculação a ficha técnica primária acessível.",
-        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 2022 destacaram-se Lando Norris (122 pts, 0 vitória(s)), Daniel Ricciardo (37 pts, 0 vitória(s)). No balanço oficial da equipe em 2022, somou 159 ponto(s), 0 vitória(s) e 1 pódio(s).",
+        "context": "Na temporada de 2022 (22 etapa(s) no calendário), McLaren (sediada em Woking, Reino Unido) integrou o Campeonato Mundial de Construtores com propulsores Mercedes, encerrando na 5ª colocação com 159 ponto(s).",
+        "preparation": "A operação de 2022 concentrou-se nas 22 etapa(s) disputadas pela equipe ao longo de um campeonato de 22 Grandes Prêmios, utilizando fornecimento de motores Mercedes.",
+        "technical": "Fornecedor de motor registrado para 2022: Mercedes. Especificações detalhadas de chassi, projetistas e evolução aerodinâmica permanecem pendentes de vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "A formação de pilotos da McLaren em 2022 contou com Lando Norris (122 pts, 0 vitória(s)); Daniel Ricciardo (37 pts, 0 vitória(s)). Etapa 4 (Autodromo Enzo e Dino Ferrari): pódio em 3º lugar com Lando Norris (15 ponto(s)). No balanço consolidado da temporada, a equipe registrou 0 vitória(s), 1 pódio(s) e 159 ponto(s).",
         "campaign_highlights": [
           {
-            "gp": "Campeonato de Construtores de 2022",
-            "summary": "5º lugar com 159 ponto(s), 0 vitória(s) e 1 pódio(s) na temporada (22 etapa(s) no calendário)."
+            "round": 4,
+            "gp": "Emilia Romagna Grand Prix",
+            "summary": "Etapa 4 (Autodromo Enzo e Dino Ferrari): pódio em 3º lugar com Lando Norris (15 ponto(s))."
+          },
+          {
+            "round": 17,
+            "gp": "Singapore Grand Prix",
+            "summary": "Etapa 17 (Marina Bay Street Circuit): melhor resultado na etapa com Lando Norris em 4º lugar (12 ponto(s))."
+          },
+          {
+            "round": 3,
+            "gp": "Australian Grand Prix",
+            "summary": "Etapa 3 (Albert Park Grand Prix Circuit): melhor resultado na etapa com Lando Norris em 5º lugar (10 ponto(s))."
           }
         ],
-        "legacy": "McLaren finalizou a temporada de 2022 na 5ª colocação do Campeonato de Construtores com 159 ponto(s)."
+        "legacy": "A campanha de 2022 consolidou a 5ª posição de McLaren entre os construtores (159 ponto(s), 0 vitória(s) e 1 pódio(s)), servindo de referência estatística para a trajetória da equipe na década."
       },
-      "editorial_notes": "Registro em status partial: posição (5º), pontos (159), vitórias (0) e pódios (1) em 2022 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "editorial_notes": "Registro em status partial: posição (5º), pontos (159), vitórias (0), pódios (1), pilotos, sede, fornecedor de motor e destaques de GP em 2022 são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
       "photos": [],
       "sources": [
         {
           "title": "2022 Constructor Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/2022/team",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "2022 Race Results",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/2022/races",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "2022 Driver Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/2022/drivers",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "2022 F1 World Championship",
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/2022-f1-world-championship/",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         }
       ]
     },
@@ -280,48 +324,59 @@
       "identity_override": {
         "official_name": "Alfa Romeo",
         "base": "Hinwil, Suíça",
-        "engine": "Aguardando ficha técnica primária acessível"
+        "engine": "Ferrari (especificação detalhada pendente de ficha técnica)"
       },
       "headline": "Alfa Romeo encerra o Campeonato de Construtores de 2022 na 6ª posição com 55 ponto(s).",
       "sections": {
-        "context": "Temporada de 22 etapa(s) do Campeonato de Construtores da Fórmula 1 em 2022. Alfa Romeo integrou a classificação oficial de construtores da temporada com pontuação positiva.",
-        "preparation": "A equipe disputou a temporada de 2022 (22 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
-        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 2022 aguardam vinculação a ficha técnica primária acessível.",
-        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 2022 destacaram-se Valtteri Bottas (49 pts, 0 vitória(s)), Guanyu Zhou (6 pts, 0 vitória(s)). No balanço oficial da equipe em 2022, somou 55 ponto(s), 0 vitória(s) e 0 pódio(s).",
+        "context": "Na temporada de 2022 (22 etapa(s) no calendário), Alfa Romeo (sediada em Hinwil, Suíça) integrou o Campeonato Mundial de Construtores com propulsores Ferrari, encerrando na 6ª colocação com 55 ponto(s).",
+        "preparation": "A operação de 2022 concentrou-se nas 22 etapa(s) disputadas pela equipe ao longo de um campeonato de 22 Grandes Prêmios, utilizando fornecimento de motores Ferrari.",
+        "technical": "Fornecedor de motor registrado para 2022: Ferrari. Especificações detalhadas de chassi, projetistas e evolução aerodinâmica permanecem pendentes de vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "A formação de pilotos da Alfa Romeo em 2022 contou com Valtteri Bottas (49 pts, 0 vitória(s)); Guanyu Zhou (6 pts, 0 vitória(s)). Etapa 4 (Autodromo Enzo e Dino Ferrari): melhor resultado na etapa com Valtteri Bottas em 5º lugar (10 ponto(s)). No balanço consolidado da temporada, a equipe registrou 0 vitória(s), 0 pódio(s) e 55 ponto(s).",
         "campaign_highlights": [
           {
-            "gp": "Campeonato de Construtores de 2022",
-            "summary": "6º lugar com 55 ponto(s), 0 vitória(s) e 0 pódio(s) na temporada (22 etapa(s) no calendário)."
+            "round": 4,
+            "gp": "Emilia Romagna Grand Prix",
+            "summary": "Etapa 4 (Autodromo Enzo e Dino Ferrari): melhor resultado na etapa com Valtteri Bottas em 5º lugar (10 ponto(s))."
+          },
+          {
+            "round": 1,
+            "gp": "Bahrain Grand Prix",
+            "summary": "Etapa 1 (Bahrain International Circuit): melhor resultado na etapa com Valtteri Bottas em 6º lugar (8 ponto(s))."
+          },
+          {
+            "round": 6,
+            "gp": "Spanish Grand Prix",
+            "summary": "Etapa 6 (Circuit de Barcelona-Catalunya): melhor resultado na etapa com Valtteri Bottas em 6º lugar (8 ponto(s))."
           }
         ],
-        "legacy": "Alfa Romeo finalizou a temporada de 2022 na 6ª colocação do Campeonato de Construtores com 55 ponto(s)."
+        "legacy": "A campanha de 2022 consolidou a 6ª posição de Alfa Romeo entre os construtores (55 ponto(s), 0 vitória(s) e 0 pódio(s)), servindo de referência estatística para a trajetória da equipe na década."
       },
-      "editorial_notes": "Registro em status partial: posição (6º), pontos (55), vitórias (0) e pódios (0) em 2022 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "editorial_notes": "Registro em status partial: posição (6º), pontos (55), vitórias (0), pódios (0), pilotos, sede, fornecedor de motor e destaques de GP em 2022 são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
       "photos": [],
       "sources": [
         {
           "title": "2022 Constructor Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/2022/team",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "2022 Race Results",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/2022/races",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "2022 Driver Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/2022/drivers",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "2022 F1 World Championship",
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/2022-f1-world-championship/",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         }
       ]
     },
@@ -332,48 +387,59 @@
       "identity_override": {
         "official_name": "Aston Martin",
         "base": "Silverstone, Reino Unido",
-        "engine": "Aguardando ficha técnica primária acessível"
+        "engine": "Mercedes (especificação detalhada pendente de ficha técnica)"
       },
       "headline": "Aston Martin encerra o Campeonato de Construtores de 2022 na 7ª posição com 55 ponto(s).",
       "sections": {
-        "context": "Temporada de 22 etapa(s) do Campeonato de Construtores da Fórmula 1 em 2022. Aston Martin integrou a classificação oficial de construtores da temporada com pontuação positiva.",
-        "preparation": "A equipe disputou a temporada de 2022 (22 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
-        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 2022 aguardam vinculação a ficha técnica primária acessível.",
-        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 2022 destacaram-se Sebastian Vettel (37 pts, 0 vitória(s)), Lance Stroll (18 pts, 0 vitória(s)), Nico Hulkenberg (0 pts, 0 vitória(s)). No balanço oficial da equipe em 2022, somou 55 ponto(s), 0 vitória(s) e 0 pódio(s).",
+        "context": "Na temporada de 2022 (22 etapa(s) no calendário), Aston Martin (sediada em Silverstone, Reino Unido) integrou o Campeonato Mundial de Construtores com propulsores Mercedes, encerrando na 7ª colocação com 55 ponto(s).",
+        "preparation": "A operação de 2022 concentrou-se nas 22 etapa(s) disputadas pela equipe ao longo de um campeonato de 22 Grandes Prêmios, utilizando fornecimento de motores Mercedes.",
+        "technical": "Fornecedor de motor registrado para 2022: Mercedes. Especificações detalhadas de chassi, projetistas e evolução aerodinâmica permanecem pendentes de vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "A formação de pilotos da Aston Martin em 2022 contou com Sebastian Vettel (37 pts, 0 vitória(s)); Lance Stroll (18 pts, 0 vitória(s)); Nico Hulkenberg (0 pts, 0 vitória(s)). Etapa 8 (Baku City Circuit): melhor resultado na etapa com Sebastian Vettel em 6º lugar (8 ponto(s)). No balanço consolidado da temporada, a equipe registrou 0 vitória(s), 0 pódio(s) e 55 ponto(s).",
         "campaign_highlights": [
           {
-            "gp": "Campeonato de Construtores de 2022",
-            "summary": "7º lugar com 55 ponto(s), 0 vitória(s) e 0 pódio(s) na temporada (22 etapa(s) no calendário)."
+            "round": 8,
+            "gp": "Azerbaijan Grand Prix",
+            "summary": "Etapa 8 (Baku City Circuit): melhor resultado na etapa com Sebastian Vettel em 6º lugar (8 ponto(s))."
+          },
+          {
+            "round": 17,
+            "gp": "Singapore Grand Prix",
+            "summary": "Etapa 17 (Marina Bay Street Circuit): melhor resultado na etapa com Lance Stroll em 6º lugar (8 ponto(s))."
+          },
+          {
+            "round": 18,
+            "gp": "Japanese Grand Prix",
+            "summary": "Etapa 18 (Suzuka Circuit): melhor resultado na etapa com Sebastian Vettel em 6º lugar (8 ponto(s))."
           }
         ],
-        "legacy": "Aston Martin finalizou a temporada de 2022 na 7ª colocação do Campeonato de Construtores com 55 ponto(s)."
+        "legacy": "A campanha de 2022 consolidou a 7ª posição de Aston Martin entre os construtores (55 ponto(s), 0 vitória(s) e 0 pódio(s)), servindo de referência estatística para a trajetória da equipe na década."
       },
-      "editorial_notes": "Registro em status partial: posição (7º), pontos (55), vitórias (0) e pódios (0) em 2022 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "editorial_notes": "Registro em status partial: posição (7º), pontos (55), vitórias (0), pódios (0), pilotos, sede, fornecedor de motor e destaques de GP em 2022 são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
       "photos": [],
       "sources": [
         {
           "title": "2022 Constructor Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/2022/team",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "2022 Race Results",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/2022/races",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "2022 Driver Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/2022/drivers",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "2022 F1 World Championship",
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/2022-f1-world-championship/",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         }
       ]
     },
@@ -384,48 +450,59 @@
       "identity_override": {
         "official_name": "Haas",
         "base": "Kannapolis, Estados Unidos",
-        "engine": "Aguardando ficha técnica primária acessível"
+        "engine": "Ferrari (especificação detalhada pendente de ficha técnica)"
       },
       "headline": "Haas encerra o Campeonato de Construtores de 2022 na 8ª posição com 37 ponto(s).",
       "sections": {
-        "context": "Temporada de 22 etapa(s) do Campeonato de Construtores da Fórmula 1 em 2022. Haas integrou a classificação oficial de construtores da temporada com pontuação positiva.",
-        "preparation": "A equipe disputou a temporada de 2022 (22 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
-        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 2022 aguardam vinculação a ficha técnica primária acessível.",
-        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 2022 destacaram-se Kevin Magnussen (25 pts, 0 vitória(s)), Mick Schumacher (12 pts, 0 vitória(s)). No balanço oficial da equipe em 2022, somou 37 ponto(s), 0 vitória(s) e 0 pódio(s).",
+        "context": "Na temporada de 2022 (22 etapa(s) no calendário), Haas (sediada em Kannapolis, Estados Unidos) integrou o Campeonato Mundial de Construtores com propulsores Ferrari, encerrando na 8ª colocação com 37 ponto(s).",
+        "preparation": "A operação de 2022 concentrou-se nas 22 etapa(s) disputadas pela equipe ao longo de um campeonato de 22 Grandes Prêmios, utilizando fornecimento de motores Ferrari.",
+        "technical": "Fornecedor de motor registrado para 2022: Ferrari. Especificações detalhadas de chassi, projetistas e evolução aerodinâmica permanecem pendentes de vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "A formação de pilotos da Haas em 2022 contou com Kevin Magnussen (25 pts, 0 vitória(s)); Mick Schumacher (12 pts, 0 vitória(s)). Etapa 1 (Bahrain International Circuit): melhor resultado na etapa com Kevin Magnussen em 5º lugar (10 ponto(s)). No balanço consolidado da temporada, a equipe registrou 0 vitória(s), 0 pódio(s) e 37 ponto(s).",
         "campaign_highlights": [
           {
-            "gp": "Campeonato de Construtores de 2022",
-            "summary": "8º lugar com 37 ponto(s), 0 vitória(s) e 0 pódio(s) na temporada (22 etapa(s) no calendário)."
+            "round": 1,
+            "gp": "Bahrain Grand Prix",
+            "summary": "Etapa 1 (Bahrain International Circuit): melhor resultado na etapa com Kevin Magnussen em 5º lugar (10 ponto(s))."
+          },
+          {
+            "round": 11,
+            "gp": "Austrian Grand Prix",
+            "summary": "Etapa 11 (Red Bull Ring): melhor resultado na etapa com Mick Schumacher em 6º lugar (8 ponto(s))."
+          },
+          {
+            "round": 10,
+            "gp": "British Grand Prix",
+            "summary": "Etapa 10 (Silverstone Circuit): melhor resultado na etapa com Mick Schumacher em 8º lugar (4 ponto(s))."
           }
         ],
-        "legacy": "Haas finalizou a temporada de 2022 na 8ª colocação do Campeonato de Construtores com 37 ponto(s)."
+        "legacy": "A campanha de 2022 consolidou a 8ª posição de Haas entre os construtores (37 ponto(s), 0 vitória(s) e 0 pódio(s)), servindo de referência estatística para a trajetória da equipe na década."
       },
-      "editorial_notes": "Registro em status partial: posição (8º), pontos (37), vitórias (0) e pódios (0) em 2022 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "editorial_notes": "Registro em status partial: posição (8º), pontos (37), vitórias (0), pódios (0), pilotos, sede, fornecedor de motor e destaques de GP em 2022 são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
       "photos": [],
       "sources": [
         {
           "title": "2022 Constructor Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/2022/team",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "2022 Race Results",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/2022/races",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "2022 Driver Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/2022/drivers",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "2022 F1 World Championship",
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/2022-f1-world-championship/",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         }
       ]
     },
@@ -436,48 +513,59 @@
       "identity_override": {
         "official_name": "AlphaTauri",
         "base": "Faenza, Itália",
-        "engine": "Aguardando ficha técnica primária acessível"
+        "engine": "Honda RBPT (especificação detalhada pendente de ficha técnica)"
       },
       "headline": "AlphaTauri encerra o Campeonato de Construtores de 2022 na 9ª posição com 35 ponto(s).",
       "sections": {
-        "context": "Temporada de 22 etapa(s) do Campeonato de Construtores da Fórmula 1 em 2022. AlphaTauri integrou a classificação oficial de construtores da temporada com pontuação positiva.",
-        "preparation": "A equipe disputou a temporada de 2022 (22 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
-        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 2022 aguardam vinculação a ficha técnica primária acessível.",
-        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 2022 destacaram-se Pierre Gasly (23 pts, 0 vitória(s)), Yuki Tsunoda (12 pts, 0 vitória(s)). No balanço oficial da equipe em 2022, somou 35 ponto(s), 0 vitória(s) e 0 pódio(s).",
+        "context": "Na temporada de 2022 (22 etapa(s) no calendário), AlphaTauri (sediada em Faenza, Itália) integrou o Campeonato Mundial de Construtores com propulsores Honda RBPT, encerrando na 9ª colocação com 35 ponto(s).",
+        "preparation": "A operação de 2022 concentrou-se nas 22 etapa(s) disputadas pela equipe ao longo de um campeonato de 22 Grandes Prêmios, utilizando fornecimento de motores Honda RBPT.",
+        "technical": "Fornecedor de motor registrado para 2022: Honda RBPT. Especificações detalhadas de chassi, projetistas e evolução aerodinâmica permanecem pendentes de vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "A formação de pilotos da AlphaTauri em 2022 contou com Yuki Tsunoda (12 pts, 0 vitória(s)); Pierre Gasly (23 pts, 0 vitória(s)). Etapa 8 (Baku City Circuit): melhor resultado na etapa com Pierre Gasly em 5º lugar (10 ponto(s)). No balanço consolidado da temporada, a equipe registrou 0 vitória(s), 0 pódio(s) e 35 ponto(s).",
         "campaign_highlights": [
           {
-            "gp": "Campeonato de Construtores de 2022",
-            "summary": "9º lugar com 35 ponto(s), 0 vitória(s) e 0 pódio(s) na temporada (22 etapa(s) no calendário)."
+            "round": 8,
+            "gp": "Azerbaijan Grand Prix",
+            "summary": "Etapa 8 (Baku City Circuit): melhor resultado na etapa com Pierre Gasly em 5º lugar (10 ponto(s))."
+          },
+          {
+            "round": 4,
+            "gp": "Emilia Romagna Grand Prix",
+            "summary": "Etapa 4 (Autodromo Enzo e Dino Ferrari): melhor resultado na etapa com Yuki Tsunoda em 7º lugar (6 ponto(s))."
+          },
+          {
+            "round": 1,
+            "gp": "Bahrain Grand Prix",
+            "summary": "Etapa 1 (Bahrain International Circuit): melhor resultado na etapa com Yuki Tsunoda em 8º lugar (4 ponto(s))."
           }
         ],
-        "legacy": "AlphaTauri finalizou a temporada de 2022 na 9ª colocação do Campeonato de Construtores com 35 ponto(s)."
+        "legacy": "A campanha de 2022 consolidou a 9ª posição de AlphaTauri entre os construtores (35 ponto(s), 0 vitória(s) e 0 pódio(s)), servindo de referência estatística para a trajetória da equipe na década."
       },
-      "editorial_notes": "Registro em status partial: posição (9º), pontos (35), vitórias (0) e pódios (0) em 2022 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "editorial_notes": "Registro em status partial: posição (9º), pontos (35), vitórias (0), pódios (0), pilotos, sede, fornecedor de motor e destaques de GP em 2022 são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
       "photos": [],
       "sources": [
         {
           "title": "2022 Constructor Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/2022/team",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "2022 Race Results",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/2022/races",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "2022 Driver Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/2022/drivers",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "2022 F1 World Championship",
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/2022-f1-world-championship/",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         }
       ]
     },
@@ -488,48 +576,59 @@
       "identity_override": {
         "official_name": "Williams",
         "base": "Grove, Reino Unido",
-        "engine": "Aguardando ficha técnica primária acessível"
+        "engine": "Mercedes (especificação detalhada pendente de ficha técnica)"
       },
       "headline": "Williams encerra o Campeonato de Construtores de 2022 na 10ª posição com 8 ponto(s).",
       "sections": {
-        "context": "Temporada de 22 etapa(s) do Campeonato de Construtores da Fórmula 1 em 2022. Williams integrou a classificação oficial de construtores da temporada com pontuação positiva.",
-        "preparation": "A equipe disputou a temporada de 2022 (22 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
-        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 2022 aguardam vinculação a ficha técnica primária acessível.",
-        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 2022 destacaram-se Alexander Albon (4 pts, 0 vitória(s)), Nicholas Latifi (2 pts, 0 vitória(s)), Nyck de Vries (2 pts, 0 vitória(s)). No balanço oficial da equipe em 2022, somou 8 ponto(s), 0 vitória(s) e 0 pódio(s).",
+        "context": "Na temporada de 2022 (22 etapa(s) no calendário), Williams (sediada em Grove, Reino Unido) integrou o Campeonato Mundial de Construtores com propulsores Mercedes, encerrando na 10ª colocação com 8 ponto(s).",
+        "preparation": "A operação de 2022 concentrou-se nas 22 etapa(s) disputadas pela equipe ao longo de um campeonato de 22 Grandes Prêmios, utilizando fornecimento de motores Mercedes.",
+        "technical": "Fornecedor de motor registrado para 2022: Mercedes. Especificações detalhadas de chassi, projetistas e evolução aerodinâmica permanecem pendentes de vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "A formação de pilotos da Williams em 2022 contou com Alexander Albon (4 pts, 0 vitória(s)); Nyck de Vries (2 pts, 0 vitória(s)); Nicholas Latifi (2 pts, 0 vitória(s)). Etapa 5 (Miami): melhor resultado na etapa com Alexander Albon em 9º lugar (2 ponto(s)). No balanço consolidado da temporada, a equipe registrou 0 vitória(s), 0 pódio(s) e 8 ponto(s).",
         "campaign_highlights": [
           {
-            "gp": "Campeonato de Construtores de 2022",
-            "summary": "10º lugar com 8 ponto(s), 0 vitória(s) e 0 pódio(s) na temporada (22 etapa(s) no calendário)."
+            "round": 5,
+            "gp": "Miami Grand Prix",
+            "summary": "Etapa 5 (Miami): melhor resultado na etapa com Alexander Albon em 9º lugar (2 ponto(s))."
+          },
+          {
+            "round": 16,
+            "gp": "Italian Grand Prix",
+            "summary": "Etapa 16 (Autodromo Nazionale di Monza): melhor resultado na etapa com Nyck de Vries em 9º lugar (2 ponto(s))."
+          },
+          {
+            "round": 18,
+            "gp": "Japanese Grand Prix",
+            "summary": "Etapa 18 (Suzuka Circuit): melhor resultado na etapa com Nicholas Latifi em 9º lugar (2 ponto(s))."
           }
         ],
-        "legacy": "Williams finalizou a temporada de 2022 na 10ª colocação do Campeonato de Construtores com 8 ponto(s)."
+        "legacy": "A campanha de 2022 consolidou a 10ª posição de Williams entre os construtores (8 ponto(s), 0 vitória(s) e 0 pódio(s)), servindo de referência estatística para a trajetória da equipe na década."
       },
-      "editorial_notes": "Registro em status partial: posição (10º), pontos (8), vitórias (0) e pódios (0) em 2022 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "editorial_notes": "Registro em status partial: posição (10º), pontos (8), vitórias (0), pódios (0), pilotos, sede, fornecedor de motor e destaques de GP em 2022 são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
       "photos": [],
       "sources": [
         {
           "title": "2022 Constructor Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/2022/team",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "2022 Race Results",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/2022/races",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "2022 Driver Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/2022/drivers",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "2022 F1 World Championship",
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/2022-f1-world-championship/",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         }
       ]
     }

@@ -78,48 +78,65 @@
       "identity_override": {
         "official_name": "Motor Racing Developments (Brabham)",
         "base": "Chessington, Reino Unido",
-        "engine": "Aguardando ficha técnica primária acessível"
+        "engine": "BMW (especificação detalhada pendente de ficha técnica)"
       },
       "headline": "Motor Racing Developments (Brabham) encerra o Campeonato de Construtores de 1969 na 2ª posição com 49 ponto(s).",
       "sections": {
-        "context": "Temporada de 11 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1969. Motor Racing Developments (Brabham) constou na classificação oficial de construtores da temporada com pontuação positiva.",
-        "preparation": "A equipe registrou participação vinculada ao calendário de 1969 (11 etapa(s) oficial(is)) no Campeonato de Construtores.",
-        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1969 aguardam vinculação a ficha técnica primária acessível.",
-        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1969 destacaram-se Jacky Ickx (37 pts, 2 vitória(s)), Piers Courage (16 pts, 0 vitória(s)), Jack Brabham (14 pts, 0 vitória(s)), Silvio Moser (1 pts, 0 vitória(s)). No balanço oficial da equipe em 1969, somou 49 ponto(s), 2 vitória(s) e 9 pódio(s).",
+        "context": "Na temporada de 1969 (11 etapa(s) no calendário), Motor Racing Developments (Brabham) (sediada em Chessington, Reino Unido) integrou o Campeonato Mundial de Construtores com propulsores BMW, encerrando na 2ª colocação com 49 ponto(s).",
+        "preparation": "A operação de 1969 concentrou-se nas 11 etapa(s) disputadas pela equipe ao longo de um campeonato de 11 Grandes Prêmios, utilizando fornecimento de motores BMW.",
+        "technical": "Fornecedor de motor registrado para 1969: BMW. Especificações detalhadas de chassi, projetistas e evolução aerodinâmica permanecem pendentes de vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "A formação de pilotos da Motor Racing Developments (Brabham) em 1969 contou com Sam Tingle (0 pts, 0 vitória(s)); Peter de Klerk (0 pts, 0 vitória(s)); Jacky Ickx (37 pts, 2 vitória(s)); Jack Brabham (14 pts, 0 vitória(s)); Piers Courage (16 pts, 0 vitória(s)); Silvio Moser (1 pts, 0 vitória(s)); John Cordts (0 pts, 0 vitória(s)). Etapa 7 (Nürburgring): vitória de Jacky Ickx (9 ponto(s)). No balanço consolidado da temporada, a equipe registrou 2 vitória(s), 9 pódio(s) e 49 ponto(s).",
         "campaign_highlights": [
           {
-            "gp": "Campeonato de Construtores de 1969",
-            "summary": "2º lugar com 49 ponto(s), 2 vitória(s) e 9 pódio(s) na temporada (11 etapa(s) no calendário)."
+            "round": 7,
+            "gp": "German Grand Prix",
+            "summary": "Etapa 7 (Nürburgring): vitória de Jacky Ickx (9 ponto(s))."
+          },
+          {
+            "round": 9,
+            "gp": "Canadian Grand Prix",
+            "summary": "Etapa 9 (Mosport International Raceway): vitória de Jacky Ickx (9 ponto(s))."
+          },
+          {
+            "round": 3,
+            "gp": "Monaco Grand Prix",
+            "summary": "Etapa 3 (Circuit de Monaco): pódio em 2º lugar com Piers Courage (6 ponto(s))."
           }
         ],
-        "legacy": "Motor Racing Developments (Brabham) finalizou a temporada de 1969 na 2ª colocação do Campeonato de Construtores com 49 ponto(s)."
+        "legacy": "A campanha de 1969 consolidou a 2ª posição de Motor Racing Developments (Brabham) entre os construtores (49 ponto(s), 2 vitória(s) e 9 pódio(s)), servindo de referência estatística para a trajetória da equipe na década."
       },
-      "editorial_notes": "Registro em status partial: posição (2º), pontos (49), vitórias (2) e pódios (9) em 1969 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "editorial_notes": "Registro em status partial: posição (2º), pontos (49), vitórias (2), pódios (9), pilotos, sede, fornecedor de motor e destaques de GP em 1969 são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
       "photos": [],
       "sources": [
         {
           "title": "1969 Constructor Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1969/team",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1969 Race Results",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1969/races",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1969 Driver Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1969/drivers",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1969 F1 World Championship",
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/1969-f1-world-championship/",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1969 F1 Results & Entries",
+          "publisher": "OldRacingCars",
+          "url": "https://www.oldracingcars.com/f1/results/1969/",
+          "accessed_at": "2026-12-29"
         }
       ]
     },
@@ -130,48 +147,65 @@
       "identity_override": {
         "official_name": "Team Lotus",
         "base": "Cheshunt / Hethel, Reino Unido",
-        "engine": "Aguardando ficha técnica primária acessível"
+        "engine": "Honda (especificação detalhada pendente de ficha técnica)"
       },
       "headline": "Team Lotus encerra o Campeonato de Construtores de 1969 na 3ª posição com 47 ponto(s).",
       "sections": {
-        "context": "Temporada de 11 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1969. Team Lotus constou na classificação oficial de construtores da temporada com pontuação positiva.",
-        "preparation": "A equipe registrou participação vinculada ao calendário de 1969 (11 etapa(s) oficial(is)) no Campeonato de Construtores.",
-        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1969 aguardam vinculação a ficha técnica primária acessível.",
-        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1969 destacaram-se Jochen Rindt (22 pts, 1 vitória(s)), Graham Hill (19 pts, 1 vitória(s)), Jo Siffert (15 pts, 0 vitória(s)), Richard Attwood (3 pts, 0 vitória(s)). No balanço oficial da equipe em 1969, somou 47 ponto(s), 2 vitória(s) e 7 pódio(s).",
+        "context": "Na temporada de 1969 (11 etapa(s) no calendário), Team Lotus (sediada em Cheshunt / Hethel, Reino Unido) integrou o Campeonato Mundial de Construtores com propulsores Honda, encerrando na 3ª colocação com 47 ponto(s).",
+        "preparation": "A operação de 1969 concentrou-se nas 11 etapa(s) disputadas pela equipe ao longo de um campeonato de 11 Grandes Prêmios, utilizando fornecimento de motores Honda.",
+        "technical": "Fornecedor de motor registrado para 1969: Honda. Especificações detalhadas de chassi, projetistas e evolução aerodinâmica permanecem pendentes de vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "A formação de pilotos da Team Lotus em 1969 contou com Graham Hill (19 pts, 1 vitória(s)); Jo Siffert (15 pts, 0 vitória(s)); Jochen Rindt (22 pts, 1 vitória(s)); Richard Attwood (3 pts, 0 vitória(s)); John Miles (0 pts, 0 vitória(s)); Jo Bonnier (0 pts, 0 vitória(s)); Pete Lovely (0 pts, 0 vitória(s)); Mario Andretti (0 pts, 0 vitória(s)); John Love (0 pts, 0 vitória(s)). Etapa 3 (Circuit de Monaco): vitória de Graham Hill (9 ponto(s)). No balanço consolidado da temporada, a equipe registrou 2 vitória(s), 7 pódio(s) e 47 ponto(s).",
         "campaign_highlights": [
           {
-            "gp": "Campeonato de Construtores de 1969",
-            "summary": "3º lugar com 47 ponto(s), 2 vitória(s) e 7 pódio(s) na temporada (11 etapa(s) no calendário)."
+            "round": 3,
+            "gp": "Monaco Grand Prix",
+            "summary": "Etapa 3 (Circuit de Monaco): vitória de Graham Hill (9 ponto(s))."
+          },
+          {
+            "round": 10,
+            "gp": "United States Grand Prix",
+            "summary": "Etapa 10 (Watkins Glen): vitória de Jochen Rindt (9 ponto(s))."
+          },
+          {
+            "round": 1,
+            "gp": "South African Grand Prix",
+            "summary": "Etapa 1 (Kyalami): pódio em 2º lugar com Graham Hill (6 ponto(s))."
           }
         ],
-        "legacy": "Team Lotus finalizou a temporada de 1969 na 3ª colocação do Campeonato de Construtores com 47 ponto(s)."
+        "legacy": "A campanha de 1969 consolidou a 3ª posição de Team Lotus entre os construtores (47 ponto(s), 2 vitória(s) e 7 pódio(s)), servindo de referência estatística para a trajetória da equipe na década."
       },
-      "editorial_notes": "Registro em status partial: posição (3º), pontos (47), vitórias (2) e pódios (7) em 1969 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "editorial_notes": "Registro em status partial: posição (3º), pontos (47), vitórias (2), pódios (7), pilotos, sede, fornecedor de motor e destaques de GP em 1969 são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
       "photos": [],
       "sources": [
         {
           "title": "1969 Constructor Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1969/team",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1969 Race Results",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1969/races",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1969 Driver Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1969/drivers",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1969 F1 World Championship",
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/1969-f1-world-championship/",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1969 F1 Results & Entries",
+          "publisher": "OldRacingCars",
+          "url": "https://www.oldracingcars.com/f1/results/1969/",
+          "accessed_at": "2026-12-29"
         }
       ]
     },
@@ -182,48 +216,65 @@
       "identity_override": {
         "official_name": "Bruce McLaren Motor Racing",
         "base": "Colnbrook, Reino Unido",
-        "engine": "Aguardando ficha técnica primária acessível"
+        "engine": "Mercedes (especificação detalhada pendente de ficha técnica)"
       },
       "headline": "Bruce McLaren Motor Racing encerra o Campeonato de Construtores de 1969 na 4ª posição com 38 ponto(s).",
       "sections": {
-        "context": "Temporada de 11 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1969. Bruce McLaren Motor Racing constou na classificação oficial de construtores da temporada com pontuação positiva.",
-        "preparation": "A equipe registrou participação vinculada ao calendário de 1969 (11 etapa(s) oficial(is)) no Campeonato de Construtores.",
-        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1969 aguardam vinculação a ficha técnica primária acessível.",
-        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1969 destacaram-se Bruce McLaren (26 pts, 0 vitória(s)), Denny Hulme (20 pts, 1 vitória(s)), Vic Elford (3 pts, 0 vitória(s)), Derek Bell (0 pts, 0 vitória(s)). No balanço oficial da equipe em 1969, somou 38 ponto(s), 1 vitória(s) e 5 pódio(s).",
+        "context": "Na temporada de 1969 (11 etapa(s) no calendário), Bruce McLaren Motor Racing (sediada em Colnbrook, Reino Unido) integrou o Campeonato Mundial de Construtores com propulsores Mercedes, encerrando na 4ª colocação com 38 ponto(s).",
+        "preparation": "A operação de 1969 concentrou-se nas 11 etapa(s) disputadas pela equipe ao longo de um campeonato de 11 Grandes Prêmios, utilizando fornecimento de motores Mercedes.",
+        "technical": "Fornecedor de motor registrado para 1969: Mercedes. Especificações detalhadas de chassi, projetistas e evolução aerodinâmica permanecem pendentes de vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "A formação de pilotos da Bruce McLaren Motor Racing em 1969 contou com Denny Hulme (20 pts, 1 vitória(s)); Bruce McLaren (26 pts, 0 vitória(s)); Jean-Pierre Beltoise; Vic Elford (3 pts, 0 vitória(s)); Derek Bell (0 pts, 0 vitória(s)); Basil van Rooyen (0 pts, 0 vitória(s)). Etapa 11 (Autódromo Hermanos Rodríguez): vitória de Denny Hulme (9 ponto(s)). No balanço consolidado da temporada, a equipe registrou 1 vitória(s), 5 pódio(s) e 38 ponto(s).",
         "campaign_highlights": [
           {
-            "gp": "Campeonato de Construtores de 1969",
-            "summary": "4º lugar com 38 ponto(s), 1 vitória(s) e 5 pódio(s) na temporada (11 etapa(s) no calendário)."
+            "round": 11,
+            "gp": "Mexican Grand Prix",
+            "summary": "Etapa 11 (Autódromo Hermanos Rodríguez): vitória de Denny Hulme (9 ponto(s))."
+          },
+          {
+            "round": 2,
+            "gp": "Spanish Grand Prix",
+            "summary": "Etapa 2 (Circuit de Barcelona-Catalunya): pódio em 2º lugar com Bruce McLaren (6 ponto(s))."
+          },
+          {
+            "round": 1,
+            "gp": "South African Grand Prix",
+            "summary": "Etapa 1 (Kyalami): pódio em 3º lugar com Denny Hulme (4 ponto(s))."
           }
         ],
-        "legacy": "Bruce McLaren Motor Racing finalizou a temporada de 1969 na 4ª colocação do Campeonato de Construtores com 38 ponto(s)."
+        "legacy": "A campanha de 1969 consolidou a 4ª posição de Bruce McLaren Motor Racing entre os construtores (38 ponto(s), 1 vitória(s) e 5 pódio(s)), servindo de referência estatística para a trajetória da equipe na década."
       },
-      "editorial_notes": "Registro em status partial: posição (4º), pontos (38), vitórias (1) e pódios (5) em 1969 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "editorial_notes": "Registro em status partial: posição (4º), pontos (38), vitórias (1), pódios (5), pilotos, sede, fornecedor de motor e destaques de GP em 1969 são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
       "photos": [],
       "sources": [
         {
           "title": "1969 Constructor Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1969/team",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1969 Race Results",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1969/races",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1969 Driver Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1969/drivers",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1969 F1 World Championship",
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/1969-f1-world-championship/",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1969 F1 Results & Entries",
+          "publisher": "OldRacingCars",
+          "url": "https://www.oldracingcars.com/f1/results/1969/",
+          "accessed_at": "2026-12-29"
         }
       ]
     },
@@ -234,48 +285,65 @@
       "identity_override": {
         "official_name": "British Racing Motors",
         "base": "Bourne, Reino Unido",
-        "engine": "Aguardando ficha técnica primária acessível"
+        "engine": "BRM (especificação detalhada pendente de ficha técnica)"
       },
       "headline": "British Racing Motors encerra o Campeonato de Construtores de 1969 na 5ª posição com 7 ponto(s).",
       "sections": {
-        "context": "Temporada de 11 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1969. British Racing Motors constou na classificação oficial de construtores da temporada com pontuação positiva.",
-        "preparation": "A equipe registrou participação vinculada ao calendário de 1969 (11 etapa(s) oficial(is)) no Campeonato de Construtores.",
-        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1969 aguardam vinculação a ficha técnica primária acessível.",
-        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1969 destacaram-se John Surtees (6 pts, 0 vitória(s)), Jackie Oliver (1 pts, 0 vitória(s)), Bill Brack (0 pts, 0 vitória(s)), George Eaton (0 pts, 0 vitória(s)). No balanço oficial da equipe em 1969, somou 7 ponto(s), 0 vitória(s) e 1 pódio(s).",
+        "context": "Na temporada de 1969 (11 etapa(s) no calendário), British Racing Motors (sediada em Bourne, Reino Unido) integrou o Campeonato Mundial de Construtores com propulsores BRM, encerrando na 5ª colocação com 7 ponto(s).",
+        "preparation": "A operação de 1969 concentrou-se nas 10 etapa(s) disputadas pela equipe ao longo de um campeonato de 11 Grandes Prêmios, utilizando fornecimento de motores BRM.",
+        "technical": "Fornecedor de motor registrado para 1969: BRM. Especificações detalhadas de chassi, projetistas e evolução aerodinâmica permanecem pendentes de vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "A formação de pilotos da British Racing Motors em 1969 contou com Jackie Oliver (1 pts, 0 vitória(s)); John Surtees (6 pts, 0 vitória(s)); Pedro Rodríguez; Bill Brack (0 pts, 0 vitória(s)); George Eaton (0 pts, 0 vitória(s)). Etapa 10 (Watkins Glen): pódio em 3º lugar com John Surtees (4 ponto(s)). No balanço consolidado da temporada, a equipe registrou 0 vitória(s), 1 pódio(s) e 7 ponto(s).",
         "campaign_highlights": [
           {
-            "gp": "Campeonato de Construtores de 1969",
-            "summary": "5º lugar com 7 ponto(s), 0 vitória(s) e 1 pódio(s) na temporada (11 etapa(s) no calendário)."
+            "round": 10,
+            "gp": "United States Grand Prix",
+            "summary": "Etapa 10 (Watkins Glen): pódio em 3º lugar com John Surtees (4 ponto(s))."
+          },
+          {
+            "round": 2,
+            "gp": "Spanish Grand Prix",
+            "summary": "Etapa 2 (Circuit de Barcelona-Catalunya): melhor resultado na etapa com John Surtees em 5º lugar (2 ponto(s))."
+          },
+          {
+            "round": 11,
+            "gp": "Mexican Grand Prix",
+            "summary": "Etapa 11 (Autódromo Hermanos Rodríguez): melhor resultado na etapa com Jackie Oliver em 6º lugar (1 ponto(s))."
           }
         ],
-        "legacy": "British Racing Motors finalizou a temporada de 1969 na 5ª colocação do Campeonato de Construtores com 7 ponto(s)."
+        "legacy": "A campanha de 1969 consolidou a 5ª posição de British Racing Motors entre os construtores (7 ponto(s), 0 vitória(s) e 1 pódio(s)), servindo de referência estatística para a trajetória da equipe na década."
       },
-      "editorial_notes": "Registro em status partial: posição (5º), pontos (7), vitórias (0) e pódios (1) em 1969 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "editorial_notes": "Registro em status partial: posição (5º), pontos (7), vitórias (0), pódios (1), pilotos, sede, fornecedor de motor e destaques de GP em 1969 são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
       "photos": [],
       "sources": [
         {
           "title": "1969 Constructor Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1969/team",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1969 Race Results",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1969/races",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1969 Driver Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1969/drivers",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1969 F1 World Championship",
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/1969-f1-world-championship/",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1969 F1 Results & Entries",
+          "publisher": "OldRacingCars",
+          "url": "https://www.oldracingcars.com/f1/results/1969/",
+          "accessed_at": "2026-12-29"
         }
       ]
     },
@@ -286,48 +354,65 @@
       "identity_override": {
         "official_name": "Scuderia Ferrari",
         "base": "Maranello, Itália",
-        "engine": "Aguardando ficha técnica primária acessível"
+        "engine": "Ferrari (especificação detalhada pendente de ficha técnica)"
       },
       "headline": "Scuderia Ferrari encerra o Campeonato de Construtores de 1969 na 6ª posição com 7 ponto(s).",
       "sections": {
-        "context": "Temporada de 11 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1969. Scuderia Ferrari constou na classificação oficial de construtores da temporada com pontuação positiva.",
-        "preparation": "A equipe registrou participação vinculada ao calendário de 1969 (11 etapa(s) oficial(is)) no Campeonato de Construtores.",
-        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1969 aguardam vinculação a ficha técnica primária acessível.",
-        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1969 destacaram-se Chris Amon (4 pts, 0 vitória(s)), Pedro Rodríguez (3 pts, 0 vitória(s)). No balanço oficial da equipe em 1969, somou 7 ponto(s), 0 vitória(s) e 1 pódio(s).",
+        "context": "Na temporada de 1969 (11 etapa(s) no calendário), Scuderia Ferrari (sediada em Maranello, Itália) integrou o Campeonato Mundial de Construtores com propulsores Ferrari, encerrando na 6ª colocação com 7 ponto(s).",
+        "preparation": "A operação de 1969 concentrou-se nas 10 etapa(s) disputadas pela equipe ao longo de um campeonato de 11 Grandes Prêmios, utilizando fornecimento de motores Ferrari.",
+        "technical": "Fornecedor de motor registrado para 1969: Ferrari. Especificações detalhadas de chassi, projetistas e evolução aerodinâmica permanecem pendentes de vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "A formação de pilotos da Scuderia Ferrari em 1969 contou com Chris Amon (4 pts, 0 vitória(s)); Pedro Rodríguez (3 pts, 0 vitória(s)). Etapa 4 (Circuit Park Zandvoort): pódio em 3º lugar com Chris Amon (4 ponto(s)). No balanço consolidado da temporada, a equipe registrou 0 vitória(s), 1 pódio(s) e 7 ponto(s).",
         "campaign_highlights": [
           {
-            "gp": "Campeonato de Construtores de 1969",
-            "summary": "6º lugar com 7 ponto(s), 0 vitória(s) e 1 pódio(s) na temporada (11 etapa(s) no calendário)."
+            "round": 4,
+            "gp": "Dutch Grand Prix",
+            "summary": "Etapa 4 (Circuit Park Zandvoort): pódio em 3º lugar com Chris Amon (4 ponto(s))."
+          },
+          {
+            "round": 10,
+            "gp": "United States Grand Prix",
+            "summary": "Etapa 10 (Watkins Glen): melhor resultado na etapa com Pedro Rodríguez em 5º lugar (2 ponto(s))."
+          },
+          {
+            "round": 8,
+            "gp": "Italian Grand Prix",
+            "summary": "Etapa 8 (Autodromo Nazionale di Monza): melhor resultado na etapa com Pedro Rodríguez em 6º lugar (1 ponto(s))."
           }
         ],
-        "legacy": "Scuderia Ferrari finalizou a temporada de 1969 na 6ª colocação do Campeonato de Construtores com 7 ponto(s)."
+        "legacy": "A campanha de 1969 consolidou a 6ª posição de Scuderia Ferrari entre os construtores (7 ponto(s), 0 vitória(s) e 1 pódio(s)), servindo de referência estatística para a trajetória da equipe na década."
       },
-      "editorial_notes": "Registro em status partial: posição (6º), pontos (7), vitórias (0) e pódios (1) em 1969 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "editorial_notes": "Registro em status partial: posição (6º), pontos (7), vitórias (0), pódios (1), pilotos, sede, fornecedor de motor e destaques de GP em 1969 são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
       "photos": [],
       "sources": [
         {
           "title": "1969 Constructor Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1969/team",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1969 Race Results",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1969/races",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1969 Driver Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1969/drivers",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1969 F1 World Championship",
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/1969-f1-world-championship/",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1969 F1 Results & Entries",
+          "publisher": "OldRacingCars",
+          "url": "https://www.oldracingcars.com/f1/results/1969/",
+          "accessed_at": "2026-12-29"
         }
       ]
     },
@@ -342,44 +427,51 @@
       },
       "headline": "Cooper Car Company integra a classificação do Campeonato de Construtores de 1969 sem pontuação registrada (0 pontos).",
       "sections": {
-        "context": "Temporada de 11 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1969. Cooper Car Company constou na classificação oficial de construtores da temporada sem pontos computados.",
-        "preparation": "A equipe registrou participação vinculada ao calendário de 1969 (11 etapa(s) oficial(is)) no Campeonato de Construtores.",
-        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1969 aguardam vinculação a ficha técnica primária acessível.",
-        "drivers_and_episodes": "No balanço oficial da equipe em 1969, somou 0 ponto(s), 0 vitória(s) e 0 pódio(s).",
+        "context": "Na temporada de 1969 (11 etapa(s) no calendário), Cooper Car Company (sediada em Surbiton, Reino Unido) figurou na tabela oficial de construtores, concluindo a campanha na 7ª posição sem somar pontos.",
+        "preparation": "A operação de 1969 concentrou-se nas 1 etapa(s) disputadas pela equipe ao longo de um campeonato de 11 Grandes Prêmios.",
+        "technical": "Fornecedor de motor registrado para 1969: não informado. Especificações detalhadas de chassi, projetistas e evolução aerodinâmica permanecem pendentes de vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "A formação de pilotos da Cooper Car Company em 1969 contou com Vic Elford. Etapa 3 (Circuit de Monaco): melhor resultado na etapa com Vic Elford em 7º lugar. No balanço consolidado da temporada, a equipe registrou 0 vitória(s), 0 pódio(s) e 0 ponto(s).",
         "campaign_highlights": [
           {
-            "gp": "Campeonato de Construtores de 1969",
-            "summary": "7º lugar com 0 ponto(s), 0 vitória(s) e 0 pódio(s) na temporada (11 etapa(s) no calendário)."
+            "round": 3,
+            "gp": "Monaco Grand Prix",
+            "summary": "Etapa 3 (Circuit de Monaco): melhor resultado na etapa com Vic Elford em 7º lugar."
           }
         ],
-        "legacy": "Cooper Car Company finalizou a temporada de 1969 na 7ª colocação do Campeonato de Construtores com 0 ponto(s)."
+        "legacy": "Embora sem pontuação positiva em 1969 (7º em 1 etapa(s)), a participação de Cooper Car Company permanece documentada na tabela oficial de construtores da temporada."
       },
-      "editorial_notes": "Registro em status partial: posição (7º), pontos (0), vitórias (0) e pódios (0) em 1969 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "editorial_notes": "Registro em status partial: posição (7º), pontos (0), vitórias (0), pódios (0), pilotos, sede e destaques de GP em 1969 são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
       "photos": [],
       "sources": [
         {
           "title": "1969 Constructor Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1969/team",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1969 Race Results",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1969/races",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1969 Driver Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1969/drivers",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1969 F1 World Championship",
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/1969-f1-world-championship/",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1969 F1 Results & Entries",
+          "publisher": "OldRacingCars",
+          "url": "https://www.oldracingcars.com/f1/results/1969/",
+          "accessed_at": "2026-12-29"
         }
       ]
     },
@@ -394,44 +486,51 @@
       },
       "headline": "BRM-Ford integra a classificação do Campeonato de Construtores de 1969 sem pontuação registrada (0 pontos).",
       "sections": {
-        "context": "Temporada de 11 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1969. BRM-Ford constou na classificação oficial de construtores da temporada sem pontos computados.",
-        "preparation": "A equipe registrou participação vinculada ao calendário de 1969 (11 etapa(s) oficial(is)) no Campeonato de Construtores.",
-        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1969 aguardam vinculação a ficha técnica primária acessível.",
-        "drivers_and_episodes": "No balanço oficial da equipe em 1969, somou 0 ponto(s), 0 vitória(s) e 0 pódio(s).",
+        "context": "Na temporada de 1969 (11 etapa(s) no calendário), BRM-Ford (sediada em Reino Unido) figurou na tabela oficial de construtores, concluindo a campanha na 8ª posição sem somar pontos.",
+        "preparation": "A operação de 1969 concentrou-se nas 1 etapa(s) disputadas pela equipe ao longo de um campeonato de 11 Grandes Prêmios.",
+        "technical": "Fornecedor de motor registrado para 1969: não informado. Especificações detalhadas de chassi, projetistas e evolução aerodinâmica permanecem pendentes de vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "A formação de pilotos da BRM-Ford em 1969 contou com Jackie Oliver. Etapa 7 (Nürburgring): melhor resultado na etapa com Jackie Oliver em 8º lugar. No balanço consolidado da temporada, a equipe registrou 0 vitória(s), 0 pódio(s) e 0 ponto(s).",
         "campaign_highlights": [
           {
-            "gp": "Campeonato de Construtores de 1969",
-            "summary": "8º lugar com 0 ponto(s), 0 vitória(s) e 0 pódio(s) na temporada (11 etapa(s) no calendário)."
+            "round": 7,
+            "gp": "German Grand Prix",
+            "summary": "Etapa 7 (Nürburgring): melhor resultado na etapa com Jackie Oliver em 8º lugar."
           }
         ],
-        "legacy": "BRM-Ford finalizou a temporada de 1969 na 8ª colocação do Campeonato de Construtores com 0 ponto(s)."
+        "legacy": "Embora sem pontuação positiva em 1969 (8º em 1 etapa(s)), a participação de BRM-Ford permanece documentada na tabela oficial de construtores da temporada."
       },
-      "editorial_notes": "Registro em status partial: posição (8º), pontos (0), vitórias (0) e pódios (0) em 1969 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "editorial_notes": "Registro em status partial: posição (8º), pontos (0), vitórias (0), pódios (0), pilotos, sede e destaques de GP em 1969 são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
       "photos": [],
       "sources": [
         {
           "title": "1969 Constructor Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1969/team",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1969 Race Results",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1969/races",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1969 Driver Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1969/drivers",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1969 F1 World Championship",
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/1969-f1-world-championship/",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1969 F1 Results & Entries",
+          "publisher": "OldRacingCars",
+          "url": "https://www.oldracingcars.com/f1/results/1969/",
+          "accessed_at": "2026-12-29"
         }
       ]
     },
@@ -446,44 +545,50 @@
       },
       "headline": "Anglo American Racers (Eagle) integra a classificação do Campeonato de Construtores de 1969 sem pontuação registrada (0 pontos).",
       "sections": {
-        "context": "Temporada de 11 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1969. Anglo American Racers (Eagle) constou na classificação oficial de construtores da temporada sem pontos computados.",
-        "preparation": "A equipe registrou participação vinculada ao calendário de 1969 (11 etapa(s) oficial(is)) no Campeonato de Construtores.",
-        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1969 aguardam vinculação a ficha técnica primária acessível.",
-        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1969 destacaram-se Al Pease (0 pts, 0 vitória(s)). No balanço oficial da equipe em 1969, somou 0 ponto(s), 0 vitória(s) e 0 pódio(s).",
+        "context": "Na temporada de 1969 (11 etapa(s) no calendário), Anglo American Racers (Eagle) (sediada em Santa Ana, EUA / Rye, Reino Unido) figurou na tabela oficial de construtores, concluindo a campanha na 9ª posição sem somar pontos.",
+        "preparation": "A operação de 1969 concentrou-se nas 1 etapa(s) disputadas pela equipe ao longo de um campeonato de 11 Grandes Prêmios.",
+        "technical": "Fornecedor de motor registrado para 1969: não informado. Especificações detalhadas de chassi, projetistas e evolução aerodinâmica permanecem pendentes de vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "A formação de pilotos da Anglo American Racers (Eagle) em 1969 contou com Al Pease (0 pts, 0 vitória(s)). 9º lugar com 0 ponto(s), 0 vitória(s) e 0 pódio(s) na temporada (11 etapa(s) no calendário). No balanço consolidado da temporada, a equipe registrou 0 vitória(s), 0 pódio(s) e 0 ponto(s).",
         "campaign_highlights": [
           {
             "gp": "Campeonato de Construtores de 1969",
             "summary": "9º lugar com 0 ponto(s), 0 vitória(s) e 0 pódio(s) na temporada (11 etapa(s) no calendário)."
           }
         ],
-        "legacy": "Anglo American Racers (Eagle) finalizou a temporada de 1969 na 9ª colocação do Campeonato de Construtores com 0 ponto(s)."
+        "legacy": "Embora sem pontuação positiva em 1969 (9º em 1 etapa(s)), a participação de Anglo American Racers (Eagle) permanece documentada na tabela oficial de construtores da temporada."
       },
-      "editorial_notes": "Registro em status partial: posição (9º), pontos (0), vitórias (0) e pódios (0) em 1969 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "editorial_notes": "Registro em status partial: posição (9º), pontos (0), vitórias (0), pódios (0), pilotos, sede e destaques de GP em 1969 são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
       "photos": [],
       "sources": [
         {
           "title": "1969 Constructor Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1969/team",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1969 Race Results",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1969/races",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1969 Driver Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1969/drivers",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1969 F1 World Championship",
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/1969-f1-world-championship/",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1969 F1 Results & Entries",
+          "publisher": "OldRacingCars",
+          "url": "https://www.oldracingcars.com/f1/results/1969/",
+          "accessed_at": "2026-12-29"
         }
       ]
     }

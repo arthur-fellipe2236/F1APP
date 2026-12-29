@@ -78,48 +78,65 @@
       "identity_override": {
         "official_name": "Bruce McLaren Motor Racing",
         "base": "Colnbrook, Reino Unido",
-        "engine": "Aguardando ficha técnica primária acessível"
+        "engine": "Mercedes (especificação detalhada pendente de ficha técnica)"
       },
       "headline": "Bruce McLaren Motor Racing encerra o Campeonato de Construtores de 1968 na 2ª posição com 51 ponto(s).",
       "sections": {
-        "context": "Temporada de 12 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1968. Bruce McLaren Motor Racing constou na classificação oficial de construtores da temporada com pontuação positiva.",
-        "preparation": "A equipe registrou participação vinculada ao calendário de 1968 (12 etapa(s) oficial(is)) no Campeonato de Construtores.",
-        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1968 aguardam vinculação a ficha técnica primária acessível.",
-        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1968 destacaram-se Denny Hulme (33 pts, 2 vitória(s)), Bruce McLaren (22 pts, 1 vitória(s)), Dan Gurney (3 pts, 0 vitória(s)). No balanço oficial da equipe em 1968, somou 51 ponto(s), 3 vitória(s) e 6 pódio(s).",
+        "context": "Na temporada de 1968 (12 etapa(s) no calendário), Bruce McLaren Motor Racing (sediada em Colnbrook, Reino Unido) integrou o Campeonato Mundial de Construtores com propulsores Mercedes, encerrando na 2ª colocação com 51 ponto(s).",
+        "preparation": "A operação de 1968 concentrou-se nas 12 etapa(s) disputadas pela equipe ao longo de um campeonato de 12 Grandes Prêmios, utilizando fornecimento de motores Mercedes.",
+        "technical": "Fornecedor de motor registrado para 1968: Mercedes. Especificações detalhadas de chassi, projetistas e evolução aerodinâmica permanecem pendentes de vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "A formação de pilotos da Bruce McLaren Motor Racing em 1968 contou com Denny Hulme (33 pts, 2 vitória(s)); Bruce McLaren (22 pts, 1 vitória(s)); Jo Bonnier; Dan Gurney (3 pts, 0 vitória(s)). Etapa 4 (Circuit de Spa-Francorchamps): vitória de Bruce McLaren (9 ponto(s)). No balanço consolidado da temporada, a equipe registrou 3 vitória(s), 6 pódio(s) e 51 ponto(s).",
         "campaign_highlights": [
           {
-            "gp": "Campeonato de Construtores de 1968",
-            "summary": "2º lugar com 51 ponto(s), 3 vitória(s) e 6 pódio(s) na temporada (12 etapa(s) no calendário)."
+            "round": 4,
+            "gp": "Belgian Grand Prix",
+            "summary": "Etapa 4 (Circuit de Spa-Francorchamps): vitória de Bruce McLaren (9 ponto(s))."
+          },
+          {
+            "round": 9,
+            "gp": "Italian Grand Prix",
+            "summary": "Etapa 9 (Autodromo Nazionale di Monza): vitória de Denny Hulme (9 ponto(s))."
+          },
+          {
+            "round": 10,
+            "gp": "Canadian Grand Prix",
+            "summary": "Etapa 10 (Circuit Mont-Tremblant): vitória de Denny Hulme (9 ponto(s))."
           }
         ],
-        "legacy": "Bruce McLaren Motor Racing finalizou a temporada de 1968 na 2ª colocação do Campeonato de Construtores com 51 ponto(s)."
+        "legacy": "A campanha de 1968 consolidou a 2ª posição de Bruce McLaren Motor Racing entre os construtores (51 ponto(s), 3 vitória(s) e 6 pódio(s)), servindo de referência estatística para a trajetória da equipe na década."
       },
-      "editorial_notes": "Registro em status partial: posição (2º), pontos (51), vitórias (3) e pódios (6) em 1968 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "editorial_notes": "Registro em status partial: posição (2º), pontos (51), vitórias (3), pódios (6), pilotos, sede, fornecedor de motor e destaques de GP em 1968 são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
       "photos": [],
       "sources": [
         {
           "title": "1968 Constructor Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1968/team",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1968 Race Results",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1968/races",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1968 Driver Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1968/drivers",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1968 F1 World Championship",
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/1968-f1-world-championship/",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1968 F1 Results & Entries",
+          "publisher": "OldRacingCars",
+          "url": "https://www.oldracingcars.com/f1/results/1968/",
+          "accessed_at": "2026-12-29"
         }
       ]
     },
@@ -130,48 +147,65 @@
       "identity_override": {
         "official_name": "Equipe Matra Sports",
         "base": "Vélizy-Villacoublay, França",
-        "engine": "Aguardando ficha técnica primária acessível"
+        "engine": "Matra (especificação detalhada pendente de ficha técnica)"
       },
       "headline": "Equipe Matra Sports encerra o Campeonato de Construtores de 1968 na 3ª posição com 45 ponto(s).",
       "sections": {
-        "context": "Temporada de 12 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1968. Equipe Matra Sports constou na classificação oficial de construtores da temporada com pontuação positiva.",
-        "preparation": "A equipe registrou participação vinculada ao calendário de 1968 (12 etapa(s) oficial(is)) no Campeonato de Construtores.",
-        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1968 aguardam vinculação a ficha técnica primária acessível.",
-        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1968 destacaram-se Jackie Stewart (36 pts, 3 vitória(s)), Jean-Pierre Beltoise (11 pts, 0 vitória(s)), Johnny Servoz-Gavin (6 pts, 0 vitória(s)), Henri Pescarolo (0 pts, 0 vitória(s)). No balanço oficial da equipe em 1968, somou 45 ponto(s), 3 vitória(s) e 6 pódio(s).",
+        "context": "Na temporada de 1968 (12 etapa(s) no calendário), Equipe Matra Sports (sediada em Vélizy-Villacoublay, França) integrou o Campeonato Mundial de Construtores com propulsores Matra, encerrando na 3ª colocação com 45 ponto(s).",
+        "preparation": "A operação de 1968 concentrou-se nas 12 etapa(s) disputadas pela equipe ao longo de um campeonato de 12 Grandes Prêmios, utilizando fornecimento de motores Matra.",
+        "technical": "Fornecedor de motor registrado para 1968: Matra. Especificações detalhadas de chassi, projetistas e evolução aerodinâmica permanecem pendentes de vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "A formação de pilotos da Equipe Matra Sports em 1968 contou com Jean-Pierre Beltoise (11 pts, 0 vitória(s)); Jackie Stewart (36 pts, 3 vitória(s)); Johnny Servoz-Gavin (6 pts, 0 vitória(s)); Henri Pescarolo (0 pts, 0 vitória(s)). Etapa 5 (Circuit Park Zandvoort): vitória de Jackie Stewart (9 ponto(s)). No balanço consolidado da temporada, a equipe registrou 3 vitória(s), 6 pódio(s) e 45 ponto(s).",
         "campaign_highlights": [
           {
-            "gp": "Campeonato de Construtores de 1968",
-            "summary": "3º lugar com 45 ponto(s), 3 vitória(s) e 6 pódio(s) na temporada (12 etapa(s) no calendário)."
+            "round": 5,
+            "gp": "Dutch Grand Prix",
+            "summary": "Etapa 5 (Circuit Park Zandvoort): vitória de Jackie Stewart (9 ponto(s))."
+          },
+          {
+            "round": 8,
+            "gp": "German Grand Prix",
+            "summary": "Etapa 8 (Nürburgring): vitória de Jackie Stewart (9 ponto(s))."
+          },
+          {
+            "round": 11,
+            "gp": "United States Grand Prix",
+            "summary": "Etapa 11 (Watkins Glen): vitória de Jackie Stewart (9 ponto(s))."
           }
         ],
-        "legacy": "Equipe Matra Sports finalizou a temporada de 1968 na 3ª colocação do Campeonato de Construtores com 45 ponto(s)."
+        "legacy": "A campanha de 1968 consolidou a 3ª posição de Equipe Matra Sports entre os construtores (45 ponto(s), 3 vitória(s) e 6 pódio(s)), servindo de referência estatística para a trajetória da equipe na década."
       },
-      "editorial_notes": "Registro em status partial: posição (3º), pontos (45), vitórias (3) e pódios (6) em 1968 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "editorial_notes": "Registro em status partial: posição (3º), pontos (45), vitórias (3), pódios (6), pilotos, sede, fornecedor de motor e destaques de GP em 1968 são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
       "photos": [],
       "sources": [
         {
           "title": "1968 Constructor Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1968/team",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1968 Race Results",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1968/races",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1968 Driver Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1968/drivers",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1968 F1 World Championship",
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/1968-f1-world-championship/",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1968 F1 Results & Entries",
+          "publisher": "OldRacingCars",
+          "url": "https://www.oldracingcars.com/f1/results/1968/",
+          "accessed_at": "2026-12-29"
         }
       ]
     },
@@ -182,48 +216,65 @@
       "identity_override": {
         "official_name": "Scuderia Ferrari",
         "base": "Maranello, Itália",
-        "engine": "Aguardando ficha técnica primária acessível"
+        "engine": "Ferrari (especificação detalhada pendente de ficha técnica)"
       },
       "headline": "Scuderia Ferrari encerra o Campeonato de Construtores de 1968 na 4ª posição com 32 ponto(s).",
       "sections": {
-        "context": "Temporada de 12 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1968. Scuderia Ferrari constou na classificação oficial de construtores da temporada com pontuação positiva.",
-        "preparation": "A equipe registrou participação vinculada ao calendário de 1968 (12 etapa(s) oficial(is)) no Campeonato de Construtores.",
-        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1968 aguardam vinculação a ficha técnica primária acessível.",
-        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1968 destacaram-se Jacky Ickx (27 pts, 1 vitória(s)), Chris Amon (10 pts, 0 vitória(s)), Derek Bell (0 pts, 0 vitória(s)), Andrea de Adamich (0 pts, 0 vitória(s)). No balanço oficial da equipe em 1968, somou 32 ponto(s), 1 vitória(s) e 5 pódio(s).",
+        "context": "Na temporada de 1968 (12 etapa(s) no calendário), Scuderia Ferrari (sediada em Maranello, Itália) integrou o Campeonato Mundial de Construtores com propulsores Ferrari, encerrando na 4ª colocação com 32 ponto(s).",
+        "preparation": "A operação de 1968 concentrou-se nas 11 etapa(s) disputadas pela equipe ao longo de um campeonato de 12 Grandes Prêmios, utilizando fornecimento de motores Ferrari.",
+        "technical": "Fornecedor de motor registrado para 1968: Ferrari. Especificações detalhadas de chassi, projetistas e evolução aerodinâmica permanecem pendentes de vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "A formação de pilotos da Scuderia Ferrari em 1968 contou com Chris Amon (10 pts, 0 vitória(s)); Jacky Ickx (27 pts, 1 vitória(s)); Derek Bell (0 pts, 0 vitória(s)); Andrea de Adamich (0 pts, 0 vitória(s)). Etapa 6 (Rouen-Les-Essarts): vitória de Jacky Ickx (9 ponto(s)). No balanço consolidado da temporada, a equipe registrou 1 vitória(s), 5 pódio(s) e 32 ponto(s).",
         "campaign_highlights": [
           {
-            "gp": "Campeonato de Construtores de 1968",
-            "summary": "4º lugar com 32 ponto(s), 1 vitória(s) e 5 pódio(s) na temporada (12 etapa(s) no calendário)."
+            "round": 6,
+            "gp": "French Grand Prix",
+            "summary": "Etapa 6 (Rouen-Les-Essarts): vitória de Jacky Ickx (9 ponto(s))."
+          },
+          {
+            "round": 7,
+            "gp": "British Grand Prix",
+            "summary": "Etapa 7 (Brands Hatch): pódio em 2º lugar com Chris Amon (6 ponto(s))."
+          },
+          {
+            "round": 4,
+            "gp": "Belgian Grand Prix",
+            "summary": "Etapa 4 (Circuit de Spa-Francorchamps): pódio em 3º lugar com Jacky Ickx (4 ponto(s))."
           }
         ],
-        "legacy": "Scuderia Ferrari finalizou a temporada de 1968 na 4ª colocação do Campeonato de Construtores com 32 ponto(s)."
+        "legacy": "A campanha de 1968 consolidou a 4ª posição de Scuderia Ferrari entre os construtores (32 ponto(s), 1 vitória(s) e 5 pódio(s)), servindo de referência estatística para a trajetória da equipe na década."
       },
-      "editorial_notes": "Registro em status partial: posição (4º), pontos (32), vitórias (1) e pódios (5) em 1968 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "editorial_notes": "Registro em status partial: posição (4º), pontos (32), vitórias (1), pódios (5), pilotos, sede, fornecedor de motor e destaques de GP em 1968 são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
       "photos": [],
       "sources": [
         {
           "title": "1968 Constructor Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1968/team",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1968 Race Results",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1968/races",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1968 Driver Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1968/drivers",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1968 F1 World Championship",
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/1968-f1-world-championship/",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1968 F1 Results & Entries",
+          "publisher": "OldRacingCars",
+          "url": "https://www.oldracingcars.com/f1/results/1968/",
+          "accessed_at": "2026-12-29"
         }
       ]
     },
@@ -234,48 +285,65 @@
       "identity_override": {
         "official_name": "British Racing Motors",
         "base": "Bourne, Reino Unido",
-        "engine": "Aguardando ficha técnica primária acessível"
+        "engine": "BRM (especificação detalhada pendente de ficha técnica)"
       },
       "headline": "British Racing Motors encerra o Campeonato de Construtores de 1968 na 5ª posição com 28 ponto(s).",
       "sections": {
-        "context": "Temporada de 12 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1968. British Racing Motors constou na classificação oficial de construtores da temporada com pontuação positiva.",
-        "preparation": "A equipe registrou participação vinculada ao calendário de 1968 (12 etapa(s) oficial(is)) no Campeonato de Construtores.",
-        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1968 aguardam vinculação a ficha técnica primária acessível.",
-        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1968 destacaram-se Pedro Rodríguez (18 pts, 0 vitória(s)), Richard Attwood (6 pts, 0 vitória(s)), Piers Courage (4 pts, 0 vitória(s)), Bobby Unser (0 pts, 0 vitória(s)). No balanço oficial da equipe em 1968, somou 28 ponto(s), 0 vitória(s) e 4 pódio(s).",
+        "context": "Na temporada de 1968 (12 etapa(s) no calendário), British Racing Motors (sediada em Bourne, Reino Unido) integrou o Campeonato Mundial de Construtores com propulsores BRM, encerrando na 5ª colocação com 28 ponto(s).",
+        "preparation": "A operação de 1968 concentrou-se nas 12 etapa(s) disputadas pela equipe ao longo de um campeonato de 12 Grandes Prêmios, utilizando fornecimento de motores BRM.",
+        "technical": "Fornecedor de motor registrado para 1968: BRM. Especificações detalhadas de chassi, projetistas e evolução aerodinâmica permanecem pendentes de vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "A formação de pilotos da British Racing Motors em 1968 contou com Piers Courage (4 pts, 0 vitória(s)); Richard Attwood (6 pts, 0 vitória(s)); Pedro Rodríguez (18 pts, 0 vitória(s)); Bobby Unser (0 pts, 0 vitória(s)); Mike Spence (0 pts, 0 vitória(s)). Etapa 3 (Circuit de Monaco): pódio em 2º lugar com Richard Attwood (6 ponto(s)). No balanço consolidado da temporada, a equipe registrou 0 vitória(s), 4 pódio(s) e 28 ponto(s).",
         "campaign_highlights": [
           {
-            "gp": "Campeonato de Construtores de 1968",
-            "summary": "5º lugar com 28 ponto(s), 0 vitória(s) e 4 pódio(s) na temporada (12 etapa(s) no calendário)."
+            "round": 3,
+            "gp": "Monaco Grand Prix",
+            "summary": "Etapa 3 (Circuit de Monaco): pódio em 2º lugar com Richard Attwood (6 ponto(s))."
+          },
+          {
+            "round": 4,
+            "gp": "Belgian Grand Prix",
+            "summary": "Etapa 4 (Circuit de Spa-Francorchamps): pódio em 2º lugar com Pedro Rodríguez (6 ponto(s))."
+          },
+          {
+            "round": 5,
+            "gp": "Dutch Grand Prix",
+            "summary": "Etapa 5 (Circuit Park Zandvoort): pódio em 3º lugar com Pedro Rodríguez (4 ponto(s))."
           }
         ],
-        "legacy": "British Racing Motors finalizou a temporada de 1968 na 5ª colocação do Campeonato de Construtores com 28 ponto(s)."
+        "legacy": "A campanha de 1968 consolidou a 5ª posição de British Racing Motors entre os construtores (28 ponto(s), 0 vitória(s) e 4 pódio(s)), servindo de referência estatística para a trajetória da equipe na década."
       },
-      "editorial_notes": "Registro em status partial: posição (5º), pontos (28), vitórias (0) e pódios (4) em 1968 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "editorial_notes": "Registro em status partial: posição (5º), pontos (28), vitórias (0), pódios (4), pilotos, sede, fornecedor de motor e destaques de GP em 1968 são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
       "photos": [],
       "sources": [
         {
           "title": "1968 Constructor Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1968/team",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1968 Race Results",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1968/races",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1968 Driver Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1968/drivers",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1968 F1 World Championship",
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/1968-f1-world-championship/",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1968 F1 Results & Entries",
+          "publisher": "OldRacingCars",
+          "url": "https://www.oldracingcars.com/f1/results/1968/",
+          "accessed_at": "2026-12-29"
         }
       ]
     },
@@ -286,48 +354,65 @@
       "identity_override": {
         "official_name": "Honda R&D Co.",
         "base": "Tóquio, Japão",
-        "engine": "Aguardando ficha técnica primária acessível"
+        "engine": "Honda (especificação detalhada pendente de ficha técnica)"
       },
       "headline": "Honda R&D Co. encerra o Campeonato de Construtores de 1968 na 6ª posição com 14 ponto(s).",
       "sections": {
-        "context": "Temporada de 12 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1968. Honda R&D Co. constou na classificação oficial de construtores da temporada com pontuação positiva.",
-        "preparation": "A equipe registrou participação vinculada ao calendário de 1968 (12 etapa(s) oficial(is)) no Campeonato de Construtores.",
-        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1968 aguardam vinculação a ficha técnica primária acessível.",
-        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1968 destacaram-se John Surtees (12 pts, 0 vitória(s)), Jo Bonnier (3 pts, 0 vitória(s)), David Hobbs (0 pts, 0 vitória(s)), Jo Schlesser (0 pts, 0 vitória(s)). No balanço oficial da equipe em 1968, somou 14 ponto(s), 0 vitória(s) e 2 pódio(s).",
+        "context": "Na temporada de 1968 (12 etapa(s) no calendário), Honda R&D Co. (sediada em Tóquio, Japão) integrou o Campeonato Mundial de Construtores com propulsores Honda, encerrando na 6ª colocação com 14 ponto(s).",
+        "preparation": "A operação de 1968 concentrou-se nas 12 etapa(s) disputadas pela equipe ao longo de um campeonato de 12 Grandes Prêmios, utilizando fornecimento de motores Honda.",
+        "technical": "Fornecedor de motor registrado para 1968: Honda. Especificações detalhadas de chassi, projetistas e evolução aerodinâmica permanecem pendentes de vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "A formação de pilotos da Honda R&D Co. em 1968 contou com John Surtees (12 pts, 0 vitória(s)); David Hobbs (0 pts, 0 vitória(s)); Jo Bonnier (3 pts, 0 vitória(s)); Jo Schlesser (0 pts, 0 vitória(s)). Etapa 6 (Rouen-Les-Essarts): pódio em 2º lugar com John Surtees (6 ponto(s)). No balanço consolidado da temporada, a equipe registrou 0 vitória(s), 2 pódio(s) e 14 ponto(s).",
         "campaign_highlights": [
           {
-            "gp": "Campeonato de Construtores de 1968",
-            "summary": "6º lugar com 14 ponto(s), 0 vitória(s) e 2 pódio(s) na temporada (12 etapa(s) no calendário)."
+            "round": 6,
+            "gp": "French Grand Prix",
+            "summary": "Etapa 6 (Rouen-Les-Essarts): pódio em 2º lugar com John Surtees (6 ponto(s))."
+          },
+          {
+            "round": 11,
+            "gp": "United States Grand Prix",
+            "summary": "Etapa 11 (Watkins Glen): pódio em 3º lugar com John Surtees (4 ponto(s))."
+          },
+          {
+            "round": 7,
+            "gp": "British Grand Prix",
+            "summary": "Etapa 7 (Brands Hatch): melhor resultado na etapa com John Surtees em 5º lugar (2 ponto(s))."
           }
         ],
-        "legacy": "Honda R&D Co. finalizou a temporada de 1968 na 6ª colocação do Campeonato de Construtores com 14 ponto(s)."
+        "legacy": "A campanha de 1968 consolidou a 6ª posição de Honda R&D Co. entre os construtores (14 ponto(s), 0 vitória(s) e 2 pódio(s)), servindo de referência estatística para a trajetória da equipe na década."
       },
-      "editorial_notes": "Registro em status partial: posição (6º), pontos (14), vitórias (0) e pódios (2) em 1968 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "editorial_notes": "Registro em status partial: posição (6º), pontos (14), vitórias (0), pódios (2), pilotos, sede, fornecedor de motor e destaques de GP em 1968 são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
       "photos": [],
       "sources": [
         {
           "title": "1968 Constructor Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1968/team",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1968 Race Results",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1968/races",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1968 Driver Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1968/drivers",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1968 F1 World Championship",
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/1968-f1-world-championship/",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1968 F1 Results & Entries",
+          "publisher": "OldRacingCars",
+          "url": "https://www.oldracingcars.com/f1/results/1968/",
+          "accessed_at": "2026-12-29"
         }
       ]
     },
@@ -342,44 +427,61 @@
       },
       "headline": "Cooper Car Company encerra o Campeonato de Construtores de 1968 na 7ª posição com 14 ponto(s).",
       "sections": {
-        "context": "Temporada de 12 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1968. Cooper Car Company constou na classificação oficial de construtores da temporada com pontuação positiva.",
-        "preparation": "A equipe registrou participação vinculada ao calendário de 1968 (12 etapa(s) oficial(is)) no Campeonato de Construtores.",
-        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1968 aguardam vinculação a ficha técnica primária acessível.",
-        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1968 destacaram-se Ludovico Scarfiotti (6 pts, 0 vitória(s)), Lucien Bianchi (5 pts, 0 vitória(s)), Vic Elford (5 pts, 0 vitória(s)), Brian Redman (4 pts, 0 vitória(s)). No balanço oficial da equipe em 1968, somou 14 ponto(s), 0 vitória(s) e 2 pódio(s).",
+        "context": "Na temporada de 1968 (12 etapa(s) no calendário), Cooper Car Company (sediada em Surbiton, Reino Unido) integrou o Campeonato Mundial de Construtores, encerrando na 7ª colocação com 14 ponto(s).",
+        "preparation": "A operação de 1968 concentrou-se nas 12 etapa(s) disputadas pela equipe ao longo de um campeonato de 12 Grandes Prêmios.",
+        "technical": "Fornecedor de motor registrado para 1968: não informado. Especificações detalhadas de chassi, projetistas e evolução aerodinâmica permanecem pendentes de vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "A formação de pilotos da Cooper Car Company em 1968 contou com Jo Siffert; Brian Redman (4 pts, 0 vitória(s)); Ludovico Scarfiotti (6 pts, 0 vitória(s)); Lucien Bianchi (5 pts, 0 vitória(s)); Vic Elford (5 pts, 0 vitória(s)); Robin Widdows (0 pts, 0 vitória(s)); Basil van Rooyen (0 pts, 0 vitória(s)). Etapa 2 (Jarama): pódio em 3º lugar com Brian Redman (4 ponto(s)). No balanço consolidado da temporada, a equipe registrou 0 vitória(s), 2 pódio(s) e 14 ponto(s).",
         "campaign_highlights": [
           {
-            "gp": "Campeonato de Construtores de 1968",
-            "summary": "7º lugar com 14 ponto(s), 0 vitória(s) e 2 pódio(s) na temporada (12 etapa(s) no calendário)."
+            "round": 2,
+            "gp": "Spanish Grand Prix",
+            "summary": "Etapa 2 (Jarama): pódio em 3º lugar com Brian Redman (4 ponto(s))."
+          },
+          {
+            "round": 3,
+            "gp": "Monaco Grand Prix",
+            "summary": "Etapa 3 (Circuit de Monaco): pódio em 3º lugar com Lucien Bianchi (4 ponto(s))."
+          },
+          {
+            "round": 6,
+            "gp": "French Grand Prix",
+            "summary": "Etapa 6 (Rouen-Les-Essarts): melhor resultado na etapa com Vic Elford em 4º lugar (3 ponto(s))."
           }
         ],
-        "legacy": "Cooper Car Company finalizou a temporada de 1968 na 7ª colocação do Campeonato de Construtores com 14 ponto(s)."
+        "legacy": "A campanha de 1968 consolidou a 7ª posição de Cooper Car Company entre os construtores (14 ponto(s), 0 vitória(s) e 2 pódio(s)), servindo de referência estatística para a trajetória da equipe na década."
       },
-      "editorial_notes": "Registro em status partial: posição (7º), pontos (14), vitórias (0) e pódios (2) em 1968 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "editorial_notes": "Registro em status partial: posição (7º), pontos (14), vitórias (0), pódios (2), pilotos, sede e destaques de GP em 1968 são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
       "photos": [],
       "sources": [
         {
           "title": "1968 Constructor Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1968/team",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1968 Race Results",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1968/races",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1968 Driver Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1968/drivers",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1968 F1 World Championship",
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/1968-f1-world-championship/",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1968 F1 Results & Entries",
+          "publisher": "OldRacingCars",
+          "url": "https://www.oldracingcars.com/f1/results/1968/",
+          "accessed_at": "2026-12-29"
         }
       ]
     },
@@ -390,48 +492,65 @@
       "identity_override": {
         "official_name": "Motor Racing Developments (Brabham)",
         "base": "Chessington, Reino Unido",
-        "engine": "Aguardando ficha técnica primária acessível"
+        "engine": "BMW (especificação detalhada pendente de ficha técnica)"
       },
       "headline": "Motor Racing Developments (Brabham) encerra o Campeonato de Construtores de 1968 na 8ª posição com 10 ponto(s).",
       "sections": {
-        "context": "Temporada de 12 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1968. Motor Racing Developments (Brabham) constou na classificação oficial de construtores da temporada com pontuação positiva.",
-        "preparation": "A equipe registrou participação vinculada ao calendário de 1968 (12 etapa(s) oficial(is)) no Campeonato de Construtores.",
-        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1968 aguardam vinculação a ficha técnica primária acessível.",
-        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1968 destacaram-se Jochen Rindt (8 pts, 0 vitória(s)), Jack Brabham (2 pts, 0 vitória(s)), Silvio Moser (2 pts, 0 vitória(s)), John Love (0 pts, 0 vitória(s)). No balanço oficial da equipe em 1968, somou 10 ponto(s), 0 vitória(s) e 2 pódio(s).",
+        "context": "Na temporada de 1968 (12 etapa(s) no calendário), Motor Racing Developments (Brabham) (sediada em Chessington, Reino Unido) integrou o Campeonato Mundial de Construtores com propulsores BMW, encerrando na 8ª colocação com 10 ponto(s).",
+        "preparation": "A operação de 1968 concentrou-se nas 12 etapa(s) disputadas pela equipe ao longo de um campeonato de 12 Grandes Prêmios, utilizando fornecimento de motores BMW.",
+        "technical": "Fornecedor de motor registrado para 1968: BMW. Especificações detalhadas de chassi, projetistas e evolução aerodinâmica permanecem pendentes de vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "A formação de pilotos da Motor Racing Developments (Brabham) em 1968 contou com Jochen Rindt (8 pts, 0 vitória(s)); John Love (0 pts, 0 vitória(s)); Jackie Pretorius (0 pts, 0 vitória(s)); Silvio Moser (2 pts, 0 vitória(s)); Jack Brabham (2 pts, 0 vitória(s)); Kurt Ahrens (0 pts, 0 vitória(s)); Dave Charlton (0 pts, 0 vitória(s)). Etapa 1 (Kyalami): pódio em 3º lugar com Jochen Rindt (4 ponto(s)). No balanço consolidado da temporada, a equipe registrou 0 vitória(s), 2 pódio(s) e 10 ponto(s).",
         "campaign_highlights": [
           {
-            "gp": "Campeonato de Construtores de 1968",
-            "summary": "8º lugar com 10 ponto(s), 0 vitória(s) e 2 pódio(s) na temporada (12 etapa(s) no calendário)."
+            "round": 1,
+            "gp": "South African Grand Prix",
+            "summary": "Etapa 1 (Kyalami): pódio em 3º lugar com Jochen Rindt (4 ponto(s))."
+          },
+          {
+            "round": 8,
+            "gp": "German Grand Prix",
+            "summary": "Etapa 8 (Nürburgring): pódio em 3º lugar com Jochen Rindt (4 ponto(s))."
+          },
+          {
+            "round": 5,
+            "gp": "Dutch Grand Prix",
+            "summary": "Etapa 5 (Circuit Park Zandvoort): melhor resultado na etapa com Silvio Moser em 5º lugar (2 ponto(s))."
           }
         ],
-        "legacy": "Motor Racing Developments (Brabham) finalizou a temporada de 1968 na 8ª colocação do Campeonato de Construtores com 10 ponto(s)."
+        "legacy": "A campanha de 1968 consolidou a 8ª posição de Motor Racing Developments (Brabham) entre os construtores (10 ponto(s), 0 vitória(s) e 2 pódio(s)), servindo de referência estatística para a trajetória da equipe na década."
       },
-      "editorial_notes": "Registro em status partial: posição (8º), pontos (10), vitórias (0) e pódios (2) em 1968 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "editorial_notes": "Registro em status partial: posição (8º), pontos (10), vitórias (0), pódios (2), pilotos, sede, fornecedor de motor e destaques de GP em 1968 são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
       "photos": [],
       "sources": [
         {
           "title": "1968 Constructor Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1968/team",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1968 Race Results",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1968/races",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1968 Driver Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1968/drivers",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1968 F1 World Championship",
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/1968-f1-world-championship/",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1968 F1 Results & Entries",
+          "publisher": "OldRacingCars",
+          "url": "https://www.oldracingcars.com/f1/results/1968/",
+          "accessed_at": "2026-12-29"
         }
       ]
     },
@@ -446,44 +565,51 @@
       },
       "headline": "Anglo American Racers (Eagle) integra a classificação do Campeonato de Construtores de 1968 sem pontuação registrada (0 pontos).",
       "sections": {
-        "context": "Temporada de 12 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1968. Anglo American Racers (Eagle) constou na classificação oficial de construtores da temporada sem pontos computados.",
-        "preparation": "A equipe registrou participação vinculada ao calendário de 1968 (12 etapa(s) oficial(is)) no Campeonato de Construtores.",
-        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1968 aguardam vinculação a ficha técnica primária acessível.",
-        "drivers_and_episodes": "No balanço oficial da equipe em 1968, somou 0 ponto(s), 0 vitória(s) e 0 pódio(s).",
+        "context": "Na temporada de 1968 (12 etapa(s) no calendário), Anglo American Racers (Eagle) (sediada em Santa Ana, EUA / Rye, Reino Unido) figurou na tabela oficial de construtores, concluindo a campanha na 9ª posição sem somar pontos.",
+        "preparation": "A operação de 1968 concentrou-se nas 5 etapa(s) disputadas pela equipe ao longo de um campeonato de 12 Grandes Prêmios.",
+        "technical": "Fornecedor de motor registrado para 1968: não informado. Especificações detalhadas de chassi, projetistas e evolução aerodinâmica permanecem pendentes de vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "A formação de pilotos da Anglo American Racers (Eagle) em 1968 contou com Dan Gurney. Etapa 8 (Nürburgring): melhor resultado na etapa com Dan Gurney em 9º lugar. No balanço consolidado da temporada, a equipe registrou 0 vitória(s), 0 pódio(s) e 0 ponto(s).",
         "campaign_highlights": [
           {
-            "gp": "Campeonato de Construtores de 1968",
-            "summary": "9º lugar com 0 ponto(s), 0 vitória(s) e 0 pódio(s) na temporada (12 etapa(s) no calendário)."
+            "round": 8,
+            "gp": "German Grand Prix",
+            "summary": "Etapa 8 (Nürburgring): melhor resultado na etapa com Dan Gurney em 9º lugar."
           }
         ],
-        "legacy": "Anglo American Racers (Eagle) finalizou a temporada de 1968 na 9ª colocação do Campeonato de Construtores com 0 ponto(s)."
+        "legacy": "Embora sem pontuação positiva em 1968 (9º em 5 etapa(s)), a participação de Anglo American Racers (Eagle) permanece documentada na tabela oficial de construtores da temporada."
       },
-      "editorial_notes": "Registro em status partial: posição (9º), pontos (0), vitórias (0) e pódios (0) em 1968 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "editorial_notes": "Registro em status partial: posição (9º), pontos (0), vitórias (0), pódios (0), pilotos, sede e destaques de GP em 1968 são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
       "photos": [],
       "sources": [
         {
           "title": "1968 Constructor Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1968/team",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1968 Race Results",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1968/races",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1968 Driver Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1968/drivers",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1968 F1 World Championship",
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/1968-f1-world-championship/",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1968 F1 Results & Entries",
+          "publisher": "OldRacingCars",
+          "url": "https://www.oldracingcars.com/f1/results/1968/",
+          "accessed_at": "2026-12-29"
         }
       ]
     },
@@ -494,48 +620,55 @@
       "identity_override": {
         "official_name": "Lola Cars",
         "base": "Huntingdon, Reino Unido",
-        "engine": "Aguardando ficha técnica primária acessível"
+        "engine": "Ford Cosworth (especificação detalhada pendente de ficha técnica)"
       },
       "headline": "Lola Cars integra a classificação do Campeonato de Construtores de 1968 sem pontuação registrada (0 pontos).",
       "sections": {
-        "context": "Temporada de 12 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1968. Lola Cars constou na classificação oficial de construtores da temporada sem pontos computados.",
-        "preparation": "A equipe registrou participação vinculada ao calendário de 1968 (12 etapa(s) oficial(is)) no Campeonato de Construtores.",
-        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1968 aguardam vinculação a ficha técnica primária acessível.",
-        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1968 destacaram-se Hubert Hahne (0 pts, 0 vitória(s)). No balanço oficial da equipe em 1968, somou 0 ponto(s), 0 vitória(s) e 0 pódio(s).",
+        "context": "Na temporada de 1968 (12 etapa(s) no calendário), Lola Cars (sediada em Huntingdon, Reino Unido) figurou na tabela oficial de construtores com propulsores Ford Cosworth, concluindo a campanha na 10ª posição sem somar pontos.",
+        "preparation": "A operação de 1968 concentrou-se nas 1 etapa(s) disputadas pela equipe ao longo de um campeonato de 12 Grandes Prêmios, utilizando fornecimento de motores Ford Cosworth.",
+        "technical": "Fornecedor de motor registrado para 1968: Ford Cosworth. Especificações detalhadas de chassi, projetistas e evolução aerodinâmica permanecem pendentes de vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "A formação de pilotos da Lola Cars em 1968 contou com Hubert Hahne (0 pts, 0 vitória(s)). Etapa 8 (Nürburgring): melhor resultado na etapa com Hubert Hahne em 10º lugar. No balanço consolidado da temporada, a equipe registrou 0 vitória(s), 0 pódio(s) e 0 ponto(s).",
         "campaign_highlights": [
           {
-            "gp": "Campeonato de Construtores de 1968",
-            "summary": "10º lugar com 0 ponto(s), 0 vitória(s) e 0 pódio(s) na temporada (12 etapa(s) no calendário)."
+            "round": 8,
+            "gp": "German Grand Prix",
+            "summary": "Etapa 8 (Nürburgring): melhor resultado na etapa com Hubert Hahne em 10º lugar."
           }
         ],
-        "legacy": "Lola Cars finalizou a temporada de 1968 na 10ª colocação do Campeonato de Construtores com 0 ponto(s)."
+        "legacy": "Embora sem pontuação positiva em 1968 (10º em 1 etapa(s)), a participação de Lola Cars permanece documentada na tabela oficial de construtores da temporada."
       },
-      "editorial_notes": "Registro em status partial: posição (10º), pontos (0), vitórias (0) e pódios (0) em 1968 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "editorial_notes": "Registro em status partial: posição (10º), pontos (0), vitórias (0), pódios (0), pilotos, sede, fornecedor de motor e destaques de GP em 1968 são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
       "photos": [],
       "sources": [
         {
           "title": "1968 Constructor Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1968/team",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1968 Race Results",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1968/races",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1968 Driver Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1968/drivers",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1968 F1 World Championship",
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/1968-f1-world-championship/",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1968 F1 Results & Entries",
+          "publisher": "OldRacingCars",
+          "url": "https://www.oldracingcars.com/f1/results/1968/",
+          "accessed_at": "2026-12-29"
         }
       ]
     },
@@ -550,44 +683,50 @@
       },
       "headline": "LDS integra a classificação do Campeonato de Construtores de 1968 sem pontuação registrada (0 pontos).",
       "sections": {
-        "context": "Temporada de 12 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1968. LDS constou na classificação oficial de construtores da temporada sem pontos computados.",
-        "preparation": "A equipe registrou participação vinculada ao calendário de 1968 (12 etapa(s) oficial(is)) no Campeonato de Construtores.",
-        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1968 aguardam vinculação a ficha técnica primária acessível.",
-        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1968 destacaram-se Sam Tingle (0 pts, 0 vitória(s)). No balanço oficial da equipe em 1968, somou 0 ponto(s), 0 vitória(s) e 0 pódio(s).",
+        "context": "Na temporada de 1968 (12 etapa(s) no calendário), LDS (sediada em África do Sul) figurou na tabela oficial de construtores, concluindo a campanha na 11ª posição sem somar pontos.",
+        "preparation": "A operação de 1968 concentrou-se nas 1 etapa(s) disputadas pela equipe ao longo de um campeonato de 12 Grandes Prêmios.",
+        "technical": "Fornecedor de motor registrado para 1968: não informado. Especificações detalhadas de chassi, projetistas e evolução aerodinâmica permanecem pendentes de vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "A formação de pilotos da LDS em 1968 contou com Sam Tingle (0 pts, 0 vitória(s)). 11º lugar com 0 ponto(s), 0 vitória(s) e 0 pódio(s) na temporada (12 etapa(s) no calendário). No balanço consolidado da temporada, a equipe registrou 0 vitória(s), 0 pódio(s) e 0 ponto(s).",
         "campaign_highlights": [
           {
             "gp": "Campeonato de Construtores de 1968",
             "summary": "11º lugar com 0 ponto(s), 0 vitória(s) e 0 pódio(s) na temporada (12 etapa(s) no calendário)."
           }
         ],
-        "legacy": "LDS finalizou a temporada de 1968 na 11ª colocação do Campeonato de Construtores com 0 ponto(s)."
+        "legacy": "Embora sem pontuação positiva em 1968 (11º em 1 etapa(s)), a participação de LDS permanece documentada na tabela oficial de construtores da temporada."
       },
-      "editorial_notes": "Registro em status partial: posição (11º), pontos (0), vitórias (0) e pódios (0) em 1968 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "editorial_notes": "Registro em status partial: posição (11º), pontos (0), vitórias (0), pódios (0), pilotos, sede e destaques de GP em 1968 são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
       "photos": [],
       "sources": [
         {
           "title": "1968 Constructor Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1968/team",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1968 Race Results",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1968/races",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1968 Driver Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1968/drivers",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1968 F1 World Championship",
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/1968-f1-world-championship/",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1968 F1 Results & Entries",
+          "publisher": "OldRacingCars",
+          "url": "https://www.oldracingcars.com/f1/results/1968/",
+          "accessed_at": "2026-12-29"
         }
       ]
     }

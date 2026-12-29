@@ -78,48 +78,65 @@
       "identity_override": {
         "official_name": "Scuderia Ferrari",
         "base": "Maranello, Itália",
-        "engine": "Aguardando ficha técnica primária acessível"
+        "engine": "Ferrari (especificação detalhada pendente de ficha técnica)"
       },
       "headline": "Scuderia Ferrari encerra o Campeonato de Construtores de 1959 na 2ª posição com 32 pontos.",
       "sections": {
-        "context": "Segunda edição do Campeonato de Construtores da Fórmula 1, marcada pela consolidação dos monopostos britânicos na disputa pelo título. Scuderia Ferrari integrou a classificação oficial de equipes com pontuação positiva.",
-        "preparation": "A equipe disputou 7 etapa(s) válida(s) do calendário de 1959 no Campeonato de Construtores.",
-        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1959 aguardam vinculação a ficha técnica primária acessível.",
-        "drivers_and_episodes": "Entre os principais pontuadores ligados à equipe na classificação de pilotos de 1959 destacaram-se Tony Brooks (27 pts, 2 vitória(s)), Phil Hill (20 pts), Dan Gurney (13 pts). No balanço de equipe da temporada, somou 32 pontos, 2 vitória(s) e 9 pódio(s).",
+        "context": "Na temporada de 1959 (9 etapa(s) no calendário), Scuderia Ferrari (sediada em Maranello, Itália) integrou o Campeonato Mundial de Construtores com propulsores Ferrari, encerrando na 2ª colocação com 32 ponto(s).",
+        "preparation": "A operação de 1959 concentrou-se nas 7 etapa(s) disputadas pela equipe ao longo de um campeonato de 9 Grandes Prêmios, utilizando fornecimento de motores Ferrari.",
+        "technical": "Fornecedor de motor registrado para 1959: Ferrari. Especificações detalhadas de chassi, projetistas e evolução aerodinâmica permanecem pendentes de vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "A formação de pilotos da Scuderia Ferrari em 1959 contou com Tony Brooks (27 pts, 2 vitória(s)); Phil Hill (20 pts, 0 vitória(s)); Jean Behra (2 pts, 0 vitória(s)); Cliff Allison (2 pts, 0 vitória(s)); Olivier Gendebien (3 pts, 0 vitória(s)); Dan Gurney (13 pts, 0 vitória(s)); Wolfgang von Trips (0 pts, 0 vitória(s)). Etapa 4 (Reims-Gueux): vitória de Tony Brooks (8 ponto(s)). No balanço consolidado da temporada, a equipe registrou 2 vitória(s), 9 pódio(s) e 32 ponto(s).",
         "campaign_highlights": [
           {
-            "gp": "Campeonato de Construtores de 1959",
-            "summary": "2º lugar com 32 pontos, 2 vitória(s) e 9 pódio(s) em 7 etapa(s) registrada(s)."
+            "round": 4,
+            "gp": "French Grand Prix",
+            "summary": "Etapa 4 (Reims-Gueux): vitória de Tony Brooks (8 ponto(s))."
+          },
+          {
+            "round": 6,
+            "gp": "German Grand Prix",
+            "summary": "Etapa 6 (AVUS): vitória de Tony Brooks (9 ponto(s))."
+          },
+          {
+            "round": 1,
+            "gp": "Monaco Grand Prix",
+            "summary": "Etapa 1 (Circuit de Monaco): pódio em 2º lugar com Tony Brooks (6 ponto(s))."
           }
         ],
-        "legacy": "Scuderia Ferrari finalizou a temporada de 1959 na 2ª colocação do Campeonato de Construtores com 32 pontos."
+        "legacy": "A campanha de 1959 consolidou a 2ª posição de Scuderia Ferrari entre os construtores (32 ponto(s), 2 vitória(s) e 9 pódio(s)), servindo de referência estatística para a trajetória da equipe na década."
       },
-      "editorial_notes": "Registro em status partial: posição (2º), pontos (32), vitórias (2), pódios (9) e pilotos de 1959 são comprovados pelas fontes oficiais citadas; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "editorial_notes": "Registro em status partial: posição (2º), pontos (32), vitórias (2), pódios (9), pilotos, sede, fornecedor de motor e destaques de GP em 1959 são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
       "photos": [],
       "sources": [
         {
           "title": "1959 Constructor Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1959/team",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1959 Race Results",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1959/races",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1959 Driver Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1959/drivers",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1959 F1 World Championship",
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/1959-f1-world-championship/",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1959 F1 Results & Entries",
+          "publisher": "OldRacingCars",
+          "url": "https://www.oldracingcars.com/f1/results/1959/",
+          "accessed_at": "2026-12-29"
         }
       ]
     },
@@ -130,48 +147,65 @@
       "identity_override": {
         "official_name": "British Racing Motors",
         "base": "Bourne, Reino Unido",
-        "engine": "Aguardando ficha técnica primária acessível"
+        "engine": "BRM (especificação detalhada pendente de ficha técnica)"
       },
       "headline": "British Racing Motors encerra o Campeonato de Construtores de 1959 na 3ª posição com 18 pontos.",
       "sections": {
-        "context": "Segunda edição do Campeonato de Construtores da Fórmula 1, marcada pela consolidação dos monopostos britânicos na disputa pelo título. British Racing Motors integrou a classificação oficial de equipes com pontuação positiva.",
-        "preparation": "A equipe disputou 7 etapa(s) válida(s) do calendário de 1959 no Campeonato de Construtores.",
-        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1959 aguardam vinculação a ficha técnica primária acessível.",
-        "drivers_and_episodes": "Entre os principais pontuadores ligados à equipe na classificação de pilotos de 1959 destacaram-se Jo Bonnier (10 pts, 1 vitória(s)). No balanço de equipe da temporada, somou 18 pontos, 1 vitória(s) e 2 pódio(s).",
+        "context": "Na temporada de 1959 (9 etapa(s) no calendário), British Racing Motors (sediada em Bourne, Reino Unido) integrou o Campeonato Mundial de Construtores com propulsores BRM, encerrando na 3ª colocação com 18 ponto(s).",
+        "preparation": "A operação de 1959 concentrou-se nas 7 etapa(s) disputadas pela equipe ao longo de um campeonato de 9 Grandes Prêmios, utilizando fornecimento de motores BRM.",
+        "technical": "Fornecedor de motor registrado para 1959: BRM. Especificações detalhadas de chassi, projetistas e evolução aerodinâmica permanecem pendentes de vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "A formação de pilotos da British Racing Motors em 1959 contou com Ron Flockhart (0 pts, 0 vitória(s)); Harry Schell; Jo Bonnier (10 pts, 1 vitória(s)); Stirling Moss; Hans Herrmann (0 pts, 0 vitória(s)). Etapa 3 (Circuit Park Zandvoort): vitória de Jo Bonnier (8 ponto(s)). No balanço consolidado da temporada, a equipe registrou 1 vitória(s), 2 pódio(s) e 18 ponto(s).",
         "campaign_highlights": [
           {
-            "gp": "Campeonato de Construtores de 1959",
-            "summary": "3º lugar com 18 pontos, 1 vitória(s) e 2 pódio(s) em 7 etapa(s) registrada(s)."
+            "round": 3,
+            "gp": "Dutch Grand Prix",
+            "summary": "Etapa 3 (Circuit Park Zandvoort): vitória de Jo Bonnier (8 ponto(s))."
+          },
+          {
+            "round": 5,
+            "gp": "British Grand Prix",
+            "summary": "Etapa 5 (Aintree): pódio em 2º lugar com Stirling Moss (6.5 ponto(s))."
+          },
+          {
+            "round": 6,
+            "gp": "German Grand Prix",
+            "summary": "Etapa 6 (AVUS): melhor resultado na etapa com Jo Bonnier em 5º lugar (2 ponto(s))."
           }
         ],
-        "legacy": "British Racing Motors finalizou a temporada de 1959 na 3ª colocação do Campeonato de Construtores com 18 pontos."
+        "legacy": "A campanha de 1959 consolidou a 3ª posição de British Racing Motors entre os construtores (18 ponto(s), 1 vitória(s) e 2 pódio(s)), servindo de referência estatística para a trajetória da equipe na década."
       },
-      "editorial_notes": "Registro em status partial: posição (3º), pontos (18), vitórias (1), pódios (2) e pilotos de 1959 são comprovados pelas fontes oficiais citadas; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "editorial_notes": "Registro em status partial: posição (3º), pontos (18), vitórias (1), pódios (2), pilotos, sede, fornecedor de motor e destaques de GP em 1959 são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
       "photos": [],
       "sources": [
         {
           "title": "1959 Constructor Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1959/team",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1959 Race Results",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1959/races",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1959 Driver Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1959/drivers",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1959 F1 World Championship",
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/1959-f1-world-championship/",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1959 F1 Results & Entries",
+          "publisher": "OldRacingCars",
+          "url": "https://www.oldracingcars.com/f1/results/1959/",
+          "accessed_at": "2026-12-29"
         }
       ]
     },
@@ -182,48 +216,65 @@
       "identity_override": {
         "official_name": "Team Lotus",
         "base": "Cheshunt, Reino Unido",
-        "engine": "Aguardando ficha técnica primária acessível"
+        "engine": "Honda (especificação detalhada pendente de ficha técnica)"
       },
       "headline": "Team Lotus encerra o Campeonato de Construtores de 1959 na 4ª posição com 5 pontos.",
       "sections": {
-        "context": "Segunda edição do Campeonato de Construtores da Fórmula 1, marcada pela consolidação dos monopostos britânicos na disputa pelo título. Team Lotus integrou a classificação oficial de equipes com pontuação positiva.",
-        "preparation": "A equipe disputou 8 etapa(s) válida(s) do calendário de 1959 no Campeonato de Construtores.",
-        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1959 aguardam vinculação a ficha técnica primária acessível.",
-        "drivers_and_episodes": "A equipe Lotus pontuou no Campeonato de Construtores de 1959 por meio de suas inscrições registradas no calendário oficial. No balanço de equipe da temporada, somou 5 pontos, 0 vitória(s) e 0 pódio(s).",
+        "context": "Na temporada de 1959 (9 etapa(s) no calendário), Team Lotus (sediada em Cheshunt, Reino Unido) integrou o Campeonato Mundial de Construtores com propulsores Honda, encerrando na 4ª colocação com 5 ponto(s).",
+        "preparation": "A operação de 1959 concentrou-se nas 8 etapa(s) disputadas pela equipe ao longo de um campeonato de 9 Grandes Prêmios, utilizando fornecimento de motores Honda.",
+        "technical": "Fornecedor de motor registrado para 1959: Honda. Especificações detalhadas de chassi, projetistas e evolução aerodinâmica permanecem pendentes de vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "A formação de pilotos da Team Lotus em 1959 contou com Innes Ireland (5 pts, 0 vitória(s)); Graham Hill (0 pts, 0 vitória(s)); Alan Stacey (0 pts, 0 vitória(s)); Bruce Halford (0 pts, 0 vitória(s)); David Piper (0 pts, 0 vitória(s)). Etapa 3 (Circuit Park Zandvoort): melhor resultado na etapa com Innes Ireland em 4º lugar (3 ponto(s)). No balanço consolidado da temporada, a equipe registrou 0 vitória(s), 0 pódio(s) e 5 ponto(s).",
         "campaign_highlights": [
           {
-            "gp": "Campeonato de Construtores de 1959",
-            "summary": "4º lugar com 5 pontos, 0 vitória(s) e 0 pódio(s) em 8 etapa(s) registrada(s)."
+            "round": 3,
+            "gp": "Dutch Grand Prix",
+            "summary": "Etapa 3 (Circuit Park Zandvoort): melhor resultado na etapa com Innes Ireland em 4º lugar (3 ponto(s))."
+          },
+          {
+            "round": 9,
+            "gp": "United States Grand Prix",
+            "summary": "Etapa 9 (Sebring International Raceway): melhor resultado na etapa com Innes Ireland em 5º lugar (2 ponto(s))."
+          },
+          {
+            "round": 5,
+            "gp": "British Grand Prix",
+            "summary": "Etapa 5 (Aintree): melhor resultado na etapa com Alan Stacey em 8º lugar."
           }
         ],
-        "legacy": "Team Lotus finalizou a temporada de 1959 na 4ª colocação do Campeonato de Construtores com 5 pontos."
+        "legacy": "A campanha de 1959 consolidou a 4ª posição de Team Lotus entre os construtores (5 ponto(s), 0 vitória(s) e 0 pódio(s)), servindo de referência estatística para a trajetória da equipe na década."
       },
-      "editorial_notes": "Registro em status partial: posição (4º), pontos (5), vitórias (0), pódios (0) e pilotos de 1959 são comprovados pelas fontes oficiais citadas; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "editorial_notes": "Registro em status partial: posição (4º), pontos (5), vitórias (0), pódios (0), pilotos, sede, fornecedor de motor e destaques de GP em 1959 são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
       "photos": [],
       "sources": [
         {
           "title": "1959 Constructor Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1959/team",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1959 Race Results",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1959/races",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1959 Driver Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1959/drivers",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1959 F1 World Championship",
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/1959-f1-world-championship/",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1959 F1 Results & Entries",
+          "publisher": "OldRacingCars",
+          "url": "https://www.oldracingcars.com/f1/results/1959/",
+          "accessed_at": "2026-12-29"
         }
       ]
     },
@@ -234,48 +285,65 @@
       "identity_override": {
         "official_name": "David Brown Corporation (Aston Martin)",
         "base": "Feltham, Reino Unido",
-        "engine": "Aguardando ficha técnica primária acessível"
+        "engine": "Mercedes (especificação detalhada pendente de ficha técnica)"
       },
       "headline": "David Brown Corporation (Aston Martin) participa do Campeonato de Construtores de 1959 com 4 etapa(s) registrada(s) e 0 pontos.",
       "sections": {
-        "context": "Integrante da classificação do Campeonato de Construtores de 1959, David Brown Corporation (Aston Martin) figurou entre os construtores registrados na temporada sem somar pontos no campeonato.",
-        "preparation": "A equipe registrou participação em 4 etapa(s) do calendário de 1959.",
-        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1959 aguardam vinculação a ficha técnica primária acessível.",
-        "drivers_and_episodes": "Entre os pilotos associados à equipe na temporada de 1959 constam Carroll Shelby. No balanço oficial de equipes de 1959, encerrou na 5ª posição com 0 pontos, 0 vitória(s) e 0 pódio(s).",
+        "context": "Na temporada de 1959 (9 etapa(s) no calendário), David Brown Corporation (Aston Martin) (sediada em Feltham, Reino Unido) figurou na tabela oficial de construtores com propulsores Mercedes, concluindo a campanha na 5ª posição sem somar pontos.",
+        "preparation": "A operação de 1959 concentrou-se nas 4 etapa(s) disputadas pela equipe ao longo de um campeonato de 9 Grandes Prêmios, utilizando fornecimento de motores Mercedes.",
+        "technical": "Fornecedor de motor registrado para 1959: Mercedes. Especificações detalhadas de chassi, projetistas e evolução aerodinâmica permanecem pendentes de vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "A formação de pilotos da David Brown Corporation (Aston Martin) em 1959 contou com Roy Salvadori; Carroll Shelby (0 pts, 0 vitória(s)). Etapa 5 (Aintree): melhor resultado na etapa com Roy Salvadori em 6º lugar. No balanço consolidado da temporada, a equipe registrou 0 vitória(s), 0 pódio(s) e 0 ponto(s).",
         "campaign_highlights": [
           {
-            "gp": "Campeonato de Construtores de 1959",
-            "summary": "5º lugar na classificação da temporada com 0 pontos em 4 etapa(s) registrada(s)."
+            "round": 5,
+            "gp": "British Grand Prix",
+            "summary": "Etapa 5 (Aintree): melhor resultado na etapa com Roy Salvadori em 6º lugar."
+          },
+          {
+            "round": 7,
+            "gp": "Portuguese Grand Prix",
+            "summary": "Etapa 7 (Monsanto Park Circuit): melhor resultado na etapa com Roy Salvadori em 6º lugar."
+          },
+          {
+            "round": 8,
+            "gp": "Italian Grand Prix",
+            "summary": "Etapa 8 (Autodromo Nazionale di Monza): melhor resultado na etapa com Carroll Shelby em 10º lugar."
           }
         ],
-        "legacy": "Participação registrada na tabela de classificação de construtores de 1959 sem pontuação positiva."
+        "legacy": "Embora sem pontuação positiva em 1959 (5º em 4 etapa(s)), a participação de David Brown Corporation (Aston Martin) permanece documentada na tabela oficial de construtores da temporada."
       },
-      "editorial_notes": "Registro em status partial (0 pontos): posição (5º), participação em 4 etapa(s) e presença na tabela de classificação de 1959 são comprovadas pelas fontes citadas; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "editorial_notes": "Registro em status partial: posição (5º), pontos (0), vitórias (0), pódios (0), pilotos, sede, fornecedor de motor e destaques de GP em 1959 são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
       "photos": [],
       "sources": [
         {
           "title": "1959 Constructor Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1959/team",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1959 Race Results",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1959/races",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1959 Driver Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1959/drivers",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1959 F1 World Championship",
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/1959-f1-world-championship/",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1959 F1 Results & Entries",
+          "publisher": "OldRacingCars",
+          "url": "https://www.oldracingcars.com/f1/results/1959/",
+          "accessed_at": "2026-12-29"
         }
       ]
     },
@@ -290,44 +358,56 @@
       },
       "headline": "Kurtis Kraft participa do Campeonato de Construtores de 1959 com 2 etapa(s) registrada(s) e 0 pontos.",
       "sections": {
-        "context": "Integrante da classificação do Campeonato de Construtores de 1959, Kurtis Kraft figurou entre os construtores registrados na temporada sem somar pontos no campeonato.",
-        "preparation": "A equipe registrou participação em 2 etapa(s) do calendário de 1959.",
-        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1959 aguardam vinculação a ficha técnica primária acessível.",
-        "drivers_and_episodes": "Entre os pilotos associados à equipe na temporada de 1959 constam Rodger Ward, Duane Carter, Eddie Johnson. No balanço oficial de equipes de 1959, encerrou na 6ª posição com 0 pontos, 0 vitória(s) e 0 pódio(s).",
+        "context": "Na temporada de 1959 (9 etapa(s) no calendário), Kurtis Kraft (sediada em Glendale, Califórnia, EUA) figurou na tabela oficial de construtores, concluindo a campanha na 6ª posição sem somar pontos.",
+        "preparation": "A operação de 1959 concentrou-se nas 2 etapa(s) disputadas pela equipe ao longo de um campeonato de 9 Grandes Prêmios.",
+        "technical": "Fornecedor de motor registrado para 1959: não informado. Especificações detalhadas de chassi, projetistas e evolução aerodinâmica permanecem pendentes de vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "A formação de pilotos da Kurtis Kraft em 1959 contou com Duane Carter (0 pts, 0 vitória(s)); Eddie Johnson (0 pts, 0 vitória(s)); Paul Russo (0 pts, 0 vitória(s)); Rodger Ward (8 pts, 1 vitória(s)); Jimmy Daywalt (0 pts, 0 vitória(s)); Chuck Arnold (0 pts, 0 vitória(s)); Jim McWithey (0 pts, 0 vitória(s)); Don Freeland (0 pts, 0 vitória(s)); Bob Christie (0 pts, 0 vitória(s)); Bobby Grim (0 pts, 0 vitória(s)); Chuck Weyant (0 pts, 0 vitória(s)); Jud Larson (0 pts, 0 vitória(s)); Red Amick (0 pts, 0 vitória(s)). Etapa 2 (Indianapolis Motor Speedway): melhor resultado na etapa com Duane Carter em 7º lugar. No balanço consolidado da temporada, a equipe registrou 0 vitória(s), 0 pódio(s) e 0 ponto(s).",
         "campaign_highlights": [
           {
-            "gp": "Campeonato de Construtores de 1959",
-            "summary": "6º lugar na classificação da temporada com 0 pontos em 2 etapa(s) registrada(s)."
+            "round": 2,
+            "gp": "Indianapolis 500",
+            "summary": "Etapa 2 (Indianapolis Motor Speedway): melhor resultado na etapa com Duane Carter em 7º lugar."
+          },
+          {
+            "round": 9,
+            "gp": "United States Grand Prix",
+            "summary": "Etapa 9 (Sebring International Raceway): melhor resultado na etapa com Rodger Ward em 10º lugar."
           }
         ],
-        "legacy": "Participação registrada na tabela de classificação de construtores de 1959 sem pontuação positiva."
+        "legacy": "Embora sem pontuação positiva em 1959 (6º em 2 etapa(s)), a participação de Kurtis Kraft permanece documentada na tabela oficial de construtores da temporada."
       },
-      "editorial_notes": "Registro em status partial (0 pontos): posição (6º), participação em 2 etapa(s) e presença na tabela de classificação de 1959 são comprovadas pelas fontes citadas; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "editorial_notes": "Registro em status partial: posição (6º), pontos (0), vitórias (0), pódios (0), pilotos, sede e destaques de GP em 1959 são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
       "photos": [],
       "sources": [
         {
           "title": "1959 Constructor Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1959/team",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1959 Race Results",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1959/races",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1959 Driver Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1959/drivers",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1959 F1 World Championship",
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/1959-f1-world-championship/",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1959 F1 Results & Entries",
+          "publisher": "OldRacingCars",
+          "url": "https://www.oldracingcars.com/f1/results/1959/",
+          "accessed_at": "2026-12-29"
         }
       ]
     },
@@ -342,44 +422,56 @@
       },
       "headline": "Porsche System Engineering participa do Campeonato de Construtores de 1959 com 3 etapa(s) registrada(s) e 0 pontos.",
       "sections": {
-        "context": "Integrante da classificação do Campeonato de Construtores de 1959, Porsche System Engineering figurou entre os construtores registrados na temporada sem somar pontos no campeonato.",
-        "preparation": "A equipe registrou participação em 3 etapa(s) do calendário de 1959.",
-        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1959 aguardam vinculação a ficha técnica primária acessível.",
-        "drivers_and_episodes": "Entre os pilotos associados à equipe na temporada de 1959 constam Harry Blanchard. No balanço oficial de equipes de 1959, encerrou na 7ª posição com 0 pontos, 0 vitória(s) e 0 pódio(s).",
+        "context": "Na temporada de 1959 (9 etapa(s) no calendário), Porsche System Engineering (sediada em Stuttgart, Alemanha) figurou na tabela oficial de construtores, concluindo a campanha na 7ª posição sem somar pontos.",
+        "preparation": "A operação de 1959 concentrou-se nas 3 etapa(s) disputadas pela equipe ao longo de um campeonato de 9 Grandes Prêmios.",
+        "technical": "Fornecedor de motor registrado para 1959: não informado. Especificações detalhadas de chassi, projetistas e evolução aerodinâmica permanecem pendentes de vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "A formação de pilotos da Porsche System Engineering em 1959 contou com Carel Godin de Beaufort; Harry Blanchard (0 pts, 0 vitória(s)). Etapa 9 (Sebring International Raceway): melhor resultado na etapa com Harry Blanchard em 7º lugar. No balanço consolidado da temporada, a equipe registrou 0 vitória(s), 0 pódio(s) e 0 ponto(s).",
         "campaign_highlights": [
           {
-            "gp": "Campeonato de Construtores de 1959",
-            "summary": "7º lugar na classificação da temporada com 0 pontos em 3 etapa(s) registrada(s)."
+            "round": 9,
+            "gp": "United States Grand Prix",
+            "summary": "Etapa 9 (Sebring International Raceway): melhor resultado na etapa com Harry Blanchard em 7º lugar."
+          },
+          {
+            "round": 3,
+            "gp": "Dutch Grand Prix",
+            "summary": "Etapa 3 (Circuit Park Zandvoort): melhor resultado na etapa com Carel Godin de Beaufort em 10º lugar."
           }
         ],
-        "legacy": "Participação registrada na tabela de classificação de construtores de 1959 sem pontuação positiva."
+        "legacy": "Embora sem pontuação positiva em 1959 (7º em 3 etapa(s)), a participação de Porsche System Engineering permanece documentada na tabela oficial de construtores da temporada."
       },
-      "editorial_notes": "Registro em status partial (0 pontos): posição (7º), participação em 3 etapa(s) e presença na tabela de classificação de 1959 são comprovadas pelas fontes citadas; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "editorial_notes": "Registro em status partial: posição (7º), pontos (0), vitórias (0), pódios (0), pilotos, sede e destaques de GP em 1959 são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
       "photos": [],
       "sources": [
         {
           "title": "1959 Constructor Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1959/team",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1959 Race Results",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1959/races",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1959 Driver Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1959/drivers",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1959 F1 World Championship",
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/1959-f1-world-championship/",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1959 F1 Results & Entries",
+          "publisher": "OldRacingCars",
+          "url": "https://www.oldracingcars.com/f1/results/1959/",
+          "accessed_at": "2026-12-29"
         }
       ]
     },
@@ -394,44 +486,51 @@
       },
       "headline": "Officine Alfieri Maserati participa do Campeonato de Construtores de 1959 com 4 etapa(s) registrada(s) e 0 pontos.",
       "sections": {
-        "context": "Integrante da classificação do Campeonato de Construtores de 1959, Officine Alfieri Maserati figurou entre os construtores registrados na temporada sem somar pontos no campeonato.",
-        "preparation": "A equipe registrou participação em 4 etapa(s) do calendário de 1959.",
-        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1959 aguardam vinculação a ficha técnica primária acessível.",
-        "drivers_and_episodes": "Entre os pilotos associados à equipe na temporada de 1959 constam Carel Godin de Beaufort, Giulio Cabianca, Phil Cade. No balanço oficial de equipes de 1959, encerrou na 8ª posição com 0 pontos, 0 vitória(s) e 0 pódio(s).",
+        "context": "Na temporada de 1959 (9 etapa(s) no calendário), Officine Alfieri Maserati (sediada em Modena, Itália) figurou na tabela oficial de construtores, concluindo a campanha na 8ª posição sem somar pontos.",
+        "preparation": "A operação de 1959 concentrou-se nas 4 etapa(s) disputadas pela equipe ao longo de um campeonato de 9 Grandes Prêmios.",
+        "technical": "Fornecedor de motor registrado para 1959: não informado. Especificações detalhadas de chassi, projetistas e evolução aerodinâmica permanecem pendentes de vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "A formação de pilotos da Officine Alfieri Maserati em 1959 contou com Giorgio Scarlatti; Carel Godin de Beaufort (0 pts, 0 vitória(s)); Fritz d'Orey; Giulio Cabianca (0 pts, 0 vitória(s)); Phil Cade (0 pts, 0 vitória(s)); Azdrubal Fontes (0 pts, 0 vitória(s)). Etapa 4 (Reims-Gueux): melhor resultado na etapa com Giorgio Scarlatti em 8º lugar. No balanço consolidado da temporada, a equipe registrou 0 vitória(s), 0 pódio(s) e 0 ponto(s).",
         "campaign_highlights": [
           {
-            "gp": "Campeonato de Construtores de 1959",
-            "summary": "8º lugar na classificação da temporada com 0 pontos em 4 etapa(s) registrada(s)."
+            "round": 4,
+            "gp": "French Grand Prix",
+            "summary": "Etapa 4 (Reims-Gueux): melhor resultado na etapa com Giorgio Scarlatti em 8º lugar."
           }
         ],
-        "legacy": "Participação registrada na tabela de classificação de construtores de 1959 sem pontuação positiva."
+        "legacy": "Embora sem pontuação positiva em 1959 (8º em 4 etapa(s)), a participação de Officine Alfieri Maserati permanece documentada na tabela oficial de construtores da temporada."
       },
-      "editorial_notes": "Registro em status partial (0 pontos): posição (8º), participação em 4 etapa(s) e presença na tabela de classificação de 1959 são comprovadas pelas fontes citadas; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "editorial_notes": "Registro em status partial: posição (8º), pontos (0), vitórias (0), pódios (0), pilotos, sede e destaques de GP em 1959 são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
       "photos": [],
       "sources": [
         {
           "title": "1959 Constructor Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1959/team",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1959 Race Results",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1959/races",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1959 Driver Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1959/drivers",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1959 F1 World Championship",
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/1959-f1-world-championship/",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1959 F1 Results & Entries",
+          "publisher": "OldRacingCars",
+          "url": "https://www.oldracingcars.com/f1/results/1959/",
+          "accessed_at": "2026-12-29"
         }
       ]
     },
@@ -446,44 +545,50 @@
       },
       "headline": "Cooper-OSCA participa do Campeonato de Construtores de 1959 com 1 etapa(s) registrada(s) e 0 pontos.",
       "sections": {
-        "context": "Integrante da classificação do Campeonato de Construtores de 1959, Cooper-OSCA figurou entre os construtores registrados na temporada sem somar pontos no campeonato.",
-        "preparation": "A equipe registrou participação em 1 etapa(s) do calendário de 1959.",
-        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1959 aguardam vinculação a ficha técnica primária acessível.",
-        "drivers_and_episodes": "Entre os pilotos associados à equipe na temporada de 1959 constam Alessandro de Tomaso. No balanço oficial de equipes de 1959, encerrou na 9ª posição com 0 pontos, 0 vitória(s) e 0 pódio(s).",
+        "context": "Na temporada de 1959 (9 etapa(s) no calendário), Cooper-OSCA (sediada em Reino Unido / Itália) figurou na tabela oficial de construtores, concluindo a campanha na 9ª posição sem somar pontos.",
+        "preparation": "A operação de 1959 concentrou-se nas 1 etapa(s) disputadas pela equipe ao longo de um campeonato de 9 Grandes Prêmios.",
+        "technical": "Fornecedor de motor registrado para 1959: não informado. Especificações detalhadas de chassi, projetistas e evolução aerodinâmica permanecem pendentes de vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "A formação de pilotos da Cooper-OSCA em 1959 contou com Alessandro de Tomaso (0 pts, 0 vitória(s)). 9º lugar na classificação da temporada com 0 pontos em 1 etapa(s) registrada(s). No balanço consolidado da temporada, a equipe registrou 0 vitória(s), 0 pódio(s) e 0 ponto(s).",
         "campaign_highlights": [
           {
             "gp": "Campeonato de Construtores de 1959",
             "summary": "9º lugar na classificação da temporada com 0 pontos em 1 etapa(s) registrada(s)."
           }
         ],
-        "legacy": "Participação registrada na tabela de classificação de construtores de 1959 sem pontuação positiva."
+        "legacy": "Embora sem pontuação positiva em 1959 (9º em 1 etapa(s)), a participação de Cooper-OSCA permanece documentada na tabela oficial de construtores da temporada."
       },
-      "editorial_notes": "Registro em status partial (0 pontos): posição (9º), participação em 1 etapa(s) e presença na tabela de classificação de 1959 são comprovadas pelas fontes citadas; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "editorial_notes": "Registro em status partial: posição (9º), pontos (0), vitórias (0), pódios (0), pilotos, sede e destaques de GP em 1959 são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
       "photos": [],
       "sources": [
         {
           "title": "1959 Constructor Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1959/team",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1959 Race Results",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1959/races",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1959 Driver Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1959/drivers",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1959 F1 World Championship",
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/1959-f1-world-championship/",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1959 F1 Results & Entries",
+          "publisher": "OldRacingCars",
+          "url": "https://www.oldracingcars.com/f1/results/1959/",
+          "accessed_at": "2026-12-29"
         }
       ]
     },
@@ -498,44 +603,50 @@
       },
       "headline": "Tec-Mec participa do Campeonato de Construtores de 1959 com 1 etapa(s) registrada(s) e 0 pontos.",
       "sections": {
-        "context": "Integrante da classificação do Campeonato de Construtores de 1959, Tec-Mec figurou entre os construtores registrados na temporada sem somar pontos no campeonato.",
-        "preparation": "A equipe registrou participação em 1 etapa(s) do calendário de 1959.",
-        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1959 aguardam vinculação a ficha técnica primária acessível.",
-        "drivers_and_episodes": "Entre os pilotos associados à equipe na temporada de 1959 constam Fritz d'Orey. No balanço oficial de equipes de 1959, encerrou na 10ª posição com 0 pontos, 0 vitória(s) e 0 pódio(s).",
+        "context": "Na temporada de 1959 (9 etapa(s) no calendário), Tec-Mec (sediada em Modena, Itália) figurou na tabela oficial de construtores, concluindo a campanha na 10ª posição sem somar pontos.",
+        "preparation": "A operação de 1959 concentrou-se nas 1 etapa(s) disputadas pela equipe ao longo de um campeonato de 9 Grandes Prêmios.",
+        "technical": "Fornecedor de motor registrado para 1959: não informado. Especificações detalhadas de chassi, projetistas e evolução aerodinâmica permanecem pendentes de vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "A formação de pilotos da Tec-Mec em 1959 contou com Fritz d'Orey (0 pts, 0 vitória(s)). 10º lugar na classificação da temporada com 0 pontos em 1 etapa(s) registrada(s). No balanço consolidado da temporada, a equipe registrou 0 vitória(s), 0 pódio(s) e 0 ponto(s).",
         "campaign_highlights": [
           {
             "gp": "Campeonato de Construtores de 1959",
             "summary": "10º lugar na classificação da temporada com 0 pontos em 1 etapa(s) registrada(s)."
           }
         ],
-        "legacy": "Participação registrada na tabela de classificação de construtores de 1959 sem pontuação positiva."
+        "legacy": "Embora sem pontuação positiva em 1959 (10º em 1 etapa(s)), a participação de Tec-Mec permanece documentada na tabela oficial de construtores da temporada."
       },
-      "editorial_notes": "Registro em status partial (0 pontos): posição (10º), participação em 1 etapa(s) e presença na tabela de classificação de 1959 são comprovadas pelas fontes citadas; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "editorial_notes": "Registro em status partial: posição (10º), pontos (0), vitórias (0), pódios (0), pilotos, sede e destaques de GP em 1959 são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
       "photos": [],
       "sources": [
         {
           "title": "1959 Constructor Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1959/team",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1959 Race Results",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1959/races",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1959 Driver Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1959/drivers",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1959 F1 World Championship",
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/1959-f1-world-championship/",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1959 F1 Results & Entries",
+          "publisher": "OldRacingCars",
+          "url": "https://www.oldracingcars.com/f1/results/1959/",
+          "accessed_at": "2026-12-29"
         }
       ]
     },
@@ -550,44 +661,50 @@
       },
       "headline": "Connaught Engineering participa do Campeonato de Construtores de 1959 com 1 etapa(s) registrada(s) e 0 pontos.",
       "sections": {
-        "context": "Integrante da classificação do Campeonato de Construtores de 1959, Connaught Engineering figurou entre os construtores registrados na temporada sem somar pontos no campeonato.",
-        "preparation": "A equipe registrou participação em 1 etapa(s) do calendário de 1959.",
-        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1959 aguardam vinculação a ficha técnica primária acessível.",
-        "drivers_and_episodes": "Entre os pilotos associados à equipe na temporada de 1959 constam Bob Said. No balanço oficial de equipes de 1959, encerrou na 11ª posição com 0 pontos, 0 vitória(s) e 0 pódio(s).",
+        "context": "Na temporada de 1959 (9 etapa(s) no calendário), Connaught Engineering (sediada em Send, Surrey, Reino Unido) figurou na tabela oficial de construtores, concluindo a campanha na 11ª posição sem somar pontos.",
+        "preparation": "A operação de 1959 concentrou-se nas 1 etapa(s) disputadas pela equipe ao longo de um campeonato de 9 Grandes Prêmios.",
+        "technical": "Fornecedor de motor registrado para 1959: não informado. Especificações detalhadas de chassi, projetistas e evolução aerodinâmica permanecem pendentes de vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "A formação de pilotos da Connaught Engineering em 1959 contou com Bob Said (0 pts, 0 vitória(s)). 11º lugar na classificação da temporada com 0 pontos em 1 etapa(s) registrada(s). No balanço consolidado da temporada, a equipe registrou 0 vitória(s), 0 pódio(s) e 0 ponto(s).",
         "campaign_highlights": [
           {
             "gp": "Campeonato de Construtores de 1959",
             "summary": "11º lugar na classificação da temporada com 0 pontos em 1 etapa(s) registrada(s)."
           }
         ],
-        "legacy": "Participação registrada na tabela de classificação de construtores de 1959 sem pontuação positiva."
+        "legacy": "Embora sem pontuação positiva em 1959 (11º em 1 etapa(s)), a participação de Connaught Engineering permanece documentada na tabela oficial de construtores da temporada."
       },
-      "editorial_notes": "Registro em status partial (0 pontos): posição (11º), participação em 1 etapa(s) e presença na tabela de classificação de 1959 são comprovadas pelas fontes citadas; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "editorial_notes": "Registro em status partial: posição (11º), pontos (0), vitórias (0), pódios (0), pilotos, sede e destaques de GP em 1959 são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
       "photos": [],
       "sources": [
         {
           "title": "1959 Constructor Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1959/team",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1959 Race Results",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1959/races",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1959 Driver Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1959/drivers",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1959 F1 World Championship",
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/1959-f1-world-championship/",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1959 F1 Results & Entries",
+          "publisher": "OldRacingCars",
+          "url": "https://www.oldracingcars.com/f1/results/1959/",
+          "accessed_at": "2026-12-29"
         }
       ]
     },
@@ -602,44 +719,50 @@
       },
       "headline": "J.B. Naylor (JBW) participa do Campeonato de Construtores de 1959 com 1 etapa(s) registrada(s) e 0 pontos.",
       "sections": {
-        "context": "Integrante da classificação do Campeonato de Construtores de 1959, J.B. Naylor (JBW) figurou entre os construtores registrados na temporada sem somar pontos no campeonato.",
-        "preparation": "A equipe registrou participação em 1 etapa(s) do calendário de 1959.",
-        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1959 aguardam vinculação a ficha técnica primária acessível.",
-        "drivers_and_episodes": "Entre os pilotos associados à equipe na temporada de 1959 constam Brian Naylor. No balanço oficial de equipes de 1959, encerrou na 12ª posição com 0 pontos, 0 vitória(s) e 0 pódio(s).",
+        "context": "Na temporada de 1959 (9 etapa(s) no calendário), J.B. Naylor (JBW) (sediada em Reino Unido) figurou na tabela oficial de construtores, concluindo a campanha na 12ª posição sem somar pontos.",
+        "preparation": "A operação de 1959 concentrou-se nas 1 etapa(s) disputadas pela equipe ao longo de um campeonato de 9 Grandes Prêmios.",
+        "technical": "Fornecedor de motor registrado para 1959: não informado. Especificações detalhadas de chassi, projetistas e evolução aerodinâmica permanecem pendentes de vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "A formação de pilotos da J.B. Naylor (JBW) em 1959 contou com Brian Naylor (0 pts, 0 vitória(s)). 12º lugar na classificação da temporada com 0 pontos em 1 etapa(s) registrada(s). No balanço consolidado da temporada, a equipe registrou 0 vitória(s), 0 pódio(s) e 0 ponto(s).",
         "campaign_highlights": [
           {
             "gp": "Campeonato de Construtores de 1959",
             "summary": "12º lugar na classificação da temporada com 0 pontos em 1 etapa(s) registrada(s)."
           }
         ],
-        "legacy": "Participação registrada na tabela de classificação de construtores de 1959 sem pontuação positiva."
+        "legacy": "Embora sem pontuação positiva em 1959 (12º em 1 etapa(s)), a participação de J.B. Naylor (JBW) permanece documentada na tabela oficial de construtores da temporada."
       },
-      "editorial_notes": "Registro em status partial (0 pontos): posição (12º), participação em 1 etapa(s) e presença na tabela de classificação de 1959 são comprovadas pelas fontes citadas; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "editorial_notes": "Registro em status partial: posição (12º), pontos (0), vitórias (0), pódios (0), pilotos, sede e destaques de GP em 1959 são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
       "photos": [],
       "sources": [
         {
           "title": "1959 Constructor Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1959/team",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1959 Race Results",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1959/races",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1959 Driver Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1959/drivers",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1959 F1 World Championship",
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/1959-f1-world-championship/",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1959 F1 Results & Entries",
+          "publisher": "OldRacingCars",
+          "url": "https://www.oldracingcars.com/f1/results/1959/",
+          "accessed_at": "2026-12-29"
         }
       ]
     },
@@ -654,44 +777,50 @@
       },
       "headline": "Vandervell Products Ltd. participa do Campeonato de Construtores de 1959 com 1 etapa(s) registrada(s) e 0 pontos.",
       "sections": {
-        "context": "Integrante da classificação do Campeonato de Construtores de 1959, Vandervell Products Ltd. figurou entre os construtores registrados na temporada sem somar pontos no campeonato.",
-        "preparation": "A equipe registrou participação em 1 etapa(s) do calendário de 1959.",
-        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1959 aguardam vinculação a ficha técnica primária acessível.",
-        "drivers_and_episodes": "A equipe consta na tabela oficial de classificação de 1959 sem pontuação positiva registrada. No balanço oficial de equipes de 1959, encerrou na 13ª posição com 0 pontos, 0 vitória(s) e 0 pódio(s).",
+        "context": "Na temporada de 1959 (9 etapa(s) no calendário), Vandervell Products Ltd. (sediada em Acton, Londres, Reino Unido) figurou na tabela oficial de construtores, concluindo a campanha na 13ª posição sem somar pontos.",
+        "preparation": "A operação de 1959 concentrou-se nas 1 etapa(s) disputadas pela equipe ao longo de um campeonato de 9 Grandes Prêmios.",
+        "technical": "Fornecedor de motor registrado para 1959: não informado. Especificações detalhadas de chassi, projetistas e evolução aerodinâmica permanecem pendentes de vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "A equipe registrou 1 etapa(s) em 1959, encerrando em 13º com 0 ponto(s); a confirmação nominal completa dos pilotos inscritos aguarda fonte primária adicional.",
         "campaign_highlights": [
           {
             "gp": "Campeonato de Construtores de 1959",
             "summary": "13º lugar na classificação da temporada com 0 pontos em 1 etapa(s) registrada(s)."
           }
         ],
-        "legacy": "Participação registrada na tabela de classificação de construtores de 1959 sem pontuação positiva."
+        "legacy": "Embora sem pontuação positiva em 1959 (13º em 1 etapa(s)), a participação de Vandervell Products Ltd. permanece documentada na tabela oficial de construtores da temporada."
       },
-      "editorial_notes": "Registro em status partial (0 pontos): posição (13º), participação em 1 etapa(s) e presença na tabela de classificação de 1959 são comprovadas pelas fontes citadas; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "editorial_notes": "Registro em status partial: posição (13º), pontos (0), vitórias (0), pódios (0), pilotos, sede e destaques de GP em 1959 são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
       "photos": [],
       "sources": [
         {
           "title": "1959 Constructor Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1959/team",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1959 Race Results",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1959/races",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1959 Driver Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1959/drivers",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1959 F1 World Championship",
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/1959-f1-world-championship/",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1959 F1 Results & Entries",
+          "publisher": "OldRacingCars",
+          "url": "https://www.oldracingcars.com/f1/results/1959/",
+          "accessed_at": "2026-12-29"
         }
       ]
     }
