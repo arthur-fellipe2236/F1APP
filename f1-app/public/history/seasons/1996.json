@@ -528,23 +528,35 @@
       "status": "partial",
       "identity_override": {
         "official_name": "Forti",
-        "engine": "Aguardando ficha técnica primária acessível"
+        "base": "Alessandria, Itália",
+        "engine": "Ford Cosworth (especificação detalhada pendente de ficha técnica)"
       },
       "headline": "Forti participa do Campeonato de Construtores de 1996 com 6 etapa(s) registrada(s) e 0 pontos.",
       "sections": {
-        "context": "Integrante da classificação do Campeonato de Construtores de 1996, Forti figurou entre os construtores registrados na temporada sem somar pontos no campeonato.",
-        "preparation": "A equipe registrou participação em 6 etapa(s) do calendário de 1996.",
-        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1996 aguardam vinculação a ficha técnica primária acessível.",
-        "drivers_and_episodes": "Entre os pilotos associados à equipe na temporada de 1996 constam Luca Badoer, Andrea Montermini. No balanço oficial de equipes de 1996, encerrou na 11ª posição com 0 pontos, 0 vitória(s) e 0 pódio(s).",
+        "context": "Na temporada de 1996 (16 etapa(s) no calendário), Forti sediada em Alessandria, Itália figurou na classificação oficial de construtores com propulsores Ford Cosworth, concluindo a campanha na 11ª posição sem somar pontos.",
+        "preparation": "A operação de 1996 concentrou-se nas 6 etapa(s) disputadas pela equipe ao longo de um campeonato de 16 Grandes Prêmios, utilizando fornecimento de motores Ford Cosworth.",
+        "technical": "Fornecedor de motor registrado para 1996: Ford Cosworth. Especificações detalhadas de chassi, projetistas e evolução aerodinâmica permanecem pendentes de vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "A formação de pilotos da Forti em 1996 contou com Andrea Montermini (0 pts, 0 vitória(s)); Luca Badoer (0 pts, 0 vitória(s)). Etapa 3 (Autódromo Juan y Oscar Gálvez): melhor resultado na etapa com Andrea Montermini em 10º lugar. No balanço consolidado da temporada, a equipe registrou 0 vitória(s), 0 pódio(s) e 0 ponto(s).",
         "campaign_highlights": [
           {
-            "gp": "Campeonato de Construtores de 1996",
-            "summary": "11º lugar na classificação da temporada com 0 pontos em 6 etapa(s) registrada(s)."
+            "round": 3,
+            "gp": "Argentine Grand Prix",
+            "summary": "Etapa 3 (Autódromo Juan y Oscar Gálvez): melhor resultado na etapa com Andrea Montermini em 10º lugar."
+          },
+          {
+            "round": 5,
+            "gp": "San Marino Grand Prix",
+            "summary": "Etapa 5 (Autodromo Enzo e Dino Ferrari): melhor resultado na etapa com Luca Badoer em 10º lugar."
+          },
+          {
+            "round": 6,
+            "gp": "Monaco Grand Prix",
+            "summary": "Etapa 6 (Circuit de Monaco): melhor resultado na etapa com Luca Badoer em 10º lugar."
           }
         ],
-        "legacy": "Participação registrada na tabela de classificação de construtores de 1996 sem pontuação positiva."
+        "legacy": "Embora sem pontuação positiva em 1996 (11º lugar em 6 etapa(s)), a participação de Forti permanece documentada na tabela oficial de construtores da temporada."
       },
-      "editorial_notes": "Registro em status partial (0 pontos): posição (11º), participação em 6 etapa(s) e presença na tabela de classificação de 1996 são comprovadas pelas fontes citadas; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "editorial_notes": "Registro em status partial: posição (11º), pontos (0), vitórias (0), pódios (0), pilotos, sede, fornecedor de motor e destaques de GP em 1996 são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
       "photos": [],
       "sources": [
         {

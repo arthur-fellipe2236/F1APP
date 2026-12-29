@@ -528,23 +528,35 @@
       "status": "partial",
       "identity_override": {
         "official_name": "Forti",
-        "engine": "Aguardando ficha técnica primária acessível"
+        "base": "Alessandria, Itália",
+        "engine": "Ford Cosworth (especificação detalhada pendente de ficha técnica)"
       },
       "headline": "Forti participa do Campeonato de Construtores de 1995 com 17 etapa(s) registrada(s) e 0 pontos.",
       "sections": {
-        "context": "Integrante da classificação do Campeonato de Construtores de 1995, Forti figurou entre os construtores registrados na temporada sem somar pontos no campeonato.",
-        "preparation": "A equipe registrou participação em 17 etapa(s) do calendário de 1995.",
-        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1995 aguardam vinculação a ficha técnica primária acessível.",
-        "drivers_and_episodes": "Entre os pilotos associados à equipe na temporada de 1995 constam Pedro Diniz, Roberto Moreno. No balanço oficial de equipes de 1995, encerrou na 11ª posição com 0 pontos, 0 vitória(s) e 0 pódio(s).",
+        "context": "Na temporada de 1995 (17 etapa(s) no calendário), Forti sediada em Alessandria, Itália figurou na classificação oficial de construtores com propulsores Ford Cosworth, concluindo a campanha na 11ª posição sem somar pontos.",
+        "preparation": "A operação de 1995 concentrou-se nas 17 etapa(s) disputadas pela equipe ao longo de um campeonato de 17 Grandes Prêmios, utilizando fornecimento de motores Ford Cosworth.",
+        "technical": "Fornecedor de motor registrado para 1995: Ford Cosworth. Especificações detalhadas de chassi, projetistas e evolução aerodinâmica permanecem pendentes de vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "A formação de pilotos da Forti em 1995 contou com Pedro Diniz (0 pts, 0 vitória(s)); Roberto Moreno (0 pts, 0 vitória(s)). Etapa 17 (Adelaide Street Circuit): melhor resultado na etapa com Pedro Diniz em 7º lugar. No balanço consolidado da temporada, a equipe registrou 0 vitória(s), 0 pódio(s) e 0 ponto(s).",
         "campaign_highlights": [
           {
-            "gp": "Campeonato de Construtores de 1995",
-            "summary": "11º lugar na classificação da temporada com 0 pontos em 17 etapa(s) registrada(s)."
+            "round": 17,
+            "gp": "Australian Grand Prix",
+            "summary": "Etapa 17 (Adelaide Street Circuit): melhor resultado na etapa com Pedro Diniz em 7º lugar."
+          },
+          {
+            "round": 12,
+            "gp": "Italian Grand Prix",
+            "summary": "Etapa 12 (Autodromo Nazionale di Monza): melhor resultado na etapa com Pedro Diniz em 9º lugar."
+          },
+          {
+            "round": 1,
+            "gp": "Brazilian Grand Prix",
+            "summary": "Etapa 1 (Autódromo José Carlos Pace): melhor resultado na etapa com Pedro Diniz em 10º lugar."
           }
         ],
-        "legacy": "Participação registrada na tabela de classificação de construtores de 1995 sem pontuação positiva."
+        "legacy": "Embora sem pontuação positiva em 1995 (11º lugar em 17 etapa(s)), a participação de Forti permanece documentada na tabela oficial de construtores da temporada."
       },
-      "editorial_notes": "Registro em status partial (0 pontos): posição (11º), participação em 17 etapa(s) e presença na tabela de classificação de 1995 são comprovadas pelas fontes citadas; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "editorial_notes": "Registro em status partial: posição (11º), pontos (0), vitórias (0), pódios (0), pilotos, sede, fornecedor de motor e destaques de GP em 1995 são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
       "photos": [],
       "sources": [
         {
@@ -579,23 +591,35 @@
       "status": "partial",
       "identity_override": {
         "official_name": "Pacific",
-        "engine": "Aguardando ficha técnica primária acessível"
+        "base": "Thetford, Reino Unido",
+        "engine": "Ford Cosworth (especificação detalhada pendente de ficha técnica)"
       },
       "headline": "Pacific participa do Campeonato de Construtores de 1995 com 17 etapa(s) registrada(s) e 0 pontos.",
       "sections": {
-        "context": "Integrante da classificação do Campeonato de Construtores de 1995, Pacific figurou entre os construtores registrados na temporada sem somar pontos no campeonato.",
-        "preparation": "A equipe registrou participação em 17 etapa(s) do calendário de 1995.",
-        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1995 aguardam vinculação a ficha técnica primária acessível.",
-        "drivers_and_episodes": "Entre os pilotos associados à equipe na temporada de 1995 constam Andrea Montermini, Bertrand Gachot, Giovanni Lavaggi, Jean-Denis Délétraz. No balanço oficial de equipes de 1995, encerrou na 12ª posição com 0 pontos, 0 vitória(s) e 0 pódio(s).",
+        "context": "Na temporada de 1995 (17 etapa(s) no calendário), Pacific sediada em Thetford, Reino Unido figurou na classificação oficial de construtores com propulsores Ford Cosworth, concluindo a campanha na 12ª posição sem somar pontos.",
+        "preparation": "A operação de 1995 concentrou-se nas 17 etapa(s) disputadas pela equipe ao longo de um campeonato de 17 Grandes Prêmios, utilizando fornecimento de motores Ford Cosworth.",
+        "technical": "Fornecedor de motor registrado para 1995: Ford Cosworth. Especificações detalhadas de chassi, projetistas e evolução aerodinâmica permanecem pendentes de vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "A formação de pilotos da Pacific em 1995 contou com Andrea Montermini (0 pts, 0 vitória(s)); Bertrand Gachot (0 pts, 0 vitória(s)); Giovanni Lavaggi (0 pts, 0 vitória(s)); Jean-Denis Délétraz (0 pts, 0 vitória(s)). Etapa 9 (Hockenheimring): melhor resultado na etapa com Andrea Montermini em 8º lugar. No balanço consolidado da temporada, a equipe registrou 0 vitória(s), 0 pódio(s) e 0 ponto(s).",
         "campaign_highlights": [
           {
-            "gp": "Campeonato de Construtores de 1995",
-            "summary": "12º lugar na classificação da temporada com 0 pontos em 17 etapa(s) registrada(s)."
+            "round": 9,
+            "gp": "German Grand Prix",
+            "summary": "Etapa 9 (Hockenheimring): melhor resultado na etapa com Andrea Montermini em 8º lugar."
+          },
+          {
+            "round": 17,
+            "gp": "Australian Grand Prix",
+            "summary": "Etapa 17 (Adelaide Street Circuit): melhor resultado na etapa com Bertrand Gachot em 8º lugar."
+          },
+          {
+            "round": 1,
+            "gp": "Brazilian Grand Prix",
+            "summary": "Etapa 1 (Autódromo José Carlos Pace): melhor resultado na etapa com Andrea Montermini em 9º lugar."
           }
         ],
-        "legacy": "Participação registrada na tabela de classificação de construtores de 1995 sem pontuação positiva."
+        "legacy": "Embora sem pontuação positiva em 1995 (12º lugar em 17 etapa(s)), a participação de Pacific permanece documentada na tabela oficial de construtores da temporada."
       },
-      "editorial_notes": "Registro em status partial (0 pontos): posição (12º), participação em 17 etapa(s) e presença na tabela de classificação de 1995 são comprovadas pelas fontes citadas; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "editorial_notes": "Registro em status partial: posição (12º), pontos (0), vitórias (0), pódios (0), pilotos, sede, fornecedor de motor e destaques de GP em 1995 são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
       "photos": [],
       "sources": [
         {
@@ -630,23 +654,25 @@
       "status": "partial",
       "identity_override": {
         "official_name": "Simtek",
-        "engine": "Aguardando ficha técnica primária acessível"
+        "base": "Banbury, Reino Unido",
+        "engine": "Ford Cosworth (especificação detalhada pendente de ficha técnica)"
       },
       "headline": "Simtek participa do Campeonato de Construtores de 1995 com 5 etapa(s) registrada(s) e 0 pontos.",
       "sections": {
-        "context": "Integrante da classificação do Campeonato de Construtores de 1995, Simtek figurou entre os construtores registrados na temporada sem somar pontos no campeonato.",
-        "preparation": "A equipe registrou participação em 5 etapa(s) do calendário de 1995.",
-        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1995 aguardam vinculação a ficha técnica primária acessível.",
-        "drivers_and_episodes": "Entre os pilotos associados à equipe na temporada de 1995 constam Domenico Schiattarella, Jos Verstappen. No balanço oficial de equipes de 1995, encerrou na 13ª posição com 0 pontos, 0 vitória(s) e 0 pódio(s).",
+        "context": "Na temporada de 1995 (17 etapa(s) no calendário), Simtek sediada em Banbury, Reino Unido figurou na classificação oficial de construtores com propulsores Ford Cosworth, concluindo a campanha na 13ª posição sem somar pontos.",
+        "preparation": "A operação de 1995 concentrou-se nas 5 etapa(s) disputadas pela equipe ao longo de um campeonato de 17 Grandes Prêmios, utilizando fornecimento de motores Ford Cosworth.",
+        "technical": "Fornecedor de motor registrado para 1995: Ford Cosworth. Especificações detalhadas de chassi, projetistas e evolução aerodinâmica permanecem pendentes de vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "A formação de pilotos da Simtek em 1995 contou com Domenico Schiattarella (0 pts, 0 vitória(s)); Jos Verstappen (0 pts, 0 vitória(s)). Etapa 2 (Autódromo Juan y Oscar Gálvez): melhor resultado na etapa com Domenico Schiattarella em 9º lugar. No balanço consolidado da temporada, a equipe registrou 0 vitória(s), 0 pódio(s) e 0 ponto(s).",
         "campaign_highlights": [
           {
-            "gp": "Campeonato de Construtores de 1995",
-            "summary": "13º lugar na classificação da temporada com 0 pontos em 5 etapa(s) registrada(s)."
+            "round": 2,
+            "gp": "Argentine Grand Prix",
+            "summary": "Etapa 2 (Autódromo Juan y Oscar Gálvez): melhor resultado na etapa com Domenico Schiattarella em 9º lugar."
           }
         ],
-        "legacy": "Participação registrada na tabela de classificação de construtores de 1995 sem pontuação positiva."
+        "legacy": "Embora sem pontuação positiva em 1995 (13º lugar em 5 etapa(s)), a participação de Simtek permanece documentada na tabela oficial de construtores da temporada."
       },
-      "editorial_notes": "Registro em status partial (0 pontos): posição (13º), participação em 5 etapa(s) e presença na tabela de classificação de 1995 são comprovadas pelas fontes citadas; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "editorial_notes": "Registro em status partial: posição (13º), pontos (0), vitórias (0), pódios (0), pilotos, sede, fornecedor de motor e destaques de GP em 1995 são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
       "photos": [],
       "sources": [
         {

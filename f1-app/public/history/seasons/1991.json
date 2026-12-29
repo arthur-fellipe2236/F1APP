@@ -736,23 +736,30 @@
       "status": "partial",
       "identity_override": {
         "official_name": "Lambo",
-        "engine": "Aguardando ficha técnica primária acessível"
+        "base": "Modena, Itália",
+        "engine": "Lamborghini (especificação detalhada pendente de ficha técnica)"
       },
       "headline": "Lambo participa do Campeonato de Construtores de 1991 com 6 etapa(s) registrada(s) e 0 pontos.",
       "sections": {
-        "context": "Integrante da classificação do Campeonato de Construtores de 1991, Lambo figurou entre os construtores registrados na temporada sem somar pontos no campeonato.",
-        "preparation": "A equipe registrou participação em 6 etapa(s) do calendário de 1991.",
-        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1991 aguardam vinculação a ficha técnica primária acessível.",
-        "drivers_and_episodes": "Entre os pilotos associados à equipe na temporada de 1991 constam Nicola Larini, Eric van de Poele. No balanço oficial de equipes de 1991, encerrou na 15ª posição com 0 pontos, 0 vitória(s) e 0 pódio(s).",
+        "context": "Na temporada de 1991 (16 etapa(s) no calendário), Lambo sediada em Modena, Itália figurou na classificação oficial de construtores com propulsores Lamborghini, concluindo a campanha na 15ª posição sem somar pontos.",
+        "preparation": "A operação de 1991 concentrou-se nas 6 etapa(s) disputadas pela equipe ao longo de um campeonato de 16 Grandes Prêmios, utilizando fornecimento de motores Lamborghini.",
+        "technical": "Fornecedor de motor registrado para 1991: Lamborghini. Especificações detalhadas de chassi, projetistas e evolução aerodinâmica permanecem pendentes de vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "A formação de pilotos da Lambo em 1991 contou com Nicola Larini (0 pts, 0 vitória(s)); Eric van de Poele (0 pts, 0 vitória(s)). Etapa 1 (Phoenix street circuit): melhor resultado na etapa com Nicola Larini em 7º lugar. No balanço consolidado da temporada, a equipe registrou 0 vitória(s), 0 pódio(s) e 0 ponto(s).",
         "campaign_highlights": [
           {
-            "gp": "Campeonato de Construtores de 1991",
-            "summary": "15º lugar na classificação da temporada com 0 pontos em 6 etapa(s) registrada(s)."
+            "round": 1,
+            "gp": "United States Grand Prix",
+            "summary": "Etapa 1 (Phoenix street circuit): melhor resultado na etapa com Nicola Larini em 7º lugar."
+          },
+          {
+            "round": 3,
+            "gp": "San Marino Grand Prix",
+            "summary": "Etapa 3 (Autodromo Enzo e Dino Ferrari): melhor resultado na etapa com Eric van de Poele em 9º lugar."
           }
         ],
-        "legacy": "Participação registrada na tabela de classificação de construtores de 1991 sem pontuação positiva."
+        "legacy": "Embora sem pontuação positiva em 1991 (15º lugar em 6 etapa(s)), a participação de Lambo permanece documentada na tabela oficial de construtores da temporada."
       },
-      "editorial_notes": "Registro em status partial (0 pontos): posição (15º), participação em 6 etapa(s) e presença na tabela de classificação de 1991 são comprovadas pelas fontes citadas; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "editorial_notes": "Registro em status partial: posição (15º), pontos (0), vitórias (0), pódios (0), pilotos, sede, fornecedor de motor e destaques de GP em 1991 são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
       "photos": [],
       "sources": [
         {
@@ -788,23 +795,24 @@
       "identity_override": {
         "official_name": "Automobiles Gonfaronnaises Sportives",
         "base": "Gonfaron, França",
-        "engine": "Aguardando ficha técnica primária acessível"
+        "engine": "Ford Cosworth (especificação detalhada pendente de ficha técnica)"
       },
       "headline": "Automobiles Gonfaronnaises Sportives participa do Campeonato de Construtores de 1991 com 3 etapa(s) registrada(s) e 0 pontos.",
       "sections": {
-        "context": "Integrante da classificação do Campeonato de Construtores de 1991, Automobiles Gonfaronnaises Sportives figurou entre os construtores registrados na temporada sem somar pontos no campeonato.",
-        "preparation": "A equipe registrou participação em 3 etapa(s) do calendário de 1991.",
-        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1991 aguardam vinculação a ficha técnica primária acessível.",
-        "drivers_and_episodes": "A relação nominal de pilotos da equipe na temporada de 1991 aguarda curadoria documental a partir dos resultados oficiais das etapas. No balanço oficial de equipes de 1991, encerrou na 16ª posição com 0 pontos, 0 vitória(s) e 0 pódio(s).",
+        "context": "Na temporada de 1991 (16 etapa(s) no calendário), Automobiles Gonfaronnaises Sportives sediada em Gonfaron, França figurou na classificação oficial de construtores com propulsores Ford Cosworth, concluindo a campanha na 16ª posição sem somar pontos.",
+        "preparation": "A operação de 1991 concentrou-se nas 3 etapa(s) disputadas pela equipe ao longo de um campeonato de 16 Grandes Prêmios, utilizando fornecimento de motores Ford Cosworth.",
+        "technical": "Fornecedor de motor registrado para 1991: Ford Cosworth. Especificações detalhadas de chassi, projetistas e evolução aerodinâmica permanecem pendentes de vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "A formação de pilotos da Automobiles Gonfaronnaises Sportives em 1991 contou com Gabriele Tarquini. Etapa 1 (Phoenix street circuit): melhor resultado na etapa com Gabriele Tarquini em 8º lugar. No balanço consolidado da temporada, a equipe registrou 0 vitória(s), 0 pódio(s) e 0 ponto(s).",
         "campaign_highlights": [
           {
-            "gp": "Campeonato de Construtores de 1991",
-            "summary": "16º lugar na classificação da temporada com 0 pontos em 3 etapa(s) registrada(s)."
+            "round": 1,
+            "gp": "United States Grand Prix",
+            "summary": "Etapa 1 (Phoenix street circuit): melhor resultado na etapa com Gabriele Tarquini em 8º lugar."
           }
         ],
-        "legacy": "Participação registrada na tabela de classificação de construtores de 1991 sem pontuação positiva."
+        "legacy": "Embora sem pontuação positiva em 1991 (16º lugar em 3 etapa(s)), a participação de Automobiles Gonfaronnaises Sportives permanece documentada na tabela oficial de construtores da temporada."
       },
-      "editorial_notes": "Registro em status partial (0 pontos): posição (16º), participação em 3 etapa(s) e presença na tabela de classificação de 1991 são comprovadas pelas fontes citadas; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "editorial_notes": "Registro em status partial: posição (16º), pontos (0), vitórias (0), pódios (0), pilotos, sede, fornecedor de motor e destaques de GP em 1991 são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
       "photos": [],
       "sources": [
         {
@@ -839,23 +847,25 @@
       "status": "partial",
       "identity_override": {
         "official_name": "Fondmetal",
-        "engine": "Aguardando ficha técnica primária acessível"
+        "base": "Palosco, Itália",
+        "engine": "Ford Cosworth (especificação detalhada pendente de ficha técnica)"
       },
       "headline": "Fondmetal participa do Campeonato de Construtores de 1991 com 6 etapa(s) registrada(s) e 0 pontos.",
       "sections": {
-        "context": "Integrante da classificação do Campeonato de Construtores de 1991, Fondmetal figurou entre os construtores registrados na temporada sem somar pontos no campeonato.",
-        "preparation": "A equipe registrou participação em 6 etapa(s) do calendário de 1991.",
-        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1991 aguardam vinculação a ficha técnica primária acessível.",
-        "drivers_and_episodes": "Entre os pilotos associados à equipe na temporada de 1991 constam Gabriele Tarquini, Olivier Grouillard. No balanço oficial de equipes de 1991, encerrou na 17ª posição com 0 pontos, 0 vitória(s) e 0 pódio(s).",
+        "context": "Na temporada de 1991 (16 etapa(s) no calendário), Fondmetal sediada em Palosco, Itália figurou na classificação oficial de construtores com propulsores Ford Cosworth, concluindo a campanha na 17ª posição sem somar pontos.",
+        "preparation": "A operação de 1991 concentrou-se nas 6 etapa(s) disputadas pela equipe ao longo de um campeonato de 16 Grandes Prêmios, utilizando fornecimento de motores Ford Cosworth.",
+        "technical": "Fornecedor de motor registrado para 1991: Ford Cosworth. Especificações detalhadas de chassi, projetistas e evolução aerodinâmica permanecem pendentes de vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "A formação de pilotos da Fondmetal em 1991 contou com Olivier Grouillard (0 pts, 0 vitória(s)); Gabriele Tarquini (0 pts, 0 vitória(s)). Etapa 11 (Circuit de Spa-Francorchamps): melhor resultado na etapa com Olivier Grouillard em 10º lugar. No balanço consolidado da temporada, a equipe registrou 0 vitória(s), 0 pódio(s) e 0 ponto(s).",
         "campaign_highlights": [
           {
-            "gp": "Campeonato de Construtores de 1991",
-            "summary": "17º lugar na classificação da temporada com 0 pontos em 6 etapa(s) registrada(s)."
+            "round": 11,
+            "gp": "Belgian Grand Prix",
+            "summary": "Etapa 11 (Circuit de Spa-Francorchamps): melhor resultado na etapa com Olivier Grouillard em 10º lugar."
           }
         ],
-        "legacy": "Participação registrada na tabela de classificação de construtores de 1991 sem pontuação positiva."
+        "legacy": "Embora sem pontuação positiva em 1991 (17º lugar em 6 etapa(s)), a participação de Fondmetal permanece documentada na tabela oficial de construtores da temporada."
       },
-      "editorial_notes": "Registro em status partial (0 pontos): posição (17º), participação em 6 etapa(s) e presença na tabela de classificação de 1991 são comprovadas pelas fontes citadas; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "editorial_notes": "Registro em status partial: posição (17º), pontos (0), vitórias (0), pódios (0), pilotos, sede, fornecedor de motor e destaques de GP em 1991 são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
       "photos": [],
       "sources": [
         {
