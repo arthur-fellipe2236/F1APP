@@ -618,9 +618,35 @@ function resolveSeasonCompletionFlag(
   return undefined
 }
 
+function isFeederStandingsConfirmedForSeason(
+  standings: Standings<unknown> | null | undefined,
+  season: number,
+): boolean {
+  if (!standings) return false
+  if (standings.season !== season) return false
+  if (!Array.isArray(standings.data) || standings.data.length === 0) return false
+  if (standings.official === false) return false
+  if (standings.pending_results !== false) return false
+  if (
+    typeof standings.total_races !== "number" ||
+    !Number.isFinite(standings.total_races) ||
+    standings.total_races <= 0
+  ) {
+    return false
+  }
+  if (
+    typeof standings.completed_races !== "number" ||
+    !Number.isFinite(standings.completed_races) ||
+    standings.completed_races < standings.total_races
+  ) {
+    return false
+  }
+  return true
+}
+
 /**
  * Resolve os campeões oficiais confirmados apenas quando a temporada está
- * oficialmente encerrada e sem pendências de resultados.
+ * oficialmente encerrada e sem pendências de resultados (F1, F2 e F3).
  */
 export function resolveConfirmedChampionsForSeason({
   series = "f1",
@@ -635,8 +661,7 @@ export function resolveConfirmedChampionsForSeason({
   teamStandings?: Standings<TeamStanding> | null
   currentSeason?: number
 }): ConfirmedSeasonChampions {
-  const normalizedSeries = (series ?? "f1").trim().toLowerCase()
-  if (normalizedSeries !== "f1") {
+  if (typeof season !== "number" || !Number.isInteger(season) || season < 1950) {
     return {
       isSeasonEnded: false,
       driverChampionName: null,
@@ -644,7 +669,28 @@ export function resolveConfirmedChampionsForSeason({
     }
   }
 
-  if (typeof season !== "number" || !Number.isInteger(season) || season < 1950) {
+  const normalizedSeries = (series ?? "f1").trim().toLowerCase()
+  if (normalizedSeries === "f2" || normalizedSeries === "f3") {
+    const driver = isFeederStandingsConfirmedForSeason(driverStandings, season)
+      ? selectOfficialDriverChampion(season, driverStandings, false)
+      : null
+    const constructor = isFeederStandingsConfirmedForSeason(teamStandings, season)
+      ? selectOfficialConstructorChampion(season, teamStandings, false)
+      : null
+
+    const driverChampionName =
+      driver && driver.status === "confirmed" ? driver.driverName : null
+    const constructorChampionName =
+      constructor && constructor.status === "confirmed" ? constructor.teamName : null
+
+    return {
+      isSeasonEnded: driverChampionName !== null && constructorChampionName !== null,
+      driverChampionName,
+      constructorChampionName,
+    }
+  }
+
+  if (normalizedSeries !== "f1") {
     return {
       isSeasonEnded: false,
       driverChampionName: null,

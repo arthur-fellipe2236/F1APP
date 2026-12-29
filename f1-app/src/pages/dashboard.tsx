@@ -783,17 +783,23 @@ export function DashboardPage() {
 
   const confirmedChampions = useMemo(
     () =>
-      resolveConfirmedChampionsForSeason({
-        series,
-        season: seasonParam,
-        driverStandings: driverStandings.data
-          ? { ...driverStandings.data, data: officialDriverStandingsData }
-          : undefined,
-        teamStandings: teamStandings.data
-          ? { ...teamStandings.data, data: officialTeamStandingsData }
-          : undefined,
-        currentSeason: currentYear,
-      }),
+      series === "f1"
+        ? resolveConfirmedChampionsForSeason({
+            series,
+            season: seasonParam,
+            driverStandings: driverStandings.data
+              ? { ...driverStandings.data, data: officialDriverStandingsData }
+              : undefined,
+            teamStandings: teamStandings.data
+              ? { ...teamStandings.data, data: officialTeamStandingsData }
+              : undefined,
+            currentSeason: currentYear,
+          })
+        : {
+            isSeasonEnded: false,
+            driverChampionName: null,
+            constructorChampionName: null,
+          },
     [
       series,
       seasonParam,
