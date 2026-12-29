@@ -9,48 +9,59 @@
       "identity_override": {
         "official_name": "McLaren International",
         "base": "Woking, Reino Unido",
-        "engine": "Aguardando ficha técnica primária acessível"
+        "engine": "Honda (especificação detalhada pendente de ficha técnica)"
       },
       "headline": "McLaren International conquista o Campeonato de Construtores de 1988 com 199 ponto(s) e 15 vitória(s).",
       "sections": {
-        "context": "Temporada de 16 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1988. McLaren International integrou a classificação oficial de construtores da temporada com pontuação positiva.",
-        "preparation": "A equipe disputou a temporada de 1988 (16 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
-        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1988 aguardam vinculação a ficha técnica primária acessível.",
-        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1988 destacaram-se Ayrton Senna (90 pts, 8 vitória(s)), Alain Prost (87 pts, 7 vitória(s)). No balanço oficial da equipe em 1988, somou 199 ponto(s), 15 vitória(s) e 25 pódio(s).",
+        "context": "Na temporada de 1988 (16 etapa(s) no calendário), McLaren International (sediada em Woking, Reino Unido) conquistou o Campeonato Mundial de Construtores com propulsores Honda, somando 199 ponto(s), 15 vitória(s) e 25 pódio(s).",
+        "preparation": "A campanha campeã de 1988 abrangeu 16 etapa(s) oficial(is) em um calendário de 16 Grandes Prêmios, operando com fornecimento de motores Honda.",
+        "technical": "Fornecedor de motor registrado para 1988: Honda. Especificações detalhadas de chassi, projetistas e evolução aerodinâmica permanecem pendentes de vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "A formação campeã de McLaren International em 1988 contou com Alain Prost (87 pts, 7 vitória(s)); Ayrton Senna (90 pts, 8 vitória(s)). Etapa 1 (Autódromo Internacional Nelson Piquet): vitória de Alain Prost (9 ponto(s)). No balanço consolidado da temporada, a equipe alcançou 15 vitória(s), 25 pódio(s) e 199 ponto(s).",
         "campaign_highlights": [
           {
-            "gp": "Campeonato de Construtores de 1988",
-            "summary": "1º lugar com 199 ponto(s), 15 vitória(s) e 25 pódio(s) na temporada (16 etapa(s) no calendário)."
+            "round": 1,
+            "gp": "Brazilian Grand Prix",
+            "summary": "Etapa 1 (Autódromo Internacional Nelson Piquet): vitória de Alain Prost (9 ponto(s))."
+          },
+          {
+            "round": 2,
+            "gp": "San Marino Grand Prix",
+            "summary": "Etapa 2 (Autodromo Enzo e Dino Ferrari): vitória de Ayrton Senna (9 ponto(s))."
+          },
+          {
+            "round": 3,
+            "gp": "Monaco Grand Prix",
+            "summary": "Etapa 3 (Circuit de Monaco): vitória de Alain Prost (9 ponto(s))."
           }
         ],
-        "legacy": "McLaren International finalizou a temporada de 1988 na 1ª colocação do Campeonato de Construtores com 199 ponto(s)."
+        "legacy": "O título do Campeonato Mundial de Construtores de 1988 consolidou a temporada vitoriosa de McLaren International (199 ponto(s), 15 vitória(s) e 25 pódio(s) em 16 etapa(s)), permanecendo como marco central da equipe na história da Fórmula 1."
       },
-      "editorial_notes": "Registro em status partial: posição (1º), pontos (199), vitórias (15) e pódios (25) em 1988 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "editorial_notes": "Registro em status partial (campeã de construtores de 1988): título mundial (1º), pontos (199), vitórias (15), pódios (25), pilotos, sede, motorização e destaques de GP são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
       "photos": [],
       "sources": [
         {
           "title": "1988 Constructor Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1988/team",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1988 Race Results",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1988/races",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1988 Driver Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1988/drivers",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1988 F1 World Championship",
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/1988-f1-world-championship/",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         }
       ]
     },

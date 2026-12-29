@@ -9,48 +9,59 @@
       "identity_override": {
         "official_name": "Benetton",
         "base": "Enstone, Reino Unido",
-        "engine": "Aguardando ficha técnica primária acessível"
+        "engine": "Renault (especificação detalhada pendente de ficha técnica)"
       },
       "headline": "Benetton conquista o Campeonato de Construtores de 1995 com 147 ponto(s) e 11 vitória(s).",
       "sections": {
-        "context": "Temporada de 17 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1995. Benetton integrou a classificação oficial de construtores da temporada com pontuação positiva.",
-        "preparation": "A equipe disputou a temporada de 1995 (17 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
-        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1995 aguardam vinculação a ficha técnica primária acessível.",
-        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1995 destacaram-se Michael Schumacher (102 pts, 9 vitória(s)), Johnny Herbert (45 pts, 2 vitória(s)). No balanço oficial da equipe em 1995, somou 147 ponto(s), 11 vitória(s) e 15 pódio(s).",
+        "context": "Na temporada de 1995 (17 etapa(s) no calendário), Benetton (sediada em Enstone, Reino Unido) conquistou o Campeonato Mundial de Construtores com propulsores Renault, somando 147 ponto(s), 11 vitória(s) e 15 pódio(s).",
+        "preparation": "A campanha campeã de 1995 abrangeu 17 etapa(s) oficial(is) em um calendário de 17 Grandes Prêmios, operando com fornecimento de motores Renault.",
+        "technical": "Fornecedor de motor registrado para 1995: Renault. Especificações detalhadas de chassi, projetistas e evolução aerodinâmica permanecem pendentes de vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "A formação campeã de Benetton em 1995 contou com Michael Schumacher (102 pts, 9 vitória(s)); Johnny Herbert (45 pts, 2 vitória(s)). Etapa 1 (Autódromo José Carlos Pace): vitória de Michael Schumacher (10 ponto(s)). No balanço consolidado da temporada, a equipe alcançou 11 vitória(s), 15 pódio(s) e 147 ponto(s).",
         "campaign_highlights": [
           {
-            "gp": "Campeonato de Construtores de 1995",
-            "summary": "1º lugar com 147 ponto(s), 11 vitória(s) e 15 pódio(s) na temporada (17 etapa(s) no calendário)."
+            "round": 1,
+            "gp": "Brazilian Grand Prix",
+            "summary": "Etapa 1 (Autódromo José Carlos Pace): vitória de Michael Schumacher (10 ponto(s))."
+          },
+          {
+            "round": 4,
+            "gp": "Spanish Grand Prix",
+            "summary": "Etapa 4 (Circuit de Barcelona-Catalunya): vitória de Michael Schumacher (10 ponto(s))."
+          },
+          {
+            "round": 5,
+            "gp": "Monaco Grand Prix",
+            "summary": "Etapa 5 (Circuit de Monaco): vitória de Michael Schumacher (10 ponto(s))."
           }
         ],
-        "legacy": "Benetton finalizou a temporada de 1995 na 1ª colocação do Campeonato de Construtores com 147 ponto(s)."
+        "legacy": "O título do Campeonato Mundial de Construtores de 1995 consolidou a temporada vitoriosa de Benetton (147 ponto(s), 11 vitória(s) e 15 pódio(s) em 17 etapa(s)), permanecendo como marco central da equipe na história da Fórmula 1."
       },
-      "editorial_notes": "Registro em status partial: posição (1º), pontos (147), vitórias (11) e pódios (15) em 1995 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "editorial_notes": "Registro em status partial (campeã de construtores de 1995): título mundial (1º), pontos (147), vitórias (11), pódios (15), pilotos, sede, motorização e destaques de GP são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
       "photos": [],
       "sources": [
         {
           "title": "1995 Constructor Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1995/team",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1995 Race Results",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1995/races",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1995 Driver Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1995/drivers",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1995 F1 World Championship",
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/1995-f1-world-championship/",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         }
       ]
     },

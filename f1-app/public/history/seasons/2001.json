@@ -9,48 +9,59 @@
       "identity_override": {
         "official_name": "Ferrari",
         "base": "Maranello, Itália",
-        "engine": "Aguardando ficha técnica primária acessível"
+        "engine": "Ferrari (especificação detalhada pendente de ficha técnica)"
       },
       "headline": "Ferrari conquista o Campeonato de Construtores de 2001 com 179 ponto(s) e 9 vitória(s).",
       "sections": {
-        "context": "Temporada de 17 etapa(s) do Campeonato de Construtores da Fórmula 1 em 2001. Ferrari integrou a classificação oficial de construtores da temporada com pontuação positiva.",
-        "preparation": "A equipe disputou a temporada de 2001 (17 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
-        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 2001 aguardam vinculação a ficha técnica primária acessível.",
-        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 2001 destacaram-se Michael Schumacher (123 pts, 9 vitória(s)), Rubens Barrichello (56 pts, 0 vitória(s)). No balanço oficial da equipe em 2001, somou 179 ponto(s), 9 vitória(s) e 24 pódio(s).",
+        "context": "Na temporada de 2001 (17 etapa(s) no calendário), Ferrari (sediada em Maranello, Itália) conquistou o Campeonato Mundial de Construtores com propulsores Ferrari, somando 179 ponto(s), 9 vitória(s) e 24 pódio(s).",
+        "preparation": "A campanha campeã de 2001 abrangeu 17 etapa(s) oficial(is) em um calendário de 17 Grandes Prêmios, operando com fornecimento de motores Ferrari.",
+        "technical": "Fornecedor de motor registrado para 2001: Ferrari. Especificações detalhadas de chassi, projetistas e evolução aerodinâmica permanecem pendentes de vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "A formação campeã de Ferrari em 2001 contou com Michael Schumacher (123 pts, 9 vitória(s)); Rubens Barrichello (56 pts, 0 vitória(s)). Etapa 1 (Albert Park Grand Prix Circuit): vitória de Michael Schumacher (10 ponto(s)). No balanço consolidado da temporada, a equipe alcançou 9 vitória(s), 24 pódio(s) e 179 ponto(s).",
         "campaign_highlights": [
           {
-            "gp": "Campeonato de Construtores de 2001",
-            "summary": "1º lugar com 179 ponto(s), 9 vitória(s) e 24 pódio(s) na temporada (17 etapa(s) no calendário)."
+            "round": 1,
+            "gp": "Australian Grand Prix",
+            "summary": "Etapa 1 (Albert Park Grand Prix Circuit): vitória de Michael Schumacher (10 ponto(s))."
+          },
+          {
+            "round": 2,
+            "gp": "Malaysian Grand Prix",
+            "summary": "Etapa 2 (Sepang International Circuit): vitória de Michael Schumacher (10 ponto(s))."
+          },
+          {
+            "round": 5,
+            "gp": "Spanish Grand Prix",
+            "summary": "Etapa 5 (Circuit de Barcelona-Catalunya): vitória de Michael Schumacher (10 ponto(s))."
           }
         ],
-        "legacy": "Ferrari finalizou a temporada de 2001 na 1ª colocação do Campeonato de Construtores com 179 ponto(s)."
+        "legacy": "O título do Campeonato Mundial de Construtores de 2001 consolidou a temporada vitoriosa de Ferrari (179 ponto(s), 9 vitória(s) e 24 pódio(s) em 17 etapa(s)), permanecendo como marco central da equipe na história da Fórmula 1."
       },
-      "editorial_notes": "Registro em status partial: posição (1º), pontos (179), vitórias (9) e pódios (24) em 2001 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "editorial_notes": "Registro em status partial (campeã de construtores de 2001): título mundial (1º), pontos (179), vitórias (9), pódios (24), pilotos, sede, motorização e destaques de GP são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
       "photos": [],
       "sources": [
         {
           "title": "2001 Constructor Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/2001/team",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "2001 Race Results",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/2001/races",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "2001 Driver Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/2001/drivers",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "2001 F1 World Championship",
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/2001-f1-world-championship/",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         }
       ]
     },

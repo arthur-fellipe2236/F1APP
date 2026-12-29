@@ -9,48 +9,59 @@
       "identity_override": {
         "official_name": "Williams Grand Prix Engineering",
         "base": "Didcot, Reino Unido",
-        "engine": "Aguardando ficha técnica primária acessível"
+        "engine": "Renault (especificação detalhada pendente de ficha técnica)"
       },
       "headline": "Williams Grand Prix Engineering conquista o Campeonato de Construtores de 1993 com 168 ponto(s) e 10 vitória(s).",
       "sections": {
-        "context": "Temporada de 16 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1993. Williams Grand Prix Engineering integrou a classificação oficial de construtores da temporada com pontuação positiva.",
-        "preparation": "A equipe disputou a temporada de 1993 (16 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
-        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1993 aguardam vinculação a ficha técnica primária acessível.",
-        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1993 destacaram-se Alain Prost (99 pts, 7 vitória(s)), Damon Hill (69 pts, 3 vitória(s)). No balanço oficial da equipe em 1993, somou 168 ponto(s), 10 vitória(s) e 22 pódio(s).",
+        "context": "Na temporada de 1993 (16 etapa(s) no calendário), Williams Grand Prix Engineering (sediada em Didcot, Reino Unido) conquistou o Campeonato Mundial de Construtores com propulsores Renault, somando 168 ponto(s), 10 vitória(s) e 22 pódio(s).",
+        "preparation": "A campanha campeã de 1993 abrangeu 16 etapa(s) oficial(is) em um calendário de 16 Grandes Prêmios, operando com fornecimento de motores Renault.",
+        "technical": "Fornecedor de motor registrado para 1993: Renault. Especificações detalhadas de chassi, projetistas e evolução aerodinâmica permanecem pendentes de vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "A formação campeã de Williams Grand Prix Engineering em 1993 contou com Alain Prost (99 pts, 7 vitória(s)); Damon Hill (69 pts, 3 vitória(s)). Etapa 1 (Kyalami): vitória de Alain Prost (10 ponto(s)). No balanço consolidado da temporada, a equipe alcançou 10 vitória(s), 22 pódio(s) e 168 ponto(s).",
         "campaign_highlights": [
           {
-            "gp": "Campeonato de Construtores de 1993",
-            "summary": "1º lugar com 168 ponto(s), 10 vitória(s) e 22 pódio(s) na temporada (16 etapa(s) no calendário)."
+            "round": 1,
+            "gp": "South African Grand Prix",
+            "summary": "Etapa 1 (Kyalami): vitória de Alain Prost (10 ponto(s))."
+          },
+          {
+            "round": 4,
+            "gp": "San Marino Grand Prix",
+            "summary": "Etapa 4 (Autodromo Enzo e Dino Ferrari): vitória de Alain Prost (10 ponto(s))."
+          },
+          {
+            "round": 5,
+            "gp": "Spanish Grand Prix",
+            "summary": "Etapa 5 (Circuit de Barcelona-Catalunya): vitória de Alain Prost (10 ponto(s))."
           }
         ],
-        "legacy": "Williams Grand Prix Engineering finalizou a temporada de 1993 na 1ª colocação do Campeonato de Construtores com 168 ponto(s)."
+        "legacy": "O título do Campeonato Mundial de Construtores de 1993 consolidou a temporada vitoriosa de Williams Grand Prix Engineering (168 ponto(s), 10 vitória(s) e 22 pódio(s) em 16 etapa(s)), permanecendo como marco central da equipe na história da Fórmula 1."
       },
-      "editorial_notes": "Registro em status partial: posição (1º), pontos (168), vitórias (10) e pódios (22) em 1993 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "editorial_notes": "Registro em status partial (campeã de construtores de 1993): título mundial (1º), pontos (168), vitórias (10), pódios (22), pilotos, sede, motorização e destaques de GP são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
       "photos": [],
       "sources": [
         {
           "title": "1993 Constructor Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1993/team",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1993 Race Results",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1993/races",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1993 Driver Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1993/drivers",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1993 F1 World Championship",
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/1993-f1-world-championship/",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         }
       ]
     },

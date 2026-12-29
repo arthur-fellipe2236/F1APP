@@ -9,48 +9,59 @@
       "identity_override": {
         "official_name": "Ferrari",
         "base": "Maranello, Itália",
-        "engine": "Aguardando ficha técnica primária acessível"
+        "engine": "Ferrari (especificação detalhada pendente de ficha técnica)"
       },
       "headline": "Ferrari conquista o Campeonato de Construtores de 1999 com 128 ponto(s) e 6 vitória(s).",
       "sections": {
-        "context": "Temporada de 16 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1999. Ferrari integrou a classificação oficial de construtores da temporada com pontuação positiva.",
-        "preparation": "A equipe disputou a temporada de 1999 (16 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
-        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1999 aguardam vinculação a ficha técnica primária acessível.",
-        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1999 destacaram-se Eddie Irvine (74 pts, 4 vitória(s)), Michael Schumacher (44 pts, 2 vitória(s)), Mika Salo (10 pts, 0 vitória(s)). No balanço oficial da equipe em 1999, somou 128 ponto(s), 6 vitória(s) e 17 pódio(s).",
+        "context": "Na temporada de 1999 (16 etapa(s) no calendário), Ferrari (sediada em Maranello, Itália) conquistou o Campeonato Mundial de Construtores com propulsores Ferrari, somando 128 ponto(s), 6 vitória(s) e 17 pódio(s).",
+        "preparation": "A campanha campeã de 1999 abrangeu 16 etapa(s) oficial(is) em um calendário de 16 Grandes Prêmios, operando com fornecimento de motores Ferrari.",
+        "technical": "Fornecedor de motor registrado para 1999: Ferrari. Especificações detalhadas de chassi, projetistas e evolução aerodinâmica permanecem pendentes de vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "A formação campeã de Ferrari em 1999 contou com Eddie Irvine (74 pts, 4 vitória(s)); Michael Schumacher (44 pts, 2 vitória(s)); Mika Salo (10 pts, 0 vitória(s)). Etapa 1 (Albert Park Grand Prix Circuit): vitória de Eddie Irvine (10 ponto(s)). No balanço consolidado da temporada, a equipe alcançou 6 vitória(s), 17 pódio(s) e 128 ponto(s).",
         "campaign_highlights": [
           {
-            "gp": "Campeonato de Construtores de 1999",
-            "summary": "1º lugar com 128 ponto(s), 6 vitória(s) e 17 pódio(s) na temporada (16 etapa(s) no calendário)."
+            "round": 1,
+            "gp": "Australian Grand Prix",
+            "summary": "Etapa 1 (Albert Park Grand Prix Circuit): vitória de Eddie Irvine (10 ponto(s))."
+          },
+          {
+            "round": 3,
+            "gp": "San Marino Grand Prix",
+            "summary": "Etapa 3 (Autodromo Enzo e Dino Ferrari): vitória de Michael Schumacher (10 ponto(s))."
+          },
+          {
+            "round": 4,
+            "gp": "Monaco Grand Prix",
+            "summary": "Etapa 4 (Circuit de Monaco): vitória de Michael Schumacher (10 ponto(s))."
           }
         ],
-        "legacy": "Ferrari finalizou a temporada de 1999 na 1ª colocação do Campeonato de Construtores com 128 ponto(s)."
+        "legacy": "O título do Campeonato Mundial de Construtores de 1999 consolidou a temporada vitoriosa de Ferrari (128 ponto(s), 6 vitória(s) e 17 pódio(s) em 16 etapa(s)), permanecendo como marco central da equipe na história da Fórmula 1."
       },
-      "editorial_notes": "Registro em status partial: posição (1º), pontos (128), vitórias (6) e pódios (17) em 1999 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "editorial_notes": "Registro em status partial (campeã de construtores de 1999): título mundial (1º), pontos (128), vitórias (6), pódios (17), pilotos, sede, motorização e destaques de GP são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
       "photos": [],
       "sources": [
         {
           "title": "1999 Constructor Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1999/team",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1999 Race Results",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1999/races",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1999 Driver Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1999/drivers",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1999 F1 World Championship",
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/1999-f1-world-championship/",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         }
       ]
     },

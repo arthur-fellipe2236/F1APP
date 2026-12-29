@@ -1,6 +1,6 @@
 {
   "season": 1964,
-  "updated_at": "2026-12-28",
+  "updated_at": "2026-12-29",
   "teams": {
     "Ferrari": {
       "team_key": "Ferrari",
@@ -9,48 +9,65 @@
       "identity_override": {
         "official_name": "Scuderia Ferrari",
         "base": "Maranello, Itália",
-        "engine": "Aguardando ficha técnica primária acessível"
+        "engine": "Ferrari (especificação detalhada pendente de ficha técnica)"
       },
       "headline": "Scuderia Ferrari conquista o Campeonato de Construtores de 1964 com 45 ponto(s) e 3 vitória(s).",
       "sections": {
-        "context": "Temporada de 10 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1964. Scuderia Ferrari constou na classificação oficial de construtores da temporada com pontuação positiva.",
-        "preparation": "A equipe registrou participação vinculada ao calendário de 1964 (10 etapa(s) oficial(is)) no Campeonato de Construtores.",
-        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1964 aguardam vinculação a ficha técnica primária acessível.",
-        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1964 destacaram-se John Surtees (40 pts, 2 vitória(s)), Lorenzo Bandini (23 pts, 1 vitória(s)), Pedro Rodríguez (1 pts, 0 vitória(s)), Ludovico Scarfiotti (0 pts, 0 vitória(s)). No balanço oficial da equipe em 1964, somou 45 ponto(s), 3 vitória(s) e 10 pódio(s).",
+        "context": "Na temporada de 1964 (10 etapa(s) no calendário), Scuderia Ferrari (sediada em Maranello, Itália) conquistou o Campeonato Mundial de Construtores com propulsores Ferrari, somando 45 ponto(s), 3 vitória(s) e 10 pódio(s).",
+        "preparation": "A campanha campeã de 1964 abrangeu 10 etapa(s) oficial(is) em um calendário de 10 Grandes Prêmios, operando com fornecimento de motores Ferrari.",
+        "technical": "Fornecedor de motor registrado para 1964: Ferrari. Especificações detalhadas de chassi, projetistas e evolução aerodinâmica permanecem pendentes de vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "A formação campeã de Scuderia Ferrari em 1964 contou com Lorenzo Bandini (23 pts, 1 vitória(s)); John Surtees (40 pts, 2 vitória(s)); Ludovico Scarfiotti (0 pts, 0 vitória(s)); Pedro Rodríguez (1 pts, 0 vitória(s)). Etapa 6 (Nürburgring): vitória de John Surtees (9 ponto(s)). No balanço consolidado da temporada, a equipe alcançou 3 vitória(s), 10 pódio(s) e 45 ponto(s).",
         "campaign_highlights": [
           {
-            "gp": "Campeonato de Construtores de 1964",
-            "summary": "1º lugar com 45 ponto(s), 3 vitória(s) e 10 pódio(s) na temporada (10 etapa(s) no calendário)."
+            "round": 6,
+            "gp": "German Grand Prix",
+            "summary": "Etapa 6 (Nürburgring): vitória de John Surtees (9 ponto(s))."
+          },
+          {
+            "round": 7,
+            "gp": "Austrian Grand Prix",
+            "summary": "Etapa 7 (Zeltweg): vitória de Lorenzo Bandini (9 ponto(s))."
+          },
+          {
+            "round": 8,
+            "gp": "Italian Grand Prix",
+            "summary": "Etapa 8 (Autodromo Nazionale di Monza): vitória de John Surtees (9 ponto(s))."
           }
         ],
-        "legacy": "Scuderia Ferrari finalizou a temporada de 1964 na 1ª colocação do Campeonato de Construtores com 45 ponto(s)."
+        "legacy": "O título do Campeonato Mundial de Construtores de 1964 consolidou a temporada vitoriosa de Scuderia Ferrari (45 ponto(s), 3 vitória(s) e 10 pódio(s) em 10 etapa(s)), permanecendo como marco central da equipe na história da Fórmula 1."
       },
-      "editorial_notes": "Registro em status partial: posição (1º), pontos (45), vitórias (3) e pódios (10) em 1964 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "editorial_notes": "Registro em status partial (campeã de construtores de 1964): título mundial (1º), pontos (45), vitórias (3), pódios (10), pilotos, sede, motorização e destaques de GP são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
       "photos": [],
       "sources": [
         {
           "title": "1964 Constructor Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1964/team",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1964 Race Results",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1964/races",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1964 Driver Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1964/drivers",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1964 F1 World Championship",
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/1964-f1-world-championship/",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1964 F1 Results & Entries",
+          "publisher": "OldRacingCars",
+          "url": "https://www.oldracingcars.com/f1/results/1964/",
+          "accessed_at": "2026-12-29"
         }
       ]
     },

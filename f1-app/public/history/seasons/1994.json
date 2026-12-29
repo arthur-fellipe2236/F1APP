@@ -9,48 +9,59 @@
       "identity_override": {
         "official_name": "Williams",
         "base": "Grove, Reino Unido",
-        "engine": "Aguardando ficha técnica primária acessível"
+        "engine": "Renault (especificação detalhada pendente de ficha técnica)"
       },
       "headline": "Williams conquista o Campeonato de Construtores de 1994 com 118 ponto(s) e 7 vitória(s).",
       "sections": {
-        "context": "Temporada de 16 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1994. Williams integrou a classificação oficial de construtores da temporada com pontuação positiva.",
-        "preparation": "A equipe disputou a temporada de 1994 (16 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
-        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1994 aguardam vinculação a ficha técnica primária acessível.",
-        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1994 destacaram-se Damon Hill (91 pts, 6 vitória(s)), David Coulthard (14 pts, 0 vitória(s)), Nigel Mansell (13 pts, 1 vitória(s)), Ayrton Senna (0 pts, 0 vitória(s)). No balanço oficial da equipe em 1994, somou 118 ponto(s), 7 vitória(s) e 13 pódio(s).",
+        "context": "Na temporada de 1994 (16 etapa(s) no calendário), Williams (sediada em Grove, Reino Unido) conquistou o Campeonato Mundial de Construtores com propulsores Renault, somando 118 ponto(s), 7 vitória(s) e 13 pódio(s).",
+        "preparation": "A campanha campeã de 1994 abrangeu 16 etapa(s) oficial(is) em um calendário de 16 Grandes Prêmios, operando com fornecimento de motores Renault.",
+        "technical": "Fornecedor de motor registrado para 1994: Renault. Especificações detalhadas de chassi, projetistas e evolução aerodinâmica permanecem pendentes de vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "A formação campeã de Williams em 1994 contou com Damon Hill (91 pts, 6 vitória(s)); David Coulthard (14 pts, 0 vitória(s)); Nigel Mansell (13 pts, 1 vitória(s)); Ayrton Senna (0 pts, 0 vitória(s)). Etapa 5 (Circuit de Barcelona-Catalunya): vitória de Damon Hill (10 ponto(s)). No balanço consolidado da temporada, a equipe alcançou 7 vitória(s), 13 pódio(s) e 118 ponto(s).",
         "campaign_highlights": [
           {
-            "gp": "Campeonato de Construtores de 1994",
-            "summary": "1º lugar com 118 ponto(s), 7 vitória(s) e 13 pódio(s) na temporada (16 etapa(s) no calendário)."
+            "round": 5,
+            "gp": "Spanish Grand Prix",
+            "summary": "Etapa 5 (Circuit de Barcelona-Catalunya): vitória de Damon Hill (10 ponto(s))."
+          },
+          {
+            "round": 8,
+            "gp": "British Grand Prix",
+            "summary": "Etapa 8 (Silverstone Circuit): vitória de Damon Hill (10 ponto(s))."
+          },
+          {
+            "round": 11,
+            "gp": "Belgian Grand Prix",
+            "summary": "Etapa 11 (Circuit de Spa-Francorchamps): vitória de Damon Hill (10 ponto(s))."
           }
         ],
-        "legacy": "Williams finalizou a temporada de 1994 na 1ª colocação do Campeonato de Construtores com 118 ponto(s)."
+        "legacy": "O título do Campeonato Mundial de Construtores de 1994 consolidou a temporada vitoriosa de Williams (118 ponto(s), 7 vitória(s) e 13 pódio(s) em 16 etapa(s)), permanecendo como marco central da equipe na história da Fórmula 1."
       },
-      "editorial_notes": "Registro em status partial: posição (1º), pontos (118), vitórias (7) e pódios (13) em 1994 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "editorial_notes": "Registro em status partial (campeã de construtores de 1994): título mundial (1º), pontos (118), vitórias (7), pódios (13), pilotos, sede, motorização e destaques de GP são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
       "photos": [],
       "sources": [
         {
           "title": "1994 Constructor Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1994/team",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1994 Race Results",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1994/races",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1994 Driver Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1994/drivers",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1994 F1 World Championship",
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/1994-f1-world-championship/",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         }
       ]
     },

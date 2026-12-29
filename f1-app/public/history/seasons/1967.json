@@ -1,6 +1,6 @@
 {
   "season": 1967,
-  "updated_at": "2026-12-28",
+  "updated_at": "2026-12-29",
   "teams": {
     "Brabham": {
       "team_key": "Brabham",
@@ -9,48 +9,65 @@
       "identity_override": {
         "official_name": "Motor Racing Developments (Brabham)",
         "base": "Chessington, Reino Unido",
-        "engine": "Aguardando ficha técnica primária acessível"
+        "engine": "BMW (especificação detalhada pendente de ficha técnica)"
       },
       "headline": "Motor Racing Developments (Brabham) conquista o Campeonato de Construtores de 1967 com 63 ponto(s) e 4 vitória(s).",
       "sections": {
-        "context": "Temporada de 11 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1967. Motor Racing Developments (Brabham) constou na classificação oficial de construtores da temporada com pontuação positiva.",
-        "preparation": "A equipe registrou participação vinculada ao calendário de 1967 (11 etapa(s) oficial(is)) no Campeonato de Construtores.",
-        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1967 aguardam vinculação a ficha técnica primária acessível.",
-        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1967 destacaram-se Denny Hulme (51 pts, 2 vitória(s)), Jack Brabham (46 pts, 2 vitória(s)), Bob Anderson (2 pts, 0 vitória(s)), Guy Ligier (1 pts, 0 vitória(s)). No balanço oficial da equipe em 1967, somou 63 ponto(s), 4 vitória(s) e 14 pódio(s).",
+        "context": "Na temporada de 1967 (11 etapa(s) no calendário), Motor Racing Developments (Brabham) (sediada em Chessington, Reino Unido) conquistou o Campeonato Mundial de Construtores com propulsores BMW, somando 63 ponto(s), 4 vitória(s) e 14 pódio(s).",
+        "preparation": "A campanha campeã de 1967 abrangeu 11 etapa(s) oficial(is) em um calendário de 11 Grandes Prêmios, operando com fornecimento de motores BMW.",
+        "technical": "Fornecedor de motor registrado para 1967: BMW. Especificações detalhadas de chassi, projetistas e evolução aerodinâmica permanecem pendentes de vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "A formação campeã de Motor Racing Developments (Brabham) em 1967 contou com Denny Hulme (51 pts, 2 vitória(s)); Bob Anderson (2 pts, 0 vitória(s)); Jack Brabham (46 pts, 2 vitória(s)); Dave Charlton (0 pts, 0 vitória(s)); Luki Botha (0 pts, 0 vitória(s)); Guy Ligier (1 pts, 0 vitória(s)); Alan Rees (0 pts, 0 vitória(s)). Etapa 2 (Circuit de Monaco): vitória de Denny Hulme (9 ponto(s)). No balanço consolidado da temporada, a equipe alcançou 4 vitória(s), 14 pódio(s) e 63 ponto(s).",
         "campaign_highlights": [
           {
-            "gp": "Campeonato de Construtores de 1967",
-            "summary": "1º lugar com 63 ponto(s), 4 vitória(s) e 14 pódio(s) na temporada (11 etapa(s) no calendário)."
+            "round": 2,
+            "gp": "Monaco Grand Prix",
+            "summary": "Etapa 2 (Circuit de Monaco): vitória de Denny Hulme (9 ponto(s))."
+          },
+          {
+            "round": 5,
+            "gp": "French Grand Prix",
+            "summary": "Etapa 5 (Le Mans): vitória de Jack Brabham (9 ponto(s))."
+          },
+          {
+            "round": 7,
+            "gp": "German Grand Prix",
+            "summary": "Etapa 7 (Nürburgring): vitória de Denny Hulme (9 ponto(s))."
           }
         ],
-        "legacy": "Motor Racing Developments (Brabham) finalizou a temporada de 1967 na 1ª colocação do Campeonato de Construtores com 63 ponto(s)."
+        "legacy": "O título do Campeonato Mundial de Construtores de 1967 consolidou a temporada vitoriosa de Motor Racing Developments (Brabham) (63 ponto(s), 4 vitória(s) e 14 pódio(s) em 11 etapa(s)), permanecendo como marco central da equipe na história da Fórmula 1."
       },
-      "editorial_notes": "Registro em status partial: posição (1º), pontos (63), vitórias (4) e pódios (14) em 1967 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "editorial_notes": "Registro em status partial (campeã de construtores de 1967): título mundial (1º), pontos (63), vitórias (4), pódios (14), pilotos, sede, motorização e destaques de GP são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
       "photos": [],
       "sources": [
         {
           "title": "1967 Constructor Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1967/team",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1967 Race Results",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1967/races",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1967 Driver Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1967/drivers",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1967 F1 World Championship",
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/1967-f1-world-championship/",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1967 F1 Results & Entries",
+          "publisher": "OldRacingCars",
+          "url": "https://www.oldracingcars.com/f1/results/1967/",
+          "accessed_at": "2026-12-29"
         }
       ]
     },

@@ -1,6 +1,6 @@
 {
   "season": 1976,
-  "updated_at": "2026-12-28",
+  "updated_at": "2026-12-29",
   "teams": {
     "Ferrari": {
       "team_key": "Ferrari",
@@ -9,48 +9,65 @@
       "identity_override": {
         "official_name": "Scuderia Ferrari",
         "base": "Maranello, Itália",
-        "engine": "Aguardando ficha técnica primária acessível"
+        "engine": "Ferrari (especificação detalhada pendente de ficha técnica)"
       },
       "headline": "Scuderia Ferrari conquista o Campeonato de Construtores de 1976 com 83 ponto(s) e 6 vitória(s).",
       "sections": {
-        "context": "Temporada de 16 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1976. Scuderia Ferrari integrou a classificação oficial de construtores da temporada com pontuação positiva.",
-        "preparation": "A equipe disputou a temporada de 1976 (16 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
-        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1976 aguardam vinculação a ficha técnica primária acessível.",
-        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1976 destacaram-se Niki Lauda (68 pts, 5 vitória(s)), Clay Regazzoni (31 pts, 1 vitória(s)), Carlos Reutemann (3 pts, 0 vitória(s)). No balanço oficial da equipe em 1976, somou 83 ponto(s), 6 vitória(s) e 13 pódio(s).",
+        "context": "Na temporada de 1976 (16 etapa(s) no calendário), Scuderia Ferrari (sediada em Maranello, Itália) conquistou o Campeonato Mundial de Construtores com propulsores Ferrari, somando 83 ponto(s), 6 vitória(s) e 13 pódio(s).",
+        "preparation": "A campanha campeã de 1976 abrangeu 15 etapa(s) oficial(is) em um calendário de 16 Grandes Prêmios, operando com fornecimento de motores Ferrari.",
+        "technical": "Fornecedor de motor registrado para 1976: Ferrari. Especificações detalhadas de chassi, projetistas e evolução aerodinâmica permanecem pendentes de vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "A formação campeã de Scuderia Ferrari em 1976 contou com Niki Lauda (68 pts, 5 vitória(s)); Clay Regazzoni (31 pts, 1 vitória(s)); Carlos Reutemann (3 pts, 0 vitória(s)). Etapa 1 (Autódromo José Carlos Pace): vitória de Niki Lauda (9 ponto(s)). No balanço consolidado da temporada, a equipe alcançou 6 vitória(s), 13 pódio(s) e 83 ponto(s).",
         "campaign_highlights": [
           {
-            "gp": "Campeonato de Construtores de 1976",
-            "summary": "1º lugar com 83 ponto(s), 6 vitória(s) e 13 pódio(s) na temporada (16 etapa(s) no calendário)."
+            "round": 1,
+            "gp": "Brazilian Grand Prix",
+            "summary": "Etapa 1 (Autódromo José Carlos Pace): vitória de Niki Lauda (9 ponto(s))."
+          },
+          {
+            "round": 2,
+            "gp": "South African Grand Prix",
+            "summary": "Etapa 2 (Kyalami): vitória de Niki Lauda (9 ponto(s))."
+          },
+          {
+            "round": 3,
+            "gp": "United States Grand Prix West",
+            "summary": "Etapa 3 (Long Beach): vitória de Clay Regazzoni (9 ponto(s))."
           }
         ],
-        "legacy": "Scuderia Ferrari finalizou a temporada de 1976 na 1ª colocação do Campeonato de Construtores com 83 ponto(s)."
+        "legacy": "O título do Campeonato Mundial de Construtores de 1976 consolidou a temporada vitoriosa de Scuderia Ferrari (83 ponto(s), 6 vitória(s) e 13 pódio(s) em 15 etapa(s)), permanecendo como marco central da equipe na história da Fórmula 1."
       },
-      "editorial_notes": "Registro em status partial: posição (1º), pontos (83), vitórias (6) e pódios (13) em 1976 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "editorial_notes": "Registro em status partial (campeã de construtores de 1976): título mundial (1º), pontos (83), vitórias (6), pódios (13), pilotos, sede, motorização e destaques de GP são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
       "photos": [],
       "sources": [
         {
           "title": "1976 Constructor Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1976/team",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1976 Race Results",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1976/races",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1976 Driver Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1976/drivers",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1976 F1 World Championship",
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/1976-f1-world-championship/",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1976 F1 Results & Entries",
+          "publisher": "OldRacingCars",
+          "url": "https://www.oldracingcars.com/f1/results/1976/",
+          "accessed_at": "2026-12-29"
         }
       ]
     },

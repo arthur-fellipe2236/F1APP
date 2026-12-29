@@ -1,6 +1,6 @@
 {
   "season": 1973,
-  "updated_at": "2026-12-28",
+  "updated_at": "2026-12-29",
   "teams": {
     "Lotus": {
       "team_key": "Lotus",
@@ -9,48 +9,65 @@
       "identity_override": {
         "official_name": "Team Lotus",
         "base": "Hethel, Reino Unido",
-        "engine": "Aguardando ficha técnica primária acessível"
+        "engine": "Honda (especificação detalhada pendente de ficha técnica)"
       },
       "headline": "Team Lotus conquista o Campeonato de Construtores de 1973 com 92 ponto(s) e 7 vitória(s).",
       "sections": {
-        "context": "Temporada de 15 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1973. Team Lotus integrou a classificação oficial de construtores da temporada com pontuação positiva.",
-        "preparation": "A equipe disputou a temporada de 1973 (15 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
-        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1973 aguardam vinculação a ficha técnica primária acessível.",
-        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1973 destacaram-se Emerson Fittipaldi (55 pts, 3 vitória(s)), Ronnie Peterson (52 pts, 4 vitória(s)), Dave Charlton (0 pts, 0 vitória(s)). No balanço oficial da equipe em 1973, somou 92 ponto(s), 7 vitória(s) e 15 pódio(s).",
+        "context": "Na temporada de 1973 (15 etapa(s) no calendário), Team Lotus (sediada em Hethel, Reino Unido) conquistou o Campeonato Mundial de Construtores com propulsores Honda, somando 92 ponto(s), 7 vitória(s) e 15 pódio(s).",
+        "preparation": "A campanha campeã de 1973 abrangeu 15 etapa(s) oficial(is) em um calendário de 15 Grandes Prêmios, operando com fornecimento de motores Honda.",
+        "technical": "Fornecedor de motor registrado para 1973: Honda. Especificações detalhadas de chassi, projetistas e evolução aerodinâmica permanecem pendentes de vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "A formação campeã de Team Lotus em 1973 contou com Emerson Fittipaldi (55 pts, 3 vitória(s)); Ronnie Peterson (52 pts, 4 vitória(s)); Dave Charlton (0 pts, 0 vitória(s)). Etapa 1 (Autódromo Juan y Oscar Gálvez): vitória de Emerson Fittipaldi (9 ponto(s)). No balanço consolidado da temporada, a equipe alcançou 7 vitória(s), 15 pódio(s) e 92 ponto(s).",
         "campaign_highlights": [
           {
-            "gp": "Campeonato de Construtores de 1973",
-            "summary": "1º lugar com 92 ponto(s), 7 vitória(s) e 15 pódio(s) na temporada (15 etapa(s) no calendário)."
+            "round": 1,
+            "gp": "Argentine Grand Prix",
+            "summary": "Etapa 1 (Autódromo Juan y Oscar Gálvez): vitória de Emerson Fittipaldi (9 ponto(s))."
+          },
+          {
+            "round": 2,
+            "gp": "Brazilian Grand Prix",
+            "summary": "Etapa 2 (Autódromo José Carlos Pace): vitória de Emerson Fittipaldi (9 ponto(s))."
+          },
+          {
+            "round": 4,
+            "gp": "Spanish Grand Prix",
+            "summary": "Etapa 4 (Circuit de Barcelona-Catalunya): vitória de Emerson Fittipaldi (9 ponto(s))."
           }
         ],
-        "legacy": "Team Lotus finalizou a temporada de 1973 na 1ª colocação do Campeonato de Construtores com 92 ponto(s)."
+        "legacy": "O título do Campeonato Mundial de Construtores de 1973 consolidou a temporada vitoriosa de Team Lotus (92 ponto(s), 7 vitória(s) e 15 pódio(s) em 15 etapa(s)), permanecendo como marco central da equipe na história da Fórmula 1."
       },
-      "editorial_notes": "Registro em status partial: posição (1º), pontos (92), vitórias (7) e pódios (15) em 1973 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "editorial_notes": "Registro em status partial (campeã de construtores de 1973): título mundial (1º), pontos (92), vitórias (7), pódios (15), pilotos, sede, motorização e destaques de GP são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
       "photos": [],
       "sources": [
         {
           "title": "1973 Constructor Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1973/team",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1973 Race Results",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1973/races",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1973 Driver Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1973/drivers",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1973 F1 World Championship",
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/1973-f1-world-championship/",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1973 F1 Results & Entries",
+          "publisher": "OldRacingCars",
+          "url": "https://www.oldracingcars.com/f1/results/1973/",
+          "accessed_at": "2026-12-29"
         }
       ]
     },

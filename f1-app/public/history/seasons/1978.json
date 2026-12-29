@@ -1,6 +1,6 @@
 {
   "season": 1978,
-  "updated_at": "2026-12-28",
+  "updated_at": "2026-12-29",
   "teams": {
     "Lotus": {
       "team_key": "Lotus",
@@ -9,48 +9,65 @@
       "identity_override": {
         "official_name": "Team Lotus",
         "base": "Hethel, Reino Unido",
-        "engine": "Aguardando ficha técnica primária acessível"
+        "engine": "Honda (especificação detalhada pendente de ficha técnica)"
       },
       "headline": "Team Lotus conquista o Campeonato de Construtores de 1978 com 86 ponto(s) e 8 vitória(s).",
       "sections": {
-        "context": "Temporada de 16 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1978. Team Lotus integrou a classificação oficial de construtores da temporada com pontuação positiva.",
-        "preparation": "A equipe disputou a temporada de 1978 (16 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
-        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1978 aguardam vinculação a ficha técnica primária acessível.",
-        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1978 destacaram-se Mario Andretti (64 pts, 6 vitória(s)), Ronnie Peterson (51 pts, 2 vitória(s)), Hector Rebaque (1 pts, 0 vitória(s)), Jean-Pierre Jarier (0 pts, 0 vitória(s)). No balanço oficial da equipe em 1978, somou 86 ponto(s), 8 vitória(s) e 14 pódio(s).",
+        "context": "Na temporada de 1978 (16 etapa(s) no calendário), Team Lotus (sediada em Hethel, Reino Unido) conquistou o Campeonato Mundial de Construtores com propulsores Honda, somando 86 ponto(s), 8 vitória(s) e 14 pódio(s).",
+        "preparation": "A campanha campeã de 1978 abrangeu 16 etapa(s) oficial(is) em um calendário de 16 Grandes Prêmios, operando com fornecimento de motores Honda.",
+        "technical": "Fornecedor de motor registrado para 1978: Honda. Especificações detalhadas de chassi, projetistas e evolução aerodinâmica permanecem pendentes de vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "A formação campeã de Team Lotus em 1978 contou com Mario Andretti (64 pts, 6 vitória(s)); Ronnie Peterson (51 pts, 2 vitória(s)); Hector Rebaque (1 pts, 0 vitória(s)); Jean-Pierre Jarier (0 pts, 0 vitória(s)). Etapa 1 (Autódromo Juan y Oscar Gálvez): vitória de Mario Andretti (9 ponto(s)). No balanço consolidado da temporada, a equipe alcançou 8 vitória(s), 14 pódio(s) e 86 ponto(s).",
         "campaign_highlights": [
           {
-            "gp": "Campeonato de Construtores de 1978",
-            "summary": "1º lugar com 86 ponto(s), 8 vitória(s) e 14 pódio(s) na temporada (16 etapa(s) no calendário)."
+            "round": 1,
+            "gp": "Argentine Grand Prix",
+            "summary": "Etapa 1 (Autódromo Juan y Oscar Gálvez): vitória de Mario Andretti (9 ponto(s))."
+          },
+          {
+            "round": 3,
+            "gp": "South African Grand Prix",
+            "summary": "Etapa 3 (Kyalami): vitória de Ronnie Peterson (9 ponto(s))."
+          },
+          {
+            "round": 6,
+            "gp": "Belgian Grand Prix",
+            "summary": "Etapa 6 (Zolder): vitória de Mario Andretti (9 ponto(s))."
           }
         ],
-        "legacy": "Team Lotus finalizou a temporada de 1978 na 1ª colocação do Campeonato de Construtores com 86 ponto(s)."
+        "legacy": "O título do Campeonato Mundial de Construtores de 1978 consolidou a temporada vitoriosa de Team Lotus (86 ponto(s), 8 vitória(s) e 14 pódio(s) em 16 etapa(s)), permanecendo como marco central da equipe na história da Fórmula 1."
       },
-      "editorial_notes": "Registro em status partial: posição (1º), pontos (86), vitórias (8) e pódios (14) em 1978 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "editorial_notes": "Registro em status partial (campeã de construtores de 1978): título mundial (1º), pontos (86), vitórias (8), pódios (14), pilotos, sede, motorização e destaques de GP são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
       "photos": [],
       "sources": [
         {
           "title": "1978 Constructor Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1978/team",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1978 Race Results",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1978/races",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1978 Driver Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1978/drivers",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1978 F1 World Championship",
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/1978-f1-world-championship/",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1978 F1 Results & Entries",
+          "publisher": "OldRacingCars",
+          "url": "https://www.oldracingcars.com/f1/results/1978/",
+          "accessed_at": "2026-12-29"
         }
       ]
     },

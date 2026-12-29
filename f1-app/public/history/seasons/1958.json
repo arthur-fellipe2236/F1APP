@@ -1,6 +1,6 @@
 {
   "season": 1958,
-  "updated_at": "2026-12-28",
+  "updated_at": "2026-12-29",
   "teams": {
     "Vanwall": {
       "team_key": "Vanwall",
@@ -13,44 +13,61 @@
       },
       "headline": "Vandervell Products Ltd. conquista o Campeonato de Construtores de 1958 com 48 pontos e 6 vitória(s).",
       "sections": {
-        "context": "Temporada inaugural do Campeonato de Construtores da Fórmula 1, instituído oficialmente pela FIA em 1958. Vandervell Products Ltd. integrou a classificação oficial de equipes com pontuação positiva.",
-        "preparation": "A equipe disputou 9 etapa(s) válida(s) do calendário de 1958 no Campeonato de Construtores.",
-        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1958 aguardam vinculação a ficha técnica primária acessível.",
-        "drivers_and_episodes": "Entre os principais pontuadores ligados à equipe na classificação de pilotos de 1958 destacaram-se Stirling Moss (41 pts, 4 vitória(s)), Tony Brooks (24 pts, 3 vitória(s)), Stuart Lewis-Evans (11 pts). No balanço de equipe da temporada, somou 48 pontos, 6 vitória(s) e 9 pódio(s).",
+        "context": "Na temporada de 1958 (11 etapa(s) no calendário), Vandervell Products Ltd. (sediada em Acton, Londres, Reino Unido) conquistou o Campeonato Mundial de Construtores, somando 48 ponto(s), 6 vitória(s) e 9 pódio(s).",
+        "preparation": "A campanha campeã de 1958 abrangeu 9 etapa(s) oficial(is) em um calendário de 11 Grandes Prêmios.",
+        "technical": "Fornecedor de motor registrado para 1958: não informado. Especificações detalhadas de chassi, projetistas e evolução aerodinâmica permanecem pendentes de vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "A formação campeã de Vandervell Products Ltd. em 1958 contou com Stirling Moss (41 pts, 4 vitória(s)); Tony Brooks (24 pts, 3 vitória(s)); Stuart Lewis-Evans (11 pts, 0 vitória(s)). Etapa 3 (Circuit Park Zandvoort): vitória de Stirling Moss (9 ponto(s)). No balanço consolidado da temporada, a equipe alcançou 6 vitória(s), 9 pódio(s) e 48 ponto(s).",
         "campaign_highlights": [
           {
-            "gp": "Campeonato de Construtores de 1958",
-            "summary": "1º lugar com 48 pontos, 6 vitória(s) e 9 pódio(s) em 9 etapa(s) registrada(s)."
+            "round": 3,
+            "gp": "Dutch Grand Prix",
+            "summary": "Etapa 3 (Circuit Park Zandvoort): vitória de Stirling Moss (9 ponto(s))."
+          },
+          {
+            "round": 5,
+            "gp": "Belgian Grand Prix",
+            "summary": "Etapa 5 (Circuit de Spa-Francorchamps): vitória de Tony Brooks (8 ponto(s))."
+          },
+          {
+            "round": 8,
+            "gp": "German Grand Prix",
+            "summary": "Etapa 8 (Nürburgring): vitória de Tony Brooks (8 ponto(s))."
           }
         ],
-        "legacy": "Vandervell Products Ltd. finalizou a temporada de 1958 na 1ª colocação do Campeonato de Construtores com 48 pontos."
+        "legacy": "O título do Campeonato Mundial de Construtores de 1958 consolidou a temporada vitoriosa de Vandervell Products Ltd. (48 ponto(s), 6 vitória(s) e 9 pódio(s) em 9 etapa(s)), permanecendo como marco central da equipe na história da Fórmula 1."
       },
-      "editorial_notes": "Registro em status partial: posição (1º), pontos (48), vitórias (6), pódios (9) e pilotos de 1958 são comprovados pelas fontes oficiais citadas; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "editorial_notes": "Registro em status partial (campeã de construtores de 1958): título mundial (1º), pontos (48), vitórias (6), pódios (9), pilotos, sede e destaques de GP são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
       "photos": [],
       "sources": [
         {
           "title": "1958 Constructor Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1958/team",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1958 Race Results",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1958/races",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1958 Driver Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1958/drivers",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1958 F1 World Championship",
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/1958-f1-world-championship/",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1958 F1 Results & Entries",
+          "publisher": "OldRacingCars",
+          "url": "https://www.oldracingcars.com/f1/results/1958/",
+          "accessed_at": "2026-12-29"
         }
       ]
     },

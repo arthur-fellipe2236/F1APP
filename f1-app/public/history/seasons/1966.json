@@ -1,6 +1,6 @@
 {
   "season": 1966,
-  "updated_at": "2026-12-28",
+  "updated_at": "2026-12-29",
   "teams": {
     "Brabham": {
       "team_key": "Brabham",
@@ -9,48 +9,65 @@
       "identity_override": {
         "official_name": "Motor Racing Developments (Brabham)",
         "base": "Chessington, Reino Unido",
-        "engine": "Aguardando ficha técnica primária acessível"
+        "engine": "BMW (especificação detalhada pendente de ficha técnica)"
       },
       "headline": "Motor Racing Developments (Brabham) conquista o Campeonato de Construtores de 1966 com 42 ponto(s) e 4 vitória(s).",
       "sections": {
-        "context": "Temporada de 9 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1966. Motor Racing Developments (Brabham) constou na classificação oficial de construtores da temporada com pontuação positiva.",
-        "preparation": "A equipe registrou participação vinculada ao calendário de 1966 (9 etapa(s) oficial(is)) no Campeonato de Construtores.",
-        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1966 aguardam vinculação a ficha técnica primária acessível.",
-        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1966 destacaram-se Jack Brabham (42 pts, 4 vitória(s)), Denny Hulme (18 pts, 0 vitória(s)), Bob Anderson (1 pts, 0 vitória(s)), John Taylor (1 pts, 0 vitória(s)). No balanço oficial da equipe em 1966, somou 42 ponto(s), 4 vitória(s) e 9 pódio(s).",
+        "context": "Na temporada de 1966 (9 etapa(s) no calendário), Motor Racing Developments (Brabham) (sediada em Chessington, Reino Unido) conquistou o Campeonato Mundial de Construtores com propulsores BMW, somando 42 ponto(s), 4 vitória(s) e 9 pódio(s).",
+        "preparation": "A campanha campeã de 1966 abrangeu 9 etapa(s) oficial(is) em um calendário de 9 Grandes Prêmios, operando com fornecimento de motores BMW.",
+        "technical": "Fornecedor de motor registrado para 1966: BMW. Especificações detalhadas de chassi, projetistas e evolução aerodinâmica permanecem pendentes de vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "A formação campeã de Motor Racing Developments (Brabham) em 1966 contou com Jo Siffert; Jack Brabham (42 pts, 4 vitória(s)); Denny Hulme (18 pts, 0 vitória(s)); John Taylor (1 pts, 0 vitória(s)); Bob Anderson (1 pts, 0 vitória(s)); Chris Irwin (0 pts, 0 vitória(s)). Etapa 3 (Reims-Gueux): vitória de Jack Brabham (9 ponto(s)). No balanço consolidado da temporada, a equipe alcançou 4 vitória(s), 9 pódio(s) e 42 ponto(s).",
         "campaign_highlights": [
           {
-            "gp": "Campeonato de Construtores de 1966",
-            "summary": "1º lugar com 42 ponto(s), 4 vitória(s) e 9 pódio(s) na temporada (9 etapa(s) no calendário)."
+            "round": 3,
+            "gp": "French Grand Prix",
+            "summary": "Etapa 3 (Reims-Gueux): vitória de Jack Brabham (9 ponto(s))."
+          },
+          {
+            "round": 4,
+            "gp": "British Grand Prix",
+            "summary": "Etapa 4 (Brands Hatch): vitória de Jack Brabham (9 ponto(s))."
+          },
+          {
+            "round": 5,
+            "gp": "Dutch Grand Prix",
+            "summary": "Etapa 5 (Circuit Park Zandvoort): vitória de Jack Brabham (9 ponto(s))."
           }
         ],
-        "legacy": "Motor Racing Developments (Brabham) finalizou a temporada de 1966 na 1ª colocação do Campeonato de Construtores com 42 ponto(s)."
+        "legacy": "O título do Campeonato Mundial de Construtores de 1966 consolidou a temporada vitoriosa de Motor Racing Developments (Brabham) (42 ponto(s), 4 vitória(s) e 9 pódio(s) em 9 etapa(s)), permanecendo como marco central da equipe na história da Fórmula 1."
       },
-      "editorial_notes": "Registro em status partial: posição (1º), pontos (42), vitórias (4) e pódios (9) em 1966 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "editorial_notes": "Registro em status partial (campeã de construtores de 1966): título mundial (1º), pontos (42), vitórias (4), pódios (9), pilotos, sede, motorização e destaques de GP são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
       "photos": [],
       "sources": [
         {
           "title": "1966 Constructor Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1966/team",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1966 Race Results",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1966/races",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1966 Driver Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1966/drivers",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1966 F1 World Championship",
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/1966-f1-world-championship/",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1966 F1 Results & Entries",
+          "publisher": "OldRacingCars",
+          "url": "https://www.oldracingcars.com/f1/results/1966/",
+          "accessed_at": "2026-12-29"
         }
       ]
     },

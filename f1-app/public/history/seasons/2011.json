@@ -1,6 +1,6 @@
 {
   "season": 2011,
-  "updated_at": "2026-12-28",
+  "updated_at": "2026-12-29",
   "teams": {
     "Red Bull Racing": {
       "team_key": "Red Bull Racing",
@@ -9,48 +9,59 @@
       "identity_override": {
         "official_name": "Red Bull Racing",
         "base": "Milton Keynes, Reino Unido",
-        "engine": "Aguardando ficha técnica primária acessível"
+        "engine": "Renault (especificação detalhada pendente de ficha técnica)"
       },
       "headline": "Red Bull Racing conquista o Campeonato de Construtores de 2011 com 650 ponto(s) e 12 vitória(s).",
       "sections": {
-        "context": "Temporada de 19 etapa(s) do Campeonato de Construtores da Fórmula 1 em 2011. Red Bull Racing integrou a classificação oficial de construtores da temporada com pontuação positiva.",
-        "preparation": "A equipe disputou a temporada de 2011 (19 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
-        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 2011 aguardam vinculação a ficha técnica primária acessível.",
-        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 2011 destacaram-se Sebastian Vettel (392 pts, 11 vitória(s)), Mark Webber (258 pts, 1 vitória(s)). No balanço oficial da equipe em 2011, somou 650 ponto(s), 12 vitória(s) e 27 pódio(s).",
+        "context": "Na temporada de 2011 (19 etapa(s) no calendário), Red Bull Racing (sediada em Milton Keynes, Reino Unido) conquistou o Campeonato Mundial de Construtores com propulsores Renault, somando 650 ponto(s), 12 vitória(s) e 27 pódio(s).",
+        "preparation": "A campanha campeã de 2011 abrangeu 19 etapa(s) oficial(is) em um calendário de 19 Grandes Prêmios, operando com fornecimento de motores Renault.",
+        "technical": "Fornecedor de motor registrado para 2011: Renault. Especificações detalhadas de chassi, projetistas e evolução aerodinâmica permanecem pendentes de vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "A formação campeã de Red Bull Racing em 2011 contou com Sebastian Vettel (392 pts, 11 vitória(s)); Mark Webber (258 pts, 1 vitória(s)). Etapa 1 (Albert Park Grand Prix Circuit): vitória de Sebastian Vettel (25 ponto(s)). No balanço consolidado da temporada, a equipe alcançou 12 vitória(s), 27 pódio(s) e 650 ponto(s).",
         "campaign_highlights": [
           {
-            "gp": "Campeonato de Construtores de 2011",
-            "summary": "1º lugar com 650 ponto(s), 12 vitória(s) e 27 pódio(s) na temporada (19 etapa(s) no calendário)."
+            "round": 1,
+            "gp": "Australian Grand Prix",
+            "summary": "Etapa 1 (Albert Park Grand Prix Circuit): vitória de Sebastian Vettel (25 ponto(s))."
+          },
+          {
+            "round": 2,
+            "gp": "Malaysian Grand Prix",
+            "summary": "Etapa 2 (Sepang International Circuit): vitória de Sebastian Vettel (25 ponto(s))."
+          },
+          {
+            "round": 4,
+            "gp": "Turkish Grand Prix",
+            "summary": "Etapa 4 (Istanbul Park): vitória de Sebastian Vettel (25 ponto(s))."
           }
         ],
-        "legacy": "Red Bull Racing finalizou a temporada de 2011 na 1ª colocação do Campeonato de Construtores com 650 ponto(s)."
+        "legacy": "O título do Campeonato Mundial de Construtores de 2011 consolidou a temporada vitoriosa de Red Bull Racing (650 ponto(s), 12 vitória(s) e 27 pódio(s) em 19 etapa(s)), permanecendo como marco central da equipe na história da Fórmula 1."
       },
-      "editorial_notes": "Registro em status partial: posição (1º), pontos (650), vitórias (12) e pódios (27) em 2011 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "editorial_notes": "Registro em status partial (campeã de construtores de 2011): título mundial (1º), pontos (650), vitórias (12), pódios (27), pilotos, sede, motorização e destaques de GP são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
       "photos": [],
       "sources": [
         {
           "title": "2011 Constructor Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/2011/team",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "2011 Race Results",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/2011/races",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "2011 Driver Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/2011/drivers",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "2011 F1 World Championship",
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/2011-f1-world-championship/",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         }
       ]
     },

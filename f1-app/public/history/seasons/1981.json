@@ -1,6 +1,6 @@
 {
   "season": 1981,
-  "updated_at": "2026-12-28",
+  "updated_at": "2026-12-29",
   "teams": {
     "Williams": {
       "team_key": "Williams",
@@ -9,48 +9,65 @@
       "identity_override": {
         "official_name": "Williams Grand Prix Engineering",
         "base": "Didcot, Reino Unido",
-        "engine": "Aguardando ficha técnica primária acessível"
+        "engine": "Ford Cosworth (especificação detalhada pendente de ficha técnica)"
       },
       "headline": "Williams Grand Prix Engineering conquista o Campeonato de Construtores de 1981 com 95 ponto(s) e 4 vitória(s).",
       "sections": {
-        "context": "Temporada de 15 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1981. Williams Grand Prix Engineering integrou a classificação oficial de construtores da temporada com pontuação positiva.",
-        "preparation": "A equipe disputou a temporada de 1981 (15 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
-        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1981 aguardam vinculação a ficha técnica primária acessível.",
-        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1981 destacaram-se Carlos Reutemann (49 pts, 2 vitória(s)), Alan Jones (46 pts, 2 vitória(s)). No balanço oficial da equipe em 1981, somou 95 ponto(s), 4 vitória(s) e 13 pódio(s).",
+        "context": "Na temporada de 1981 (15 etapa(s) no calendário), Williams Grand Prix Engineering (sediada em Didcot, Reino Unido) conquistou o Campeonato Mundial de Construtores com propulsores Ford Cosworth, somando 95 ponto(s), 4 vitória(s) e 13 pódio(s).",
+        "preparation": "A campanha campeã de 1981 abrangeu 15 etapa(s) oficial(is) em um calendário de 15 Grandes Prêmios, operando com fornecimento de motores Ford Cosworth.",
+        "technical": "Fornecedor de motor registrado para 1981: Ford Cosworth. Especificações detalhadas de chassi, projetistas e evolução aerodinâmica permanecem pendentes de vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "A formação campeã de Williams Grand Prix Engineering em 1981 contou com Alan Jones (46 pts, 2 vitória(s)); Carlos Reutemann (49 pts, 2 vitória(s)). Etapa 1 (Long Beach): vitória de Alan Jones (9 ponto(s)). No balanço consolidado da temporada, a equipe alcançou 4 vitória(s), 13 pódio(s) e 95 ponto(s).",
         "campaign_highlights": [
           {
-            "gp": "Campeonato de Construtores de 1981",
-            "summary": "1º lugar com 95 ponto(s), 4 vitória(s) e 13 pódio(s) na temporada (15 etapa(s) no calendário)."
+            "round": 1,
+            "gp": "United States Grand Prix West",
+            "summary": "Etapa 1 (Long Beach): vitória de Alan Jones (9 ponto(s))."
+          },
+          {
+            "round": 2,
+            "gp": "Brazilian Grand Prix",
+            "summary": "Etapa 2 (Autódromo Internacional Nelson Piquet): vitória de Carlos Reutemann (9 ponto(s))."
+          },
+          {
+            "round": 5,
+            "gp": "Belgian Grand Prix",
+            "summary": "Etapa 5 (Zolder): vitória de Carlos Reutemann (9 ponto(s))."
           }
         ],
-        "legacy": "Williams Grand Prix Engineering finalizou a temporada de 1981 na 1ª colocação do Campeonato de Construtores com 95 ponto(s)."
+        "legacy": "O título do Campeonato Mundial de Construtores de 1981 consolidou a temporada vitoriosa de Williams Grand Prix Engineering (95 ponto(s), 4 vitória(s) e 13 pódio(s) em 15 etapa(s)), permanecendo como marco central da equipe na história da Fórmula 1."
       },
-      "editorial_notes": "Registro em status partial: posição (1º), pontos (95), vitórias (4) e pódios (13) em 1981 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "editorial_notes": "Registro em status partial (campeã de construtores de 1981): título mundial (1º), pontos (95), vitórias (4), pódios (13), pilotos, sede, motorização e destaques de GP são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
       "photos": [],
       "sources": [
         {
           "title": "1981 Constructor Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1981/team",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1981 Race Results",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1981/races",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1981 Driver Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1981/drivers",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1981 F1 World Championship",
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/1981-f1-world-championship/",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1981 F1 Results & Entries",
+          "publisher": "OldRacingCars",
+          "url": "https://www.oldracingcars.com/f1/results/1981/",
+          "accessed_at": "2026-12-29"
         }
       ]
     },

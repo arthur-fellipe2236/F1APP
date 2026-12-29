@@ -1,6 +1,6 @@
 {
   "season": 1962,
-  "updated_at": "2026-12-28",
+  "updated_at": "2026-12-29",
   "teams": {
     "BRM": {
       "team_key": "BRM",
@@ -9,48 +9,65 @@
       "identity_override": {
         "official_name": "British Racing Motors",
         "base": "Bourne, Reino Unido",
-        "engine": "Aguardando ficha técnica primária acessível"
+        "engine": "BRM (especificação detalhada pendente de ficha técnica)"
       },
       "headline": "British Racing Motors conquista o Campeonato de Construtores de 1962 com 42 pontos e 4 vitória(s).",
       "sections": {
-        "context": "Segunda temporada sob o regulamento de 1,5 litro no Campeonato de Construtores, com disputa equilibrada entre construtores britânicos e italianos. British Racing Motors integrou a classificação oficial de equipes com pontuação positiva.",
-        "preparation": "A equipe disputou 9 etapa(s) válida(s) do calendário de 1962 no Campeonato de Construtores.",
-        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1962 aguardam vinculação a ficha técnica primária acessível.",
-        "drivers_and_episodes": "Entre os principais pontuadores ligados à equipe na classificação de pilotos de 1962 destacaram-se Graham Hill (42 pts, 4 vitória(s)), Richie Ginther (10 pts). No balanço de equipe da temporada, somou 42 pontos, 4 vitória(s) e 8 pódio(s).",
+        "context": "Na temporada de 1962 (9 etapa(s) no calendário), British Racing Motors (sediada em Bourne, Reino Unido) conquistou o Campeonato Mundial de Construtores com propulsores BRM, somando 42 ponto(s), 4 vitória(s) e 8 pódio(s).",
+        "preparation": "A campanha campeã de 1962 abrangeu 9 etapa(s) oficial(is) em um calendário de 9 Grandes Prêmios, operando com fornecimento de motores BRM.",
+        "technical": "Fornecedor de motor registrado para 1962: BRM. Especificações detalhadas de chassi, projetistas e evolução aerodinâmica permanecem pendentes de vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "A formação campeã de British Racing Motors em 1962 contou com Graham Hill (42 pts, 4 vitória(s)); Richie Ginther (10 pts, 0 vitória(s)); Bruce Johnstone (0 pts, 0 vitória(s)); Tony Marsh (0 pts, 0 vitória(s)); Gerry Ashmore (0 pts, 0 vitória(s)). Etapa 1 (Circuit Park Zandvoort): vitória de Graham Hill (9 ponto(s)). No balanço consolidado da temporada, a equipe alcançou 4 vitória(s), 8 pódio(s) e 42 ponto(s).",
         "campaign_highlights": [
           {
-            "gp": "Campeonato de Construtores de 1962",
-            "summary": "1º lugar com 42 pontos, 4 vitória(s) e 8 pódio(s) em 9 etapa(s) registrada(s)."
+            "round": 1,
+            "gp": "Dutch Grand Prix",
+            "summary": "Etapa 1 (Circuit Park Zandvoort): vitória de Graham Hill (9 ponto(s))."
+          },
+          {
+            "round": 6,
+            "gp": "German Grand Prix",
+            "summary": "Etapa 6 (Nürburgring): vitória de Graham Hill (9 ponto(s))."
+          },
+          {
+            "round": 7,
+            "gp": "Italian Grand Prix",
+            "summary": "Etapa 7 (Autodromo Nazionale di Monza): vitória de Graham Hill (9 ponto(s))."
           }
         ],
-        "legacy": "British Racing Motors finalizou a temporada de 1962 na 1ª colocação do Campeonato de Construtores com 42 pontos."
+        "legacy": "O título do Campeonato Mundial de Construtores de 1962 consolidou a temporada vitoriosa de British Racing Motors (42 ponto(s), 4 vitória(s) e 8 pódio(s) em 9 etapa(s)), permanecendo como marco central da equipe na história da Fórmula 1."
       },
-      "editorial_notes": "Registro em status partial: posição (1º), pontos (42), vitórias (4), pódios (8) e pilotos de 1962 são comprovados pelas fontes oficiais citadas; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "editorial_notes": "Registro em status partial (campeã de construtores de 1962): título mundial (1º), pontos (42), vitórias (4), pódios (8), pilotos, sede, motorização e destaques de GP são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
       "photos": [],
       "sources": [
         {
           "title": "1962 Constructor Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1962/team",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1962 Race Results",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1962/races",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1962 Driver Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1962/drivers",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1962 F1 World Championship",
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/1962-f1-world-championship/",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1962 F1 Results & Entries",
+          "publisher": "OldRacingCars",
+          "url": "https://www.oldracingcars.com/f1/results/1962/",
+          "accessed_at": "2026-12-29"
         }
       ]
     },

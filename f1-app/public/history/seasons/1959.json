@@ -1,6 +1,6 @@
 {
   "season": 1959,
-  "updated_at": "2026-12-28",
+  "updated_at": "2026-12-29",
   "teams": {
     "Cooper": {
       "team_key": "Cooper",
@@ -13,44 +13,61 @@
       },
       "headline": "Cooper Car Company conquista o Campeonato de Construtores de 1959 com 40 pontos e 5 vitória(s).",
       "sections": {
-        "context": "Segunda edição do Campeonato de Construtores da Fórmula 1, marcada pela consolidação dos monopostos britânicos na disputa pelo título. Cooper Car Company integrou a classificação oficial de equipes com pontuação positiva.",
-        "preparation": "A equipe disputou 8 etapa(s) válida(s) do calendário de 1959 no Campeonato de Construtores.",
-        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1959 aguardam vinculação a ficha técnica primária acessível.",
-        "drivers_and_episodes": "Entre os principais pontuadores ligados à equipe na classificação de pilotos de 1959 destacaram-se Jack Brabham (31 pts, 2 vitória(s)), Stirling Moss (25.5 pts, 2 vitória(s)), Maurice Trintignant (19 pts). No balanço de equipe da temporada, somou 40 pontos, 5 vitória(s) e 13 pódio(s).",
+        "context": "Na temporada de 1959 (9 etapa(s) no calendário), Cooper Car Company (sediada em Surbiton, Reino Unido) conquistou o Campeonato Mundial de Construtores, somando 40 ponto(s), 5 vitória(s) e 13 pódio(s).",
+        "preparation": "A campanha campeã de 1959 abrangeu 8 etapa(s) oficial(is) em um calendário de 9 Grandes Prêmios.",
+        "technical": "Fornecedor de motor registrado para 1959: não informado. Especificações detalhadas de chassi, projetistas e evolução aerodinâmica permanecem pendentes de vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "A formação campeã de Cooper Car Company em 1959 contou com Jack Brabham (31 pts, 2 vitória(s)); Maurice Trintignant (19 pts, 0 vitória(s)); Bruce McLaren (16.5 pts, 1 vitória(s)); Roy Salvadori (0 pts, 0 vitória(s)); Stirling Moss (25.5 pts, 2 vitória(s)); Masten Gregory (10 pts, 0 vitória(s)); Chris Bristow (0 pts, 0 vitória(s)); Ian Burgess (0 pts, 0 vitória(s)); Mário de Araújo Cabral (0 pts, 0 vitória(s)); Harry Schell (5 pts, 0 vitória(s)); Giorgio Scarlatti (0 pts, 0 vitória(s)); Colin Davis (0 pts, 0 vitória(s)); Henry Taylor (0 pts, 0 vitória(s)); Peter Ashdown (0 pts, 0 vitória(s)); Ivor Bueb (0 pts, 0 vitória(s)); George Constantine (0 pts, 0 vitória(s)); Jack Fairman (0 pts, 0 vitória(s)); Mike Taylor (0 pts, 0 vitória(s)). Etapa 1 (Circuit de Monaco): vitória de Jack Brabham (9 ponto(s)). No balanço consolidado da temporada, a equipe alcançou 5 vitória(s), 13 pódio(s) e 40 ponto(s).",
         "campaign_highlights": [
           {
-            "gp": "Campeonato de Construtores de 1959",
-            "summary": "1º lugar com 40 pontos, 5 vitória(s) e 13 pódio(s) em 8 etapa(s) registrada(s)."
+            "round": 1,
+            "gp": "Monaco Grand Prix",
+            "summary": "Etapa 1 (Circuit de Monaco): vitória de Jack Brabham (9 ponto(s))."
+          },
+          {
+            "round": 5,
+            "gp": "British Grand Prix",
+            "summary": "Etapa 5 (Aintree): vitória de Jack Brabham (8 ponto(s))."
+          },
+          {
+            "round": 7,
+            "gp": "Portuguese Grand Prix",
+            "summary": "Etapa 7 (Monsanto Park Circuit): vitória de Stirling Moss (9 ponto(s))."
           }
         ],
-        "legacy": "Cooper Car Company finalizou a temporada de 1959 na 1ª colocação do Campeonato de Construtores com 40 pontos."
+        "legacy": "O título do Campeonato Mundial de Construtores de 1959 consolidou a temporada vitoriosa de Cooper Car Company (40 ponto(s), 5 vitória(s) e 13 pódio(s) em 8 etapa(s)), permanecendo como marco central da equipe na história da Fórmula 1."
       },
-      "editorial_notes": "Registro em status partial: posição (1º), pontos (40), vitórias (5), pódios (13) e pilotos de 1959 são comprovados pelas fontes oficiais citadas; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "editorial_notes": "Registro em status partial (campeã de construtores de 1959): título mundial (1º), pontos (40), vitórias (5), pódios (13), pilotos, sede e destaques de GP são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
       "photos": [],
       "sources": [
         {
           "title": "1959 Constructor Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1959/team",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1959 Race Results",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1959/races",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1959 Driver Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1959/drivers",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1959 F1 World Championship",
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/1959-f1-world-championship/",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1959 F1 Results & Entries",
+          "publisher": "OldRacingCars",
+          "url": "https://www.oldracingcars.com/f1/results/1959/",
+          "accessed_at": "2026-12-29"
         }
       ]
     },

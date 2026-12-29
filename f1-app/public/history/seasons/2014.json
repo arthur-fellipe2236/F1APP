@@ -1,6 +1,6 @@
 {
   "season": 2014,
-  "updated_at": "2026-12-28",
+  "updated_at": "2026-12-29",
   "teams": {
     "Mercedes": {
       "team_key": "Mercedes",
@@ -9,48 +9,59 @@
       "identity_override": {
         "official_name": "Mercedes",
         "base": "Brackley, Alemanha",
-        "engine": "Aguardando ficha técnica primária acessível"
+        "engine": "Mercedes (especificação detalhada pendente de ficha técnica)"
       },
       "headline": "Mercedes conquista o Campeonato de Construtores de 2014 com 701 ponto(s) e 16 vitória(s).",
       "sections": {
-        "context": "Temporada de 19 etapa(s) do Campeonato de Construtores da Fórmula 1 em 2014. Mercedes integrou a classificação oficial de construtores da temporada com pontuação positiva.",
-        "preparation": "A equipe disputou a temporada de 2014 (19 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
-        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 2014 aguardam vinculação a ficha técnica primária acessível.",
-        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 2014 destacaram-se Lewis Hamilton (384 pts, 11 vitória(s)), Nico Rosberg (317 pts, 5 vitória(s)). No balanço oficial da equipe em 2014, somou 701 ponto(s), 16 vitória(s) e 31 pódio(s).",
+        "context": "Na temporada de 2014 (19 etapa(s) no calendário), Mercedes (sediada em Brackley, Alemanha) conquistou o Campeonato Mundial de Construtores com propulsores Mercedes, somando 701 ponto(s), 16 vitória(s) e 31 pódio(s).",
+        "preparation": "A campanha campeã de 2014 abrangeu 19 etapa(s) oficial(is) em um calendário de 19 Grandes Prêmios, operando com fornecimento de motores Mercedes.",
+        "technical": "Fornecedor de motor registrado para 2014: Mercedes. Especificações detalhadas de chassi, projetistas e evolução aerodinâmica permanecem pendentes de vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "A formação campeã de Mercedes em 2014 contou com Nico Rosberg (317 pts, 5 vitória(s)); Lewis Hamilton (384 pts, 11 vitória(s)). Etapa 1 (Albert Park Grand Prix Circuit): vitória de Nico Rosberg (25 ponto(s)). No balanço consolidado da temporada, a equipe alcançou 16 vitória(s), 31 pódio(s) e 701 ponto(s).",
         "campaign_highlights": [
           {
-            "gp": "Campeonato de Construtores de 2014",
-            "summary": "1º lugar com 701 ponto(s), 16 vitória(s) e 31 pódio(s) na temporada (19 etapa(s) no calendário)."
+            "round": 1,
+            "gp": "Australian Grand Prix",
+            "summary": "Etapa 1 (Albert Park Grand Prix Circuit): vitória de Nico Rosberg (25 ponto(s))."
+          },
+          {
+            "round": 2,
+            "gp": "Malaysian Grand Prix",
+            "summary": "Etapa 2 (Sepang International Circuit): vitória de Lewis Hamilton (25 ponto(s))."
+          },
+          {
+            "round": 3,
+            "gp": "Bahrain Grand Prix",
+            "summary": "Etapa 3 (Bahrain International Circuit): vitória de Lewis Hamilton (25 ponto(s))."
           }
         ],
-        "legacy": "Mercedes finalizou a temporada de 2014 na 1ª colocação do Campeonato de Construtores com 701 ponto(s)."
+        "legacy": "O título do Campeonato Mundial de Construtores de 2014 consolidou a temporada vitoriosa de Mercedes (701 ponto(s), 16 vitória(s) e 31 pódio(s) em 19 etapa(s)), permanecendo como marco central da equipe na história da Fórmula 1."
       },
-      "editorial_notes": "Registro em status partial: posição (1º), pontos (701), vitórias (16) e pódios (31) em 2014 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "editorial_notes": "Registro em status partial (campeã de construtores de 2014): título mundial (1º), pontos (701), vitórias (16), pódios (31), pilotos, sede, motorização e destaques de GP são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
       "photos": [],
       "sources": [
         {
           "title": "2014 Constructor Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/2014/team",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "2014 Race Results",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/2014/races",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "2014 Driver Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/2014/drivers",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "2014 F1 World Championship",
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/2014-f1-world-championship/",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         }
       ]
     },

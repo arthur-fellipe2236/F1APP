@@ -1,6 +1,6 @@
 {
   "season": 1986,
-  "updated_at": "2026-12-28",
+  "updated_at": "2026-12-29",
   "teams": {
     "Williams": {
       "team_key": "Williams",
@@ -9,48 +9,59 @@
       "identity_override": {
         "official_name": "Williams Grand Prix Engineering",
         "base": "Didcot, Reino Unido",
-        "engine": "Aguardando ficha técnica primária acessível"
+        "engine": "Honda (especificação detalhada pendente de ficha técnica)"
       },
       "headline": "Williams Grand Prix Engineering conquista o Campeonato de Construtores de 1986 com 141 ponto(s) e 9 vitória(s).",
       "sections": {
-        "context": "Temporada de 16 etapa(s) do Campeonato de Construtores da Fórmula 1 em 1986. Williams Grand Prix Engineering integrou a classificação oficial de construtores da temporada com pontuação positiva.",
-        "preparation": "A equipe disputou a temporada de 1986 (16 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
-        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1986 aguardam vinculação a ficha técnica primária acessível.",
-        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 1986 destacaram-se Nigel Mansell (70 pts, 5 vitória(s)), Nelson Piquet (69 pts, 4 vitória(s)). No balanço oficial da equipe em 1986, somou 141 ponto(s), 9 vitória(s) e 19 pódio(s).",
+        "context": "Na temporada de 1986 (16 etapa(s) no calendário), Williams Grand Prix Engineering (sediada em Didcot, Reino Unido) conquistou o Campeonato Mundial de Construtores com propulsores Honda, somando 141 ponto(s), 9 vitória(s) e 19 pódio(s).",
+        "preparation": "A campanha campeã de 1986 abrangeu 16 etapa(s) oficial(is) em um calendário de 16 Grandes Prêmios, operando com fornecimento de motores Honda.",
+        "technical": "Fornecedor de motor registrado para 1986: Honda. Especificações detalhadas de chassi, projetistas e evolução aerodinâmica permanecem pendentes de vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "A formação campeã de Williams Grand Prix Engineering em 1986 contou com Nelson Piquet (69 pts, 4 vitória(s)); Nigel Mansell (70 pts, 5 vitória(s)). Etapa 1 (Autódromo Internacional Nelson Piquet): vitória de Nelson Piquet (9 ponto(s)). No balanço consolidado da temporada, a equipe alcançou 9 vitória(s), 19 pódio(s) e 141 ponto(s).",
         "campaign_highlights": [
           {
-            "gp": "Campeonato de Construtores de 1986",
-            "summary": "1º lugar com 141 ponto(s), 9 vitória(s) e 19 pódio(s) na temporada (16 etapa(s) no calendário)."
+            "round": 1,
+            "gp": "Brazilian Grand Prix",
+            "summary": "Etapa 1 (Autódromo Internacional Nelson Piquet): vitória de Nelson Piquet (9 ponto(s))."
+          },
+          {
+            "round": 5,
+            "gp": "Belgian Grand Prix",
+            "summary": "Etapa 5 (Circuit de Spa-Francorchamps): vitória de Nigel Mansell (9 ponto(s))."
+          },
+          {
+            "round": 6,
+            "gp": "Canadian Grand Prix",
+            "summary": "Etapa 6 (Circuit Gilles Villeneuve): vitória de Nigel Mansell (9 ponto(s))."
           }
         ],
-        "legacy": "Williams Grand Prix Engineering finalizou a temporada de 1986 na 1ª colocação do Campeonato de Construtores com 141 ponto(s)."
+        "legacy": "O título do Campeonato Mundial de Construtores de 1986 consolidou a temporada vitoriosa de Williams Grand Prix Engineering (141 ponto(s), 9 vitória(s) e 19 pódio(s) em 16 etapa(s)), permanecendo como marco central da equipe na história da Fórmula 1."
       },
-      "editorial_notes": "Registro em status partial: posição (1º), pontos (141), vitórias (9) e pódios (19) em 1986 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "editorial_notes": "Registro em status partial (campeã de construtores de 1986): título mundial (1º), pontos (141), vitórias (9), pódios (19), pilotos, sede, motorização e destaques de GP são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
       "photos": [],
       "sources": [
         {
           "title": "1986 Constructor Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1986/team",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1986 Race Results",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1986/races",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1986 Driver Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/1986/drivers",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "1986 F1 World Championship",
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/1986-f1-world-championship/",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         }
       ]
     },

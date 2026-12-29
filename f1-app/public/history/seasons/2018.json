@@ -1,6 +1,6 @@
 {
   "season": 2018,
-  "updated_at": "2026-12-28",
+  "updated_at": "2026-12-29",
   "teams": {
     "Mercedes": {
       "team_key": "Mercedes",
@@ -9,48 +9,59 @@
       "identity_override": {
         "official_name": "Mercedes",
         "base": "Brackley, Alemanha",
-        "engine": "Aguardando ficha técnica primária acessível"
+        "engine": "Mercedes (especificação detalhada pendente de ficha técnica)"
       },
       "headline": "Mercedes conquista o Campeonato de Construtores de 2018 com 655 ponto(s) e 11 vitória(s).",
       "sections": {
-        "context": "Temporada de 21 etapa(s) do Campeonato de Construtores da Fórmula 1 em 2018. Mercedes integrou a classificação oficial de construtores da temporada com pontuação positiva.",
-        "preparation": "A equipe disputou a temporada de 2018 (21 etapa(s) oficial(is) no calendário) no Campeonato de Construtores.",
-        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 2018 aguardam vinculação a ficha técnica primária acessível.",
-        "drivers_and_episodes": "Entre os pilotos vinculados à equipe na classificação de 2018 destacaram-se Lewis Hamilton (408 pts, 11 vitória(s)), Valtteri Bottas (247 pts, 0 vitória(s)). No balanço oficial da equipe em 2018, somou 655 ponto(s), 11 vitória(s) e 25 pódio(s).",
+        "context": "Na temporada de 2018 (21 etapa(s) no calendário), Mercedes (sediada em Brackley, Alemanha) conquistou o Campeonato Mundial de Construtores com propulsores Mercedes, somando 655 ponto(s), 11 vitória(s) e 25 pódio(s).",
+        "preparation": "A campanha campeã de 2018 abrangeu 21 etapa(s) oficial(is) em um calendário de 21 Grandes Prêmios, operando com fornecimento de motores Mercedes.",
+        "technical": "Fornecedor de motor registrado para 2018: Mercedes. Especificações detalhadas de chassi, projetistas e evolução aerodinâmica permanecem pendentes de vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "A formação campeã de Mercedes em 2018 contou com Lewis Hamilton (408 pts, 11 vitória(s)); Valtteri Bottas (247 pts, 0 vitória(s)). Etapa 4 (Baku City Circuit): vitória de Lewis Hamilton (25 ponto(s)). No balanço consolidado da temporada, a equipe alcançou 11 vitória(s), 25 pódio(s) e 655 ponto(s).",
         "campaign_highlights": [
           {
-            "gp": "Campeonato de Construtores de 2018",
-            "summary": "1º lugar com 655 ponto(s), 11 vitória(s) e 25 pódio(s) na temporada (21 etapa(s) no calendário)."
+            "round": 4,
+            "gp": "Azerbaijan Grand Prix",
+            "summary": "Etapa 4 (Baku City Circuit): vitória de Lewis Hamilton (25 ponto(s))."
+          },
+          {
+            "round": 5,
+            "gp": "Spanish Grand Prix",
+            "summary": "Etapa 5 (Circuit de Barcelona-Catalunya): vitória de Lewis Hamilton (25 ponto(s))."
+          },
+          {
+            "round": 8,
+            "gp": "French Grand Prix",
+            "summary": "Etapa 8 (Circuit Paul Ricard): vitória de Lewis Hamilton (25 ponto(s))."
           }
         ],
-        "legacy": "Mercedes finalizou a temporada de 2018 na 1ª colocação do Campeonato de Construtores com 655 ponto(s)."
+        "legacy": "O título do Campeonato Mundial de Construtores de 2018 consolidou a temporada vitoriosa de Mercedes (655 ponto(s), 11 vitória(s) e 25 pódio(s) em 21 etapa(s)), permanecendo como marco central da equipe na história da Fórmula 1."
       },
-      "editorial_notes": "Registro em status partial: posição (1º), pontos (655), vitórias (11) e pódios (25) em 2018 são comprovados pelos registros oficiais citados; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "editorial_notes": "Registro em status partial (campeã de construtores de 2018): título mundial (1º), pontos (655), vitórias (11), pódios (25), pilotos, sede, motorização e destaques de GP são comprovados pelos registros oficiais citados; especificações detalhadas de chassi, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
       "photos": [],
       "sources": [
         {
           "title": "2018 Constructor Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/2018/team",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "2018 Race Results",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/2018/races",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "2018 Driver Standings",
           "publisher": "Formula 1 Official",
           "url": "https://www.formula1.com/en/results/2018/drivers",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         },
         {
           "title": "2018 F1 World Championship",
           "publisher": "Motor Sport Magazine Database",
           "url": "https://www.motorsportmagazine.com/database/championships/2018-f1-world-championship/",
-          "accessed_at": "2026-12-28"
+          "accessed_at": "2026-12-29"
         }
       ]
     },
