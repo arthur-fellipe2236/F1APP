@@ -1,5 +1,6 @@
 import { useState } from "react"
 import { teamLogo, displayTeamName } from "@/lib/assets"
+import type { SeriesCategory } from "@/lib/series"
 import { cn } from "@/lib/utils"
 
 function initials(name: string): string {
@@ -26,6 +27,7 @@ function getContrastColor(hexColor: string) {
 interface TeamLogoSlotProps {
   name: string
   season?: number
+  series?: SeriesCategory | string
   hoverScale?: boolean
   initialsLimit?: number
   initialsClassName?: string
@@ -34,12 +36,13 @@ interface TeamLogoSlotProps {
 function TeamLogoSlot({
   name,
   season,
+  series = "f1",
   hoverScale = false,
   initialsLimit,
   initialsClassName = "text-[10px]",
 }: TeamLogoSlotProps) {
   const [broken, setBroken] = useState(false)
-  const logo = teamLogo(name, season)
+  const logo = teamLogo(name, season, series)
   const hoverClass = hoverScale ? "transition-transform duration-300 group-hover:scale-105" : "transition-all"
 
   if (!logo || broken || !logo.url) {
@@ -116,23 +119,39 @@ function TeamLogoSlot({
   )
 }
 
-export function TeamInline({ name, season }: { name: string | null; season?: number }) {
+export function TeamInline({
+  name,
+  season,
+  series = "f1",
+}: {
+  name: string | null
+  season?: number
+  series?: SeriesCategory | string
+}) {
   if (!name) return <span>—</span>
 
   return (
     <span className="flex min-w-0 max-w-full items-center gap-2 py-1">
-      <TeamLogoSlot name={name} season={season} initialsLimit={3} initialsClassName="text-[10px]" />
-      <span className="min-w-0 whitespace-normal break-words leading-tight">{displayTeamName(name, season)}</span>
+      <TeamLogoSlot name={name} season={season} series={series} initialsLimit={3} initialsClassName="text-[10px]" />
+      <span className="min-w-0 whitespace-normal break-words leading-tight">{displayTeamName(name, season, series)}</span>
     </span>
   )
 }
 
-export function TeamName({ name, season }: { name: string; season?: number }) {
+export function TeamName({
+  name,
+  season,
+  series = "f1",
+}: {
+  name: string
+  season?: number
+  series?: SeriesCategory | string
+}) {
   return (
     <span className="flex min-w-0 max-w-full items-center gap-3 min-h-10 py-1 group">
-      <TeamLogoSlot name={name} season={season} hoverScale initialsClassName="text-[11px]" />
+      <TeamLogoSlot name={name} season={season} series={series} hoverScale initialsClassName="text-[11px]" />
       <span className="min-w-0 whitespace-normal break-words leading-tight font-medium text-foreground">
-        {displayTeamName(name, season)}
+        {displayTeamName(name, season, series)}
       </span>
     </span>
   )

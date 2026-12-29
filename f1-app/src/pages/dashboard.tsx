@@ -85,6 +85,7 @@ const getDriverColumns = (
   seasonParam?: number,
   maxPoints = 0,
   favoriteTeamName?: string | null,
+  series: SeriesCategory = "f1",
 ): TableColumn<DriverStanding>[] => [
   {
     name: "Pos",
@@ -124,7 +125,7 @@ const getDriverColumns = (
       )
       return (
         <div className="flex flex-wrap items-center gap-2">
-          <TeamInline name={row.team_name} season={seasonParam} />
+          <TeamInline name={row.team_name} season={seasonParam} series={series} />
           {isFavoriteTeam && <span className="op29-fav-badge">Favorita</span>}
         </div>
       )
@@ -181,7 +182,7 @@ const getDriverColumns = (
       renderEditorialPointsCell(
         row.points,
         maxPoints,
-        row.team_name ? teamLogo(row.team_name, seasonParam)?.color : null,
+        row.team_name ? teamLogo(row.team_name, seasonParam, series)?.color : null,
       ),
   },
 ]
@@ -190,6 +191,7 @@ const getTeamColumns = (
   seasonParam?: number,
   maxPoints = 0,
   favoriteTeamId?: number | null,
+  series: SeriesCategory = "f1",
 ): TableColumn<TeamStanding>[] => [
   {
     name: "Pos",
@@ -211,7 +213,7 @@ const getTeamColumns = (
       const isFavoriteTeam = Boolean(favoriteTeamId != null && row.team_id === favoriteTeamId)
       return (
         <div className="flex flex-wrap items-center gap-2">
-          <TeamName name={row.team_name} season={seasonParam} />
+          <TeamName name={row.team_name} season={seasonParam} series={series} />
           {isFavoriteTeam && <span className="op29-fav-badge">Favorita</span>}
         </div>
       )
@@ -268,14 +270,22 @@ const getTeamColumns = (
       renderEditorialPointsCell(
         row.points,
         maxPoints,
-        row.team_name ? teamLogo(row.team_name, seasonParam)?.color : null,
+        row.team_name ? teamLogo(row.team_name, seasonParam, series)?.color : null,
       ),
   },
 ]
 
-function LeaderAvatar({ driver, season }: { driver: DriverStanding; season?: number }) {
+function LeaderAvatar({
+  driver,
+  season,
+  series = "f1",
+}: {
+  driver: DriverStanding
+  season?: number
+  series?: SeriesCategory
+}) {
   const [broken, setBroken] = useState(false)
-  const photoUrl = driverPhoto(driver.driver_name, season, driver.headshot_url)
+  const photoUrl = driverPhoto(driver.driver_name, season, driver.headshot_url, series)
 
   if (!photoUrl || broken) {
     return (
@@ -322,12 +332,20 @@ function LeaderAvatar({ driver, season }: { driver: DriverStanding; season?: num
   )
 }
 
-function TeamBadge({ name, season }: { name: string; season?: number }) {
+function TeamBadge({
+  name,
+  season,
+  series = "f1",
+}: {
+  name: string
+  season?: number
+  series?: SeriesCategory
+}) {
   const [broken, setBroken] = useState(false)
   useEffect(() => {
     setBroken(false)
-  }, [name, season])
-  const logo = teamLogo(name, season)
+  }, [name, season, series])
+  const logo = teamLogo(name, season, series)
   
   if (!logo || broken || !logo.url) {
     const initials = (
@@ -957,7 +975,7 @@ export function DashboardPage() {
 
       <div className="grid gap-4 grid-cols-1 md:grid-cols-3">
         {(() => {
-          const driverLogo = topDriver?.team_name ? teamLogo(topDriver.team_name, seasonParam) : null
+          const driverLogo = topDriver?.team_name ? teamLogo(topDriver.team_name, seasonParam, editorialSeries) : null
           const driverAccent = driverLogo?.color || "var(--theme-primary)"
           const driverEdition = topDriver
             ? resolveTeamEdition(topDriver.driver_name, topDriver.team_name, editorialSeries, driverAccent)
@@ -989,7 +1007,7 @@ export function DashboardPage() {
                 <div className="flex h-full flex-col justify-center">
                   <div className="flex items-center gap-3.5">
                     <div className="shrink-0">
-                      <LeaderAvatar driver={topDriver} season={seasonParam} />
+                      <LeaderAvatar driver={topDriver} season={seasonParam} series={editorialSeries} />
                     </div>
                     <div className="min-w-0 flex-1 space-y-1">
                       <div className="flex flex-wrap items-center gap-1.5">
@@ -1006,7 +1024,7 @@ export function DashboardPage() {
                         ) : null}
                       </div>
                       <div className="text-xs text-[var(--text-muted)]">
-                        <TeamInline name={topDriver.team_name} season={seasonParam} />
+                        <TeamInline name={topDriver.team_name} season={seasonParam} series={editorialSeries} />
                       </div>
                     </div>
                   </div>
@@ -1019,7 +1037,7 @@ export function DashboardPage() {
         })()}
 
         {(() => {
-          const constructorLogo = topTeam?.team_name ? teamLogo(topTeam.team_name, seasonParam) : null
+          const constructorLogo = topTeam?.team_name ? teamLogo(topTeam.team_name, seasonParam, editorialSeries) : null
           const constructorAccent = constructorLogo?.color || "var(--theme-primary)"
           const constructorEdition = topTeam
             ? resolveTeamEdition("", topTeam.team_name, editorialSeries, constructorAccent)
@@ -1060,7 +1078,7 @@ export function DashboardPage() {
                     <div className="flex h-full flex-col justify-center gap-2.5">
                       <div className="flex items-center gap-3.5">
                         <div className="shrink-0">
-                          <TeamBadge name={topTeam.team_name} season={seasonParam} />
+                          <TeamBadge name={topTeam.team_name} season={seasonParam} series={editorialSeries} />
                         </div>
                         <div className="min-w-0 flex-1">
                           <div className="flex flex-wrap items-center gap-1.5">
@@ -1245,7 +1263,7 @@ export function DashboardPage() {
           ) : (isF22026 || isF32026) ? (
             <div className="editorial-table-shell rounded-xl overflow-hidden">
             <VirtualDataTable
-              columns={getDriverColumns(seasonParam, maxDriverPoints, favoriteTeamName)}
+              columns={getDriverColumns(seasonParam, maxDriverPoints, favoriteTeamName, editorialSeries)}
               data={driverStandingsData}
               renderMobileCard={(row) => (
                 <div className="flex flex-col gap-2">
@@ -1259,12 +1277,12 @@ export function DashboardPage() {
                     </span>
                   </div>
                   <div className="flex items-center justify-between pt-2 border-t border-border/40">
-                    <TeamInline season={seasonParam} name={row.team_name ?? null} />
+                    <TeamInline season={seasonParam} series={editorialSeries} name={row.team_name ?? null} />
                   </div>
                 </div>
               )}
             getRowColor={(row) => {
-                const logo = teamLogo(row.team_name ?? "", seasonParam);
+                const logo = teamLogo(row.team_name ?? "", seasonParam, editorialSeries);
                 return logo?.color || undefined;
               }}
             />
@@ -1275,7 +1293,7 @@ export function DashboardPage() {
               style={isF12021 ? { maxHeight: "280px", overflowY: "auto" } : {}}
             >
               <F1DataTable
-                columns={getDriverColumns(seasonParam, maxDriverPoints, favoriteTeamName)}
+                columns={getDriverColumns(seasonParam, maxDriverPoints, favoriteTeamName, editorialSeries)}
                 data={driverStandingsData}
                 keyField="driver_id"
                 progressPending={driverStandings.loading}
@@ -1340,7 +1358,7 @@ export function DashboardPage() {
             />
           ) : (
             <F1DataTable
-              columns={getTeamColumns(seasonParam, maxTeamPoints, user?.favorite_team_id)}
+              columns={getTeamColumns(seasonParam, maxTeamPoints, user?.favorite_team_id, editorialSeries)}
               data={teamStandingsData}
               keyField="team_name"
               progressPending={teamStandings.loading}

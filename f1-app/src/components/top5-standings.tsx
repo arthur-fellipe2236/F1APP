@@ -145,8 +145,8 @@ export function Top5Standings({
               </div>
             ) : (
               top5Drivers.map((driver) => {
-                const photoUrl = driver.headshot_url || driverPhoto(driver.driver_name, currentSeason)
-                const logoAsset = driver.team_name ? teamLogo(driver.team_name, currentSeason) : null
+                const photoUrl = driverPhoto(driver.driver_name, currentSeason, driver.headshot_url, series)
+                const logoAsset = driver.team_name ? teamLogo(driver.team_name, currentSeason, series) : null
                 const flagUrl = driver.nationality ? flagFromCountry(driver.nationality) : null
 
                 return (
@@ -245,7 +245,7 @@ export function Top5Standings({
               </div>
             ) : (
               top5Teams.map((team) => {
-                const logoAsset = team.team_name ? teamLogo(team.team_name, currentSeason) : null
+                const logoAsset = team.team_name ? teamLogo(team.team_name, currentSeason, series) : null
                 const dominancePct = Math.max(8, Math.min(100, Math.round((team.points / maxTeamPoints) * 100)))
 
                 return (

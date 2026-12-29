@@ -18,25 +18,26 @@ import { resolveSeasonReset } from "@/lib/season-utils"
 import { isTeamSeasonChampion, resolveConfirmedChampionsForSeason } from "@/lib/champions"
 import { api, fetchAll, type Team, type TeamStanding } from "@/lib/api"
 import { engineLogo, flagFromCountry, formatCountry, getTeamEngine, getTeamMetadata, getTeamStandingsOrder, teamLogo } from "@/lib/assets"
+import type { SeriesCategory } from "@/lib/series"
 
-const getColumns = (seasonParam?: number): TableColumn<Team>[] => [
+const getColumns = (seasonParam?: number, series: SeriesCategory | string = "f1"): TableColumn<Team>[] => [
   {
     name: "Equipe",
     sortable: true,
     selector: (row) => row.name,
     minWidth: "220px",
-    cell: (row) => <TeamName name={row.name} season={seasonParam} />,
+    cell: (row) => <TeamName name={row.name} season={seasonParam} series={series} />,
   },
   {
     name: "Sede",
     sortable: true,
     minWidth: "190px",
     selector: (row) => {
-      const meta = getTeamMetadata(row.name, seasonParam)
+      const meta = getTeamMetadata(row.name, seasonParam, series)
       return meta?.country || row.base_country || ""
     },
     cell: (row) => {
-      const meta = getTeamMetadata(row.name, seasonParam)
+      const meta = getTeamMetadata(row.name, seasonParam, series)
       const city = meta?.city || row.base_city
       const country = meta?.country || row.base_country
       const flagUrl = flagFromCountry(country)
@@ -64,9 +65,9 @@ const getColumns = (seasonParam?: number): TableColumn<Team>[] => [
     name: "Motor",
     sortable: true,
     minWidth: "160px",
-    selector: (row) => getTeamEngine(row.name, seasonParam, row.engine_manufacturer),
+    selector: (row) => getTeamEngine(row.name, seasonParam, row.engine_manufacturer, series),
     cell: (row) => {
-      const engineName = getTeamEngine(row.name, seasonParam, row.engine_manufacturer)
+      const engineName = getTeamEngine(row.name, seasonParam, row.engine_manufacturer, series)
       const logo = engineLogo(engineName)
       
       return (
@@ -98,11 +99,11 @@ const getColumns = (seasonParam?: number): TableColumn<Team>[] => [
     sortable: true,
     width: "110px",
     selector: (row) => {
-      const meta = getTeamMetadata(row.name, seasonParam)
+      const meta = getTeamMetadata(row.name, seasonParam, series)
       return meta?.founded || row.founded_year || 0
     },
     format: (row) => {
-      const meta = getTeamMetadata(row.name, seasonParam)
+      const meta = getTeamMetadata(row.name, seasonParam, series)
       const year = meta?.founded || row.founded_year
       return year ? String(year) : "—"
     },
@@ -262,23 +263,23 @@ export function TeamsPage() {
         )
       ) : (
         <VirtualDataTable
-          columns={getColumns(seasonParam)}
+          columns={getColumns(seasonParam, series)}
           data={sortedTeams}
-          getRowColor={(row) => teamLogo(row.name, seasonParam)?.color || undefined}
+          getRowColor={(row) => teamLogo(row.name, seasonParam, series)?.color || undefined}
           renderMobileCard={(row) => {
-            const meta = getTeamMetadata(row.name, seasonParam)
+            const meta = getTeamMetadata(row.name, seasonParam, series)
             const city = meta?.city || row.base_city
             const country = meta?.country || row.base_country
             const flagUrl = flagFromCountry(country)
             const locationText = city && country ? `${city}, ${formatCountry(country)}` : (formatCountry(country) || "—")
-            const engineName = getTeamEngine(row.name, seasonParam, row.engine_manufacturer)
+            const engineName = getTeamEngine(row.name, seasonParam, row.engine_manufacturer, series)
             const engineSvg = engineLogo(engineName)
             const founded = meta?.founded || row.founded_year
 
             return (
               <>
                 <div className="flex items-center justify-between mb-2">
-                  <TeamInline season={seasonParam} name={row.name} />
+                  <TeamInline season={seasonParam} series={series} name={row.name} />
                   {country && (
                     <span className="flex items-center gap-1.5 text-xs text-muted-foreground font-medium">
                       {flagUrl && (

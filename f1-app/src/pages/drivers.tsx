@@ -230,6 +230,7 @@ export function DriversPage() {
         cell: (row) => (
           <TeamInline
             season={seasonParam}
+            series={series}
             name={
               row.team_name ??
               (row.team_id ? (teamNames.get(row.team_id) ?? null) : null)
@@ -238,7 +239,7 @@ export function DriversPage() {
         ),
       },
     ],
-    [teamNames, seasonParam],
+    [teamNames, seasonParam, series],
   )
 
   return (
@@ -277,7 +278,7 @@ export function DriversPage() {
                 <SelectItem value="all">Todas as equipes</SelectItem>
                 {(teams.data?.data ?? []).map((team) => (
                   <SelectItem key={team.id} value={String(team.id)}>
-                    {displayTeamName(team.name, seasonParam)}
+                    {displayTeamName(team.name, seasonParam, series)}
                   </SelectItem>
                 ))}
               </SelectContent>
@@ -363,7 +364,7 @@ export function DriversPage() {
           getRowColor={(row) => {
             const tName = row.team_name ?? (row.team_id ? (teamNames.get(row.team_id) ?? null) : null);
             if (tName) {
-              const logo = teamLogo(tName, seasonParam);
+              const logo = teamLogo(tName, seasonParam, series);
               return logo?.color || undefined;
             }
             return undefined;
@@ -387,6 +388,7 @@ export function DriversPage() {
               <div className="flex items-center justify-between mt-2 pt-3 border-t border-border/50">
                 <TeamInline
                   season={seasonParam}
+                  series={series}
                   name={
                     row.team_name ??
                     (row.team_id ? (teamNames.get(row.team_id) ?? null) : null)

@@ -365,8 +365,8 @@ export function NextRaceCard({
             {top5Tab === "drivers" ? (
               <div className="mt-2.5 space-y-1.5">
                 {top5.map((driver) => {
-                  const photoUrl = driverPhoto(driver.driver_name, seasonLabel)
-                  const logoAsset = driver.team_name ? teamLogo(driver.team_name, seasonLabel) : null
+                  const photoUrl = driverPhoto(driver.driver_name, seasonLabel, driver.headshot_url, series)
+                  const logoAsset = driver.team_name ? teamLogo(driver.team_name, seasonLabel, series) : null
                   return (
                     <div
                       key={driver.driver_id ?? `${driver.position}-${driver.driver_name}`}
@@ -429,7 +429,7 @@ export function NextRaceCard({
               /* TAB CONSTRUTORES (Barras de dominância e logos oficiais) */
               <div className="mt-2.5 space-y-2">
                 {top5Teams.map((team) => {
-                  const logoAsset = team.team_name ? teamLogo(team.team_name, seasonLabel) : null
+                  const logoAsset = team.team_name ? teamLogo(team.team_name, seasonLabel, series) : null
                   const dominancePct = Math.max(8, Math.min(100, Math.round((team.points / maxTeamPoints) * 100)))
                   return (
                     <div

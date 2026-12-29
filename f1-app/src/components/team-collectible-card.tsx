@@ -10,6 +10,7 @@ import {
   getTeamMetadata,
   teamLogo,
 } from "@/lib/assets"
+import type { SeriesCategory } from "@/lib/series"
 import { cn } from "@/lib/utils"
 
 interface TeamCollectibleCardProps {
@@ -48,14 +49,20 @@ export function TeamCollectibleCard({
 }: TeamCollectibleCardProps) {
   const [logoBroken, setLogoBroken] = useState(false)
 
-  const fullName = displayTeamName(team.name, season)
-  const logo = teamLogo(team.name, season)
+  const normalizedSeries: SeriesCategory =
+    series.trim().toLowerCase() === "f2"
+      ? "f2"
+      : series.trim().toLowerCase() === "f3"
+        ? "f3"
+        : "f1"
+  const fullName = displayTeamName(team.name, season, normalizedSeries)
+  const logo = teamLogo(team.name, season, normalizedSeries)
   const accentColor = logo?.color || team.color_hex || "#E10600"
   const seriesLabel = series.toUpperCase()
   const headerPeriodLabel = season ? `${seriesLabel} · ${season}` : seriesLabel
   const edition = resolveTeamEdition(fullName, team.name, seriesLabel, accentColor)
 
-  const meta = getTeamMetadata(team.name, season)
+  const meta = getTeamMetadata(team.name, season, normalizedSeries)
   const city = meta?.city || team.base_city
   const country = meta?.country || team.base_country
   const flagUrl = flagFromCountry(country)
@@ -65,7 +72,7 @@ export function TeamCollectibleCard({
       ? `${city}, ${formattedCountry}`
       : formattedCountry || "—"
 
-  const engineName = getTeamEngine(team.name, season, team.engine_manufacturer)
+  const engineName = getTeamEngine(team.name, season, team.engine_manufacturer, normalizedSeries)
   const engineSvg = engineLogo(engineName)
   const founded = meta?.founded || team.founded_year
   const foundedText = founded ? String(founded) : "—"
