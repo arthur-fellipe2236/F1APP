@@ -1,11 +1,19 @@
 import { useState, useEffect } from "react"
 import { useAppStore } from "@/store"
 import { api } from "@/lib/api"
+import { driverPhoto } from "@/lib/assets"
 import { PageHeader } from "@/components/page-header"
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select"
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card"
 import { BarChart, Bar, XAxis, YAxis, Tooltip, ResponsiveContainer, Legend, CartesianGrid } from "recharts"
 
+
+function getDriverInitials(name?: string | null) {
+  if (!name) return "?"
+  const parts = name.trim().split(/\s+/).filter(Boolean)
+  if (parts.length === 1) return parts[0].slice(0, 2).toUpperCase()
+  return `${parts[0][0] ?? ""}${parts[parts.length - 1][0] ?? ""}`.toUpperCase()
+}
 
 function getDriverPhotoClass(url?: string | null) {
   if (!url || url.includes("multi-series-logo.png")) {
@@ -31,23 +39,34 @@ export function ComparePage() {
       .catch(err => console.error("Compare drivers error:", err))
   }, [series, season])
 
+  const activeSeason = Number(season) || undefined
+
   useEffect(() => {
     if (driverA) {
-      fetch(`/api/v1/drivers/${driverA}/stats`)
+      const qs = activeSeason ? `?season=${activeSeason}` : ""
+      fetch(`/api/v1/drivers/${driverA}/stats${qs}`)
         .then(res => res.json())
         .then(data => { if (data?.driver) setStatsA(data) })
         .catch(err => console.error("Error fetching statsA:", err))
     }
-  }, [driverA])
+  }, [driverA, activeSeason])
 
   useEffect(() => {
     if (driverB) {
-      fetch(`/api/v1/drivers/${driverB}/stats`)
+      const qs = activeSeason ? `?season=${activeSeason}` : ""
+      fetch(`/api/v1/drivers/${driverB}/stats${qs}`)
         .then(res => res.json())
         .then(data => { if (data?.driver) setStatsB(data) })
         .catch(err => console.error("Error fetching statsB:", err))
     }
-  }, [driverB])
+  }, [driverB, activeSeason])
+
+  const photoA = statsA?.driver
+    ? driverPhoto(statsA.driver.name, activeSeason, statsA.driver.headshot_url ?? null, series)
+    : null
+  const photoB = statsB?.driver
+    ? driverPhoto(statsB.driver.name, activeSeason, statsB.driver.headshot_url ?? null, series)
+    : null
 
   const isSameDriver = statsA?.driver?.id && statsB?.driver?.id && statsA.driver.id === statsB.driver.id;
   const labelA = statsA?.driver?.name ? (isSameDriver ? `${statsA.driver.name} (A)` : statsA.driver.name) : ""
@@ -98,15 +117,21 @@ export function ComparePage() {
             </Select>
             {statsA && (
               <div className="mt-6 flex flex-col items-center text-center">
-                <img 
-                  src={statsA.driver.headshot_url || "/multi-series-logo.png"} 
-                  alt={statsA.driver.name}
-                  className={`w-32 h-32 rounded-full border-4 border-primary/20 shadow-md mb-4 ${getDriverPhotoClass(statsA.driver.headshot_url)}`}
-                  onError={(e) => { 
-                    e.currentTarget.src = "/multi-series-logo.png"
-                    e.currentTarget.className = "w-32 h-32 rounded-full border-4 border-primary/20 shadow-md mb-4 object-contain p-2 bg-muted"
-                  }}
-                />
+                {photoA ? (
+                  <img
+                    src={photoA}
+                    alt={statsA.driver.name}
+                    className={`w-32 h-32 rounded-full border-4 border-primary/20 shadow-md mb-4 ${getDriverPhotoClass(photoA)}`}
+                    onError={(e) => {
+                      e.currentTarget.src = "/multi-series-logo.png"
+                      e.currentTarget.className = "w-32 h-32 rounded-full border-4 border-primary/20 shadow-md mb-4 object-contain p-2 bg-muted"
+                    }}
+                  />
+                ) : (
+                  <div className="w-32 h-32 rounded-full border-4 border-primary/20 shadow-md mb-4 bg-muted flex items-center justify-center text-2xl font-bold text-muted-foreground">
+                    {getDriverInitials(statsA.driver.name)}
+                  </div>
+                )}
                 <h3 className="text-xl font-bold">{statsA.driver.name}</h3>
                 <p className="text-muted-foreground">{statsA.driver.nationality}</p>
                 
@@ -138,15 +163,21 @@ export function ComparePage() {
             </Select>
             {statsB && (
               <div className="mt-6 flex flex-col items-center text-center">
-                <img 
-                  src={statsB.driver.headshot_url || "/multi-series-logo.png"} 
-                  alt={statsB.driver.name}
-                  className={`w-32 h-32 rounded-full border-4 border-primary/20 shadow-md mb-4 ${getDriverPhotoClass(statsB.driver.headshot_url)}`}
-                  onError={(e) => { 
-                    e.currentTarget.src = "/multi-series-logo.png"
-                    e.currentTarget.className = "w-32 h-32 rounded-full border-4 border-primary/20 shadow-md mb-4 object-contain p-2 bg-muted"
-                  }}
-                />
+                {photoB ? (
+                  <img
+                    src={photoB}
+                    alt={statsB.driver.name}
+                    className={`w-32 h-32 rounded-full border-4 border-primary/20 shadow-md mb-4 ${getDriverPhotoClass(photoB)}`}
+                    onError={(e) => {
+                      e.currentTarget.src = "/multi-series-logo.png"
+                      e.currentTarget.className = "w-32 h-32 rounded-full border-4 border-primary/20 shadow-md mb-4 object-contain p-2 bg-muted"
+                    }}
+                  />
+                ) : (
+                  <div className="w-32 h-32 rounded-full border-4 border-primary/20 shadow-md mb-4 bg-muted flex items-center justify-center text-2xl font-bold text-muted-foreground">
+                    {getDriverInitials(statsB.driver.name)}
+                  </div>
+                )}
                 <h3 className="text-xl font-bold">{statsB.driver.name}</h3>
                 <p className="text-muted-foreground">{statsB.driver.nationality}</p>
                 

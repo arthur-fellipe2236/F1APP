@@ -77,21 +77,24 @@ def test_2026_replaces_highres_legacy_and_outdated_season_photo_while_preserving
             team_id=team_cadillac.id, headshot_url=None,
         )
 
-        # Registro conflitante/desatualizado em DriverSeasonPhoto para 2026 NAO deve prevalecer
+        # Registro conflitante/desatualizado (rejeitado) para 2026 NAO deve prevalecer
         db.session.add(DriverSeasonPhoto(
             driver_id=hadjar.id,
             season=2026,
+            status="rejected",
             photo_url="https://media.formula1.com/image/upload/v1740000001/common/f1/2025/racingbulls/isahad01/2025racingbullsisahad01right.webp",
         ))
-        # Registro 2026 com caminho /common/f1/2026/ mas equipe/uniforme incorreto tambem deve ser substituido
+        # Registro 2026 com equipe/uniforme incorreto (rejeitado) tambem deve cair no fallback oficial
         db.session.add(DriverSeasonPhoto(
             driver_id=bortoleto.id,
             season=2026,
+            status="rejected",
             photo_url="https://media.formula1.com/image/upload/v1740000001/common/f1/2026/kicksauber/gabbor01/2026kicksaubergabbor01right.webp",
         ))
         db.session.add(DriverSeasonPhoto(
             driver_id=hulkenberg.id,
             season=2026,
+            status="rejected",
             photo_url="https://media.formula1.com/image/upload/v1740000001/common/f1/2026/haas/nichul01/2026haasnichul01right.webp",
         ))
         # Registro valido 2026 em DriverSeasonPhoto deve ser respeitado
@@ -255,7 +258,7 @@ def test_2026_replaces_14_thumbnail_urls_with_official_highres_portraits(client,
         for d_id, fn, ln, code, num, nat, t_name, _ in drivers_14:
             thumb = f"https://media.formula1.com/d_driver_fallback_image.png/content/dam/fom-website/drivers/{fn[0]}/{code}_{fn}_{ln}/{code.lower()}.png.transform/1col/image.png"
             _get_or_create_driver(d_id, fn, ln, code=code, permanent_number=num, nationality=nat, team_id=teams[t_name].id, headshot_url=thumb)
-            db.session.add(DriverSeasonPhoto(driver_id=d_id, season=2026, photo_url=thumb))
+            db.session.add(DriverSeasonPhoto(driver_id=d_id, season=2026, status="rejected", photo_url=thumb))
         db.session.commit()
 
     resp = client.get("/api/v1/drivers?series=f1&season=2026&per_page=50")
