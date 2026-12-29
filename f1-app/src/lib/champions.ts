@@ -579,6 +579,10 @@ export interface ConfirmedSeasonChampions {
   constructorChampionName: string | null
 }
 
+function hasOfficialChampionRecord(season: number): boolean {
+  return OFFICIAL_SEASON_CHAMPIONS.some((record) => record.season === season)
+}
+
 function resolveSeasonCompletionFlag(
   season: number,
   driverStandings: Standings<DriverStanding> | null | undefined,
@@ -606,7 +610,11 @@ function resolveSeasonCompletionFlag(
     const explicitlyConfirmed =
       driverStandings?.official === true ||
       (season >= FIRST_CONSTRUCTORS_CHAMPIONSHIP_SEASON && teamStandings?.official === true)
-    if (!explicitlyConfirmed) return false
+    const officiallyCatalogedAndCompleted =
+      hasOfficialChampionRecord(season) &&
+      totalRaces > 0 &&
+      completedRaces >= totalRaces
+    if (!explicitlyConfirmed && !officiallyCatalogedAndCompleted) return false
     if (totalRaces > 0 && completedRaces < totalRaces) return false
     return true
   }
