@@ -2199,7 +2199,7 @@ export function registerF2F3RosterTeams(
 
     if (logoUrl) {
       map[canonical] = { url: logoUrl, color }
-    } else if (staticCatalog[canonical] ?? staticCatalog[rawName]) {
+    } else if (season === 2026 && (staticCatalog[canonical] ?? staticCatalog[rawName])) {
       const base = staticCatalog[canonical] ?? staticCatalog[rawName]
       map[canonical] = color ? { ...base, color } : base
     }
@@ -2208,6 +2208,9 @@ export function registerF2F3RosterTeams(
   if (Object.keys(map).length > 0) {
     dynamicF2F3TeamLogos[series] = map
     dynamicF2F3SeasonBySeries[series] = season
+  } else {
+    delete dynamicF2F3TeamLogos[series]
+    delete dynamicF2F3SeasonBySeries[series]
   }
 }
 

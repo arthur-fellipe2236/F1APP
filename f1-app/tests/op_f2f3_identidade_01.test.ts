@@ -146,27 +146,44 @@ test("teamLogo F2/F3 acompanha temporada confirmada pelo backend (2026 -> 2027),
   assert.equal(teamLogo("Campos Racing", 2026, "f2"), null)
 
   // 4. Confirmação do roster 2027 na F2 mantendo F3 em 2026 (temporadas diferentes entre categorias)
+  // Equipes sem logo_url em 2027 não reutilizam catálogo estático de 2026 (retornam null para fallback por iniciais)
   registerF2F3RosterTeams("f2", 2027, [
     {
       name: "Campos Racing",
       logo_url: "https://res.cloudinary.com/prod-f2f3/q_auto/v1770000000/common/f2/2027/camposracing/2027camposracinglogowhite.svg",
       color: "#F58220",
     },
+    {
+      name: "Invicta Racing",
+      color: "#FFD700",
+    },
   ])
   assert.equal(getF2F3ActiveSeason("f2"), 2027)
   assert.equal(getF2F3ActiveSeason("f3"), 2026)
 
-  // F2 em 2027 resolve novo logo; F2 em 2026 (antiga) retorna null
+  // F2 em 2027 resolve logo confirmado; equipe sem logo_url retorna null; F2 em 2026 (antiga) retorna null
   const campos2027 = teamLogo("Campos Racing", 2027, "f2")
   assert.equal(
     campos2027?.url,
     "https://res.cloudinary.com/prod-f2f3/q_auto/v1770000000/common/f2/2027/camposracing/2027camposracinglogowhite.svg",
   )
+  assert.equal(teamLogo("Invicta Racing", 2027, "f2"), null)
   assert.equal(teamLogo("Campos Racing", 2026, "f2"), null)
 
-  // F3 continua em 2026 e não resolve 2027
+  // Roster 2027 inteiro sem logo_url não registra assets de 2026
+  registerF2F3RosterTeams("f3", 2027, [
+    { name: "PREMA Racing", color: "#E30613" },
+  ])
+  assert.equal(getF2F3ActiveSeason("f3"), 2027)
+  assert.equal(teamLogo("PREMA Racing", 2027, "f3"), null)
+
+  // Retorno a 2026 mantém os logos estáticos válidos e isolamento F2/F3
+  registerF2F3RosterTeams("f3", 2026, [
+    { name: "PREMA Racing", color: "#E30613" },
+  ])
   assert.ok(teamLogo("PREMA Racing", 2026, "f3")?.url)
   assert.equal(teamLogo("PREMA Racing", 2027, "f3"), null)
+  assert.equal(teamLogo("Invicta Racing", 2026, "f3"), null)
 
   // F1 histórica permanece intacta independente do estado F2/F3
   assert.ok(teamLogo("Ferrari", 1950, "f1")?.url)
