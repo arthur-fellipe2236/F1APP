@@ -4,6 +4,7 @@ import { ApexCardShell, resolveTeamEdition } from "@/components/apex-card-shell"
 import { TeamInline } from "@/components/team-name"
 import type { Driver, DriverStanding } from "@/lib/api"
 import { driverPhoto, flagFromNationality, formatNationality, teamLogo } from "@/lib/assets"
+import type { SeriesCategory } from "@/lib/series"
 import { getDriverMonogram } from "@/lib/driver-cards"
 import { mediaUrl } from "@/lib/media"
 import { cn } from "@/lib/utils"
@@ -34,8 +35,14 @@ export function DriverCollectibleCard({
 }: DriverCollectibleCardProps) {
   const [broken, setBroken] = useState(false)
 
+  const normalizedSeries: SeriesCategory =
+    seriesLabel.trim().toLowerCase() === "f2"
+      ? "f2"
+      : seriesLabel.trim().toLowerCase() === "f3"
+        ? "f3"
+        : "f1"
   const resolvedTeamName = teamName ?? driver.team_name ?? null
-  const logo = resolvedTeamName ? teamLogo(resolvedTeamName, season) : null
+  const logo = resolvedTeamName ? teamLogo(resolvedTeamName, season, normalizedSeries) : null
   const accentColor = logo?.color || "var(--theme-primary)"
 
   const driverNumber = driver.permanent_number ?? driver.season_number
@@ -47,6 +54,7 @@ export function DriverCollectibleCard({
     driver.name,
     season,
     driver.headshot_url ?? standing?.headshot_url ?? null,
+    normalizedSeries,
   )
   const resolvedPhoto =
     rawPhoto && !broken
@@ -184,7 +192,7 @@ export function DriverCollectibleCard({
               aria-hidden="true"
             />
             <div className="min-w-0 flex-1">
-              <TeamInline season={season} name={resolvedTeamName} />
+              <TeamInline season={season} series={normalizedSeries} name={resolvedTeamName} />
             </div>
           </div>
         </div>

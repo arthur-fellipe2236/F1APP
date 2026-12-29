@@ -338,7 +338,7 @@ export function EditorialTrackPanel({
                     </span>
                     <div className="min-w-0">
                       <div className="text-sm font-semibold text-[var(--text-headline)] truncate">
-                        {displayTeamName(team.team_name, seasonLabel)}
+                        {displayTeamName(team.team_name, seasonLabel, series)}
                       </div>
                       <div className="text-[11px] text-[var(--text-muted)] truncate">
                         {team.wins} {team.wins === 1 ? "vitória" : "vitórias"} • {team.podiums} pódios
@@ -371,7 +371,7 @@ export function EditorialTrackPanel({
                         {driver.driver_name}
                       </div>
                       <div className="text-[11px] text-[var(--text-muted)] truncate">
-                        {driver.team_name ? displayTeamName(driver.team_name, seasonLabel) : seriesName}
+                        {driver.team_name ? displayTeamName(driver.team_name, seasonLabel, series) : seriesName}
                       </div>
                     </div>
                   </div>

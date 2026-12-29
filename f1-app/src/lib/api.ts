@@ -1,3 +1,5 @@
+import { registerF2F3RosterTeams, setF2F3ActiveSeason } from "./assets"
+
 export interface Meta {
   page: number
   per_page: number
@@ -20,6 +22,10 @@ export interface Team {
   base_country: string | null
   engine_manufacturer: string | null
   founded_year: number | null
+  season?: number | null
+  series?: string | null
+  logo_url?: string | null
+  color?: string | null
 }
 
 export interface Driver {
@@ -587,16 +593,43 @@ export type ListParams = {
   per_page?: number
 }
 
+function isF2F3Series(series?: string): series is "f2" | "f3" {
+  return series === "f2" || series === "f3"
+}
+
 export const api = {
   health: () => request<{ status: string; service: string }>("/health"),
 
-  seasons: (series?: string) => request<{ data: number[] }>(`/seasons${qs({ series })}`),
+  seasons: async (series?: string) => {
+    const res = await request<{ data: number[] }>(`/seasons${qs({ series })}`)
+    if (isF2F3Series(series) && Array.isArray(res?.data) && res.data.length > 0) {
+      const latestSeason = Math.max(...res.data)
+      setF2F3ActiveSeason(series, latestSeason)
+    }
+    return res
+  },
 
-  drivers: (params: ListParams & { team_id?: number; season?: number; series?: string } = {}) =>
-    request<Paginated<Driver>>(`/drivers${qs(params)}`),
+  drivers: async (params: ListParams & { team_id?: number; season?: number; series?: string } = {}) => {
+    const res = await request<Paginated<Driver>>(`/drivers${qs(params)}`)
+    if (isF2F3Series(params.series) && Array.isArray(res?.data) && res.data.length > 0) {
+      const rowSeason = (res.data[0] as Driver & { season?: number | null })?.season ?? params.season
+      if (typeof rowSeason === "number") {
+        setF2F3ActiveSeason(params.series, rowSeason)
+      }
+    }
+    return res
+  },
 
-  teams: (params: ListParams & { season?: number; series?: string } = {}) =>
-    request<Paginated<Team>>(`/teams${qs(params)}`),
+  teams: async (params: ListParams & { season?: number; series?: string } = {}) => {
+    const res = await request<Paginated<Team>>(`/teams${qs(params)}`)
+    if (isF2F3Series(params.series) && Array.isArray(res?.data) && res.data.length > 0) {
+      const rowSeason = res.data[0]?.season ?? params.season
+      if (typeof rowSeason === "number") {
+        registerF2F3RosterTeams(params.series, rowSeason, res.data)
+      }
+    }
+    return res
+  },
 
   circuits: (params: ListParams & { season?: number; series?: string; race_type?: string } = {}) =>
     request<Paginated<Circuit>>(`/circuits${qs(params)}`),
@@ -607,8 +640,22 @@ export const api = {
   race: (raceId: number) => request<Race>(`/races/${raceId}`),
 
   nextRace: () => request<NextRace>("/next-race"),
-  nextF2Race: () => request<NextRace>("/f2/next-race"),
-  nextF3Race: () => request<NextRace>("/f3/next-race"),
+  nextF2Race: async () => {
+    const res = await request<NextRace>("/f2/next-race")
+    const targetSeason = res?.standings_season ?? res?.season
+    if (typeof targetSeason === "number") {
+      setF2F3ActiveSeason("f2", targetSeason)
+    }
+    return res
+  },
+  nextF3Race: async () => {
+    const res = await request<NextRace>("/f3/next-race")
+    const targetSeason = res?.standings_season ?? res?.season
+    if (typeof targetSeason === "number") {
+      setF2F3ActiveSeason("f3", targetSeason)
+    }
+    return res
+  },
 
   latestNews: (series?: string, limit = 3) =>
     request<{ data: NewsItem[] }>(`/news?upcoming=1&limit=${limit}&lang=pt-BR${series ? `&series=${series}` : ''}`),

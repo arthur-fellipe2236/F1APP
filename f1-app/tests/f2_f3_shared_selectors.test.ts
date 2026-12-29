@@ -4,7 +4,7 @@ import fs from "node:fs"
 import path from "node:path"
 
 import { resolveSeasonReset, ALL_SEASONS_VALUE } from "../src/lib/season-utils"
-import { teamLogo } from "../src/lib/assets"
+import { resetF2F3ActiveSeasons, setF2F3ActiveSeason, teamLogo } from "../src/lib/assets"
 import {
   mergePersistedAppState,
   normalizePersistedSeries,
@@ -103,7 +103,11 @@ test("Shared Series Selectors - no duplicated SeriesSelector in Drivers, Teams, 
 })
 
 test("F2 & F3 Team Logos - all canonical teams resolve in assets.ts", () => {
-  const f2f3Teams = [
+  resetF2F3ActiveSeasons()
+  setF2F3ActiveSeason("f2", 2026)
+  setF2F3ActiveSeason("f3", 2026)
+
+  const f2Teams = [
     "Campos Racing",
     "Invicta Racing",
     "Rodin Motorsport",
@@ -117,12 +121,23 @@ test("F2 & F3 Team Logos - all canonical teams resolve in assets.ts", () => {
     "AIX Racing",
   ]
 
-  for (const name of f2f3Teams) {
-    const asset = teamLogo(name, 2026)
-    assert.ok(asset, `Equipe '${name}' deve resolver logo em assets.ts`)
-    assert.ok(asset.url && asset.url.length > 0, `Equipe '${name}' deve possuir URL de logo`)
-    assert.ok(asset.color && asset.color.startsWith("#"), `Equipe '${name}' deve possuir cor`)
+  for (const name of f2Teams) {
+    const asset = teamLogo(name, 2026, "f2")
+    assert.ok(asset, `Equipe F2 '${name}' deve resolver logo em assets.ts`)
+    assert.ok(asset.url && asset.url.length > 0, `Equipe F2 '${name}' deve possuir URL de logo`)
+    assert.ok(asset.color && asset.color.startsWith("#"), `Equipe F2 '${name}' deve possuir cor`)
   }
+
+  for (const name of f2Teams.filter((team) => team !== "Invicta Racing")) {
+    const asset = teamLogo(name, 2026, "f3")
+    assert.ok(asset, `Equipe F3 '${name}' deve resolver logo em assets.ts`)
+    assert.ok(asset.url && asset.url.length > 0, `Equipe F3 '${name}' deve possuir URL de logo`)
+    assert.ok(asset.color && asset.color.startsWith("#"), `Equipe F3 '${name}' deve possuir cor`)
+  }
+
+  assert.equal(teamLogo("Invicta Racing", 2026, "f3"), null)
+  assert.equal(teamLogo("Campos Racing", 2026, "f1"), null)
+  resetF2F3ActiveSeasons()
 })
 
 test("normalizePersistedSeries - accepts only f1, f2, f3 and falls back to f1", () => {

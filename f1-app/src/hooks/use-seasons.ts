@@ -1,4 +1,6 @@
+import { useEffect } from "react"
 import { api } from "@/lib/api"
+import { setF2F3ActiveSeason } from "@/lib/assets"
 import { useApi } from "@/hooks/use-api"
 
 export function useSeasonsState(series?: string): {
@@ -12,6 +14,12 @@ export function useSeasonsState(series?: string): {
   const seasons = hasData
     ? query.data!.data
     : Array.from({ length: 5 }, (_, index) => currentYear - index)
+
+  useEffect(() => {
+    if (hasData && (series === "f2" || series === "f3")) {
+      setF2F3ActiveSeason(series, Math.max(...seasons))
+    }
+  }, [hasData, series, seasons])
 
   return {
     seasons,

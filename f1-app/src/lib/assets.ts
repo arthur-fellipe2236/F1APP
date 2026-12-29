@@ -1,4 +1,5 @@
 import { resolveTeamLogo, mapNameToTeamId, getTeamBrandColor } from "./team-resolver"
+import type { SeriesCategory } from "./series"
 const NATIONALITY_TO_ISO = {
   neerlandês: "nl",
 
@@ -1403,72 +1404,6 @@ const TEAM_LOGO_BY_NAME: Record<string, TeamLogoAsset> = {
     color: "#00293F",
   },
 
-  // F2 & F3 Teams
-  "Campos Racing": {
-    url: "https://res.cloudinary.com/prod-f2f3/d_common:f2:fallback.webp/c_lfill,w_96/q_auto/v1770000000/common/f2/2026/camposracing/2026camposracinglogowhite.svg",
-    color: "#F58220",
-  },
-  "Invicta Racing": {
-    url: "https://res.cloudinary.com/prod-f2f3/d_common:f2:fallback.webp/c_lfill,w_96/q_auto/v1770000000/common/f2/2026/invictaracing/2026invictaracinglogowhite.svg",
-    color: "#FFD700",
-  },
-  "Rodin Motorsport": {
-    url: "https://res.cloudinary.com/prod-f2f3/d_common:f2:fallback.webp/c_lfill,w_96/q_auto/v1770000000/common/f2/2026/rodinmotorsport/2026rodinmotorsportlogowhite.svg",
-    color: "#111111",
-  },
-  "MP Motorsport": {
-    url: "https://res.cloudinary.com/prod-f2f3/d_common:f2:fallback.webp/c_lfill,w_96/q_auto/v1770000000/common/f2/2026/mpmotorsport/2026mpmotorsportlogowhite.svg",
-    color: "#F37320",
-  },
-  "DAMS Lucas Oil": {
-    url: "https://res.cloudinary.com/prod-f2f3/d_common:f2:fallback.webp/c_lfill,w_96/q_auto/v1770000000/common/f2/2026/damslucasoil/2026damslucasoillogowhite.svg",
-    color: "#00A0E3",
-  },
-  "ART Grand Prix": {
-    url: "https://res.cloudinary.com/prod-f2f3/d_common:f2:fallback.webp/c_lfill,w_96/q_auto/v1770000000/common/f2/2026/artgrandprix/2026artgrandprixlogowhite.svg",
-    color: "#111111",
-  },
-  TRIDENT: {
-    url: "https://res.cloudinary.com/prod-f2f3/d_common:f2:fallback.webp/c_lfill,w_96/q_auto/v1770000000/common/f2/2026/trident/2026tridentlogowhite.svg",
-    color: "#0033A0",
-  },
-  Trident: {
-    url: "https://res.cloudinary.com/prod-f2f3/d_common:f2:fallback.webp/c_lfill,w_96/q_auto/v1770000000/common/f2/2026/trident/2026tridentlogowhite.svg",
-    color: "#0033A0",
-  },
-  "Hitech Pulse-Eight": {
-    url: "https://res.cloudinary.com/prod-f2f3/d_common:f2:fallback.webp/c_lfill,w_96/q_auto/v1770000000/common/f2/2026/hitech/2026hitechlogowhite.svg",
-    color: "#1E1E1E",
-  },
-  Hitech: {
-    url: "https://res.cloudinary.com/prod-f2f3/d_common:f2:fallback.webp/c_lfill,w_96/q_auto/v1770000000/common/f2/2026/hitech/2026hitechlogowhite.svg",
-    color: "#1E1E1E",
-  },
-  "Van Amersfoort Racing": {
-    url: "https://res.cloudinary.com/prod-f2f3/d_common:f2:fallback.webp/c_lfill,w_96/q_auto/v1770000000/common/f2/2026/vanamersfoortracing/2026vanamersfoortracinglogowhite.svg",
-    color: "#F58220",
-  },
-  "PREMA Racing": {
-    url: "https://res.cloudinary.com/prod-f2f3/d_common:f2:fallback.webp/c_lfill,w_96/q_auto/v1770000000/common/f2/2026/premaracing/2026premaracinglogowhite.svg",
-    color: "#E30613",
-  },
-  "Prema Racing": {
-    url: "https://res.cloudinary.com/prod-f2f3/d_common:f2:fallback.webp/c_lfill,w_96/q_auto/v1770000000/common/f2/2026/premaracing/2026premaracinglogowhite.svg",
-    color: "#E30613",
-  },
-  "AIX Racing": {
-    url: "https://res.cloudinary.com/prod-f2f3/d_common:f2:fallback.webp/c_lfill,w_96/q_auto/v1770000000/common/f2/2026/aixracing/2026aixracinglogowhite.svg",
-    color: "#C4D600",
-  },
-  "PHM AIX Racing": {
-    url: "https://res.cloudinary.com/prod-f2f3/d_common:f2:fallback.webp/c_lfill,w_96/q_auto/v1770000000/common/f2/2026/aixracing/2026aixracinglogowhite.svg",
-    color: "#C4D600",
-  },
-  "Jenzer Motorsport": {
-    url: "https://upload.wikimedia.org/wikipedia/en/d/dd/Jenzer_Motorsport.png",
-    color: "#0033A0",
-  },
-
   // Historical / Classic Teams
   Jaguar: { url: "/teams/jaguar.svg", color: "#004225", className: "object-contain p-0.5" },
   Arrows: { url: "/teams/arrows.svg", color: "#FF6600", className: "object-contain p-0.5 filter-none" },
@@ -1868,37 +1803,6 @@ const TEAM_ALIASES: Record<string, string> = {
   "alfa romeo f1 team orlen": "Alfa Romeo",
   "alfa romeo orlen": "Alfa Romeo",
   "alfa romeo f1 team stake": "Alfa Romeo",
-
-  // F2 & F3 Aliases
-  prema: "PREMA Racing",
-  "prema racing": "PREMA Racing",
-  trident: "TRIDENT",
-  "trident motorsport": "TRIDENT",
-  campos: "Campos Racing",
-  "campos racing": "Campos Racing",
-  rodin: "Rodin Motorsport",
-  "rodin motorsport": "Rodin Motorsport",
-  mp: "MP Motorsport",
-  "mp motorsport": "MP Motorsport",
-  dams: "DAMS Lucas Oil",
-  "dams lucas oil": "DAMS Lucas Oil",
-  art: "ART Grand Prix",
-  "art grand prix": "ART Grand Prix",
-  hitech: "Hitech Pulse-Eight",
-  "hitech pulse-eight": "Hitech Pulse-Eight",
-  "hitech grand prix": "Hitech Pulse-Eight",
-  "van amersfoort": "Van Amersfoort Racing",
-  "van amersfoort racing": "Van Amersfoort Racing",
-  invicta: "Invicta Racing",
-  "invicta racing": "Invicta Racing",
-  "invicta virtuosi racing": "Invicta Racing",
-  virtuosi: "Invicta Racing",
-  aix: "AIX Racing",
-  "aix racing": "AIX Racing",
-  "phm aix racing": "AIX Racing",
-  "phm racing": "AIX Racing",
-  jenzer: "Jenzer Motorsport",
-  "jenzer motorsport": "Jenzer Motorsport",
   "team lotus": "Team Lotus",
   "euro brun": "Euro Brun",
   eurobrun: "Euro Brun",
@@ -2223,8 +2127,228 @@ export function getHistoricalSeasonLogo(name: string, season: number): TeamLogoA
   return null
 }
 
-export function teamLogo(name: string, season?: number): TeamLogoAsset | null {
+type F2F3Series = "f2" | "f3"
+
+const activeF2F3SeasonBySeries: Partial<Record<F2F3Series, number>> = {}
+const dynamicF2F3TeamLogos: Partial<Record<F2F3Series, Record<string, TeamLogoAsset>>> = {}
+const dynamicF2F3SeasonBySeries: Partial<Record<F2F3Series, number>> = {}
+
+function isValidSeasonNumber(season: unknown): season is number {
+  return typeof season === "number" && Number.isFinite(season) && season >= 1950 && season <= 2100
+}
+
+export function setF2F3ActiveSeason(
+  series: F2F3Series,
+  season: number | null | undefined,
+): void {
+  if (isValidSeasonNumber(season)) {
+    activeF2F3SeasonBySeries[series] = season
+    if (dynamicF2F3SeasonBySeries[series] !== season) {
+      delete dynamicF2F3TeamLogos[series]
+      delete dynamicF2F3SeasonBySeries[series]
+    }
+  } else {
+    delete activeF2F3SeasonBySeries[series]
+    delete dynamicF2F3TeamLogos[series]
+    delete dynamicF2F3SeasonBySeries[series]
+  }
+}
+
+export function getF2F3ActiveSeason(series: F2F3Series): number | null {
+  return activeF2F3SeasonBySeries[series] ?? null
+}
+
+export function resetF2F3ActiveSeasons(): void {
+  delete activeF2F3SeasonBySeries.f2
+  delete activeF2F3SeasonBySeries.f3
+  delete dynamicF2F3TeamLogos.f2
+  delete dynamicF2F3TeamLogos.f3
+  delete dynamicF2F3SeasonBySeries.f2
+  delete dynamicF2F3SeasonBySeries.f3
+}
+
+export function registerF2F3RosterTeams(
+  series: F2F3Series,
+  season: number | null | undefined,
+  teams: Array<{
+    name?: string | null
+    logo_url?: string | null
+    color?: string | null
+    color_hex?: string | null
+  }>,
+): void {
+  if (!isValidSeasonNumber(season)) return
+  setF2F3ActiveSeason(series, season)
+
+  const map: Record<string, TeamLogoAsset> = {}
+  const staticCatalog = series === "f2" ? F2_CURRENT_ROSTER_LOGOS : F3_CURRENT_ROSTER_LOGOS
+
+  for (const team of teams) {
+    const rawName = team.name?.trim()
+    if (!rawName) continue
+    const canonical = F2_F3_TEAM_ALIASES[rawName.toLowerCase()] || rawName
+    const logoUrl =
+      typeof team.logo_url === "string" && team.logo_url.trim().length > 0
+        ? team.logo_url.trim()
+        : null
+    const color =
+      (typeof team.color === "string" && team.color.trim()) ||
+      (typeof team.color_hex === "string" && team.color_hex.trim()) ||
+      staticCatalog[canonical]?.color ||
+      staticCatalog[rawName]?.color
+
+    if (logoUrl) {
+      map[canonical] = { url: logoUrl, color }
+    } else if (season === 2026 && (staticCatalog[canonical] ?? staticCatalog[rawName])) {
+      const base = staticCatalog[canonical] ?? staticCatalog[rawName]
+      map[canonical] = color ? { ...base, color } : base
+    }
+  }
+
+  if (Object.keys(map).length > 0) {
+    dynamicF2F3TeamLogos[series] = map
+    dynamicF2F3SeasonBySeries[series] = season
+  } else {
+    delete dynamicF2F3TeamLogos[series]
+    delete dynamicF2F3SeasonBySeries[series]
+  }
+}
+
+const F2_F3_TEAM_ALIASES: Record<string, string> = {
+  prema: "PREMA Racing",
+  "prema racing": "PREMA Racing",
+  trident: "TRIDENT",
+  "trident motorsport": "TRIDENT",
+  campos: "Campos Racing",
+  "campos racing": "Campos Racing",
+  rodin: "Rodin Motorsport",
+  "rodin motorsport": "Rodin Motorsport",
+  mp: "MP Motorsport",
+  "mp motorsport": "MP Motorsport",
+  dams: "DAMS Lucas Oil",
+  "dams lucas oil": "DAMS Lucas Oil",
+  art: "ART Grand Prix",
+  "art grand prix": "ART Grand Prix",
+  hitech: "Hitech Pulse-Eight",
+  "hitech pulse-eight": "Hitech Pulse-Eight",
+  "hitech grand prix": "Hitech Pulse-Eight",
+  "hitech tgr": "Hitech Pulse-Eight",
+  "van amersfoort": "Van Amersfoort Racing",
+  "van amersfoort racing": "Van Amersfoort Racing",
+  invicta: "Invicta Racing",
+  "invicta racing": "Invicta Racing",
+  aix: "AIX Racing",
+  "aix racing": "AIX Racing",
+}
+
+const F2_CURRENT_ROSTER_LOGOS: Record<string, TeamLogoAsset> = {
+  "Campos Racing": {
+    url: "https://res.cloudinary.com/prod-f2f3/d_common:f2:fallback.webp/c_lfill,w_96/q_auto/v1770000000/common/f2/2026/camposracing/2026camposracinglogowhite.svg",
+    color: "#F58220",
+  },
+  "Invicta Racing": {
+    url: "https://res.cloudinary.com/prod-f2f3/d_common:f2:fallback.webp/c_lfill,w_96/q_auto/v1770000000/common/f2/2026/invictaracing/2026invictaracinglogowhite.svg",
+    color: "#FFD700",
+  },
+  "Rodin Motorsport": {
+    url: "https://res.cloudinary.com/prod-f2f3/d_common:f2:fallback.webp/c_lfill,w_96/q_auto/v1770000000/common/f2/2026/rodinmotorsport/2026rodinmotorsportlogowhite.svg",
+    color: "#111111",
+  },
+  "MP Motorsport": {
+    url: "https://res.cloudinary.com/prod-f2f3/d_common:f2:fallback.webp/c_lfill,w_96/q_auto/v1770000000/common/f2/2026/mpmotorsport/2026mpmotorsportlogowhite.svg",
+    color: "#F37320",
+  },
+  "DAMS Lucas Oil": {
+    url: "https://res.cloudinary.com/prod-f2f3/d_common:f2:fallback.webp/c_lfill,w_96/q_auto/v1770000000/common/f2/2026/damslucasoil/2026damslucasoillogowhite.svg",
+    color: "#00A0E3",
+  },
+  "ART Grand Prix": {
+    url: "https://res.cloudinary.com/prod-f2f3/d_common:f2:fallback.webp/c_lfill,w_96/q_auto/v1770000000/common/f2/2026/artgrandprix/2026artgrandprixlogowhite.svg",
+    color: "#111111",
+  },
+  TRIDENT: {
+    url: "https://res.cloudinary.com/prod-f2f3/d_common:f2:fallback.webp/c_lfill,w_96/q_auto/v1770000000/common/f2/2026/trident/2026tridentlogowhite.svg",
+    color: "#0033A0",
+  },
+  "Hitech Pulse-Eight": {
+    url: "https://res.cloudinary.com/prod-f2f3/d_common:f2:fallback.webp/c_lfill,w_96/q_auto/v1770000000/common/f2/2026/hitech/2026hitechlogowhite.svg",
+    color: "#1E1E1E",
+  },
+  "Van Amersfoort Racing": {
+    url: "https://res.cloudinary.com/prod-f2f3/d_common:f2:fallback.webp/c_lfill,w_96/q_auto/v1770000000/common/f2/2026/vanamersfoortracing/2026vanamersfoortracinglogowhite.svg",
+    color: "#F58220",
+  },
+  "PREMA Racing": {
+    url: "https://res.cloudinary.com/prod-f2f3/d_common:f2:fallback.webp/c_lfill,w_96/q_auto/v1770000000/common/f2/2026/premaracing/2026premaracinglogowhite.svg",
+    color: "#E30613",
+  },
+  "AIX Racing": {
+    url: "https://res.cloudinary.com/prod-f2f3/d_common:f2:fallback.webp/c_lfill,w_96/q_auto/v1770000000/common/f2/2026/aixracing/2026aixracinglogowhite.svg",
+    color: "#C4D600",
+  },
+}
+
+const F3_CURRENT_ROSTER_LOGOS: Record<string, TeamLogoAsset> = {
+  "Campos Racing": F2_CURRENT_ROSTER_LOGOS["Campos Racing"],
+  "Rodin Motorsport": F2_CURRENT_ROSTER_LOGOS["Rodin Motorsport"],
+  "MP Motorsport": F2_CURRENT_ROSTER_LOGOS["MP Motorsport"],
+  "DAMS Lucas Oil": F2_CURRENT_ROSTER_LOGOS["DAMS Lucas Oil"],
+  "ART Grand Prix": F2_CURRENT_ROSTER_LOGOS["ART Grand Prix"],
+  TRIDENT: F2_CURRENT_ROSTER_LOGOS.TRIDENT,
+  "Hitech Pulse-Eight": F2_CURRENT_ROSTER_LOGOS["Hitech Pulse-Eight"],
+  "Van Amersfoort Racing": F2_CURRENT_ROSTER_LOGOS["Van Amersfoort Racing"],
+  "PREMA Racing": F2_CURRENT_ROSTER_LOGOS["PREMA Racing"],
+  "AIX Racing": F2_CURRENT_ROSTER_LOGOS["AIX Racing"],
+}
+
+function resolveF2F3TeamLogo(
+  name: string,
+  series: F2F3Series,
+  season?: number,
+): TeamLogoAsset | null {
+  const activeSeason = activeF2F3SeasonBySeries[series]
+  if (!isValidSeasonNumber(activeSeason)) {
+    return null
+  }
+  if (season !== undefined && season !== null && !Number.isNaN(season) && season !== activeSeason) {
+    return null
+  }
+
+  const trimmed = name.trim()
+  const canonical = F2_F3_TEAM_ALIASES[trimmed.toLowerCase()] || trimmed
+  const dynamicCatalog =
+    dynamicF2F3SeasonBySeries[series] === activeSeason ? dynamicF2F3TeamLogos[series] : undefined
+  if (dynamicCatalog) {
+    return dynamicCatalog[canonical] ?? dynamicCatalog[trimmed] ?? null
+  }
+
+  // O catálogo estático F2/F3 contém apenas URLs verificadas da temporada 2026;
+  // para outras temporadas, exige confirmação explícita via roster do backend.
+  if (activeSeason !== 2026) {
+    return null
+  }
+
+  const staticCatalog = series === "f2" ? F2_CURRENT_ROSTER_LOGOS : F3_CURRENT_ROSTER_LOGOS
+  return staticCatalog[canonical] ?? staticCatalog[trimmed] ?? null
+}
+
+function normalizeSeriesCategory(series?: string): SeriesCategory {
+  const norm = (series ?? "").trim().toLowerCase()
+  if (norm === "f2" || norm === "f3") return norm
+  return "f1"
+}
+
+export function teamLogo(
+  name: string,
+  season?: number,
+  series: SeriesCategory | string = "f1",
+): TeamLogoAsset | null {
   if (!name) return null
+
+  const normalizedSeries = normalizeSeriesCategory(series)
+  if (normalizedSeries === "f2" || normalizedSeries === "f3") {
+    return resolveF2F3TeamLogo(name, normalizedSeries, season)
+  }
 
   // Homologação dos 14 emblemas históricos autênticos exclusivamente para a temporada 1950
   if (season !== undefined && season !== null && season === 1950) {
@@ -3800,8 +3924,17 @@ export const HISTORICAL_TEAM_ENGINES: Record<string, Record<number, string>> = {
   Shadow: { 1980: "Ford Cosworth" },
 }
 
-export function getTeamEngine(teamName: string | null | undefined, season?: number, fallbackEngine?: string | null): string {
+export function getTeamEngine(
+  teamName: string | null | undefined,
+  season?: number,
+  fallbackEngine?: string | null,
+  series: SeriesCategory | string = "f1",
+): string {
   if (!teamName) return fallbackEngine || "—"
+  const normalizedSeries = normalizeSeriesCategory(series)
+  if (normalizedSeries === "f2" || normalizedSeries === "f3") {
+    return fallbackEngine && fallbackEngine !== "—" ? fallbackEngine : "—"
+  }
   const trimmed = teamName.trim()
   const canonical = TEAM_ALIASES[trimmed.toLowerCase()] || trimmed
 
@@ -3828,8 +3961,16 @@ export function getTeamEngine(teamName: string | null | undefined, season?: numb
   return TEAM_METADATA_FALLBACK[canonical]?.engine || TEAM_METADATA_FALLBACK[trimmed]?.engine || "—"
 }
 
-export function getTeamMetadata(teamName: string | null | undefined, season?: number): TeamMetadataInfo | null {
+export function getTeamMetadata(
+  teamName: string | null | undefined,
+  season?: number,
+  series: SeriesCategory | string = "f1",
+): TeamMetadataInfo | null {
   if (!teamName) return null
+  const normalizedSeries = normalizeSeriesCategory(series)
+  if (normalizedSeries === "f2" || normalizedSeries === "f3") {
+    return null
+  }
   const trimmed = teamName.trim()
   const canonical = TEAM_ALIASES[trimmed.toLowerCase()] || trimmed
   const lowerCanonical = canonical.toLowerCase()
@@ -3916,9 +4057,19 @@ const MERCEDES_DISPLAY_ALIASES = new Set([
   "mercedes-amg petronas formula one team",
 ])
 
-export function displayTeamName(name: string | null, season?: number): string {
+export function displayTeamName(
+  name: string | null,
+  season?: number,
+  series: SeriesCategory | string = "f1",
+): string {
   if (!name) return ""
-  const normalized = name.trim().toLowerCase()
+  const trimmed = name.trim()
+  const normalized = trimmed.toLowerCase()
+  const normalizedSeries = normalizeSeriesCategory(series)
+
+  if (normalizedSeries === "f2" || normalizedSeries === "f3") {
+    return F2_F3_TEAM_ALIASES[normalized] || trimmed
+  }
 
   if (normalized === "rb" || normalized === "racing bulls" || normalized === "racing bulls f1 team" || normalized === "vcarb") {
     if (season === 2024) return "Visa Cash App RB Formula One Team"
@@ -5067,23 +5218,37 @@ const HISTORICAL_DRIVER_PHOTOS: Record<string, string> = {
 export function driverPhoto(
   driverName: string | null | undefined,
   season?: number,
-  fallbackUrl?: string | null
+  fallbackUrl?: string | null,
+  series: SeriesCategory | string = "f1",
 ): string | null {
-  if (!driverName) return fallbackUrl ?? null
+  const cleanedFallback =
+    typeof fallbackUrl === "string" && fallbackUrl.trim().length > 0
+      ? fallbackUrl.trim()
+      : null
+
+  if (!driverName) return cleanedFallback
+
+  const normalizedSeries = normalizeSeriesCategory(series)
+  if (normalizedSeries === "f2" || normalizedSeries === "f3") {
+    return cleanedFallback
+  }
 
   const norm = driverName.trim().toLowerCase()
-  if (norm.includes("piquet") && (norm.includes("jr") || norm.includes("junior"))) {
-    return fallbackUrl ?? null
+  if (
+    (norm.includes("piquet") || norm.includes("fittipaldi")) &&
+    (norm.includes("jr") || norm.includes("junior"))
+  ) {
+    return cleanedFallback
   }
 
   for (const [key, path] of Object.entries(HISTORICAL_DRIVER_PHOTOS)) {
     if (norm === key.toLowerCase() || norm.includes(key.toLowerCase())) {
-      if (!season || season <= 2000 || !fallbackUrl) {
+      if (!season || season <= 2000 || !cleanedFallback) {
         return path
       }
     }
   }
 
-  return fallbackUrl ?? null
+  return cleanedFallback
 }
 
