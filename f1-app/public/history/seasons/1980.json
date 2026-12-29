@@ -573,6 +573,214 @@
           "accessed_at": "2026-12-28"
         }
       ]
+    },
+    "ATS": {
+      "team_key": "ATS",
+      "season": 1980,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "ATS Wheels F1 Team",
+        "base": "Bad Dürkheim, Alemanha",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "ATS Wheels F1 Team participa do Campeonato de Construtores de 1980 com 13 etapa(s) registrada(s) e 0 pontos.",
+      "sections": {
+        "context": "Integrante da classificação do Campeonato de Construtores de 1980, ATS Wheels F1 Team figurou entre os construtores registrados na temporada sem somar pontos no campeonato.",
+        "preparation": "A equipe registrou participação em 13 etapa(s) do calendário de 1980.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1980 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos associados à equipe na temporada de 1980 constam Marc Surer. No balanço oficial de equipes de 1980, encerrou na 12ª posição com 0 pontos, 0 vitória(s) e 0 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 1980",
+            "summary": "12º lugar na classificação da temporada com 0 pontos em 13 etapa(s) registrada(s)."
+          }
+        ],
+        "legacy": "Participação registrada na tabela de classificação de construtores de 1980 sem pontuação positiva."
+      },
+      "editorial_notes": "Registro em status partial (0 pontos): posição (12º), participação em 13 etapa(s) e presença na tabela de classificação de 1980 são comprovadas pelas fontes citadas; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1980 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1980/team",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1980 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1980/races",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1980 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1980/drivers",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1980 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1980-f1-world-championship/",
+          "accessed_at": "2026-12-29"
+        }
+      ]
+    },
+    "Ensign": {
+      "team_key": "Ensign",
+      "season": 1980,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Team Ensign",
+        "base": "Burntwood, Reino Unido",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Team Ensign participa do Campeonato de Construtores de 1980 com 9 etapa(s) registrada(s) e 0 pontos.",
+      "sections": {
+        "context": "Integrante da classificação do Campeonato de Construtores de 1980, Team Ensign figurou entre os construtores registrados na temporada sem somar pontos no campeonato.",
+        "preparation": "A equipe registrou participação em 9 etapa(s) do calendário de 1980.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1980 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos associados à equipe na temporada de 1980 constam Clay Regazzoni, Jan Lammers, Geoff Lees, Tiff Needell. No balanço oficial de equipes de 1980, encerrou na 13ª posição com 0 pontos, 0 vitória(s) e 0 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 1980",
+            "summary": "13º lugar na classificação da temporada com 0 pontos em 9 etapa(s) registrada(s)."
+          }
+        ],
+        "legacy": "Participação registrada na tabela de classificação de construtores de 1980 sem pontuação positiva."
+      },
+      "editorial_notes": "Registro em status partial (0 pontos): posição (13º), participação em 9 etapa(s) e presença na tabela de classificação de 1980 são comprovadas pelas fontes citadas; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1980 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1980/team",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1980 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1980/races",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1980 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1980/drivers",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1980 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1980-f1-world-championship/",
+          "accessed_at": "2026-12-29"
+        }
+      ]
+    },
+    "Osella": {
+      "team_key": "Osella",
+      "season": 1980,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Osella Squadra Corse",
+        "base": "Volpiano, Itália",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Osella Squadra Corse participa do Campeonato de Construtores de 1980 com 10 etapa(s) registrada(s) e 0 pontos.",
+      "sections": {
+        "context": "Integrante da classificação do Campeonato de Construtores de 1980, Osella Squadra Corse figurou entre os construtores registrados na temporada sem somar pontos no campeonato.",
+        "preparation": "A equipe registrou participação em 10 etapa(s) do calendário de 1980.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1980 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos associados à equipe na temporada de 1980 constam Eddie Cheever. No balanço oficial de equipes de 1980, encerrou na 14ª posição com 0 pontos, 0 vitória(s) e 0 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 1980",
+            "summary": "14º lugar na classificação da temporada com 0 pontos em 10 etapa(s) registrada(s)."
+          }
+        ],
+        "legacy": "Participação registrada na tabela de classificação de construtores de 1980 sem pontuação positiva."
+      },
+      "editorial_notes": "Registro em status partial (0 pontos): posição (14º), participação em 10 etapa(s) e presença na tabela de classificação de 1980 são comprovadas pelas fontes citadas; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1980 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1980/team",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1980 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1980/races",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1980 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1980/drivers",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1980 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1980-f1-world-championship/",
+          "accessed_at": "2026-12-29"
+        }
+      ]
+    },
+    "Shadow": {
+      "team_key": "Shadow",
+      "season": 1980,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Shadow Racing Cars",
+        "base": "Northampton, Reino Unido",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Shadow Racing Cars participa do Campeonato de Construtores de 1980 com 1 etapa(s) registrada(s) e 0 pontos.",
+      "sections": {
+        "context": "Integrante da classificação do Campeonato de Construtores de 1980, Shadow Racing Cars figurou entre os construtores registrados na temporada sem somar pontos no campeonato.",
+        "preparation": "A equipe registrou participação em 1 etapa(s) do calendário de 1980.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1980 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Os registros detalhados de pilotos inscritos por etapa aguardam vinculação documental primária. No balanço oficial de equipes de 1980, encerrou na 15ª posição com 0 pontos, 0 vitória(s) e 0 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 1980",
+            "summary": "15º lugar na classificação da temporada com 0 pontos em 1 etapa(s) registrada(s)."
+          }
+        ],
+        "legacy": "Participação registrada na tabela de classificação de construtores de 1980 sem pontuação positiva."
+      },
+      "editorial_notes": "Registro em status partial (0 pontos): posição (15º), participação em 1 etapa(s) e presença na tabela de classificação de 1980 são comprovadas pelas fontes citadas; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1980 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1980/team",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1980 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1980/races",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1980 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1980/drivers",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1980 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1980-f1-world-championship/",
+          "accessed_at": "2026-12-29"
+        }
+      ]
     }
   }
 }

@@ -469,6 +469,422 @@
           "accessed_at": "2026-12-28"
         }
       ]
+    },
+    "Osella": {
+      "team_key": "Osella",
+      "season": 1985,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Osella Squadra Corse",
+        "base": "Volpiano, Itália",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Osella Squadra Corse participa do Campeonato de Construtores de 1985 com 14 etapa(s) registrada(s) e 0 pontos.",
+      "sections": {
+        "context": "Integrante da classificação do Campeonato de Construtores de 1985, Osella Squadra Corse figurou entre os construtores registrados na temporada sem somar pontos no campeonato.",
+        "preparation": "A equipe registrou participação em 14 etapa(s) do calendário de 1985.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1985 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos associados à equipe na temporada de 1985 constam Huub Rothengatter. No balanço oficial de equipes de 1985, encerrou na 10ª posição com 0 pontos, 0 vitória(s) e 0 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 1985",
+            "summary": "10º lugar na classificação da temporada com 0 pontos em 14 etapa(s) registrada(s)."
+          }
+        ],
+        "legacy": "Participação registrada na tabela de classificação de construtores de 1985 sem pontuação positiva."
+      },
+      "editorial_notes": "Registro em status partial (0 pontos): posição (10º), participação em 14 etapa(s) e presença na tabela de classificação de 1985 são comprovadas pelas fontes citadas; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1985 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1985/team",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1985 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1985/races",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1985 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1985/drivers",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1985 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1985-f1-world-championship/",
+          "accessed_at": "2026-12-29"
+        }
+      ]
+    },
+    "Minardi": {
+      "team_key": "Minardi",
+      "season": 1985,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Minardi F1 Team",
+        "base": "Faenza, Itália",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Minardi F1 Team participa do Campeonato de Construtores de 1985 com 15 etapa(s) registrada(s) e 0 pontos.",
+      "sections": {
+        "context": "Integrante da classificação do Campeonato de Construtores de 1985, Minardi F1 Team figurou entre os construtores registrados na temporada sem somar pontos no campeonato.",
+        "preparation": "A equipe registrou participação em 15 etapa(s) do calendário de 1985.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1985 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos associados à equipe na temporada de 1985 constam Pierluigi Martini. No balanço oficial de equipes de 1985, encerrou na 11ª posição com 0 pontos, 0 vitória(s) e 0 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 1985",
+            "summary": "11º lugar na classificação da temporada com 0 pontos em 15 etapa(s) registrada(s)."
+          }
+        ],
+        "legacy": "Participação registrada na tabela de classificação de construtores de 1985 sem pontuação positiva."
+      },
+      "editorial_notes": "Registro em status partial (0 pontos): posição (11º), participação em 15 etapa(s) e presença na tabela de classificação de 1985 são comprovadas pelas fontes citadas; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1985 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1985/team",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1985 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1985/races",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1985 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1985/drivers",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1985 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1985-f1-world-championship/",
+          "accessed_at": "2026-12-29"
+        }
+      ]
+    },
+    "Alfa Romeo": {
+      "team_key": "Alfa Romeo",
+      "season": 1985,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Benetton Team Alfa Romeo",
+        "base": "Hinwil, Suíça",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Benetton Team Alfa Romeo participa do Campeonato de Construtores de 1985 com 16 etapa(s) registrada(s) e 0 pontos.",
+      "sections": {
+        "context": "Integrante da classificação do Campeonato de Construtores de 1985, Benetton Team Alfa Romeo figurou entre os construtores registrados na temporada sem somar pontos no campeonato.",
+        "preparation": "A equipe registrou participação em 16 etapa(s) do calendário de 1985.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1985 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos associados à equipe na temporada de 1985 constam Riccardo Patrese, Eddie Cheever. No balanço oficial de equipes de 1985, encerrou na 12ª posição com 0 pontos, 0 vitória(s) e 0 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 1985",
+            "summary": "12º lugar na classificação da temporada com 0 pontos em 16 etapa(s) registrada(s)."
+          }
+        ],
+        "legacy": "Participação registrada na tabela de classificação de construtores de 1985 sem pontuação positiva."
+      },
+      "editorial_notes": "Registro em status partial (0 pontos): posição (12º), participação em 16 etapa(s) e presença na tabela de classificação de 1985 são comprovadas pelas fontes citadas; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1985 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1985/team",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1985 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1985/races",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1985 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1985/drivers",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1985 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1985-f1-world-championship/",
+          "accessed_at": "2026-12-29"
+        }
+      ]
+    },
+    "RAM": {
+      "team_key": "RAM",
+      "season": 1985,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "RAM",
+        "base": "Silverstone, Reino Unido",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "RAM participa do Campeonato de Construtores de 1985 com 13 etapa(s) registrada(s) e 0 pontos.",
+      "sections": {
+        "context": "Integrante da classificação do Campeonato de Construtores de 1985, RAM figurou entre os construtores registrados na temporada sem somar pontos no campeonato.",
+        "preparation": "A equipe registrou participação em 13 etapa(s) do calendário de 1985.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1985 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos associados à equipe na temporada de 1985 constam Philippe Alliot, Manfred Winkelhock, Kenny Acheson. No balanço oficial de equipes de 1985, encerrou na 13ª posição com 0 pontos, 0 vitória(s) e 0 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 1985",
+            "summary": "13º lugar na classificação da temporada com 0 pontos em 13 etapa(s) registrada(s)."
+          }
+        ],
+        "legacy": "Participação registrada na tabela de classificação de construtores de 1985 sem pontuação positiva."
+      },
+      "editorial_notes": "Registro em status partial (0 pontos): posição (13º), participação em 13 etapa(s) e presença na tabela de classificação de 1985 são comprovadas pelas fontes citadas; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1985 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1985/team",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1985 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1985/races",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1985 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1985/drivers",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1985 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1985-f1-world-championship/",
+          "accessed_at": "2026-12-29"
+        }
+      ]
+    },
+    "Zakspeed": {
+      "team_key": "Zakspeed",
+      "season": 1985,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "West Zakspeed Racing",
+        "base": "Niederzissen, Alemanha",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "West Zakspeed Racing participa do Campeonato de Construtores de 1985 com 10 etapa(s) registrada(s) e 0 pontos.",
+      "sections": {
+        "context": "Integrante da classificação do Campeonato de Construtores de 1985, West Zakspeed Racing figurou entre os construtores registrados na temporada sem somar pontos no campeonato.",
+        "preparation": "A equipe registrou participação em 10 etapa(s) do calendário de 1985.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1985 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos associados à equipe na temporada de 1985 constam Jonathan Palmer, Christian Danner. No balanço oficial de equipes de 1985, encerrou na 14ª posição com 0 pontos, 0 vitória(s) e 0 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 1985",
+            "summary": "14º lugar na classificação da temporada com 0 pontos em 10 etapa(s) registrada(s)."
+          }
+        ],
+        "legacy": "Participação registrada na tabela de classificação de construtores de 1985 sem pontuação positiva."
+      },
+      "editorial_notes": "Registro em status partial (0 pontos): posição (14º), participação em 10 etapa(s) e presença na tabela de classificação de 1985 são comprovadas pelas fontes citadas; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1985 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1985/team",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1985 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1985/races",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1985 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1985/drivers",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1985 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1985-f1-world-championship/",
+          "accessed_at": "2026-12-29"
+        }
+      ]
+    },
+    "Toleman": {
+      "team_key": "Toleman",
+      "season": 1985,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Toleman Group Motorsport",
+        "base": "Witney, Reino Unido",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Toleman Group Motorsport participa do Campeonato de Construtores de 1985 com 13 etapa(s) registrada(s) e 0 pontos.",
+      "sections": {
+        "context": "Integrante da classificação do Campeonato de Construtores de 1985, Toleman Group Motorsport figurou entre os construtores registrados na temporada sem somar pontos no campeonato.",
+        "preparation": "A equipe registrou participação em 13 etapa(s) do calendário de 1985.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1985 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos associados à equipe na temporada de 1985 constam Piercarlo Ghinzani, Teo Fabi. No balanço oficial de equipes de 1985, encerrou na 15ª posição com 0 pontos, 0 vitória(s) e 0 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 1985",
+            "summary": "15º lugar na classificação da temporada com 0 pontos em 13 etapa(s) registrada(s)."
+          }
+        ],
+        "legacy": "Participação registrada na tabela de classificação de construtores de 1985 sem pontuação positiva."
+      },
+      "editorial_notes": "Registro em status partial (0 pontos): posição (15º), participação em 13 etapa(s) e presença na tabela de classificação de 1985 são comprovadas pelas fontes citadas; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1985 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1985/team",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1985 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1985/races",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1985 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1985/drivers",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1985 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1985-f1-world-championship/",
+          "accessed_at": "2026-12-29"
+        }
+      ]
+    },
+    "Spirit": {
+      "team_key": "Spirit",
+      "season": 1985,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Spirit",
+        "base": "Slough, Reino Unido",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Spirit participa do Campeonato de Construtores de 1985 com 3 etapa(s) registrada(s) e 0 pontos.",
+      "sections": {
+        "context": "Integrante da classificação do Campeonato de Construtores de 1985, Spirit figurou entre os construtores registrados na temporada sem somar pontos no campeonato.",
+        "preparation": "A equipe registrou participação em 3 etapa(s) do calendário de 1985.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1985 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos associados à equipe na temporada de 1985 constam Mauro Baldi. No balanço oficial de equipes de 1985, encerrou na 16ª posição com 0 pontos, 0 vitória(s) e 0 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 1985",
+            "summary": "16º lugar na classificação da temporada com 0 pontos em 3 etapa(s) registrada(s)."
+          }
+        ],
+        "legacy": "Participação registrada na tabela de classificação de construtores de 1985 sem pontuação positiva."
+      },
+      "editorial_notes": "Registro em status partial (0 pontos): posição (16º), participação em 3 etapa(s) e presença na tabela de classificação de 1985 são comprovadas pelas fontes citadas; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1985 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1985/team",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1985 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1985/races",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1985 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1985/drivers",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1985 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1985-f1-world-championship/",
+          "accessed_at": "2026-12-29"
+        }
+      ]
+    },
+    "Lola": {
+      "team_key": "Lola",
+      "season": 1985,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Lola",
+        "base": "Huntingdon, Reino Unido",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Lola participa do Campeonato de Construtores de 1985 com 4 etapa(s) registrada(s) e 0 pontos.",
+      "sections": {
+        "context": "Integrante da classificação do Campeonato de Construtores de 1985, Lola figurou entre os construtores registrados na temporada sem somar pontos no campeonato.",
+        "preparation": "A equipe registrou participação em 4 etapa(s) do calendário de 1985.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1985 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos associados à equipe na temporada de 1985 constam Alan Jones. No balanço oficial de equipes de 1985, encerrou na 17ª posição com 0 pontos, 0 vitória(s) e 0 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 1985",
+            "summary": "17º lugar na classificação da temporada com 0 pontos em 4 etapa(s) registrada(s)."
+          }
+        ],
+        "legacy": "Participação registrada na tabela de classificação de construtores de 1985 sem pontuação positiva."
+      },
+      "editorial_notes": "Registro em status partial (0 pontos): posição (17º), participação em 4 etapa(s) e presença na tabela de classificação de 1985 são comprovadas pelas fontes citadas; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1985 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1985/team",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1985 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1985/races",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1985 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1985/drivers",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1985 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1985-f1-world-championship/",
+          "accessed_at": "2026-12-29"
+        }
+      ]
     }
   }
 }

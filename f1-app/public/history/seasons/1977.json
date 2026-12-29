@@ -625,6 +625,370 @@
           "accessed_at": "2026-12-28"
         }
       ]
+    },
+    "March": {
+      "team_key": "March",
+      "season": 1977,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "March Engineering",
+        "base": "Bicester, Reino Unido",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "March Engineering participa do Campeonato de Construtores de 1977 com 16 etapa(s) registrada(s) e 0 pontos.",
+      "sections": {
+        "context": "Integrante da classificação do Campeonato de Construtores de 1977, March Engineering figurou entre os construtores registrados na temporada sem somar pontos no campeonato.",
+        "preparation": "A equipe registrou participação em 16 etapa(s) do calendário de 1977.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1977 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos associados à equipe na temporada de 1977 constam Patrick Nève, Alex Ribeiro, Ian Scheckter, Boy Hayje. No balanço oficial de equipes de 1977, encerrou na 13ª posição com 0 pontos, 0 vitória(s) e 0 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 1977",
+            "summary": "13º lugar na classificação da temporada com 0 pontos em 16 etapa(s) registrada(s)."
+          }
+        ],
+        "legacy": "Participação registrada na tabela de classificação de construtores de 1977 sem pontuação positiva."
+      },
+      "editorial_notes": "Registro em status partial (0 pontos): posição (13º), participação em 16 etapa(s) e presença na tabela de classificação de 1977 são comprovadas pelas fontes citadas; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1977 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1977/team",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1977 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1977/races",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1977 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1977/drivers",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1977 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1977-f1-world-championship/",
+          "accessed_at": "2026-12-29"
+        }
+      ]
+    },
+    "Hesketh": {
+      "team_key": "Hesketh",
+      "season": 1977,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Hesketh Racing",
+        "base": "Aguardando ficha técnica primária acessível",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Hesketh Racing participa do Campeonato de Construtores de 1977 com 12 etapa(s) registrada(s) e 0 pontos.",
+      "sections": {
+        "context": "Integrante da classificação do Campeonato de Construtores de 1977, Hesketh Racing figurou entre os construtores registrados na temporada sem somar pontos no campeonato.",
+        "preparation": "A equipe registrou participação em 12 etapa(s) do calendário de 1977.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1977 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos associados à equipe na temporada de 1977 constam Rupert Keegan, Harald Ertl, Ian Ashley, Hector Rebaque. No balanço oficial de equipes de 1977, encerrou na 14ª posição com 0 pontos, 0 vitória(s) e 0 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 1977",
+            "summary": "14º lugar na classificação da temporada com 0 pontos em 12 etapa(s) registrada(s)."
+          }
+        ],
+        "legacy": "Participação registrada na tabela de classificação de construtores de 1977 sem pontuação positiva."
+      },
+      "editorial_notes": "Registro em status partial (0 pontos): posição (14º), participação em 12 etapa(s) e presença na tabela de classificação de 1977 são comprovadas pelas fontes citadas; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1977 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1977/team",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1977 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1977/races",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1977 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1977/drivers",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1977 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1977-f1-world-championship/",
+          "accessed_at": "2026-12-29"
+        }
+      ]
+    },
+    "Kojima": {
+      "team_key": "Kojima",
+      "season": 1977,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Kojima",
+        "base": "Aguardando ficha técnica primária acessível",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Kojima participa do Campeonato de Construtores de 1977 com 1 etapa(s) registrada(s) e 0 pontos.",
+      "sections": {
+        "context": "Integrante da classificação do Campeonato de Construtores de 1977, Kojima figurou entre os construtores registrados na temporada sem somar pontos no campeonato.",
+        "preparation": "A equipe registrou participação em 1 etapa(s) do calendário de 1977.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1977 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos associados à equipe na temporada de 1977 constam Kazuyoshi Hoshino, Noritake Takahara. No balanço oficial de equipes de 1977, encerrou na 15ª posição com 0 pontos, 0 vitória(s) e 0 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 1977",
+            "summary": "15º lugar na classificação da temporada com 0 pontos em 1 etapa(s) registrada(s)."
+          }
+        ],
+        "legacy": "Participação registrada na tabela de classificação de construtores de 1977 sem pontuação positiva."
+      },
+      "editorial_notes": "Registro em status partial (0 pontos): posição (15º), participação em 1 etapa(s) e presença na tabela de classificação de 1977 são comprovadas pelas fontes citadas; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1977 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1977/team",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1977 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1977/races",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1977 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1977/drivers",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1977 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1977-f1-world-championship/",
+          "accessed_at": "2026-12-29"
+        }
+      ]
+    },
+    "LEC": {
+      "team_key": "LEC",
+      "season": 1977,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "LEC",
+        "base": "Aguardando ficha técnica primária acessível",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "LEC participa do Campeonato de Construtores de 1977 com 3 etapa(s) registrada(s) e 0 pontos.",
+      "sections": {
+        "context": "Integrante da classificação do Campeonato de Construtores de 1977, LEC figurou entre os construtores registrados na temporada sem somar pontos no campeonato.",
+        "preparation": "A equipe registrou participação em 3 etapa(s) do calendário de 1977.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1977 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos associados à equipe na temporada de 1977 constam David Purley. No balanço oficial de equipes de 1977, encerrou na 16ª posição com 0 pontos, 0 vitória(s) e 0 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 1977",
+            "summary": "16º lugar na classificação da temporada com 0 pontos em 3 etapa(s) registrada(s)."
+          }
+        ],
+        "legacy": "Participação registrada na tabela de classificação de construtores de 1977 sem pontuação positiva."
+      },
+      "editorial_notes": "Registro em status partial (0 pontos): posição (16º), participação em 3 etapa(s) e presença na tabela de classificação de 1977 são comprovadas pelas fontes citadas; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1977 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1977/team",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1977 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1977/races",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1977 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1977/drivers",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1977 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1977-f1-world-championship/",
+          "accessed_at": "2026-12-29"
+        }
+      ]
+    },
+    "Boro": {
+      "team_key": "Boro",
+      "season": 1977,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Boro",
+        "base": "Aguardando ficha técnica primária acessível",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Boro participa do Campeonato de Construtores de 1977 com 1 etapa(s) registrada(s) e 0 pontos.",
+      "sections": {
+        "context": "Integrante da classificação do Campeonato de Construtores de 1977, Boro figurou entre os construtores registrados na temporada sem somar pontos no campeonato.",
+        "preparation": "A equipe registrou participação em 1 etapa(s) do calendário de 1977.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1977 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos associados à equipe na temporada de 1977 constam Brian Henton. No balanço oficial de equipes de 1977, encerrou na 17ª posição com 0 pontos, 0 vitória(s) e 0 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 1977",
+            "summary": "17º lugar na classificação da temporada com 0 pontos em 1 etapa(s) registrada(s)."
+          }
+        ],
+        "legacy": "Participação registrada na tabela de classificação de construtores de 1977 sem pontuação positiva."
+      },
+      "editorial_notes": "Registro em status partial (0 pontos): posição (17º), participação em 1 etapa(s) e presença na tabela de classificação de 1977 são comprovadas pelas fontes citadas; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1977 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1977/team",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1977 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1977/races",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1977 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1977/drivers",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1977 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1977-f1-world-championship/",
+          "accessed_at": "2026-12-29"
+        }
+      ]
+    },
+    "Renault": {
+      "team_key": "Renault",
+      "season": 1977,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Equipe Renault Elf",
+        "base": "Enstone, França",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Equipe Renault Elf participa do Campeonato de Construtores de 1977 com 4 etapa(s) registrada(s) e 0 pontos.",
+      "sections": {
+        "context": "Integrante da classificação do Campeonato de Construtores de 1977, Equipe Renault Elf figurou entre os construtores registrados na temporada sem somar pontos no campeonato.",
+        "preparation": "A equipe registrou participação em 4 etapa(s) do calendário de 1977.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1977 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos associados à equipe na temporada de 1977 constam Jean-Pierre Jabouille. No balanço oficial de equipes de 1977, encerrou na 18ª posição com 0 pontos, 0 vitória(s) e 0 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 1977",
+            "summary": "18º lugar na classificação da temporada com 0 pontos em 4 etapa(s) registrada(s)."
+          }
+        ],
+        "legacy": "Participação registrada na tabela de classificação de construtores de 1977 sem pontuação positiva."
+      },
+      "editorial_notes": "Registro em status partial (0 pontos): posição (18º), participação em 4 etapa(s) e presença na tabela de classificação de 1977 são comprovadas pelas fontes citadas; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1977 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1977/team",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1977 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1977/races",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1977 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1977/drivers",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1977 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1977-f1-world-championship/",
+          "accessed_at": "2026-12-29"
+        }
+      ]
+    },
+    "BRM": {
+      "team_key": "BRM",
+      "season": 1977,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Stanley BRM",
+        "base": "Aguardando ficha técnica primária acessível",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Stanley BRM participa do Campeonato de Construtores de 1977 com 2 etapa(s) registrada(s) e 0 pontos.",
+      "sections": {
+        "context": "Integrante da classificação do Campeonato de Construtores de 1977, Stanley BRM figurou entre os construtores registrados na temporada sem somar pontos no campeonato.",
+        "preparation": "A equipe registrou participação em 2 etapa(s) do calendário de 1977.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1977 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Os registros detalhados de pilotos inscritos por etapa aguardam vinculação documental primária. No balanço oficial de equipes de 1977, encerrou na 19ª posição com 0 pontos, 0 vitória(s) e 0 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 1977",
+            "summary": "19º lugar na classificação da temporada com 0 pontos em 2 etapa(s) registrada(s)."
+          }
+        ],
+        "legacy": "Participação registrada na tabela de classificação de construtores de 1977 sem pontuação positiva."
+      },
+      "editorial_notes": "Registro em status partial (0 pontos): posição (19º), participação em 2 etapa(s) e presença na tabela de classificação de 1977 são comprovadas pelas fontes citadas; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1977 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1977/team",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1977 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1977/races",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1977 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1977/drivers",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1977 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1977-f1-world-championship/",
+          "accessed_at": "2026-12-29"
+        }
+      ]
     }
   }
 }

@@ -677,6 +677,318 @@
           "accessed_at": "2026-12-28"
         }
       ]
+    },
+    "Hesketh": {
+      "team_key": "Hesketh",
+      "season": 1976,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Hesketh Racing",
+        "base": "Aguardando ficha técnica primária acessível",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Hesketh Racing participa do Campeonato de Construtores de 1976 com 12 etapa(s) registrada(s) e 0 pontos.",
+      "sections": {
+        "context": "Integrante da classificação do Campeonato de Construtores de 1976, Hesketh Racing figurou entre os construtores registrados na temporada sem somar pontos no campeonato.",
+        "preparation": "A equipe registrou participação em 12 etapa(s) do calendário de 1976.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1976 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos associados à equipe na temporada de 1976 constam Harald Ertl, Alex Ribeiro, Guy Edwards. No balanço oficial de equipes de 1976, encerrou na 14ª posição com 0 pontos, 0 vitória(s) e 0 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 1976",
+            "summary": "14º lugar na classificação da temporada com 0 pontos em 12 etapa(s) registrada(s)."
+          }
+        ],
+        "legacy": "Participação registrada na tabela de classificação de construtores de 1976 sem pontuação positiva."
+      },
+      "editorial_notes": "Registro em status partial (0 pontos): posição (14º), participação em 12 etapa(s) e presença na tabela de classificação de 1976 são comprovadas pelas fontes citadas; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1976 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1976/team",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1976 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1976/races",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1976 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1976/drivers",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1976 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1976-f1-world-championship/",
+          "accessed_at": "2026-12-29"
+        }
+      ]
+    },
+    "Wolf": {
+      "team_key": "Wolf",
+      "season": 1976,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Wolf",
+        "base": "Aguardando ficha técnica primária acessível",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Wolf participa do Campeonato de Construtores de 1976 com 14 etapa(s) registrada(s) e 0 pontos.",
+      "sections": {
+        "context": "Integrante da classificação do Campeonato de Construtores de 1976, Wolf figurou entre os construtores registrados na temporada sem somar pontos no campeonato.",
+        "preparation": "A equipe registrou participação em 14 etapa(s) do calendário de 1976.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1976 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos associados à equipe na temporada de 1976 constam Chris Amon, Arturo Merzario, Michel Leclère, Hans Binder, Warwick Brown. No balanço oficial de equipes de 1976, encerrou na 15ª posição com 0 pontos, 0 vitória(s) e 0 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 1976",
+            "summary": "15º lugar na classificação da temporada com 0 pontos em 14 etapa(s) registrada(s)."
+          }
+        ],
+        "legacy": "Participação registrada na tabela de classificação de construtores de 1976 sem pontuação positiva."
+      },
+      "editorial_notes": "Registro em status partial (0 pontos): posição (15º), participação em 14 etapa(s) e presença na tabela de classificação de 1976 são comprovadas pelas fontes citadas; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1976 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1976/team",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1976 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1976/races",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1976 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1976/drivers",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1976 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1976-f1-world-championship/",
+          "accessed_at": "2026-12-29"
+        }
+      ]
+    },
+    "Boro": {
+      "team_key": "Boro",
+      "season": 1976,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Boro",
+        "base": "Aguardando ficha técnica primária acessível",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Boro participa do Campeonato de Construtores de 1976 com 5 etapa(s) registrada(s) e 0 pontos.",
+      "sections": {
+        "context": "Integrante da classificação do Campeonato de Construtores de 1976, Boro figurou entre os construtores registrados na temporada sem somar pontos no campeonato.",
+        "preparation": "A equipe registrou participação em 5 etapa(s) do calendário de 1976.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1976 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Os registros detalhados de pilotos inscritos por etapa aguardam vinculação documental primária. No balanço oficial de equipes de 1976, encerrou na 16ª posição com 0 pontos, 0 vitória(s) e 0 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 1976",
+            "summary": "16º lugar na classificação da temporada com 0 pontos em 5 etapa(s) registrada(s)."
+          }
+        ],
+        "legacy": "Participação registrada na tabela de classificação de construtores de 1976 sem pontuação positiva."
+      },
+      "editorial_notes": "Registro em status partial (0 pontos): posição (16º), participação em 5 etapa(s) e presença na tabela de classificação de 1976 são comprovadas pelas fontes citadas; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1976 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1976/team",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1976 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1976/races",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1976 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1976/drivers",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1976 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1976-f1-world-championship/",
+          "accessed_at": "2026-12-29"
+        }
+      ]
+    },
+    "Williams": {
+      "team_key": "Williams",
+      "season": 1976,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Frank Williams Racing Cars",
+        "base": "Grove, Reino Unido",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Frank Williams Racing Cars participa do Campeonato de Construtores de 1976 com 1 etapa(s) registrada(s) e 0 pontos.",
+      "sections": {
+        "context": "Integrante da classificação do Campeonato de Construtores de 1976, Frank Williams Racing Cars figurou entre os construtores registrados na temporada sem somar pontos no campeonato.",
+        "preparation": "A equipe registrou participação em 1 etapa(s) do calendário de 1976.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1976 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos associados à equipe na temporada de 1976 constam Renzo Zorzi. No balanço oficial de equipes de 1976, encerrou na 17ª posição com 0 pontos, 0 vitória(s) e 0 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 1976",
+            "summary": "17º lugar na classificação da temporada com 0 pontos em 1 etapa(s) registrada(s)."
+          }
+        ],
+        "legacy": "Participação registrada na tabela de classificação de construtores de 1976 sem pontuação positiva."
+      },
+      "editorial_notes": "Registro em status partial (0 pontos): posição (17º), participação em 1 etapa(s) e presença na tabela de classificação de 1976 são comprovadas pelas fontes citadas; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1976 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1976/team",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1976 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1976/races",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1976 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1976/drivers",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1976 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1976-f1-world-championship/",
+          "accessed_at": "2026-12-29"
+        }
+      ]
+    },
+    "Kojima": {
+      "team_key": "Kojima",
+      "season": 1976,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Kojima",
+        "base": "Aguardando ficha técnica primária acessível",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Kojima participa do Campeonato de Construtores de 1976 com 1 etapa(s) registrada(s) e 0 pontos.",
+      "sections": {
+        "context": "Integrante da classificação do Campeonato de Construtores de 1976, Kojima figurou entre os construtores registrados na temporada sem somar pontos no campeonato.",
+        "preparation": "A equipe registrou participação em 1 etapa(s) do calendário de 1976.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1976 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos associados à equipe na temporada de 1976 constam Masahiro Hasemi. No balanço oficial de equipes de 1976, encerrou na 18ª posição com 0 pontos, 0 vitória(s) e 0 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 1976",
+            "summary": "18º lugar na classificação da temporada com 0 pontos em 1 etapa(s) registrada(s)."
+          }
+        ],
+        "legacy": "Participação registrada na tabela de classificação de construtores de 1976 sem pontuação positiva."
+      },
+      "editorial_notes": "Registro em status partial (0 pontos): posição (18º), participação em 1 etapa(s) e presença na tabela de classificação de 1976 são comprovadas pelas fontes citadas; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1976 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1976/team",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1976 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1976/races",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1976 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1976/drivers",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1976 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1976-f1-world-championship/",
+          "accessed_at": "2026-12-29"
+        }
+      ]
+    },
+    "BRM": {
+      "team_key": "BRM",
+      "season": 1976,
+      "status": "partial",
+      "identity_override": {
+        "official_name": "Stanley BRM",
+        "base": "Aguardando ficha técnica primária acessível",
+        "engine": "Aguardando ficha técnica primária acessível"
+      },
+      "headline": "Stanley BRM participa do Campeonato de Construtores de 1976 com 1 etapa(s) registrada(s) e 0 pontos.",
+      "sections": {
+        "context": "Integrante da classificação do Campeonato de Construtores de 1976, Stanley BRM figurou entre os construtores registrados na temporada sem somar pontos no campeonato.",
+        "preparation": "A equipe registrou participação em 1 etapa(s) do calendário de 1976.",
+        "technical": "As especificações detalhadas de chassi, motorização e projetistas da campanha de 1976 aguardam vinculação a ficha técnica primária acessível.",
+        "drivers_and_episodes": "Entre os pilotos associados à equipe na temporada de 1976 constam Ian Ashley. No balanço oficial de equipes de 1976, encerrou na 19ª posição com 0 pontos, 0 vitória(s) e 0 pódio(s).",
+        "campaign_highlights": [
+          {
+            "gp": "Campeonato de Construtores de 1976",
+            "summary": "19º lugar na classificação da temporada com 0 pontos em 1 etapa(s) registrada(s)."
+          }
+        ],
+        "legacy": "Participação registrada na tabela de classificação de construtores de 1976 sem pontuação positiva."
+      },
+      "editorial_notes": "Registro em status partial (0 pontos): posição (19º), participação em 1 etapa(s) e presença na tabela de classificação de 1976 são comprovadas pelas fontes citadas; especificações de chassi, motor, projetistas e chefia aguardam documentação técnica primária acessível. Fotografias aguardam licença.",
+      "photos": [],
+      "sources": [
+        {
+          "title": "1976 Constructor Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1976/team",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1976 Race Results",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1976/races",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1976 Driver Standings",
+          "publisher": "Formula 1 Official",
+          "url": "https://www.formula1.com/en/results/1976/drivers",
+          "accessed_at": "2026-12-29"
+        },
+        {
+          "title": "1976 F1 World Championship",
+          "publisher": "Motor Sport Magazine Database",
+          "url": "https://www.motorsportmagazine.com/database/championships/1976-f1-world-championship/",
+          "accessed_at": "2026-12-29"
+        }
+      ]
     }
   }
 }
