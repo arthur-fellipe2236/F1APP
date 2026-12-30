@@ -9,6 +9,11 @@ GET /api/v1/media/proxy?url=<origem>&w=<largura>
 
 import hashlib
 import io
+import os
+from pathlib import Path
+import tempfile
+import threading
+import time
 from urllib.parse import urlparse
 
 import requests
@@ -29,18 +34,108 @@ ALLOWED_HOSTS = (
     "res.cloudinary.com",
     "images.ctfassets.net",
 )
-USER_AGENT = "Mozilla/5.0 (compatible; f1-api/1.0; media-proxy)"
+WIKIMEDIA_HOSTS = ("upload.wikimedia.org", "thumb.wikimedia.org")
+USER_AGENT = (
+    "F1APP-MediaProxy/1.0 "
+    "(https://github.com/arthur-fellipe2236/F1APP; chinapegasus@hotmail.com)"
+)
 CACHE_TTL = 30 * 24 * 3600
+MAX_RETRIES_429 = 3
+BASE_BACKOFF_SECONDS = 0.5
+MAX_BACKOFF_SECONDS = 3.0
+WIKIMEDIA_MIN_INTERVAL_SECONDS = 0.15
 
 _image_cache = {}
+_image_cache_lock = threading.Lock()
+_inflight_events: dict[str, threading.Event] = {}
+_inflight_lock = threading.Lock()
+_wikimedia_rate_lock = threading.Lock()
+_wikimedia_last_request_ts = 0.0
+
+
+def _disk_cache_dir() -> Path:
+    configured = os.environ.get("MEDIA_CACHE_DIR", "").strip()
+    base = Path(configured) if configured else (Path(tempfile.gettempdir()) / "f1api_media_cache")
+    base.mkdir(parents=True, exist_ok=True)
+    return base
+
+
+def _read_disk_cache(key: str) -> bytes | None:
+    path = _disk_cache_dir() / f"{key}.webp"
+    try:
+        if not path.is_file():
+            return None
+        age = time.time() - path.stat().st_mtime
+        if age > CACHE_TTL:
+            path.unlink(missing_ok=True)
+            return None
+        return path.read_bytes()
+    except OSError:
+        return None
+
+
+def _write_disk_cache(key: str, data: bytes) -> None:
+    path = _disk_cache_dir() / f"{key}.webp"
+    tmp_path = _disk_cache_dir() / f"{key}.{threading.get_ident()}.tmp"
+    try:
+        tmp_path.write_bytes(data)
+        tmp_path.replace(path)
+    except OSError:
+        tmp_path.unlink(missing_ok=True)
+
+
+def _is_wikimedia_host(hostname: str | None) -> bool:
+    return bool(hostname and hostname.lower() in WIKIMEDIA_HOSTS)
+
+
+def _pace_wikimedia_request() -> None:
+    global _wikimedia_last_request_ts
+    with _wikimedia_rate_lock:
+        now = time.monotonic()
+        elapsed = now - _wikimedia_last_request_ts
+        if elapsed < WIKIMEDIA_MIN_INTERVAL_SECONDS:
+            time.sleep(WIKIMEDIA_MIN_INTERVAL_SECONDS - elapsed)
+        _wikimedia_last_request_ts = time.monotonic()
+
+
+def _retry_delay(response: requests.Response, attempt: int) -> float:
+    retry_after = response.headers.get("Retry-After")
+    if retry_after:
+        try:
+            parsed = float(retry_after)
+            if parsed > 0:
+                return min(parsed, MAX_BACKOFF_SECONDS)
+        except ValueError:
+            pass
+    return min(BASE_BACKOFF_SECONDS * (2**attempt), MAX_BACKOFF_SECONDS)
+
+
+def _fetch_upstream(url: str) -> requests.Response:
+    hostname = urlparse(url).hostname
+    is_wikimedia = _is_wikimedia_host(hostname)
+    last_status = 502
+
+    for attempt in range(MAX_RETRIES_429 + 1):
+        if is_wikimedia:
+            _pace_wikimedia_request()
+        response = requests.get(
+            url, headers={"User-Agent": USER_AGENT}, timeout=30
+        )
+        last_status = response.status_code
+        if response.status_code == 200:
+            return response
+        if response.status_code in (429, 503):
+            if attempt < MAX_RETRIES_429:
+                time.sleep(_retry_delay(response, attempt))
+                continue
+            raise ApiError("origem da midia limitou requisicoes", 429)
+        raise ApiError("origem da midia indisponivel", 502)
+
+    raise ApiError("origem da midia limitou requisicoes", 429 if last_status == 429 else 502)
 
 
 def _optimized_bytes(url, width):
-    response = requests.get(
-        url, headers={"User-Agent": USER_AGENT}, timeout=30
-    )
-    if response.status_code != 200:
-        raise ApiError("origem da midia indisponivel", 502)
+    response = _fetch_upstream(url)
     image = Image.open(io.BytesIO(response.content))
     if image.width > width:
         height = max(1, round(image.height * width / image.width))
@@ -107,27 +202,69 @@ def media_proxy():
     if redis_hit:
         return redirect(redis_hit, code=302)
 
-    if key in _image_cache:
-        stored_url, data = _image_cache[key]
+    with _image_cache_lock:
+        mem_hit = _image_cache.get(key)
+    if mem_hit is not None:
+        stored_url, data = mem_hit
     else:
-        try:
-            data = _optimized_bytes(url, width)
-        except (ApiError, OSError, requests.RequestException):
-            return redirect(url, code=302)
-        stored_url = None
-        if blob.enabled():
-            try:
-                stored_url = blob.upload_public(
-                    f"media/{key}.webp", data, "image/webp"
-                )
-            except requests.RequestException:
-                stored_url = None
-        if stored_url:
-            cache.set(f"media:{key}", stored_url, CACHE_TTL)
+        disk_hit = _read_disk_cache(key)
+        if disk_hit is not None:
+            stored_url, data = None, disk_hit
+            with _image_cache_lock:
+                _image_cache[key] = (stored_url, data)
         else:
-            _image_cache[key] = (stored_url, data)
-            if len(_image_cache) > 100:
-                _image_cache.pop(next(iter(_image_cache)))
+            # Singleflight: evita fetches duplicados em rajada para o mesmo asset
+            with _inflight_lock:
+                event = _inflight_events.get(key)
+                is_owner = event is None
+                if is_owner:
+                    event = threading.Event()
+                    _inflight_events[key] = event
+
+            if not is_owner:
+                event.wait(timeout=35)
+                with _image_cache_lock:
+                    mem_after = _image_cache.get(key)
+                if mem_after is not None:
+                    stored_url, data = mem_after
+                else:
+                    disk_after = _read_disk_cache(key)
+                    if disk_after is None:
+                        raise ApiError("origem da midia temporariamente indisponivel", 503)
+                    stored_url, data = None, disk_after
+            else:
+                try:
+                    try:
+                        data = _optimized_bytes(url, width)
+                    except ApiError as exc:
+                        if exc.status_code == 429 or _is_wikimedia_host(parsed.hostname):
+                            raise
+                        return redirect(url, code=302)
+                    except (OSError, requests.RequestException):
+                        if _is_wikimedia_host(parsed.hostname):
+                            raise ApiError("origem da midia temporariamente indisponivel", 503)
+                        return redirect(url, code=302)
+
+                    _write_disk_cache(key, data)
+                    stored_url = None
+                    if blob.enabled():
+                        try:
+                            stored_url = blob.upload_public(
+                                f"media/{key}.webp", data, "image/webp"
+                            )
+                        except requests.RequestException:
+                            stored_url = None
+                    if stored_url:
+                        cache.set(f"media:{key}", stored_url, CACHE_TTL)
+                    else:
+                        with _image_cache_lock:
+                            _image_cache[key] = (stored_url, data)
+                            if len(_image_cache) > 100:
+                                _image_cache.pop(next(iter(_image_cache)))
+                finally:
+                    with _inflight_lock:
+                        _inflight_events.pop(key, None)
+                    event.set()
 
     if stored_url:
         return redirect(stored_url, code=302)

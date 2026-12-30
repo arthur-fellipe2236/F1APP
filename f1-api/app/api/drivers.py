@@ -248,16 +248,39 @@ def list_drivers():
             if (season == 2027 and series == "f1")
             else None
         )
+        driver_teams = {}
+        drivers_by_id = {}
+        for row in result["data"]:
+            d_id = row["id"]
+            if season in (2026, 2027) and series == "f1":
+                d = db.session.get(Driver, d_id)
+                drivers_by_id[d_id] = d
+                is_camara_2027 = (
+                    season == 2027
+                    and haas_team_2027 is not None
+                    and d is not None
+                    and (d.id == 826 or (d.last_name or "").lower() in ("camara", "câmara"))
+                )
+                if is_camara_2027:
+                    driver_teams[d_id] = haas_team_2027.name
+                elif d and d.team:
+                    driver_teams[d_id] = d.team.name
+            else:
+                _, t_name = team_by_driver.get(d_id, (None, None))
+                if t_name:
+                    driver_teams[d_id] = t_name
+
         resolved_photos = resolve_driver_season_photos(
             [(row["id"], row.get("name", ""), row.get("headshot_url")) for row in result["data"]],
             season,
             series=series,
+            driver_teams=driver_teams,
         )
         for row in result["data"]:
             if row["id"] in resolved_photos:
                 row["headshot_url"] = resolved_photos[row["id"]]
             if season in (2026, 2027) and series == "f1":
-                d = db.session.get(Driver, row["id"])
+                d = drivers_by_id.get(row["id"])
                 is_camara_2027 = (
                     season == 2027
                     and haas_team_2027 is not None
@@ -509,10 +532,29 @@ def get_driver_stats(driver_id):
     ).filter(RaceResult.driver_id == driver_id, RaceResult.status != 'Dummy').first()
 
     driver_payload = driver.to_dict()
+    driver_teams = {}
+    if season is not None:
+        from ..models import Race, Team
+        if season in (2026, 2027) and (driver.series or 'f1') == 'f1':
+            if driver.team:
+                driver_teams[driver.id] = driver.team.name
+        else:
+            latest_team_row = (
+                db.session.query(Team.name)
+                .join(RaceResult, RaceResult.team_id == Team.id)
+                .join(Race, RaceResult.race_id == Race.id)
+                .filter(RaceResult.driver_id == driver_id, Race.season == season)
+                .order_by(Race.round.desc(), RaceResult.id.desc())
+                .first()
+            )
+            if latest_team_row and latest_team_row[0]:
+                driver_teams[driver.id] = latest_team_row[0]
+
     resolved_photos = resolve_driver_season_photos(
         [(driver.id, driver.full_name, driver.headshot_url)],
         season,
         series=driver.series or 'f1',
+        driver_teams=driver_teams or None,
     )
     driver_payload['headshot_url'] = resolved_photos.get(driver.id, driver.headshot_url)
 
