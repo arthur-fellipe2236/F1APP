@@ -298,3 +298,66 @@ def cron_sync_results():
             fencing_token=audit_fencing_token,
             error_summary=audit_error_summary,
         )
+
+
+@bp.get("/cron/sync-season-rosters")
+def cron_sync_season_rosters():
+    """Orquestra coleta e validação diária de elencos por temporada (F1, F2, F3)."""
+    import hmac
+    import os
+    import time
+    from datetime import datetime, timezone
+    from ..cron_audit import record_cron_execution
+    from ..roster_collection import run_season_roster_sync
+
+    auth_header = request.headers.get("Authorization", "")
+    expected_secret = os.environ.get("CRON_SECRET", "")
+
+    if expected_secret:
+        expected_header = f"Bearer {expected_secret}"
+        if not hmac.compare_digest(auth_header, expected_header):
+            return jsonify({"error": "Unauthorized"}), 401
+    elif not current_app.config.get("TESTING"):
+        return jsonify({"error": "Unauthorized"}), 401
+
+    season = parse_int(request.args.get("season"), "season")
+    force = request.args.get("force", "").lower() in {"1", "true", "yes"}
+    series_raw = (request.args.get("series") or "").strip().lower()
+    series_list = ("f1", "f2", "f3")
+    if series_raw:
+        requested = tuple(s.strip() for s in series_raw.split(",") if s.strip())
+        invalid = [s for s in requested if s not in {"f1", "f2", "f3"}]
+        if not requested or invalid:
+            return jsonify({"error": "Invalid series parameter"}), 400
+        series_list = requested
+
+    started_at = time.monotonic()
+    executed_at = datetime.now(timezone.utc)
+    audit_status = "completed"
+    audit_error = None
+
+    try:
+        summary = run_season_roster_sync(
+            season=season,
+            series_list=series_list,
+            force=force,
+            auto_publish=True,
+            max_total_seconds=45.0,
+        )
+        results = summary.get("results") or {}
+        if any((r or {}).get("status") in {"error", "unavailable", "rejected"} for r in results.values()):
+            audit_status = "partial_or_degraded"
+        return jsonify({"status": "ok", **summary}), 200
+    except Exception as exc:
+        audit_status = "failed"
+        audit_error = f"{type(exc).__name__}: {exc}"
+        db.session.rollback()
+        return jsonify({"status": "error", "message": "Falha interna na orquestração de elencos."}), 500
+    finally:
+        duration_ms = int((time.monotonic() - started_at) * 1000)
+        record_cron_execution(
+            status=f"rosters:{audit_status}",
+            duration_ms=duration_ms,
+            executed_at=executed_at,
+            error_summary=audit_error,
+        )

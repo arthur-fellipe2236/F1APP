@@ -270,6 +270,10 @@ export function RacesPage() {
 
       {races.error ? (
         <ErrorState message={races.error} onRetry={races.reload} />
+      ) : !races.loading && displayData.length === 0 && seasonParam ? (
+        <div className="border border-border/70 bg-card p-8 text-center text-sm text-muted-foreground">
+          Calendário oficial desta temporada ainda não publicado.
+        </div>
       ) : (
         <VirtualDataTable
           columns={columns}

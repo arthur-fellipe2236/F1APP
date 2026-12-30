@@ -8,6 +8,9 @@ export interface Meta {
   championship_total?: number
   completed_races?: number
   pending_results?: boolean
+  roster_status?: string | null
+  roster_message?: string | null
+  roster_source?: string | null
 }
 
 export interface Paginated<T> {

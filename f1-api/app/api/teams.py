@@ -2,6 +2,12 @@ from flask import Blueprint, jsonify, request
 
 from ..extensions import db
 from ..models import Race, RaceResult, Team
+from ..roster_collection.consumption import (
+    get_published_roster_snapshot,
+    get_roster_availability_state,
+    is_pending_f1_season_without_results,
+    serialize_published_teams,
+)
 from ..sync import TEAM_ENGINES_BY_SEASON
 from .admin import admin_required
 from .helpers import (
@@ -70,6 +76,27 @@ def list_teams():
     series = series_param.lower() if series_param else None
     season = parse_season_arg()
 
+    if series in ("f1", "f2", "f3") and season is not None:
+        published_snap = get_published_roster_snapshot(series, season)
+        if published_snap is not None:
+            page, per_page = pagination_args()
+            items = serialize_published_teams(published_snap)
+            total = len(items)
+            pages = (total + per_page - 1) // per_page if total > 0 else 0
+            start = (page - 1) * per_page
+            end = start + per_page
+            return jsonify({
+                "data": items[start:end],
+                "meta": {
+                    "page": page,
+                    "per_page": per_page,
+                    "total": total,
+                    "pages": pages,
+                    "roster_status": "published",
+                    "roster_source": published_snap.source,
+                },
+            })
+
     if series in ("f2", "f3"):
         page, per_page = pagination_args()
         items = _get_f2_f3_teams(series, season=season)
@@ -77,15 +104,29 @@ def list_teams():
         pages = (total + per_page - 1) // per_page if total > 0 else 0
         start = (page - 1) * per_page
         end = start + per_page
+        meta = {
+            "page": page,
+            "per_page": per_page,
+            "total": total,
+            "pages": pages,
+        }
+        if season is not None and total == 0:
+            meta.update(get_roster_availability_state(series, season))
         return jsonify({
             "data": items[start:end],
-            "meta": {
-                "page": page,
-                "per_page": per_page,
-                "total": total,
-                "pages": pages,
-            }
+            "meta": meta,
         })
+
+    if series == "f1" and season is not None and is_pending_f1_season_without_results(season):
+        page, per_page = pagination_args()
+        meta = {
+            "page": page,
+            "per_page": per_page,
+            "total": 0,
+            "pages": 0,
+            **get_roster_availability_state("f1", season),
+        }
+        return jsonify({"data": [], "meta": meta})
 
     query = Team.query
     if series:

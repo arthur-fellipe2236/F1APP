@@ -199,24 +199,18 @@ def test_2026_ocon_camara_and_full_2027_grid_haas_only_camara(client, app):
     assert "2026haasestoco01right.webp" in st_ids[27]["headshot_url"]
     assert st_ids[826]["headshot_url"] is None
 
-    # 2027 grid completo: 20 pilotos das demais equipes + Rafael Camara (21 no total), sem Ocon
+    # 2027 sem snapshot publicado nem resultados retorna estado pendente explicito (sem vazar grid de 2026)
     resp_2027 = client.get("/api/v1/drivers?series=f1&season=2027&per_page=50")
     assert resp_2027.status_code == 200
-    data_2027 = resp_2027.get_json()["data"]
-    ids_2027 = {d["id"] for d in data_2027}
-    expected_non_haas = {34, 39, 36, 238, 13, 46, 32, 1, 35, 9, 20, 29, 31, 49, 236, 47, 45, 48, 237, 18}
-    assert expected_non_haas.issubset(ids_2027)
-    assert 826 in ids_2027
-    assert 27 not in ids_2027
-    assert 43 not in ids_2027
-    assert len(ids_2027) == 21
+    body_2027 = resp_2027.get_json()
+    assert body_2027["data"] == []
+    assert body_2027["meta"]["roster_status"] == "pending"
 
     resp_2027_haas = client.get(f"/api/v1/drivers?series=f1&season=2027&team_id={haas_id}&per_page=50")
     assert resp_2027_haas.status_code == 200
-    haas_2027 = resp_2027_haas.get_json()["data"]
-    assert len(haas_2027) == 1
-    assert haas_2027[0]["id"] == 826
-    assert haas_2027[0]["headshot_url"] is None
+    body_2027_haas = resp_2027_haas.get_json()
+    assert body_2027_haas["data"] == []
+    assert body_2027_haas["meta"]["roster_status"] == "pending"
 
 
 def test_2026_replaces_14_thumbnail_urls_with_official_highres_portraits(client, app):

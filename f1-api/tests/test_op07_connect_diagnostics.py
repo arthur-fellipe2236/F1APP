@@ -61,7 +61,7 @@ class TestOp07ConnectDiagnostics(unittest.TestCase):
         raw = WORKFLOW_PATH.read_text(encoding="utf-8").replace("\r\n", "\n")
         for step_name in (
             "Pre-Upgrade Remote Drift Check",
-            "Execute Alembic Migration (flask db upgrade e4f9b2c8a170)",
+            "Execute Alembic Migration (flask db upgrade c9e3f5b2d410)",
             "Post-validation — Migration Integrity Check",
         ):
             self.assertIn(f"- name: {step_name}", raw)
@@ -269,7 +269,7 @@ class TestOp07ConnectDiagnostics(unittest.TestCase):
 
         gated_steps = (
             "Pre-Upgrade Remote Drift Check",
-            "Execute Alembic Migration (flask db upgrade e4f9b2c8a170)",
+            "Execute Alembic Migration (flask db upgrade c9e3f5b2d410)",
             "Post-validation — Migration Integrity Check",
         )
         for step_name in gated_steps:

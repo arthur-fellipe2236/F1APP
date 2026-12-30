@@ -134,7 +134,7 @@ jobs:
       - name: Deploy Ephemeral Migration Guard Module to Runner Temp
         env:
           TARGET_DIR: ${{ runner.temp }}
-          EXPECTED_GUARD_SHA: "dcb971d5a1a06d8d16adbb2f84bf031f04512a417ee89de495f95cf7c45207a2"
+          EXPECTED_GUARD_SHA: "d159eeb0db5f7661bc68cf25322990d62f27bf6f4b48c40a972a628315fefe4b"
         run: |
           umask 077
           cat << 'EOF' > "$TARGET_DIR/db_migration_guard.py"
@@ -308,7 +308,8 @@ jobs:
               }
               return engine, meta
 
-          def run_catalog_audit(engine: Engine, expected_revision: str, stage_name: str, expected_rls: bool = True) -> None:
+          def run_catalog_audit(engine: Engine, expected_revision: str | tuple[str, ...] | list[str] | set[str], stage_name: str, expected_rls: bool = True) -> None:
+              allowed_revisions = {expected_revision} if isinstance(expected_revision, str) else set(expected_revision)
               conn = None
               phase = "CATALOG_CONNECT"
               try:
@@ -366,8 +367,8 @@ jobs:
                       raise RuntimeError(f"[{stage_name}] ERR_ALEMBIC_COUNT: public.alembic_version contém {len(alembic_rows)} linhas, esperado 1.")
                   actual_revision = alembic_rows[0][0]
                   print(f"[{stage_name}] Alembic Version: '{actual_revision}'")
-                  if actual_revision != expected_revision:
-                      raise RuntimeError(f"[{stage_name}] ERR_ALEMBIC_REVISION: Versão '{actual_revision}', esperado '{expected_revision}'.")
+                  if actual_revision not in allowed_revisions:
+                      raise RuntimeError(f"[{stage_name}] ERR_ALEMBIC_REVISION: Versão '{actual_revision}', esperado '{sorted(allowed_revisions)}'.")
               except Exception as exc:
                   try:
                       setattr(exc, "safe_phase", phase)
@@ -603,7 +604,19 @@ jobs:
               engine, meta = build_validated_sqlalchemy_engine(raw_uri)
               print(f"Preflight: Topologia validada como {meta['mode']}.")
               phase = "CATALOG_AUDIT"
-              run_catalog_audit(engine, expected_revision="d4f8a91c2e03", stage_name="Preflight", expected_rls=True)
+              run_catalog_audit(
+                  engine,
+                  expected_revision=(
+                      "d4f8a91c2e03",
+                      "e4f9b2c8a170",
+                      "f5a1c9d3e820",
+                      "a7c4e1b9d203",
+                      "b8d2f4a1c309",
+                      "c9e3f5b2d410",
+                  ),
+                  stage_name="Preflight",
+                  expected_rls=True,
+              )
               print("Preflight: Pré-condições de banco validadas com sucesso.")
           except Exception as exc:
               # Nunca registrar mensagem bruta, URI, parâmetros SQL ou traceback.
@@ -653,7 +666,7 @@ jobs:
           fi
           echo "Pre-upgrade check confirmed: remote main is strictly at authorized commit $EVENT_SHA."
 
-      - name: Execute Alembic Migration (flask db upgrade e4f9b2c8a170)
+      - name: Execute Alembic Migration (flask db upgrade c9e3f5b2d410)
         if: ${{ inputs.preflight_only != true }}
         working-directory: f1-api
         env:
@@ -759,7 +772,7 @@ jobs:
 
           # 8. Execução protegida da migration com contenção rigorosa de stdout/stderr (P7-R4)
           migration_rc=0
-          flask db upgrade e4f9b2c8a170 > "$LOG_FILE" 2>&1 || migration_rc=$?
+          flask db upgrade c9e3f5b2d410 > "$LOG_FILE" 2>&1 || migration_rc=$?
 
           # 9. Diagnóstico blindado contra falhas de I/O e encerramento controlado
           if [ "$migration_rc" -ne 0 ]; then
@@ -787,8 +800,8 @@ jobs:
           try:
               engine, meta = build_validated_sqlalchemy_engine(raw_uri)
               print(f"Post-validation: Topologia revalidada como {meta['mode']}.")
-              run_catalog_audit(engine, expected_revision="e4f9b2c8a170", stage_name="Post-validation", expected_rls=True)
-              print("Post-validation: Migração e4f9b2c8a170 atestada com sucesso.")
+              run_catalog_audit(engine, expected_revision="c9e3f5b2d410", stage_name="Post-validation", expected_rls=True)
+              print("Post-validation: Migração c9e3f5b2d410 atestada com sucesso.")
           except Exception:
               print("::error::Post-validation failed: ERR_POST_VALIDATION_CATALOG_MISMATCH", file=sys.stderr)
               sys.exit(1)

@@ -651,8 +651,10 @@ def list_seasons():
         series = series.lower()
     if series in {"f2", "f3"}:
         from ..f2_f3_roster import get_f2_f3_current_season
+        from ..roster_collection.consumption import list_published_seasons
 
         current_season = get_f2_f3_current_season(series)
+        published_seasons = list_published_seasons(series)
         db_seasons = [
             row[0]
             for row in db.session.query(Race.season)
@@ -661,19 +663,20 @@ def list_seasons():
             .order_by(desc(Race.season))
             .all()
         ]
-        if db_seasons:
-            if current_season not in db_seasons:
-                return jsonify({"data": sorted([current_season, *db_seasons], reverse=True)})
-            return jsonify({"data": db_seasons})
-        return jsonify({"data": [current_season]})
+        combined = sorted({current_season, *published_seasons, *db_seasons}, reverse=True)
+        return jsonify({"data": combined})
 
+    from ..roster_collection.consumption import list_published_seasons
+
+    published_f1 = list_published_seasons("f1") if series == "f1" else []
     rows = (
         db.session.query(Race.season)
         .distinct()
         .order_by(desc(Race.season))
         .all()
     )
-    return jsonify({"data": [row[0] for row in rows]})
+    combined_f1 = sorted({*published_f1, *(row[0] for row in rows)}, reverse=True)
+    return jsonify({"data": combined_f1})
 
 
 @bp.get("/races")

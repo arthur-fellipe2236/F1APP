@@ -278,3 +278,193 @@ class DriverSeasonPhoto(db.Model):
 from .user import User
 from .fantasy import Prediction
 from .league import League, league_members
+
+
+class SeasonRosterSnapshot(db.Model):
+    __tablename__ = "season_roster_snapshots"
+    __table_args__ = (
+        db.UniqueConstraint("series", "season", "version", name="uq_season_roster_snapshot_version"),
+        db.Index("ix_season_roster_snapshots_series_season_status", "series", "season", "status"),
+        db.Index("ix_season_roster_snapshots_series_season_hash", "series", "season", "content_hash"),
+        db.CheckConstraint("version >= 1", name="ck_season_roster_snapshot_version_pos"),
+        db.CheckConstraint("drivers_count >= 0", name="ck_season_roster_snapshot_drivers_nonneg"),
+        db.CheckConstraint("teams_count >= 0", name="ck_season_roster_snapshot_teams_nonneg"),
+    )
+
+    id = db.Column(db.Integer, primary_key=True)
+    series = db.Column(db.String(10), nullable=False, index=True)
+    season = db.Column(db.Integer, nullable=False, index=True)
+    version = db.Column(db.Integer, nullable=False)
+    source = db.Column(db.String(64), nullable=False, index=True)
+    source_url = db.Column(db.String(500), nullable=True)
+    payload_json = db.Column(db.JSON, nullable=False)
+    content_hash = db.Column(db.String(64), nullable=False, index=True)
+    validation_status = db.Column(
+        db.String(32), nullable=False, default="pending", server_default="pending", index=True
+    )
+    validation_errors = db.Column(db.JSON, nullable=True)
+    status = db.Column(
+        db.String(32), nullable=False, default="staged", server_default="staged", index=True
+    )
+    drivers_count = db.Column(db.Integer, nullable=False, default=0, server_default="0")
+    teams_count = db.Column(db.Integer, nullable=False, default=0, server_default="0")
+    fetched_at = db.Column(db.DateTime(timezone=True), nullable=False, server_default=db.func.now())
+    created_at = db.Column(db.DateTime(timezone=True), nullable=False, server_default=db.func.now())
+
+    publications = db.relationship("SeasonRosterPublication", back_populates="snapshot", lazy="select")
+
+    def to_dict(self):
+        return {
+            "id": self.id,
+            "series": self.series,
+            "season": self.season,
+            "version": self.version,
+            "source": self.source,
+            "source_url": self.source_url,
+            "payload_json": self.payload_json,
+            "content_hash": self.content_hash,
+            "validation_status": self.validation_status,
+            "validation_errors": self.validation_errors,
+            "status": self.status,
+            "drivers_count": self.drivers_count,
+            "teams_count": self.teams_count,
+            "fetched_at": self.fetched_at.isoformat() if self.fetched_at else None,
+            "created_at": self.created_at.isoformat() if self.created_at else None,
+        }
+
+
+class SeasonSyncState(db.Model):
+    __tablename__ = "season_sync_states"
+    __table_args__ = (
+        db.UniqueConstraint("series", "season", name="uq_season_sync_state_series_season"),
+        db.CheckConstraint("consecutive_failures >= 0", name="ck_season_sync_state_nonneg_failures"),
+    )
+
+    id = db.Column(db.Integer, primary_key=True)
+    series = db.Column(db.String(10), nullable=False, index=True)
+    season = db.Column(db.Integer, nullable=False, index=True)
+    sync_status = db.Column(
+        db.String(32), nullable=False, default="pending", server_default="pending", index=True
+    )
+    active_source = db.Column(db.String(64), nullable=True)
+    last_attempted_at = db.Column(db.DateTime(timezone=True), nullable=True)
+    last_succeeded_at = db.Column(db.DateTime(timezone=True), nullable=True)
+    last_failed_at = db.Column(db.DateTime(timezone=True), nullable=True)
+    consecutive_failures = db.Column(db.Integer, nullable=False, default=0, server_default="0")
+    last_error = db.Column(db.String(255), nullable=True)
+    latest_snapshot_id = db.Column(
+        db.Integer,
+        db.ForeignKey("season_roster_snapshots.id", ondelete="SET NULL"),
+        nullable=True,
+        index=True,
+    )
+    published_snapshot_id = db.Column(
+        db.Integer,
+        db.ForeignKey("season_roster_snapshots.id", ondelete="SET NULL"),
+        nullable=True,
+        index=True,
+    )
+    calendar_status = db.Column(
+        db.String(32), nullable=False, default="pending", server_default="pending", index=True
+    )
+    first_round_name = db.Column(db.String(160), nullable=True)
+    first_round_at = db.Column(db.DateTime(timezone=True), nullable=True)
+    first_round_source_tz = db.Column(db.String(64), nullable=True)
+    activation_at = db.Column(db.DateTime(timezone=True), nullable=True, index=True)
+    calendar_source = db.Column(db.String(64), nullable=True)
+    calendar_url = db.Column(db.String(500), nullable=True)
+    calendar_checked_at = db.Column(db.DateTime(timezone=True), nullable=True)
+    next_retry_at = db.Column(db.DateTime(timezone=True), nullable=True, index=True)
+    last_result = db.Column(db.String(64), nullable=True)
+    last_collected_hash = db.Column(db.String(64), nullable=True)
+    created_at = db.Column(db.DateTime(timezone=True), nullable=False, server_default=db.func.now())
+    updated_at = db.Column(
+        db.DateTime(timezone=True),
+        nullable=False,
+        server_default=db.func.now(),
+        onupdate=db.func.now(),
+    )
+
+    latest_snapshot = db.relationship("SeasonRosterSnapshot", foreign_keys=[latest_snapshot_id])
+    published_snapshot = db.relationship("SeasonRosterSnapshot", foreign_keys=[published_snapshot_id])
+
+    def to_dict(self):
+        return {
+            "id": self.id,
+            "series": self.series,
+            "season": self.season,
+            "sync_status": self.sync_status,
+            "active_source": self.active_source,
+            "last_attempted_at": self.last_attempted_at.isoformat() if self.last_attempted_at else None,
+            "last_succeeded_at": self.last_succeeded_at.isoformat() if self.last_succeeded_at else None,
+            "last_failed_at": self.last_failed_at.isoformat() if self.last_failed_at else None,
+            "consecutive_failures": self.consecutive_failures,
+            "last_error": self.last_error,
+            "latest_snapshot_id": self.latest_snapshot_id,
+            "published_snapshot_id": self.published_snapshot_id,
+            "calendar_status": self.calendar_status,
+            "first_round_name": self.first_round_name,
+            "first_round_at": self.first_round_at.isoformat() if self.first_round_at else None,
+            "first_round_source_tz": self.first_round_source_tz,
+            "activation_at": self.activation_at.isoformat() if self.activation_at else None,
+            "calendar_source": self.calendar_source,
+            "calendar_url": self.calendar_url,
+            "calendar_checked_at": self.calendar_checked_at.isoformat() if self.calendar_checked_at else None,
+            "next_retry_at": self.next_retry_at.isoformat() if self.next_retry_at else None,
+            "last_result": self.last_result,
+            "last_collected_hash": self.last_collected_hash,
+            "created_at": self.created_at.isoformat() if self.created_at else None,
+            "updated_at": self.updated_at.isoformat() if self.updated_at else None,
+        }
+
+
+class SeasonRosterPublication(db.Model):
+    __tablename__ = "season_roster_publications"
+    __table_args__ = (
+        db.Index(
+            "uq_season_roster_active_publication",
+            "series",
+            "season",
+            unique=True,
+            sqlite_where=db.text("is_active"),
+            postgresql_where=db.text("is_active"),
+        ),
+        db.Index(
+            "ix_season_roster_publications_series_season_published",
+            "series",
+            "season",
+            "published_at",
+        ),
+    )
+
+    id = db.Column(db.Integer, primary_key=True)
+    series = db.Column(db.String(10), nullable=False, index=True)
+    season = db.Column(db.Integer, nullable=False, index=True)
+    snapshot_id = db.Column(
+        db.Integer,
+        db.ForeignKey("season_roster_snapshots.id", ondelete="RESTRICT"),
+        nullable=False,
+        index=True,
+    )
+    is_active = db.Column(
+        db.Boolean, nullable=False, default=True, server_default=db.text("true"), index=True
+    )
+    published_by = db.Column(db.String(64), nullable=False, default="system", server_default="system")
+    publication_notes = db.Column(db.String(255), nullable=True)
+    published_at = db.Column(db.DateTime(timezone=True), nullable=False, server_default=db.func.now(), index=True)
+    superseded_at = db.Column(db.DateTime(timezone=True), nullable=True)
+
+    snapshot = db.relationship("SeasonRosterSnapshot", back_populates="publications")
+
+    def to_dict(self):
+        return {
+            "id": self.id,
+            "series": self.series,
+            "season": self.season,
+            "snapshot_id": self.snapshot_id,
+            "is_active": self.is_active,
+            "published_by": self.published_by,
+            "publication_notes": self.publication_notes,
+            "published_at": self.published_at.isoformat() if self.published_at else None,
+            "superseded_at": self.superseded_at.isoformat() if self.superseded_at else None,
+        }
