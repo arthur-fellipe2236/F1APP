@@ -199,7 +199,7 @@ export function RaceHighlightsCards({ highlights }: { highlights?: HighlightVide
 
   return (
     <section aria-labelledby="highlights-heading" className="space-y-4">
-      <div id="highlights-heading">
+      <div>
         <PageHeader
           title="Melhores Momentos das Últimas Corridas"
           description="Assista aos resumos oficiais da temporada 2026 da Fórmula 1 no canal oficial (@Formula1)"
