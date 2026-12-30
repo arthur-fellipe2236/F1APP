@@ -54,6 +54,10 @@
     {
       "path": "/api/v1/cron/sync-results",
       "schedule": "0 22 * * *"
+    },
+    {
+      "path": "/api/v1/cron/sync-season-rosters",
+      "schedule": "0 6 * * *"
     }
   ]
 }

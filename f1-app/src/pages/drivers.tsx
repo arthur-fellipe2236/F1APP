@@ -25,6 +25,7 @@ import { resolveSeasonReset } from "@/lib/season-utils"
 import { isDriverSeasonChampion, resolveConfirmedChampionsForSeason } from "@/lib/champions"
 import { displayTeamName } from "@/lib/assets"
 import { api, type Driver, type DriverStanding } from "@/lib/api"
+import { resolveRosterEmptyMessage } from "@/lib/roster-status"
 import { flagFromNationality, formatNationality, getTeamStandingsOrder, teamLogo } from "@/lib/assets"
 
 async function fetchAllDrivers(params: { team_id?: number; season?: number; series?: string }) {
@@ -331,7 +332,10 @@ export function DriversPage() {
           </div>
         ) : driversData.length === 0 ? (
           <div className="border border-border/70 bg-card p-8 text-center text-sm text-muted-foreground">
-            Nenhum piloto encontrado para os filtros selecionados.
+            {resolveRosterEmptyMessage(
+              drivers.data?.meta,
+              "Nenhum piloto encontrado para os filtros selecionados.",
+            )}
           </div>
         ) : (
           <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">

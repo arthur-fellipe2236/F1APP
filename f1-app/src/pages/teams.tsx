@@ -16,9 +16,20 @@ import { useApi } from "@/hooks/use-api"
 import { useSeasonsState } from "@/hooks/use-seasons"
 import { resolveSeasonReset } from "@/lib/season-utils"
 import { isTeamSeasonChampion, resolveConfirmedChampionsForSeason } from "@/lib/champions"
-import { api, fetchAll, type Team, type TeamStanding } from "@/lib/api"
+import { api, type Team, type TeamStanding } from "@/lib/api"
+import { resolveRosterEmptyMessage } from "@/lib/roster-status"
 import { engineLogo, flagFromCountry, formatCountry, getTeamEngine, getTeamMetadata, getTeamStandingsOrder, teamLogo } from "@/lib/assets"
 import type { SeriesCategory } from "@/lib/series"
+
+async function fetchAllTeams(params: { season?: number; series?: string }) {
+  const first = await api.teams({ ...params, page: 1, per_page: 50 })
+  const all = [...first.data]
+  for (let page = 2; page <= first.meta.pages; page += 1) {
+    const next = await api.teams({ ...params, page, per_page: 50 })
+    all.push(...next.data)
+  }
+  return { data: all, meta: first.meta }
+}
 
 const getColumns = (seasonParam?: number, series: SeriesCategory | string = "f1"): TableColumn<Team>[] => [
   {
@@ -135,7 +146,7 @@ export function TeamsPage() {
     undefined
 
   const teams = useApi(
-    () => fetchAll((params) => api.teams({ ...params, season: seasonParam, series })),
+    () => fetchAllTeams({ season: seasonParam, series }),
     [seasonParam, series],
   )
 
@@ -165,7 +176,7 @@ export function TeamsPage() {
   )
 
   const sortedTeams = useMemo(() => {
-    const list = teams.data ?? []
+    const list = teams.data?.data ?? []
     if (series === "f1") {
       return [...list].sort((a, b) => {
         const orderA = getTeamStandingsOrder(a.name, seasonParam)
@@ -242,7 +253,10 @@ export function TeamsPage() {
           </div>
         ) : sortedTeams.length === 0 ? (
           <div className="border border-border/70 bg-card p-8 text-center text-sm text-muted-foreground">
-            Nenhuma equipe encontrada para os filtros selecionados.
+            {resolveRosterEmptyMessage(
+              teams.data?.meta,
+              "Nenhuma equipe encontrada para os filtros selecionados.",
+            )}
           </div>
         ) : (
           <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
