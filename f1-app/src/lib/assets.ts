@@ -5181,6 +5181,26 @@ export function getTeamStandingsOrder(name: string | null | undefined, season?: 
   return seasonTable[canonical] ?? seasonTable[name] ?? 999
 }
 
+const APPROVED_1950_DRIVER_PHOTOS: Record<string, string> = {
+  "giuseppe farina": "/drivers/1950/nino_farina_1950.jpg",
+  "nino farina": "/drivers/1950/nino_farina_1950.jpg",
+  "juan manuel fangio": "/drivers/1950/juan_fangio_1950.jpg",
+  "juan fangio": "/drivers/1950/juan_fangio_1950.jpg",
+  "luigi fagioli": "/drivers/1950/luigi_fagioli_1950.jpg",
+  "louis rosier": "/drivers/1950/louis_rosier_1950.jpg",
+  "alberto ascari": "/drivers/1950/alberto_ascari_1950.jpg",
+  "prince bira": "/drivers/1950/prince_bira_1950.jpg",
+  "birabongse bhanudej": "/drivers/1950/prince_bira_1950.jpg",
+  "b bira": "/drivers/1950/prince_bira_1950.jpg",
+  "louis chiron": "/drivers/1950/louis_chiron_1950.jpg",
+  "reg parnell": "/drivers/1950/reg_parnell_1950.jpg",
+  "yves giraud-cabantous": "/drivers/1950/yves_cabantous_1950.jpg",
+  "yves cabantous": "/drivers/1950/yves_cabantous_1950.jpg",
+  "raymond sommer": "/drivers/1950/raymond_sommer_1950.jpg",
+  "philippe étancelin": "/drivers/1950/philippe_etancelin_1950.jpg",
+  "philippe etancelin": "/drivers/1950/philippe_etancelin_1950.jpg",
+}
+
 const HISTORICAL_DRIVER_PHOTOS: Record<string, string> = {
   "Nelson Piquet": "/drivers/piquet_1987.jpg",
   "Ayrton Senna": "/drivers/senna.jpg",
@@ -5248,6 +5268,9 @@ export function driverPhoto(
   }
 
   const norm = driverName.trim().toLowerCase()
+  if (season === 1950) {
+    return APPROVED_1950_DRIVER_PHOTOS[norm] ?? null
+  }
   if (
     (norm.includes("piquet") || norm.includes("fittipaldi")) &&
     (norm.includes("jr") || norm.includes("junior"))

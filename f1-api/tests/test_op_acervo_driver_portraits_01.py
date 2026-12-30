@@ -194,7 +194,7 @@ def test_series_isolation_f1_f2_f3(app):
 
 def test_seed_1950_portraits_and_aliases_and_stats_endpoint(client, app):
     with app.app_context():
-        # Cria os 11 pilotos + Farina (sem doc de licenca) + Bonetto/Manzon (sem foto)
+        # Cria os 11 pilotos aprovados de 1950 + os 5 sem retrato (Serafini, Whitehead, Chaboud, Manzon, Bonetto)
         drivers_1950 = [
             (9201, "Luigi", "Fagioli"),
             (9202, "Louis", "Rosier"),
@@ -207,8 +207,11 @@ def test_seed_1950_portraits_and_aliases_and_stats_endpoint(client, app):
             (9209, "Philippe", "Étancelin"),
             (9210, "Yves", "Cabantous"),  # alias de Yves Giraud-Cabantous
             (9211, "Eugène", "Chaboud"),
-            (9212, "Giuseppe", "Farina"),  # preexistente sem doc -> nao aprovado automaticamente
+            (9212, "Giuseppe", "Farina"),  # alias de Nino Farina
             (9213, "Robert", "Manzon"),
+            (9214, "Juan Manuel", "Fangio"),  # alias de Juan Fangio
+            (9215, "Alberto", "Ascari"),
+            (9216, "Felice", "Bonetto"),
         ]
         for did, fn, ln in drivers_1950:
             _make_driver(did, fn, ln, series="f1")
@@ -227,9 +230,9 @@ def test_seed_1950_portraits_and_aliases_and_stats_endpoint(client, app):
         assert rosier_row.attribution_required is True
         assert "Noske" in (rosier_row.author or "")
 
-        # Farina e Manzon nao recebem registro automatico
-        assert DriverSeasonPhoto.query.filter_by(driver_id=9212).count() == 0
-        assert DriverSeasonPhoto.query.filter_by(driver_id=9213).count() == 0
+        # Os 5 nao aprovados/pendentes nao recebem registro automatico
+        for excluded_id in (9204, 9205, 9211, 9213, 9216):
+            assert DriverSeasonPhoto.query.filter_by(driver_id=excluded_id).count() == 0
 
     # /api/v1/drivers/<id>/stats?season=1950 usa resolucao centralizada (Cabantous por alias)
     with app.app_context():
@@ -240,7 +243,7 @@ def test_seed_1950_portraits_and_aliases_and_stats_endpoint(client, app):
 
     resp = client.get(f"/api/v1/drivers/{cabantous_id}/stats?season=1950")
     assert resp.status_code == 200
-    assert resp.get_json()["driver"]["headshot_url"] == "/drivers/cabantous.jpg"
+    assert resp.get_json()["driver"]["headshot_url"] == "/drivers/1950/yves_cabantous_1950.jpg"
 
     resp_manzon = client.get(f"/api/v1/drivers/{manzon_id}/stats?season=1950")
     assert resp_manzon.status_code == 200
