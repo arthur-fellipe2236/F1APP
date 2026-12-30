@@ -186,11 +186,147 @@ def test_f2_f3_fallback_never_uses_generic_or_other_season_driver_photos():
     from app.f2_f3_roster import _fallback_snapshot
 
     for series in ("f2", "f3"):
-        snapshot = _fallback_snapshot(series)
+        snapshot = _fallback_snapshot(series, current_year=2026)
         assert snapshot["season"] == 2026
+        assert snapshot["source"] == "canonical_fallback"
         assert all(driver["headshot_url"] is None for driver in snapshot["drivers"])
         assert all(driver["name"].strip() == driver["name"] for driver in snapshot["drivers"])
         assert all(
             not driver["code"] or driver["code"].strip() == driver["code"]
             for driver in snapshot["drivers"]
         )
+
+
+def test_f2_f3_fallback_valid_in_2026_and_blocked_in_2027():
+    """Fallback estático só é permitido no ano de FALLBACK_SEASON (2026)."""
+    from app.f2_f3_roster import FALLBACK_SEASON, _fallback_snapshot
+    from app.mock_data import (
+        F2_2026_DRIVERS,
+        F2_2026_TEAMS,
+        F3_2026_DRIVERS,
+        F3_2026_TEAMS,
+    )
+
+    assert FALLBACK_SEASON == 2026
+
+    f2_2026 = _fallback_snapshot("f2", current_year=2026)
+    assert f2_2026["season"] == 2026
+    assert f2_2026["source"] == "canonical_fallback"
+    assert len(f2_2026["teams"]) == len(F2_2026_TEAMS)
+    assert len(f2_2026["drivers"]) == len(F2_2026_DRIVERS)
+
+    f3_2026 = _fallback_snapshot("f3", current_year=2026)
+    assert f3_2026["season"] == 2026
+    assert f3_2026["source"] == "canonical_fallback"
+    assert len(f3_2026["teams"]) == len(F3_2026_TEAMS)
+    assert len(f3_2026["drivers"]) == len(F3_2026_DRIVERS)
+
+    for series in ("f2", "f3"):
+        expired = _fallback_snapshot(series, current_year=2027)
+        assert expired == {
+            "season": 2027,
+            "teams": [],
+            "drivers": [],
+            "source": "empty",
+        }
+
+
+def test_f2_f3_expired_fallback_returns_empty_and_not_cached(monkeypatch):
+    """Quando FIA falha e fallback está vencido, retorna vazio sem cachear."""
+    from app import f2_f3_roster
+
+    f2_f3_roster.invalidate_roster_cache()
+
+    def fake_fail(series: str):
+        raise RuntimeError("FIA unavailable")
+
+    monkeypatch.setattr(f2_f3_roster, "_fetch_official_snapshot", fake_fail)
+
+    for series in ("f2", "f3"):
+        snapshot = f2_f3_roster.get_f2_f3_roster_snapshot(series, current_year=2027)
+        assert snapshot == {
+            "season": 2027,
+            "teams": [],
+            "drivers": [],
+            "source": "empty",
+        }
+        assert series not in f2_f3_roster._cache
+
+
+def test_f2_f3_official_source_prevails_over_expired_fallback(monkeypatch):
+    """Fonte oficial válida deve prevalecer mesmo quando o fallback está vencido."""
+    from app import f2_f3_roster
+
+    f2_f3_roster.invalidate_roster_cache()
+    official_2027 = {
+        "season": 2027,
+        "teams": [{"id": 9001, "name": "Invicta Racing", "series": "f2", "season": 2027}],
+        "drivers": [{"id": 9002, "name": "Test Driver", "team_id": 9001, "series": "f2", "season": 2027}],
+        "source": "official-f2",
+    }
+
+    monkeypatch.setattr(f2_f3_roster, "_fetch_official_snapshot", lambda s: official_2027)
+
+    snapshot = f2_f3_roster.get_f2_f3_roster_snapshot("f2", current_year=2027)
+    assert snapshot["source"] == "official-f2"
+    assert snapshot["season"] == 2027
+    assert len(snapshot["teams"]) == 1
+    assert len(snapshot["drivers"]) == 1
+    assert "f2" in f2_f3_roster._cache
+
+    f2_f3_roster.invalidate_roster_cache()
+
+
+def test_f2_f3_cache_invalidation_and_official_recovery(monkeypatch):
+    """Cache não retém fallback vencido e permite recuperação imediata da FIA."""
+    from app import f2_f3_roster
+
+    f2_f3_roster.invalidate_roster_cache()
+    calls = {"count": 0}
+    mode = {"state": "fail"}
+
+    def fake_fetch(series: str):
+        calls["count"] += 1
+        if mode["state"] == "fail":
+            raise RuntimeError("network error")
+        return {
+            "season": 2027,
+            "teams": [{"id": 9101, "name": "Campos Racing", "series": series, "season": 2027}],
+            "drivers": [{"id": 9102, "name": "Recovered Driver", "team_id": 9101, "series": series, "season": 2027}],
+            "source": f"official-{series}",
+        }
+
+    monkeypatch.setattr(f2_f3_roster, "_fetch_official_snapshot", fake_fetch)
+
+    # Em 2026, falha da FIA usa fallback canônico e cacheia por 5 minutos
+    snap_2026 = f2_f3_roster.get_f2_f3_roster_snapshot("f2", current_year=2026)
+    assert snap_2026["source"] == "canonical_fallback"
+    assert "f2" in f2_f3_roster._cache
+    assert calls["count"] == 1
+
+    # Ao avançar para 2027, fallback antigo de 2026 em cache é ignorado e não fica retido
+    snap_2027_fail = f2_f3_roster.get_f2_f3_roster_snapshot("f2", current_year=2027)
+    assert snap_2027_fail["source"] == "empty"
+    assert snap_2027_fail["season"] == 2027
+    assert "f2" not in f2_f3_roster._cache
+    assert calls["count"] == 2
+
+    # Quando a FIA se recupera, a chamada seguinte busca imediatamente a fonte oficial
+    mode["state"] = "ok"
+    snap_2027_ok = f2_f3_roster.get_f2_f3_roster_snapshot("f2", current_year=2027)
+    assert snap_2027_ok["source"] == "official-f2"
+    assert snap_2027_ok["season"] == 2027
+    assert calls["count"] == 3
+
+    # Cache hit oficial de 1h evita nova chamada externa
+    snap_cached = f2_f3_roster.get_f2_f3_roster_snapshot("f2", current_year=2027)
+    assert snap_cached["source"] == "official-f2"
+    assert calls["count"] == 3
+
+    # Invalidação limpa o cache e força nova consulta
+    f2_f3_roster.invalidate_roster_cache("f2")
+    assert "f2" not in f2_f3_roster._cache
+    f2_f3_roster.get_f2_f3_roster_snapshot("f2", current_year=2027)
+    assert calls["count"] == 4
+
+    f2_f3_roster.invalidate_roster_cache()
