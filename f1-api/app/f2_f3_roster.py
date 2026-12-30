@@ -17,6 +17,7 @@ import threading
 import time
 import unicodedata
 import urllib.request
+from datetime import datetime, timezone
 from typing import Any, Dict, List, Optional, Tuple
 
 ROSTER_TTL = 3600
@@ -292,7 +293,25 @@ def _parse_teams_and_drivers(
     }
 
 
-def _fallback_snapshot(series: str) -> Dict[str, Any]:
+def _resolve_current_year(current_year: Optional[int] = None) -> int:
+    if current_year is not None:
+        return int(current_year)
+    return datetime.now(timezone.utc).year
+
+
+def _fallback_snapshot(
+    series: str,
+    current_year: Optional[int] = None,
+) -> Dict[str, Any]:
+    resolved_year = _resolve_current_year(current_year)
+    if resolved_year != FALLBACK_SEASON:
+        return {
+            "season": resolved_year,
+            "teams": [],
+            "drivers": [],
+            "source": "empty",
+        }
+
     from .mock_data import (
         F2_2026_DRIVERS,
         F2_2026_TEAMS,
@@ -307,7 +326,7 @@ def _fallback_snapshot(series: str) -> Dict[str, Any]:
         raw_teams = F3_2026_TEAMS
         raw_drivers = F3_2026_DRIVERS
     else:
-        return {"season": FALLBACK_SEASON, "teams": [], "drivers": [], "source": "empty"}
+        return {"season": resolved_year, "teams": [], "drivers": [], "source": "empty"}
 
     team_map = {t["name"]: t["id"] for t in raw_teams}
     teams = []
@@ -363,17 +382,26 @@ def _fetch_official_snapshot(series: str) -> Optional[Dict[str, Any]]:
     return _parse_teams_and_drivers(teams_html, series, standings_index)
 
 
-def get_f2_f3_roster_snapshot(series: str) -> Dict[str, Any]:
+def get_f2_f3_roster_snapshot(
+    series: str,
+    current_year: Optional[int] = None,
+) -> Dict[str, Any]:
     """Retorna snapshot cacheado da temporada vigente de F2 ou F3."""
     norm = (series or "").lower()
+    resolved_year = _resolve_current_year(current_year)
     if norm not in _SERIES_BASE_URL:
-        return {"season": FALLBACK_SEASON, "teams": [], "drivers": [], "source": "empty"}
+        return {"season": resolved_year, "teams": [], "drivers": [], "source": "empty"}
 
     now = time.time()
     with _lock:
         hit = _cache.get(norm)
         if hit and (now - hit["time"]) < ROSTER_TTL:
-            return hit["data"]
+            cached_data = hit["data"]
+            if not (
+                cached_data.get("source") == "canonical_fallback"
+                and cached_data.get("season") != resolved_year
+            ):
+                return cached_data
 
     snapshot: Optional[Dict[str, Any]] = None
     try:
@@ -383,12 +411,17 @@ def get_f2_f3_roster_snapshot(series: str) -> Dict[str, Any]:
 
     is_official = snapshot is not None
     if snapshot is None:
-        snapshot = _fallback_snapshot(norm)
+        snapshot = _fallback_snapshot(norm, current_year=resolved_year)
 
     with _lock:
-        # Se a fonte oficial falhou, cacheia o fallback por apenas 5 minutos
-        cached_at = now if is_official else (now - ROSTER_TTL + 300)
-        _cache[norm] = {"time": cached_at, "data": snapshot}
+        if is_official:
+            _cache[norm] = {"time": now, "data": snapshot}
+        elif snapshot.get("source") == "canonical_fallback":
+            # Se a fonte oficial falhou, cacheia o fallback válido por apenas 5 minutos
+            _cache[norm] = {"time": now - ROSTER_TTL + 300, "data": snapshot}
+        else:
+            # Não manter fallback vencido ("empty") em cache
+            _cache.pop(norm, None)
 
     return snapshot
 
