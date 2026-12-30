@@ -7,6 +7,7 @@ import { driverPhoto, flagFromNationality, formatNationality, teamLogo } from "@
 import type { SeriesCategory } from "@/lib/series"
 import { getDriverMonogram } from "@/lib/driver-cards"
 import { mediaUrl } from "@/lib/media"
+import { resolveDriverCardNumber } from "@/lib/driver-card-overrides"
 import { cn } from "@/lib/utils"
 
 export interface DriverCollectibleCardProps {
@@ -24,6 +25,30 @@ export interface DriverCollectibleCardProps {
  * Moldura metálica com rebites, fundo exclusivo por identidade de equipe,
  * retrato uniforme de busto (ou Foil Crest no fallback), placa metálica e zero estatísticas/posições.
  */
+const CUTOUT_PROTOTYPE_2025: Record<string, string> = {
+  "charles leclerc": "/drivers/cutouts/charles_leclerc_cutout.png",
+  "george russell": "/drivers/cutouts/george_russell_cutout.png",
+  "lando norris": "/drivers/cutouts/lando_norris_cutout.png",
+  "pierre gasly": "/drivers/cutouts/pierre_gasly_cutout.png",
+  "jack doohan": "/drivers/cutouts/jack_doohan_cutout.png",
+  "franco colapinto": "/drivers/cutouts/franco_colapinto_cutout.png",
+  "fernando alonso": "/drivers/cutouts/fernando_alonso_cutout.png",
+  "lance stroll": "/drivers/cutouts/lance_stroll_cutout.png",
+  "lewis hamilton": "/drivers/cutouts/lewis_hamilton_cutout.png",
+  "esteban ocon": "/drivers/cutouts/esteban_ocon_cutout.png",
+  "oliver bearman": "/drivers/cutouts/oliver_bearman_cutout.png",
+  "nico hulkenberg": "/drivers/cutouts/nico_hulkenberg_cutout.png",
+  "gabriel bortoleto": "/drivers/cutouts/gabriel_bortoleto_cutout.png",
+  "oscar piastri": "/drivers/cutouts/oscar_piastri_cutout.png",
+  "andrea kimi antonelli": "/drivers/cutouts/andrea_kimi_antonelli_cutout.png",
+  "liam lawson": "/drivers/cutouts/liam_lawson_cutout.png",
+  "yuki tsunoda": "/drivers/cutouts/yuki_tsunoda_cutout.png",
+  "max verstappen": "/drivers/cutouts/max_verstappen_cutout.png",
+  "isack hadjar": "/drivers/cutouts/isack_hadjar_cutout.png",
+  "alexander albon": "/drivers/cutouts/alexander_albon_cutout.png",
+  "carlos sainz": "/drivers/cutouts/carlos_sainz_cutout.png",
+}
+
 export function DriverCollectibleCard({
   driver,
   standing,
@@ -45,23 +70,36 @@ export function DriverCollectibleCard({
   const logo = resolvedTeamName ? teamLogo(resolvedTeamName, season, normalizedSeries) : null
   const accentColor = logo?.color || "var(--theme-primary)"
 
-  const driverNumber = driver.permanent_number ?? driver.season_number
-  const fiaCode = (driver.code ?? standing?.driver_code)?.trim().toUpperCase() || null
-  const flagSrc = flagFromNationality(driver.nationality)
-  const nationalityLabel = formatNationality(driver.nationality)
+  const prototypeCutout =
+    season === 2025 && normalizedSeries === "f1"
+      ? (CUTOUT_PROTOTYPE_2025[driver.name.trim().toLowerCase()] ?? null)
+      : null
 
-  const rawPhoto = driverPhoto(
-    driver.name,
-    season,
-    driver.headshot_url ?? standing?.headshot_url ?? null,
-    normalizedSeries,
-  )
+  const rawPhoto =
+    prototypeCutout ??
+    driverPhoto(
+      driver.name,
+      season,
+      driver.headshot_url ?? standing?.headshot_url ?? null,
+      normalizedSeries,
+    )
   const resolvedPhoto =
     rawPhoto && !broken
       ? rawPhoto.startsWith("/drivers/")
         ? rawPhoto
         : (mediaUrl(rawPhoto, 960) ?? rawPhoto)
       : null
+  const isPrototypeCutout = Boolean(prototypeCutout && resolvedPhoto === prototypeCutout)
+  const driverNumber = resolveDriverCardNumber(
+    driver.name,
+    season,
+    normalizedSeries,
+    driver.permanent_number,
+    driver.season_number,
+  )
+  const fiaCode = (driver.code ?? standing?.driver_code)?.trim().toUpperCase() || null
+  const flagSrc = flagFromNationality(driver.nationality)
+  const nationalityLabel = formatNationality(driver.nationality)
   const isWiki = Boolean(resolvedPhoto && resolvedPhoto.includes("wikimedia"))
   const isTall2026Cutout = Boolean(
     resolvedPhoto &&
@@ -137,15 +175,19 @@ export function DriverCollectibleCard({
                 loading="lazy"
                 onError={() => setBroken(true)}
                 style={{
-                  filter: `drop-shadow(0 10px 20px color-mix(in srgb, ${accentColor} 32%, rgba(0,0,0,0.65)))`,
+                  filter: isPrototypeCutout
+                    ? `drop-shadow(0 12px 24px color-mix(in srgb, ${accentColor} 38%, rgba(0,0,0,0.72)))`
+                    : `drop-shadow(0 10px 20px color-mix(in srgb, ${accentColor} 32%, rgba(0,0,0,0.65)))`,
                 }}
                 className={cn(
                   "h-full max-h-full w-auto max-w-full transition-transform duration-300",
                   isTall2026Cutout
                     ? "origin-top translate-y-[4px] scale-[2.55] object-contain object-top"
-                    : isWiki
-                      ? "object-cover object-top"
-                      : "origin-bottom scale-[1.02] object-contain object-bottom",
+                    : isPrototypeCutout
+                      ? "origin-bottom scale-[1.04] object-contain object-bottom"
+                      : isWiki
+                        ? "object-cover object-top"
+                        : "origin-bottom scale-[1.02] object-contain object-bottom",
                 )}
               />
             </div>
