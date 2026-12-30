@@ -311,10 +311,15 @@ def driver_standings():
         .all()
     )
 
+    driver_teams = {
+        driver.id: (team_at_time or (driver.team.name if driver.team else None))
+        for driver, _points, _wins, _podiums, _races_count, team_at_time in rows
+    }
     resolved_photos = resolve_driver_season_photos(
         [(driver.id, driver.full_name, driver.headshot_url) for driver, *_ in rows],
         season,
         series=series,
+        driver_teams=driver_teams,
     )
     standing = []
     for driver, points, wins, podiums, races_count, team_at_time in rows:

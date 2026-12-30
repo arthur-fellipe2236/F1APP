@@ -246,6 +246,325 @@ VERIFIED_1950_PORTRAITS: list[dict] = [
     },
 ]
 
+# Catálogo sazonal verificado de retratos com licença aberta (2025-1950).
+# Cada entrada preserva equipe, período, fonte, autoria, licença, dimensões e
+# natureza (restricted_editorial=False para licenças abertas).
+VERIFIED_SEASON_PHOTOS: dict[int, dict[str, dict]] = {
+    2025: {
+        "lando norris": {
+            "team_name": "McLaren",
+            "team_period": "2025 (temporada completa)",
+            "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/2024-08-25_Motorsport%2C_Formel_1%2C_Gro%C3%9Fer_Preis_der_Niederlande_2024_STP_3968_by_Stepro_%28cropped2%29.jpg/500px-2024-08-25_Motorsport%2C_Formel_1%2C_Gro%C3%9Fer_Preis_der_Niederlande_2024_STP_3968_by_Stepro_%28cropped2%29.jpg",
+            "source_url": "https://commons.wikimedia.org/wiki/File:2024-08-25_Motorsport,_Formel_1,_Gro%C3%9Fer_Preis_der_Niederlande_2024_STP_3968_by_Stepro_(cropped2).jpg",
+            "author": "Steffen Prößdorf / Mb2437",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "attribution_required": True,
+            "restricted_editorial": False,
+            "width": 1234,
+            "height": 1521,
+            "adaptation_notes": "Retrato de busto em uniforme McLaren (2024-08-25)",
+        },
+        "max verstappen": {
+            "team_name": "Red Bull Racing",
+            "team_period": "2025 (temporada completa)",
+            "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/2024-08-25_Motorsport%2C_Formel_1%2C_Gro%C3%9Fer_Preis_der_Niederlande_2024_STP_3973_by_Stepro_%28medium_crop%29.jpg/500px-2024-08-25_Motorsport%2C_Formel_1%2C_Gro%C3%9Fer_Preis_der_Niederlande_2024_STP_3973_by_Stepro_%28medium_crop%29.jpg",
+            "source_url": "https://commons.wikimedia.org/wiki/File:2024-08-25_Motorsport,_Formel_1,_Gro%C3%9Fer_Preis_der_Niederlande_2024_STP_3973_by_Stepro_(medium_crop).jpg",
+            "author": "Steffen Prößdorf",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "attribution_required": True,
+            "restricted_editorial": False,
+            "width": 1728,
+            "height": 2282,
+            "adaptation_notes": "Retrato de busto em uniforme Oracle Red Bull Racing (2024-08-25)",
+        },
+        "oscar piastri": {
+            "team_name": "McLaren",
+            "team_period": "2025 (temporada completa)",
+            "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/Oscar_Piastri_2025_%28cropped%29.jpg/500px-Oscar_Piastri_2025_%28cropped%29.jpg",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Oscar_Piastri_2025_(cropped).jpg",
+            "author": "Wikimedia Commons contributor (Oscar Piastri 2025)",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "attribution_required": True,
+            "restricted_editorial": False,
+            "width": 3024,
+            "height": 3104,
+            "adaptation_notes": "Uniforme oficial McLaren 2025",
+        },
+        "lewis hamilton": {
+            "team_name": "Ferrari",
+            "team_period": "2025 (temporada completa)",
+            "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/32/2025_Japan_GP_-_Ferrari_-_Lewis_Hamilton_-_Fanzone_Stage_%28cropped%29.jpg/500px-2025_Japan_GP_-_Ferrari_-_Lewis_Hamilton_-_Fanzone_Stage_%28cropped%29.jpg",
+            "source_url": "https://commons.wikimedia.org/wiki/File:2025_Japan_GP_-_Ferrari_-_Lewis_Hamilton_-_Fanzone_Stage_(cropped).jpg",
+            "author": "Liauzh",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "attribution_required": True,
+            "restricted_editorial": False,
+            "width": 1068,
+            "height": 1678,
+            "adaptation_notes": "Uniforme oficial Scuderia Ferrari HP no GP do Japão 2025 (2025-04-05)",
+        },
+        "andrea kimi antonelli": {
+            "team_name": "Mercedes",
+            "team_period": "2025 (temporada completa)",
+            "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f3/Kimi_Antonelli_at_the_2025_US_Grand_Prix_in_Austin%2C_TX_%28cropped%29.jpg/500px-Kimi_Antonelli_at_the_2025_US_Grand_Prix_in_Austin%2C_TX_%28cropped%29.jpg",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Kimi_Antonelli_at_the_2025_US_Grand_Prix_in_Austin,_TX_(cropped).jpg",
+            "author": "Kuyper",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "attribution_required": True,
+            "restricted_editorial": False,
+            "width": 723,
+            "height": 1023,
+            "adaptation_notes": "Uniforme oficial Mercedes-AMG Petronas no GP dos EUA 2025 (2025-10-17)",
+        },
+        "alexander albon": {
+            "team_name": "Williams",
+            "team_period": "2025 (identidade Atlassian Williams)",
+            "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/Alex_Albon_at_the_Melbourne_Walk_during_the_2026_Australian_Grand_Prix_%28028A8626%29_%28cropped%29.jpg/500px-Alex_Albon_at_the_Melbourne_Walk_during_the_2026_Australian_Grand_Prix_%28028A8626%29_%28cropped%29.jpg",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Alex_Albon_at_the_Melbourne_Walk_during_the_2026_Australian_Grand_Prix_(028A8626)_(cropped).jpg",
+            "author": "Yu Chu Chin",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "attribution_required": True,
+            "restricted_editorial": False,
+            "width": 1492,
+            "height": 1990,
+            "adaptation_notes": "Uniforme Atlassian Williams F1 Team (identidade compatível com 2025)",
+        },
+        "fernando alonso": {
+            "team_name": "Aston Martin",
+            "team_period": "2025 (temporada completa)",
+            "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/2025_Japan_GP_-_Aston_Martin_-_Fernando_Alonso_-_Fanzone_Stage_%28cropped%29.jpg/500px-2025_Japan_GP_-_Aston_Martin_-_Fernando_Alonso_-_Fanzone_Stage_%28cropped%29.jpg",
+            "source_url": "https://commons.wikimedia.org/wiki/File:2025_Japan_GP_-_Aston_Martin_-_Fernando_Alonso_-_Fanzone_Stage_(cropped).jpg",
+            "author": "Liauzh",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "attribution_required": True,
+            "restricted_editorial": False,
+            "width": 729,
+            "height": 1012,
+            "adaptation_notes": "Uniforme oficial Aston Martin Aramco no GP do Japão 2025 (2025-04-04)",
+        },
+        "oliver bearman": {
+            "team_name": "Haas",
+            "team_period": "2025 (temporada completa)",
+            "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/2025_Japan_GP_-_Haas_-_Oliver_Bearman_-_Thursday_%28cropped%29.jpg/500px-2025_Japan_GP_-_Haas_-_Oliver_Bearman_-_Thursday_%28cropped%29.jpg",
+            "source_url": "https://commons.wikimedia.org/wiki/File:2025_Japan_GP_-_Haas_-_Oliver_Bearman_-_Thursday_(cropped).jpg",
+            "author": "Liauzh",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "attribution_required": True,
+            "restricted_editorial": False,
+            "width": 1428,
+            "height": 2218,
+            "adaptation_notes": "Uniforme oficial MoneyGram Haas no GP do Japão 2025 (2025-04-03)",
+        },
+        "liam lawson": {
+            "team_name": "Racing Bulls",
+            "team_period": "2025 (etapas 3-24 pela Racing Bulls; etapas 1-2 pela Red Bull Racing)",
+            "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Liam_Lawson_2025.png/500px-Liam_Lawson_2025.png",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Liam_Lawson_2025.png",
+            "author": "Honda Racing US",
+            "license": "CC BY 4.0",
+            "license_url": "https://creativecommons.org/licenses/by/4.0",
+            "attribution_required": True,
+            "restricted_editorial": False,
+            "width": 600,
+            "height": 800,
+            "adaptation_notes": "Macacão oficial Visa Cash App Racing Bulls 2025 (período principal)",
+        },
+        "lance stroll": {
+            "team_name": "Aston Martin",
+            "team_period": "2025 (temporada completa)",
+            "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/2025_Japan_GP_-_Aston_Martin_-_Lance_Stroll_-_Fanzone_Stage_%28cropped%29.jpg/500px-2025_Japan_GP_-_Aston_Martin_-_Lance_Stroll_-_Fanzone_Stage_%28cropped%29.jpg",
+            "source_url": "https://commons.wikimedia.org/wiki/File:2025_Japan_GP_-_Aston_Martin_-_Lance_Stroll_-_Fanzone_Stage_(cropped).jpg",
+            "author": "Liauzh",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "attribution_required": True,
+            "restricted_editorial": False,
+            "width": 1539,
+            "height": 1944,
+            "adaptation_notes": "Uniforme oficial Aston Martin Aramco no GP do Japão 2025 (2025-04-04)",
+        },
+        "yuki tsunoda": {
+            "team_name": "Red Bull Racing",
+            "team_period": "2025 (etapas 3-24 pela Red Bull Racing; etapas 1-2 pela Racing Bulls)",
+            "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/Yuki_Tsunoda_2025.png/500px-Yuki_Tsunoda_2025.png",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Yuki_Tsunoda_2025.png",
+            "author": "GOLDNRUSH PODCAST",
+            "license": "CC BY 3.0",
+            "license_url": "https://creativecommons.org/licenses/by/3.0",
+            "attribution_required": True,
+            "restricted_editorial": False,
+            "width": 1200,
+            "height": 1600,
+            "adaptation_notes": "Uniforme oficial Oracle Red Bull Racing 2025 (período principal após Japão)",
+        },
+        "gabriel bortoleto": {
+            "team_name": "Kick Sauber",
+            "team_period": "2025 (temporada completa)",
+            "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fe/Gabriel_Bortoleto_%28cropped%29.jpg/500px-Gabriel_Bortoleto_%28cropped%29.jpg",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Gabriel_Bortoleto_(cropped).jpg",
+            "author": "GingerTom14",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "attribution_required": True,
+            "restricted_editorial": False,
+            "width": 609,
+            "height": 830,
+            "adaptation_notes": "Uniforme oficial Stake F1 Team Kick Sauber no Festival of Speed de Goodwood 2025 (2025-07-10)",
+        },
+        "george russell": {
+            "team_name": "Mercedes",
+            "team_period": "2025 (temporada completa)",
+            "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7f/KingsLeonSilverstne040724_%2828_of_112%29_%2853838006028%29_%28cropped%29.jpg/500px-KingsLeonSilverstne040724_%2828_of_112%29_%2853838006028%29_%28cropped%29.jpg",
+            "source_url": "https://commons.wikimedia.org/wiki/File:KingsLeonSilverstne040724_(28_of_112)_(53838006028)_(cropped).jpg",
+            "author": "Raph_PH",
+            "license": "CC BY 2.0",
+            "license_url": "https://creativecommons.org/licenses/by/2.0",
+            "attribution_required": True,
+            "restricted_editorial": False,
+            "width": 1331,
+            "height": 1599,
+            "adaptation_notes": "Uniforme oficial Mercedes-AMG Petronas (identidade compatível com 2025)",
+        },
+        "franco colapinto": {
+            "team_name": "Alpine",
+            "team_period": "2025 (etapas 7-24 pela Alpine)",
+            "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/Franco_Colapinto_at_the_Melbourne_Walk_during_the_2026_Australian_Grand_Prix_%28028A8698%29_cropped.jpg/500px-Franco_Colapinto_at_the_Melbourne_Walk_during_the_2026_Australian_Grand_Prix_%28028A8698%29_cropped.jpg",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Franco_Colapinto_at_the_Melbourne_Walk_during_the_2026_Australian_Grand_Prix_(028A8698)_cropped.jpg",
+            "author": "Yu Chu Chin",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "attribution_required": True,
+            "restricted_editorial": False,
+            "width": 2463,
+            "height": 3696,
+            "adaptation_notes": "Uniforme oficial BWT Alpine Formula One Team (identidade compatível com 2025)",
+        },
+        "charles leclerc": {
+            "team_name": "Ferrari",
+            "team_period": "2025 (temporada completa)",
+            "photo_url": "/drivers/2025/charles_leclerc_2025.jpg",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Charles_Leclerc_at_the_2026_Cannes_Film_Festival_(cropped).jpg",
+            "author": "Gabriel Hutchinson",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "attribution_required": True,
+            "restricted_editorial": False,
+            "width": 864,
+            "height": 1152,
+            "adaptation_notes": "Rosto original preservado; vestimenta adaptada para macacão Scuderia Ferrari HP 2025 (derivada sob CC BY-SA 4.0)",
+        },
+        "carlos sainz": {
+            "team_name": "Williams",
+            "team_period": "2025 (temporada completa)",
+            "photo_url": "/drivers/2025/carlos_sainz_2025.jpg",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Carlos_Sainz_at_the_83rd_Venice_FILM_festival-9_(cropped).jpg",
+            "author": "LucaFazPhoto",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "attribution_required": True,
+            "restricted_editorial": False,
+            "width": 864,
+            "height": 1152,
+            "adaptation_notes": "Rosto original preservado; vestimenta adaptada para macacão Atlassian Williams Racing 2025 (derivada sob CC BY-SA 4.0)",
+        },
+        "nico hulkenberg": {
+            "team_name": "Kick Sauber",
+            "team_period": "2025 (temporada completa)",
+            "photo_url": "/drivers/2025/nico_hulkenberg_2025.jpg",
+            "source_url": "https://commons.wikimedia.org/wiki/File:2019_Formula_One_tests_Barcelona,_Hulkenberg_(40287128313).jpg",
+            "author": "Marc Alvarado",
+            "license": "CC BY-SA 2.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+            "attribution_required": True,
+            "restricted_editorial": False,
+            "width": 864,
+            "height": 1152,
+            "adaptation_notes": "Rosto original preservado; vestimenta adaptada para macacão Stake F1 Team Kick Sauber 2025 (derivada sob CC BY-SA 2.0)",
+        },
+        "isack hadjar": {
+            "team_name": "Racing Bulls",
+            "team_period": "2025 (temporada completa)",
+            "photo_url": "/drivers/2025/isack_hadjar_2025.jpg",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Isack_Hadjar_at_the_Melbourne_Walk_during_the_2026_Australian_Grand_Prix_(028A8753)_(cropped).jpg",
+            "author": "Yu Chu Chin",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "attribution_required": True,
+            "restricted_editorial": False,
+            "width": 864,
+            "height": 1152,
+            "adaptation_notes": "Rosto original preservado; vestimenta adaptada para macacão Visa Cash App Racing Bulls 2025 (derivada sob CC BY-SA 4.0)",
+        },
+        "esteban ocon": {
+            "team_name": "Haas",
+            "team_period": "2025 (temporada completa)",
+            "photo_url": "/drivers/2025/esteban_ocon_2025.jpg",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Esteban_Ocon_2024_Suzuka_(cropped).jpg",
+            "author": "Rrtb505050",
+            "license": "CC0",
+            "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "attribution_required": False,
+            "restricted_editorial": False,
+            "width": 864,
+            "height": 1152,
+            "adaptation_notes": "Rosto original e boné EO31 preservados; vestimenta adaptada para macacão MoneyGram Haas F1 Team 2025",
+        },
+        "pierre gasly": {
+            "team_name": "Alpine",
+            "team_period": "2025 (temporada completa)",
+            "photo_url": "/drivers/2025/pierre_gasly_2025.jpg",
+            "source_url": "https://commons.wikimedia.org/wiki/File:2022_French_Grand_Prix_(52279065728)_(cropped).png",
+            "author": "nabtifal",
+            "license": "CC BY 2.0",
+            "license_url": "https://creativecommons.org/licenses/by/2.0",
+            "attribution_required": True,
+            "restricted_editorial": False,
+            "width": 864,
+            "height": 1152,
+            "adaptation_notes": "Rosto original preservado; vestimenta adaptada para macacão BWT Alpine F1 Team 2025 (derivada sob CC BY 2.0)",
+        },
+        "jack doohan": {
+            "team_name": "Alpine",
+            "team_period": "2025 (etapas 1-6 pela Alpine)",
+            "photo_url": "/drivers/2025/jack_doohan_2025.jpg",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Jack_Doohan_2023.jpg",
+            "author": "Byxelized",
+            "license": "CC0",
+            "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "attribution_required": False,
+            "restricted_editorial": False,
+            "width": 756,
+            "height": 1344,
+            "adaptation_notes": "Rosto original e boné Alpine preservados; vestimenta adaptada para macacão BWT Alpine F1 Team 2025",
+        },
+    },
+    1950: {
+        entry["names"][0]: {
+            "team_name": entry["team_name"],
+            "team_period": "1950",
+            "photo_url": entry["photo_url"],
+            "source_url": entry["source_url"],
+            "author": entry["author"],
+            "license": entry["license"],
+            "license_url": entry["license_url"],
+            "attribution_required": entry["attribution_required"],
+            "restricted_editorial": False,
+            "width": entry["width"],
+            "height": entry["height"],
+            "adaptation_notes": entry["adaptation_notes"],
+        }
+        for entry in VERIFIED_1950_PORTRAITS
+    },
+}
+
 DRIVER_NAME_ALIASES = {
     "yves cabantous": "yves giraud-cabantous",
     "nino farina": "giuseppe farina",
@@ -275,6 +594,72 @@ def canonical_driver_name(name: str | None) -> str:
 def _normalize_series(series: str | None) -> str:
     value = (series or "f1").strip().lower()
     return value if value in ("f1", "f2", "f3") else "f1"
+
+
+def seed_verified_season_portraits(db_session, season: int) -> int:
+    """Importa de forma idempotente os retratos sazonais verificados de `season`."""
+    season_catalog = VERIFIED_SEASON_PHOTOS.get(season)
+    if not season_catalog:
+        return 0
+
+    drivers = Driver.query.filter(Driver.series == "f1").all()
+    driver_by_norm: dict[str, Driver] = {}
+    for d in drivers:
+        norm = _normalize_name(d.full_name)
+        driver_by_norm[norm] = d
+        canon = canonical_driver_name(d.full_name)
+        driver_by_norm.setdefault(canon, d)
+
+    inserted = 0
+    for key_name, entry in season_catalog.items():
+        matched_driver = driver_by_norm.get(_normalize_name(key_name)) or driver_by_norm.get(
+            canonical_driver_name(key_name)
+        )
+        if not matched_driver:
+            continue
+
+        existing = DriverSeasonPhoto.query.filter_by(
+            driver_id=matched_driver.id,
+            season=season,
+            series="f1",
+            photo_url=entry["photo_url"],
+        ).first()
+        if existing:
+            continue
+
+        has_primary = (
+            DriverSeasonPhoto.query.filter_by(
+                driver_id=matched_driver.id,
+                season=season,
+                series="f1",
+                is_primary=True,
+            ).first()
+            is not None
+        )
+
+        record = DriverSeasonPhoto(
+            driver_id=matched_driver.id,
+            season=season,
+            series="f1",
+            photo_url=entry["photo_url"],
+            is_primary=not has_primary,
+            status="approved",
+            team_name=entry.get("team_name"),
+            source_url=entry["source_url"],
+            author=entry["author"],
+            license=entry["license"],
+            license_url=entry.get("license_url"),
+            attribution_required=bool(entry.get("attribution_required", False)),
+            width=entry.get("width"),
+            height=entry.get("height"),
+            adaptation_notes=entry.get("adaptation_notes"),
+        )
+        db_session.add(record)
+        inserted += 1
+
+    if inserted:
+        db_session.flush()
+    return inserted
 
 
 def seed_verified_1950_portraits(db_session) -> int:
@@ -354,14 +739,16 @@ def resolve_driver_season_photos(
     *,
     series: str = "f1",
     allow_timeless_fallback: bool = True,
+    driver_teams: dict[int, str | None] | None = None,
 ) -> dict[int, str | None]:
     """Resolve retratos com governança de status, série e hierarquia por temporada.
 
     Prioridade:
     1. Registro aprovado e principal (is_primary=True) para (driver_id, season, series).
     2. Registro aprovado alternativo (is_primary=False) para (driver_id, season, series).
-    3. Em 2026 (F1), fallback legado restrito VERIFIED_2026_SEASON_PHOTOS.
-    4. Retrato atemporal aprovado (season IS NULL, is_primary=True depois False) se permitido.
+    3. Retrato atemporal aprovado (season IS NULL, is_primary=True depois False) se permitido.
+    4. Em 2026 (F1), fallback editorial legado VERIFIED_2026_SEASON_PHOTOS (restrito);
+       para 2025-1950 (F1), catálogo sazonal aberto VERIFIED_SEASON_PHOTOS.
     5. Sem temporada selecionada, mantém default_url (headshot_url).
     6. Caso contrário, retorna None.
     """
@@ -446,7 +833,7 @@ def resolve_driver_season_photos(
                 resolved[driver_id] = timeless
                 continue
 
-        # 5. Fallback editorial legado de 2026 (exclusivamente F1, ultimo recurso)
+        # 5. Fallback sazonal verificado (exclusivamente F1, ultimo recurso)
         if season == 2026 and norm_series == "f1":
             canon = canonical_driver_name(full_name)
             verified = VERIFIED_2026_SEASON_PHOTOS.get(canon) or VERIFIED_2026_SEASON_PHOTOS.get(
@@ -455,6 +842,16 @@ def resolve_driver_season_photos(
             if verified:
                 resolved[driver_id] = verified
                 continue
+        elif season is not None and norm_series == "f1" and season in VERIFIED_SEASON_PHOTOS:
+            canon = canonical_driver_name(full_name)
+            season_map = VERIFIED_SEASON_PHOTOS[season]
+            entry = season_map.get(canon) or season_map.get(_normalize_name(full_name))
+            if entry:
+                expected_team = (driver_teams or {}).get(driver_id)
+                entry_team = entry.get("team_name")
+                if not expected_team or not entry_team or _normalize_name(expected_team) == _normalize_name(entry_team):
+                    resolved[driver_id] = entry["photo_url"]
+                    continue
 
         # 6. Sem temporada selecionada mantem default_url; caso contrario None
         resolved[driver_id] = default_url if season is None else None
