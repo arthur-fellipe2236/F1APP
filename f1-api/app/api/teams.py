@@ -5,6 +5,7 @@ from ..models import Race, RaceResult, Team
 from ..roster_collection.consumption import (
     get_published_roster_snapshot,
     get_roster_availability_state,
+    is_pending_f1_season_without_results,
     serialize_published_teams,
 )
 from ..sync import TEAM_ENGINES_BY_SEASON
@@ -116,29 +117,16 @@ def list_teams():
             "meta": meta,
         })
 
-    if series == "f1" and season is not None:
-        from ..models import SeasonSyncState
-
-        has_race_results = (
-            db.session.query(RaceResult.id)
-            .join(Race, RaceResult.race_id == Race.id)
-            .filter(Race.series == "f1", Race.season == season)
-            .first()
-            is not None
-        )
-        sync_state = SeasonSyncState.query.filter_by(series="f1", season=season).first()
-        if not has_race_results and (
-            season > 2027 or (sync_state is not None and sync_state.published_snapshot_id is None)
-        ):
-            page, per_page = pagination_args()
-            meta = {
-                "page": page,
-                "per_page": per_page,
-                "total": 0,
-                "pages": 0,
-                **get_roster_availability_state("f1", season),
-            }
-            return jsonify({"data": [], "meta": meta})
+    if series == "f1" and season is not None and is_pending_f1_season_without_results(season):
+        page, per_page = pagination_args()
+        meta = {
+            "page": page,
+            "per_page": per_page,
+            "total": 0,
+            "pages": 0,
+            **get_roster_availability_state("f1", season),
+        }
+        return jsonify({"data": [], "meta": meta})
 
     query = Team.query
     if series:

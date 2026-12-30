@@ -56,8 +56,16 @@
       "schedule": "0 22 * * *"
     },
     {
-      "path": "/api/v1/cron/sync-season-rosters",
+      "path": "/api/v1/cron/sync-season-rosters?series=f1",
       "schedule": "0 6 * * *"
+    },
+    {
+      "path": "/api/v1/cron/sync-season-rosters?series=f2",
+      "schedule": "2 6 * * *"
+    },
+    {
+      "path": "/api/v1/cron/sync-season-rosters?series=f3",
+      "schedule": "4 6 * * *"
     }
   ]
 }

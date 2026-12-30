@@ -7,6 +7,7 @@ de retry diferenciada e idempotência. Não publica snapshots nesta fase.
 
 from __future__ import annotations
 
+import time
 from datetime import datetime, timedelta, timezone
 from typing import Any, Dict, Iterable, Optional
 
@@ -78,7 +79,7 @@ def run_category_roster_sync(
     season: int,
     *,
     now: Optional[datetime] = None,
-    fetcher: TextFetcher = default_fetch_text,
+    fetcher: Optional[TextFetcher] = None,
     lease_ttl_seconds: int = 120,
     force: bool = False,
     max_transient_retries: int = 1,
@@ -86,6 +87,7 @@ def run_category_roster_sync(
     auto_publish: bool = False,
 ) -> Dict[str, Any]:
     """Executa orquestração isolada com lease para uma categoria e temporada."""
+    eff_fetcher = fetcher or default_fetch_text
     norm = (series or "").strip().lower()
     ref_now = _as_utc(now) or datetime.now(timezone.utc)
     lease_id = f"roster_sync:{norm}:{season}"
@@ -122,7 +124,7 @@ def run_category_roster_sync(
                 "next_retry_at": next_retry.isoformat(),
             }
 
-        cal_outcome = sync_season_calendar_state(norm, season, fetcher=fetcher, now=ref_now)
+        cal_outcome = sync_season_calendar_state(norm, season, fetcher=eff_fetcher, now=ref_now)
         state = _get_or_create_state(norm, season)
         state.last_attempted_at = ref_now
 
@@ -178,7 +180,7 @@ def run_category_roster_sync(
         col_outcome = None
         attempts = max(1, 1 + max(0, int(max_transient_retries)))
         for _ in range(attempts):
-            col_outcome = collect_series_roster(norm, season, fetcher=fetcher)
+            col_outcome = collect_series_roster(norm, season, fetcher=eff_fetcher)
             if col_outcome.ok or col_outcome.error_type != "RosterFetchError":
                 break
 
@@ -189,12 +191,17 @@ def run_category_roster_sync(
         )
 
         # Idempotência: se conteúdo aprovado não mudou desde a última coleta, evita trabalho duplicado
+        already_satisfied = (
+            state.sync_status == "published"
+            if auto_publish
+            else state.sync_status in ("approved_candidate", "published")
+        )
         if (
             report.is_approved
             and not force
             and state.last_collected_hash
             and state.last_collected_hash == report.content_hash
-            and state.sync_status == "approved_candidate"
+            and already_satisfied
         ):
             state.last_result = "skipped_unchanged"
             state.consecutive_failures = 0
@@ -310,20 +317,31 @@ def run_season_roster_sync(
     season: Optional[int] = None,
     series_list: Iterable[str] = DEFAULT_SERIES_ORDER,
     now: Optional[datetime] = None,
-    fetcher: TextFetcher = default_fetch_text,
+    fetcher: Optional[TextFetcher] = None,
     lease_ttl_seconds: int = 120,
     force: bool = False,
     max_transient_retries: int = 1,
     persist_snapshots: bool = True,
     auto_publish: bool = False,
+    max_total_seconds: Optional[float] = None,
 ) -> Dict[str, Any]:
     """Executa a orquestração diária isoladamente para F1, F2 e F3."""
     ref_now = _as_utc(now) or datetime.now(timezone.utc)
     target_season = int(season) if season is not None else ref_now.year
+    deadline = (time.monotonic() + float(max_total_seconds)) if max_total_seconds is not None else None
 
     results: Dict[str, Dict[str, Any]] = {}
     for series in series_list:
         norm = (series or "").strip().lower()
+        if deadline is not None and (deadline - time.monotonic()) < 2.0:
+            results[norm] = {
+                "series": norm,
+                "season": target_season,
+                "status": "deferred_budget",
+                "eligible": False,
+                "published": False,
+            }
+            continue
         results[norm] = run_category_roster_sync(
             norm,
             target_season,

@@ -8,6 +8,27 @@ from typing import Any, Dict, List, Optional
 from app.extensions import db
 from app.models import SeasonRosterPublication, SeasonRosterSnapshot, SeasonSyncState
 
+LEGACY_STATIC_F1_MAX_SEASON = 2026
+
+
+def is_pending_f1_season_without_results(season: int) -> bool:
+    """Indica se temporada F1 sem resultados deve retornar estado explícito sem vazar grid anterior."""
+    from app.models import Race, RaceResult
+
+    has_race_results = (
+        db.session.query(RaceResult.id)
+        .join(Race, RaceResult.race_id == Race.id)
+        .filter(Race.series == "f1", Race.season == int(season))
+        .first()
+        is not None
+    )
+    if has_race_results:
+        return False
+    if int(season) > LEGACY_STATIC_F1_MAX_SEASON:
+        return True
+    sync_state = SeasonSyncState.query.filter_by(series="f1", season=int(season)).first()
+    return sync_state is not None and sync_state.published_snapshot_id is None
+
 
 def _stable_entity_id(prefix: str, key: str) -> int:
     digest = hashlib.sha1(f"{prefix}:{key}".encode("utf-8")).hexdigest()
@@ -87,6 +108,12 @@ def get_roster_availability_state(
         return {
             "roster_status": status,
             "roster_message": f"Elenco oficial de {norm.upper()} {season} temporariamente indisponível.",
+        }
+
+    if int(season) > LEGACY_STATIC_F1_MAX_SEASON:
+        return {
+            "roster_status": "pending",
+            "roster_message": f"Elenco oficial de {norm.upper()} {season} aguardando publicação oficial.",
         }
 
     return {

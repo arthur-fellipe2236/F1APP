@@ -322,13 +322,28 @@ def cron_sync_season_rosters():
 
     season = parse_int(request.args.get("season"), "season")
     force = request.args.get("force", "").lower() in {"1", "true", "yes"}
+    series_raw = (request.args.get("series") or "").strip().lower()
+    series_list = ("f1", "f2", "f3")
+    if series_raw:
+        requested = tuple(s.strip() for s in series_raw.split(",") if s.strip())
+        invalid = [s for s in requested if s not in {"f1", "f2", "f3"}]
+        if not requested or invalid:
+            return jsonify({"error": "Invalid series parameter"}), 400
+        series_list = requested
+
     started_at = time.monotonic()
     executed_at = datetime.now(timezone.utc)
     audit_status = "completed"
     audit_error = None
 
     try:
-        summary = run_season_roster_sync(season=season, force=force)
+        summary = run_season_roster_sync(
+            season=season,
+            series_list=series_list,
+            force=force,
+            auto_publish=True,
+            max_total_seconds=45.0,
+        )
         results = summary.get("results") or {}
         if any((r or {}).get("status") in {"error", "unavailable", "rejected"} for r in results.values()):
             audit_status = "partial_or_degraded"
