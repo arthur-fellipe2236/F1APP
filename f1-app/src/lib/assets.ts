@@ -5196,7 +5196,7 @@ const APPROVED_1950_DRIVER_PHOTOS: Record<string, string> = {
   "reg parnell": "/drivers/1950/reg_parnell_1950.jpg",
   "yves giraud-cabantous": "/drivers/1950/yves_cabantous_1950.jpg",
   "yves cabantous": "/drivers/1950/yves_cabantous_1950.jpg",
-  "raymond sommer": "/drivers/1950/raymond_sommer_1950.jpg",
+  "raymond sommer": "/drivers/1950/raymond_sommer_1950_cutout.png",
   "philippe étancelin": "/drivers/1950/philippe_etancelin_1950.jpg",
   "philippe etancelin": "/drivers/1950/philippe_etancelin_1950.jpg",
 }
@@ -5229,7 +5229,7 @@ const APPROVED_1952_DRIVER_PHOTOS: Record<string, string> = {
   "piero taruffi": "/drivers/1952/piero_taruffi_1952.jpg",
   "luigi villoresi": "/drivers/1952/luigi_villoresi_1952.jpg",
   "maurice trintignant": "/drivers/1952/maurice_trintignant_1952.jpg",
-  "jean behra": "/drivers/1952/jean_behra_1952.jpg",
+  "jean behra": "/drivers/1952/jean_behra_1952_cutout.png",
 }
 
 const APPROVED_1953_DRIVER_PHOTOS: Record<string, string> = {
@@ -5270,36 +5270,36 @@ const APPROVED_1954_DRIVER_PHOTOS: Record<string, string> = {
   "b bira": "/drivers/1950/prince_bira_1950.jpg",
   "luigi villoresi": "/drivers/1952/luigi_villoresi_1952.jpg",
   "alberto ascari": "/drivers/1950/alberto_ascari_1950.jpg",
-  "jean behra": "/drivers/1952/jean_behra_1952.jpg",
+  "jean behra": "/drivers/1952/jean_behra_1952_cutout.png",
   "karl kling": "/drivers/1954/karl_kling_1954.jpg",
-  "roberto mieres": "/drivers/1954/roberto_mieres_1954.jpg",
-  "stirling moss": "/drivers/1954/stirling_moss_1954.jpg",
+  "roberto mieres": "/drivers/1954/roberto_mieres_1954_cutout.png",
+  "stirling moss": "/drivers/1954/stirling_moss_1954_cutout.png",
 }
 
 const APPROVED_1955_DRIVER_PHOTOS: Record<string, string> = {
   "juan manuel fangio": "/drivers/1950/juan_fangio_1950.jpg",
   "juan fangio": "/drivers/1950/juan_fangio_1950.jpg",
-  "stirling moss": "/drivers/1954/stirling_moss_1954.jpg",
+  "stirling moss": "/drivers/1954/stirling_moss_1954_cutout.png",
   "maurice trintignant": "/drivers/1952/maurice_trintignant_1952.jpg",
   "nino farina": "/drivers/1950/nino_farina_1950.jpg",
   "giuseppe farina": "/drivers/1950/nino_farina_1950.jpg",
   "piero taruffi": "/drivers/1952/piero_taruffi_1952.jpg",
-  "roberto mieres": "/drivers/1954/roberto_mieres_1954.jpg",
-  "jean behra": "/drivers/1952/jean_behra_1952.jpg",
+  "roberto mieres": "/drivers/1954/roberto_mieres_1954_cutout.png",
+  "jean behra": "/drivers/1952/jean_behra_1952_cutout.png",
   "karl kling": "/drivers/1954/karl_kling_1954.jpg",
   "josé froilán gonzález": "/drivers/1951/jose_froilan_gonzalez_1951.jpg",
   "jose froilan gonzalez": "/drivers/1951/jose_froilan_gonzalez_1951.jpg",
   "froilán gonzález": "/drivers/1951/jose_froilan_gonzalez_1951.jpg",
   "froilan gonzalez": "/drivers/1951/jose_froilan_gonzalez_1951.jpg",
   "luigi villoresi": "/drivers/1952/luigi_villoresi_1952.jpg",
-  "carlos menditeguy": "/drivers/1955/carlos_menditeguy_1955.jpg",
+  "carlos menditeguy": "/drivers/1955/carlos_menditeguy_1955_cutout.png",
 }
 
 const APPROVED_1956_DRIVER_PHOTOS: Record<string, string> = {
   "juan manuel fangio": "/drivers/1950/juan_fangio_1950.jpg",
   "juan fangio": "/drivers/1950/juan_fangio_1950.jpg",
-  "stirling moss": "/drivers/1954/stirling_moss_1954.jpg",
-  "jean behra": "/drivers/1952/jean_behra_1952.jpg",
+  "stirling moss": "/drivers/1954/stirling_moss_1954_cutout.png",
+  "jean behra": "/drivers/1952/jean_behra_1952_cutout.png",
   "louis rosier": "/drivers/1950/louis_rosier_1950.jpg",
   "luigi villoresi": "/drivers/1952/luigi_villoresi_1952.jpg",
 }
@@ -5307,10 +5307,10 @@ const APPROVED_1956_DRIVER_PHOTOS: Record<string, string> = {
 const APPROVED_1957_DRIVER_PHOTOS: Record<string, string> = {
   "juan manuel fangio": "/drivers/1950/juan_fangio_1950.jpg",
   "juan fangio": "/drivers/1950/juan_fangio_1950.jpg",
-  "stirling moss": "/drivers/1954/stirling_moss_1954.jpg",
-  "jean behra": "/drivers/1952/jean_behra_1952.jpg",
+  "stirling moss": "/drivers/1954/stirling_moss_1954_cutout.png",
+  "jean behra": "/drivers/1952/jean_behra_1952_cutout.png",
   "maurice trintignant": "/drivers/1952/maurice_trintignant_1952.jpg",
-  "carlos menditeguy": "/drivers/1955/carlos_menditeguy_1955.jpg",
+  "carlos menditeguy": "/drivers/1955/carlos_menditeguy_1955_cutout.png",
   "josé froilán gonzález": "/drivers/1951/jose_froilan_gonzalez_1951.jpg",
   "jose froilan gonzalez": "/drivers/1951/jose_froilan_gonzalez_1951.jpg",
   "froilán gonzález": "/drivers/1951/jose_froilan_gonzalez_1951.jpg",
@@ -5319,26 +5319,26 @@ const APPROVED_1957_DRIVER_PHOTOS: Record<string, string> = {
 }
 
 const APPROVED_1958_DRIVER_PHOTOS: Record<string, string> = {
-  "stirling moss": "/drivers/1954/stirling_moss_1954.jpg",
+  "stirling moss": "/drivers/1954/stirling_moss_1954_cutout.png",
   "maurice trintignant": "/drivers/1952/maurice_trintignant_1952.jpg",
-  "jean behra": "/drivers/1952/jean_behra_1952.jpg",
+  "jean behra": "/drivers/1952/jean_behra_1952_cutout.png",
   "juan manuel fangio": "/drivers/1950/juan_fangio_1950.jpg",
   "juan fangio": "/drivers/1950/juan_fangio_1950.jpg",
-  "jack brabham": "/drivers/1958/jack_brabham_1958.jpg",
-  "jo bonnier": "/drivers/1958/jo_bonnier_1958.jpg",
-  "joakim bonnier": "/drivers/1958/jo_bonnier_1958.jpg",
+  "jack brabham": "/drivers/1958/jack_brabham_1958_cutout.png",
+  "jo bonnier": "/drivers/1958/jo_bonnier_1958_cutout.png",
+  "joakim bonnier": "/drivers/1958/jo_bonnier_1958_cutout.png",
 }
 
 const APPROVED_1959_DRIVER_PHOTOS: Record<string, string> = {
-  "jack brabham": "/drivers/1958/jack_brabham_1958.jpg",
-  "stirling moss": "/drivers/1954/stirling_moss_1954.jpg",
+  "jack brabham": "/drivers/1958/jack_brabham_1958_cutout.png",
+  "stirling moss": "/drivers/1954/stirling_moss_1954_cutout.png",
   "maurice trintignant": "/drivers/1952/maurice_trintignant_1952.jpg",
-  "jo bonnier": "/drivers/1958/jo_bonnier_1958.jpg",
-  "joakim bonnier": "/drivers/1958/jo_bonnier_1958.jpg",
+  "jo bonnier": "/drivers/1958/jo_bonnier_1958_cutout.png",
+  "joakim bonnier": "/drivers/1958/jo_bonnier_1958_cutout.png",
   "masten gregory": "/drivers/1957/masten_gregory_1957.jpg",
-  "jean behra": "/drivers/1952/jean_behra_1952.jpg",
-  "bruce mclaren": "/drivers/1959/bruce_mclaren_1959.jpg",
-  "dan gurney": "/drivers/1959/dan_gurney_1959.jpg",
+  "jean behra": "/drivers/1952/jean_behra_1952_cutout.png",
+  "bruce mclaren": "/drivers/1959/bruce_mclaren_1959_cutout.png",
+  "dan gurney": "/drivers/1959/dan_gurney_1959_cutout.png",
   "rodger ward": "/drivers/1959/rodger_ward_1959.jpg",
 }
 
