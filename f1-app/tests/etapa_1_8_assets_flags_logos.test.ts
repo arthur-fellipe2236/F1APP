@@ -449,6 +449,64 @@ test("Cobertura dos 5 pilotos aprovados de 1956 e exclusão dos 16 pendentes/blo
   assert.equal(driverPhoto("Carlos Menditeguy", 1955, null, "f1"), "/drivers/1955/carlos_menditeguy_1955.jpg")
 })
 
+test("Cobertura dos 7 pilotos aprovados de 1957 e exclusão dos 10 pendentes/bloqueados", () => {
+  const expected1957: Array<[string, string]> = [
+    ["Juan Fangio", "/drivers/1950/juan_fangio_1950.jpg"],
+    ["Juan Manuel Fangio", "/drivers/1950/juan_fangio_1950.jpg"],
+    ["Stirling Moss", "/drivers/1954/stirling_moss_1954.jpg"],
+    ["Jean Behra", "/drivers/1952/jean_behra_1952.jpg"],
+    ["Maurice Trintignant", "/drivers/1952/maurice_trintignant_1952.jpg"],
+    ["Carlos Menditeguy", "/drivers/1955/carlos_menditeguy_1955.jpg"],
+    ["José Froilán González", "/drivers/1951/jose_froilan_gonzalez_1951.jpg"],
+    ["Jose Froilan Gonzalez", "/drivers/1951/jose_froilan_gonzalez_1951.jpg"],
+    ["Masten Gregory", "/drivers/1957/masten_gregory_1957.jpg"],
+  ]
+
+  const uniqueAssets = new Set(expected1957.map(([, p]) => p))
+  assert.equal(uniqueAssets.size, 7)
+
+  for (const [name, expectedPath] of expected1957) {
+    assert.equal(driverPhoto(name, 1957, null, "f1"), expectedPath)
+    assert.equal(fs.existsSync(path.join(publicDir, expectedPath)), true, `${expectedPath} deve existir`)
+  }
+
+  // 9 pendentes + 1 bloqueado + 5 excluídos de Indianápolis permanecem sem retrato em 1957
+  for (const excluded of [
+    "Luigi Musso",
+    "Mike Hawthorn",
+    "Tony Brooks",
+    "Harry Schell",
+    "Peter Collins",
+    "Stuart Lewis-Evans",
+    "Wolfgang von Trips",
+    "Roy Salvadori",
+    "Giorgio Scarlatti",
+    "Alfonso de Portago",
+    "Sam Hanks",
+    "Jim Rathmann",
+    "Jimmy Bryan",
+    "Paul Russo",
+    "Andy Linden",
+  ]) {
+    assert.equal(driverPhoto(excluded, 1957, null, "f1"), null, `${excluded} deve permanecer sem retrato em 1957`)
+  }
+
+  const attr1957 = fs.readFileSync(path.join(publicDir, "drivers/ATTRIBUTION_1957.md"), "utf8")
+  assert.match(attr1957, /Lothar Spurzem/)
+  assert.match(attr1957, /CC BY-SA 2\.0 DE/)
+  assert.match(attr1957, /1965-08/)
+  assert.match(attr1957, /1958-08-18/)
+
+  // 1950–1956 preservados
+  assert.equal(driverPhoto("Juan Manuel Fangio", 1950, null, "f1"), "/drivers/1950/juan_fangio_1950.jpg")
+  assert.equal(driverPhoto("Juan Manuel Fangio", 1951, null, "f1"), "/drivers/1951/juan_fangio_1951.jpg")
+  assert.equal(driverPhoto("Juan Manuel Fangio", 1952, null, "f1"), null)
+  assert.equal(driverPhoto("Hermann Lang", 1953, null, "f1"), "/drivers/1953/hermann_lang_1953.jpg")
+  assert.equal(driverPhoto("Prince Bira", 1954, null, "f1"), "/drivers/1950/prince_bira_1950.jpg")
+  assert.equal(driverPhoto("Carlos Menditeguy", 1955, null, "f1"), "/drivers/1955/carlos_menditeguy_1955.jpg")
+  assert.equal(driverPhoto("Louis Rosier", 1956, null, "f1"), "/drivers/1950/louis_rosier_1950.jpg")
+})
+
 test("compare.tsx usa driverPhoto centralizado sem bypass direto de headshot_url", () => {
   const compareSrc = fs.readFileSync(path.join(srcDir, "pages/compare.tsx"), "utf8")
   assert.match(compareSrc, /driverPhoto\(/)
