@@ -136,7 +136,7 @@ test("Cobertura dos 11 pilotos pontuadores aprovados de 1950 e exclusão dos 5 s
     ["Reg Parnell", "/drivers/1950/reg_parnell_1950.jpg"],
     ["Yves Giraud-Cabantous", "/drivers/1950/yves_cabantous_1950.jpg"],
     ["Yves Cabantous", "/drivers/1950/yves_cabantous_1950.jpg"],
-    ["Raymond Sommer", "/drivers/1950/raymond_sommer_1950.jpg"],
+    ["Raymond Sommer", "/drivers/1950/raymond_sommer_1950_cutout.png"],
     ["Philippe Étancelin", "/drivers/1950/philippe_etancelin_1950.jpg"],
     ["Philippe Etancelin", "/drivers/1950/philippe_etancelin_1950.jpg"],
   ]
@@ -205,7 +205,7 @@ test("Cobertura dos 7 pilotos aprovados de 1952 e exclusão dos 9 pendentes/bloq
     ["Piero Taruffi", "/drivers/1952/piero_taruffi_1952.jpg"],
     ["Luigi Villoresi", "/drivers/1952/luigi_villoresi_1952.jpg"],
     ["Maurice Trintignant", "/drivers/1952/maurice_trintignant_1952.jpg"],
-    ["Jean Behra", "/drivers/1952/jean_behra_1952.jpg"],
+    ["Jean Behra", "/drivers/1952/jean_behra_1952_cutout.png"],
   ]
 
   const uniqueAssets = new Set(expected1952.map(([, p]) => p))
@@ -296,10 +296,10 @@ test("Cobertura dos 12 pilotos aprovados de 1954 e exclusão dos 8 pendentes/blo
     ["Prince Bira", "/drivers/1950/prince_bira_1950.jpg"],
     ["Luigi Villoresi", "/drivers/1952/luigi_villoresi_1952.jpg"],
     ["Alberto Ascari", "/drivers/1950/alberto_ascari_1950.jpg"],
-    ["Jean Behra", "/drivers/1952/jean_behra_1952.jpg"],
+    ["Jean Behra", "/drivers/1952/jean_behra_1952_cutout.png"],
     ["Karl Kling", "/drivers/1954/karl_kling_1954.jpg"],
-    ["Roberto Mieres", "/drivers/1954/roberto_mieres_1954.jpg"],
-    ["Stirling Moss", "/drivers/1954/stirling_moss_1954.jpg"],
+    ["Roberto Mieres", "/drivers/1954/roberto_mieres_1954_cutout.png"],
+    ["Stirling Moss", "/drivers/1954/stirling_moss_1954_cutout.png"],
   ]
 
   const uniqueAssets = new Set(expected1954.map(([, p]) => p))
@@ -341,18 +341,18 @@ test("Cobertura dos 11 pilotos aprovados de 1955 e exclusão dos 6 pendentes/blo
   const expected1955: Array<[string, string]> = [
     ["Juan Fangio", "/drivers/1950/juan_fangio_1950.jpg"],
     ["Juan Manuel Fangio", "/drivers/1950/juan_fangio_1950.jpg"],
-    ["Stirling Moss", "/drivers/1954/stirling_moss_1954.jpg"],
+    ["Stirling Moss", "/drivers/1954/stirling_moss_1954_cutout.png"],
     ["Maurice Trintignant", "/drivers/1952/maurice_trintignant_1952.jpg"],
     ["Nino Farina", "/drivers/1950/nino_farina_1950.jpg"],
     ["Giuseppe Farina", "/drivers/1950/nino_farina_1950.jpg"],
     ["Piero Taruffi", "/drivers/1952/piero_taruffi_1952.jpg"],
-    ["Roberto Mieres", "/drivers/1954/roberto_mieres_1954.jpg"],
-    ["Jean Behra", "/drivers/1952/jean_behra_1952.jpg"],
+    ["Roberto Mieres", "/drivers/1954/roberto_mieres_1954_cutout.png"],
+    ["Jean Behra", "/drivers/1952/jean_behra_1952_cutout.png"],
     ["Karl Kling", "/drivers/1954/karl_kling_1954.jpg"],
     ["José Froilán González", "/drivers/1951/jose_froilan_gonzalez_1951.jpg"],
     ["Jose Froilan Gonzalez", "/drivers/1951/jose_froilan_gonzalez_1951.jpg"],
     ["Luigi Villoresi", "/drivers/1952/luigi_villoresi_1952.jpg"],
-    ["Carlos Menditeguy", "/drivers/1955/carlos_menditeguy_1955.jpg"],
+    ["Carlos Menditeguy", "/drivers/1955/carlos_menditeguy_1955_cutout.png"],
   ]
 
   const uniqueAssets = new Set(expected1955.map(([, p]) => p))
@@ -400,8 +400,8 @@ test("Cobertura dos 5 pilotos aprovados de 1956 e exclusão dos 16 pendentes/blo
   const expected1956: Array<[string, string]> = [
     ["Juan Fangio", "/drivers/1950/juan_fangio_1950.jpg"],
     ["Juan Manuel Fangio", "/drivers/1950/juan_fangio_1950.jpg"],
-    ["Stirling Moss", "/drivers/1954/stirling_moss_1954.jpg"],
-    ["Jean Behra", "/drivers/1952/jean_behra_1952.jpg"],
+    ["Stirling Moss", "/drivers/1954/stirling_moss_1954_cutout.png"],
+    ["Jean Behra", "/drivers/1952/jean_behra_1952_cutout.png"],
     ["Louis Rosier", "/drivers/1950/louis_rosier_1950.jpg"],
     ["Luigi Villoresi", "/drivers/1952/luigi_villoresi_1952.jpg"],
   ]
@@ -453,17 +453,17 @@ test("Cobertura dos 5 pilotos aprovados de 1956 e exclusão dos 16 pendentes/blo
   assert.equal(driverPhoto("Juan Manuel Fangio", 1952, null, "f1"), null)
   assert.equal(driverPhoto("Hermann Lang", 1953, null, "f1"), "/drivers/1953/hermann_lang_1953.jpg")
   assert.equal(driverPhoto("Prince Bira", 1954, null, "f1"), "/drivers/1950/prince_bira_1950.jpg")
-  assert.equal(driverPhoto("Carlos Menditeguy", 1955, null, "f1"), "/drivers/1955/carlos_menditeguy_1955.jpg")
+  assert.equal(driverPhoto("Carlos Menditeguy", 1955, null, "f1"), "/drivers/1955/carlos_menditeguy_1955_cutout.png")
 })
 
 test("Cobertura dos 7 pilotos aprovados de 1957 e exclusão dos 10 pendentes/bloqueados", () => {
   const expected1957: Array<[string, string]> = [
     ["Juan Fangio", "/drivers/1950/juan_fangio_1950.jpg"],
     ["Juan Manuel Fangio", "/drivers/1950/juan_fangio_1950.jpg"],
-    ["Stirling Moss", "/drivers/1954/stirling_moss_1954.jpg"],
-    ["Jean Behra", "/drivers/1952/jean_behra_1952.jpg"],
+    ["Stirling Moss", "/drivers/1954/stirling_moss_1954_cutout.png"],
+    ["Jean Behra", "/drivers/1952/jean_behra_1952_cutout.png"],
     ["Maurice Trintignant", "/drivers/1952/maurice_trintignant_1952.jpg"],
-    ["Carlos Menditeguy", "/drivers/1955/carlos_menditeguy_1955.jpg"],
+    ["Carlos Menditeguy", "/drivers/1955/carlos_menditeguy_1955_cutout.png"],
     ["José Froilán González", "/drivers/1951/jose_froilan_gonzalez_1951.jpg"],
     ["Jose Froilan Gonzalez", "/drivers/1951/jose_froilan_gonzalez_1951.jpg"],
     ["Masten Gregory", "/drivers/1957/masten_gregory_1957.jpg"],
@@ -510,20 +510,20 @@ test("Cobertura dos 7 pilotos aprovados de 1957 e exclusão dos 10 pendentes/blo
   assert.equal(driverPhoto("Juan Manuel Fangio", 1952, null, "f1"), null)
   assert.equal(driverPhoto("Hermann Lang", 1953, null, "f1"), "/drivers/1953/hermann_lang_1953.jpg")
   assert.equal(driverPhoto("Prince Bira", 1954, null, "f1"), "/drivers/1950/prince_bira_1950.jpg")
-  assert.equal(driverPhoto("Carlos Menditeguy", 1955, null, "f1"), "/drivers/1955/carlos_menditeguy_1955.jpg")
+  assert.equal(driverPhoto("Carlos Menditeguy", 1955, null, "f1"), "/drivers/1955/carlos_menditeguy_1955_cutout.png")
   assert.equal(driverPhoto("Louis Rosier", 1956, null, "f1"), "/drivers/1950/louis_rosier_1950.jpg")
 })
 
 test("Cobertura dos 6 pilotos aprovados de 1958 e exclusão dos 10 pendentes/bloqueados", () => {
   const expected1958: Array<[string, string]> = [
-    ["Stirling Moss", "/drivers/1954/stirling_moss_1954.jpg"],
+    ["Stirling Moss", "/drivers/1954/stirling_moss_1954_cutout.png"],
     ["Maurice Trintignant", "/drivers/1952/maurice_trintignant_1952.jpg"],
-    ["Jean Behra", "/drivers/1952/jean_behra_1952.jpg"],
+    ["Jean Behra", "/drivers/1952/jean_behra_1952_cutout.png"],
     ["Juan Fangio", "/drivers/1950/juan_fangio_1950.jpg"],
     ["Juan Manuel Fangio", "/drivers/1950/juan_fangio_1950.jpg"],
-    ["Jack Brabham", "/drivers/1958/jack_brabham_1958.jpg"],
-    ["Jo Bonnier", "/drivers/1958/jo_bonnier_1958.jpg"],
-    ["Joakim Bonnier", "/drivers/1958/jo_bonnier_1958.jpg"],
+    ["Jack Brabham", "/drivers/1958/jack_brabham_1958_cutout.png"],
+    ["Jo Bonnier", "/drivers/1958/jo_bonnier_1958_cutout.png"],
+    ["Joakim Bonnier", "/drivers/1958/jo_bonnier_1958_cutout.png"],
   ]
 
   const uniqueAssets = new Set(expected1958.map(([, p]) => p))
@@ -568,22 +568,22 @@ test("Cobertura dos 6 pilotos aprovados de 1958 e exclusão dos 10 pendentes/blo
   assert.equal(driverPhoto("Juan Manuel Fangio", 1952, null, "f1"), null)
   assert.equal(driverPhoto("Hermann Lang", 1953, null, "f1"), "/drivers/1953/hermann_lang_1953.jpg")
   assert.equal(driverPhoto("Prince Bira", 1954, null, "f1"), "/drivers/1950/prince_bira_1950.jpg")
-  assert.equal(driverPhoto("Carlos Menditeguy", 1955, null, "f1"), "/drivers/1955/carlos_menditeguy_1955.jpg")
+  assert.equal(driverPhoto("Carlos Menditeguy", 1955, null, "f1"), "/drivers/1955/carlos_menditeguy_1955_cutout.png")
   assert.equal(driverPhoto("Louis Rosier", 1956, null, "f1"), "/drivers/1950/louis_rosier_1950.jpg")
   assert.equal(driverPhoto("Masten Gregory", 1957, null, "f1"), "/drivers/1957/masten_gregory_1957.jpg")
 })
 
 test("Cobertura dos 9 pilotos aprovados de 1959 e exclusão dos 6 pendentes/bloqueados", () => {
   const expected1959: Array<[string, string]> = [
-    ["Jack Brabham", "/drivers/1958/jack_brabham_1958.jpg"],
-    ["Stirling Moss", "/drivers/1954/stirling_moss_1954.jpg"],
+    ["Jack Brabham", "/drivers/1958/jack_brabham_1958_cutout.png"],
+    ["Stirling Moss", "/drivers/1954/stirling_moss_1954_cutout.png"],
     ["Maurice Trintignant", "/drivers/1952/maurice_trintignant_1952.jpg"],
-    ["Jo Bonnier", "/drivers/1958/jo_bonnier_1958.jpg"],
-    ["Joakim Bonnier", "/drivers/1958/jo_bonnier_1958.jpg"],
+    ["Jo Bonnier", "/drivers/1958/jo_bonnier_1958_cutout.png"],
+    ["Joakim Bonnier", "/drivers/1958/jo_bonnier_1958_cutout.png"],
     ["Masten Gregory", "/drivers/1957/masten_gregory_1957.jpg"],
-    ["Jean Behra", "/drivers/1952/jean_behra_1952.jpg"],
-    ["Bruce McLaren", "/drivers/1959/bruce_mclaren_1959.jpg"],
-    ["Dan Gurney", "/drivers/1959/dan_gurney_1959.jpg"],
+    ["Jean Behra", "/drivers/1952/jean_behra_1952_cutout.png"],
+    ["Bruce McLaren", "/drivers/1959/bruce_mclaren_1959_cutout.png"],
+    ["Dan Gurney", "/drivers/1959/dan_gurney_1959_cutout.png"],
     ["Rodger Ward", "/drivers/1959/rodger_ward_1959.jpg"],
   ]
 
@@ -626,11 +626,11 @@ test("Cobertura dos 9 pilotos aprovados de 1959 e exclusão dos 6 pendentes/bloq
   assert.equal(driverPhoto("Juan Manuel Fangio", 1952, null, "f1"), null)
   assert.equal(driverPhoto("Hermann Lang", 1953, null, "f1"), "/drivers/1953/hermann_lang_1953.jpg")
   assert.equal(driverPhoto("Prince Bira", 1954, null, "f1"), "/drivers/1950/prince_bira_1950.jpg")
-  assert.equal(driverPhoto("Carlos Menditeguy", 1955, null, "f1"), "/drivers/1955/carlos_menditeguy_1955.jpg")
+  assert.equal(driverPhoto("Carlos Menditeguy", 1955, null, "f1"), "/drivers/1955/carlos_menditeguy_1955_cutout.png")
   assert.equal(driverPhoto("Louis Rosier", 1956, null, "f1"), "/drivers/1950/louis_rosier_1950.jpg")
   assert.equal(driverPhoto("Masten Gregory", 1957, null, "f1"), "/drivers/1957/masten_gregory_1957.jpg")
-  assert.equal(driverPhoto("Jack Brabham", 1958, null, "f1"), "/drivers/1958/jack_brabham_1958.jpg")
-  assert.equal(driverPhoto("Jo Bonnier", 1958, null, "f1"), "/drivers/1958/jo_bonnier_1958.jpg")
+  assert.equal(driverPhoto("Jack Brabham", 1958, null, "f1"), "/drivers/1958/jack_brabham_1958_cutout.png")
+  assert.equal(driverPhoto("Jo Bonnier", 1958, null, "f1"), "/drivers/1958/jo_bonnier_1958_cutout.png")
 })
 
 test("compare.tsx usa driverPhoto centralizado sem bypass direto de headshot_url", () => {
