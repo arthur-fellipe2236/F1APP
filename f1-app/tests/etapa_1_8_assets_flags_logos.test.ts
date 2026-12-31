@@ -330,6 +330,65 @@ test("Cobertura dos 12 pilotos aprovados de 1954 e exclusão dos 8 pendentes/blo
   assert.equal(driverPhoto("Hermann Lang", 1953, null, "f1"), "/drivers/1953/hermann_lang_1953.jpg")
 })
 
+test("Cobertura dos 11 pilotos aprovados de 1955 e exclusão dos 6 pendentes/bloqueados", () => {
+  const expected1955: Array<[string, string]> = [
+    ["Juan Fangio", "/drivers/1950/juan_fangio_1950.jpg"],
+    ["Juan Manuel Fangio", "/drivers/1950/juan_fangio_1950.jpg"],
+    ["Stirling Moss", "/drivers/1954/stirling_moss_1954.jpg"],
+    ["Maurice Trintignant", "/drivers/1952/maurice_trintignant_1952.jpg"],
+    ["Nino Farina", "/drivers/1950/nino_farina_1950.jpg"],
+    ["Giuseppe Farina", "/drivers/1950/nino_farina_1950.jpg"],
+    ["Piero Taruffi", "/drivers/1952/piero_taruffi_1952.jpg"],
+    ["Roberto Mieres", "/drivers/1954/roberto_mieres_1954.jpg"],
+    ["Jean Behra", "/drivers/1952/jean_behra_1952.jpg"],
+    ["Karl Kling", "/drivers/1954/karl_kling_1954.jpg"],
+    ["José Froilán González", "/drivers/1951/jose_froilan_gonzalez_1951.jpg"],
+    ["Jose Froilan Gonzalez", "/drivers/1951/jose_froilan_gonzalez_1951.jpg"],
+    ["Luigi Villoresi", "/drivers/1952/luigi_villoresi_1952.jpg"],
+    ["Carlos Menditeguy", "/drivers/1955/carlos_menditeguy_1955.jpg"],
+  ]
+
+  const uniqueAssets = new Set(expected1955.map(([, p]) => p))
+  assert.equal(uniqueAssets.size, 11)
+
+  for (const [name, expectedPath] of expected1955) {
+    assert.equal(driverPhoto(name, 1955, null, "f1"), expectedPath)
+    assert.equal(fs.existsSync(path.join(publicDir, expectedPath)), true, `${expectedPath} deve existir`)
+  }
+
+  // 6 pendentes/bloqueados + excluídos de Indianápolis/não elegíveis permanecem sem retrato em 1955
+  for (const excluded of [
+    "Eugenio Castellotti",
+    "Luigi Musso",
+    "Paul Frère",
+    "Cesare Perdisa",
+    "Umberto Maglioli",
+    "Hans Herrmann",
+    "Bob Sweikert",
+    "Jimmy Davies",
+    "Tony Bettenhausen",
+    "Paul Russo",
+    "Johnny Thomson",
+    "Bill Homeier",
+    "Walt Faulkner",
+    "Bill Vukovich",
+  ]) {
+    assert.equal(driverPhoto(excluded, 1955, null, "f1"), null, `${excluded} deve permanecer sem retrato em 1955`)
+  }
+
+  const attr1955 = fs.readFileSync(path.join(publicDir, "drivers/ATTRIBUTION_1955.md"), "utf8")
+  assert.match(attr1955, /1954-03-12/)
+  assert.match(attr1955, /1958-08-18/)
+  assert.match(attr1955, /El Gráfico \(Edição nº 1805\)/)
+
+  // 1950–1954 preservados
+  assert.equal(driverPhoto("Juan Manuel Fangio", 1950, null, "f1"), "/drivers/1950/juan_fangio_1950.jpg")
+  assert.equal(driverPhoto("Juan Manuel Fangio", 1951, null, "f1"), "/drivers/1951/juan_fangio_1951.jpg")
+  assert.equal(driverPhoto("Juan Manuel Fangio", 1952, null, "f1"), null)
+  assert.equal(driverPhoto("Hermann Lang", 1953, null, "f1"), "/drivers/1953/hermann_lang_1953.jpg")
+  assert.equal(driverPhoto("Prince Bira", 1954, null, "f1"), "/drivers/1950/prince_bira_1950.jpg")
+})
+
 test("compare.tsx usa driverPhoto centralizado sem bypass direto de headshot_url", () => {
   const compareSrc = fs.readFileSync(path.join(srcDir, "pages/compare.tsx"), "utf8")
   assert.match(compareSrc, /driverPhoto\(/)
