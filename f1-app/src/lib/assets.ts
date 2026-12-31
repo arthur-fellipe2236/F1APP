@@ -5212,6 +5212,10 @@ const APPROVED_1951_DRIVER_PHOTOS: Record<string, string> = {
   "louis rosier": "/drivers/1951/louis_rosier_1951.jpg",
   "yves giraud-cabantous": "/drivers/1951/yves_cabantous_1951.jpg",
   "yves cabantous": "/drivers/1951/yves_cabantous_1951.jpg",
+  "alberto ascari": "/drivers/1950/alberto_ascari_1950.jpg",
+  "nino farina": "/drivers/1950/nino_farina_1950.jpg",
+  "giuseppe farina": "/drivers/1950/nino_farina_1950.jpg",
+  "luigi fagioli": "/drivers/1950/luigi_fagioli_1950.jpg",
 }
 
 const APPROVED_1952_DRIVER_PHOTOS: Record<string, string> = {

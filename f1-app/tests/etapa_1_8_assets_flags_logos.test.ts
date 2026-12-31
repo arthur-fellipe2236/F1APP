@@ -158,7 +158,7 @@ test("Cobertura dos 11 pilotos pontuadores aprovados de 1950 e exclusão dos 5 s
   assert.equal(fs.existsSync(path.join(publicDir, "drivers/ATTRIBUTION_1950.md")), true)
 })
 
-test("Cobertura dos 5 pilotos pontuadores aprovados de 1951 e isolamento de 1950", () => {
+test("Cobertura dos 8 pilotos pontuadores aprovados de 1951 e isolamento de 1950", () => {
   const expected1951: Array<[string, string]> = [
     ["Juan Manuel Fangio", "/drivers/1951/juan_fangio_1951.jpg"],
     ["Juan Fangio", "/drivers/1951/juan_fangio_1951.jpg"],
@@ -168,20 +168,27 @@ test("Cobertura dos 5 pilotos pontuadores aprovados de 1951 e isolamento de 1950
     ["Louis Rosier", "/drivers/1951/louis_rosier_1951.jpg"],
     ["Yves Giraud-Cabantous", "/drivers/1951/yves_cabantous_1951.jpg"],
     ["Yves Cabantous", "/drivers/1951/yves_cabantous_1951.jpg"],
+    ["Alberto Ascari", "/drivers/1950/alberto_ascari_1950.jpg"],
+    ["Nino Farina", "/drivers/1950/nino_farina_1950.jpg"],
+    ["Giuseppe Farina", "/drivers/1950/nino_farina_1950.jpg"],
+    ["Luigi Fagioli", "/drivers/1950/luigi_fagioli_1950.jpg"],
   ]
 
   const uniqueAssets = new Set(expected1951.map(([, p]) => p))
-  assert.equal(uniqueAssets.size, 5)
+  assert.equal(uniqueAssets.size, 8)
 
   for (const [name, expectedPath] of expected1951) {
     assert.equal(driverPhoto(name, 1951, null, "f1"), expectedPath)
     assert.equal(fs.existsSync(path.join(publicDir, expectedPath)), true, `${expectedPath} deve existir`)
   }
 
-  // Não pontuadores ou sem retrato aprovado em 1951 permanecem sem imagem
+  // Não pontuadores ou sem retrato aprovado em 1951 permanecem sem imagem (Villoresi/Taruffi são de 1952)
   assert.equal(driverPhoto("Louis Chiron", 1951, null, "f1"), null)
-  assert.equal(driverPhoto("Nino Farina", 1951, null, "f1"), null)
-  assert.equal(driverPhoto("Alberto Ascari", 1951, null, "f1"), null)
+  assert.equal(driverPhoto("Luigi Villoresi", 1951, null, "f1"), null)
+  assert.equal(driverPhoto("Piero Taruffi", 1951, null, "f1"), null)
+  assert.equal(driverPhoto("Felice Bonetto", 1951, null, "f1"), null)
+  assert.equal(driverPhoto("Consalvo Sanesi", 1951, null, "f1"), null)
+  assert.equal(driverPhoto("Toulo de Graffenried", 1951, null, "f1"), null)
   assert.equal(fs.existsSync(path.join(publicDir, "drivers/ATTRIBUTION_1951.md")), true)
 
   // 1950 preservado integralmente
