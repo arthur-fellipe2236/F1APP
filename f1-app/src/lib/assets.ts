@@ -5291,6 +5291,15 @@ const APPROVED_1955_DRIVER_PHOTOS: Record<string, string> = {
   "carlos menditeguy": "/drivers/1955/carlos_menditeguy_1955.jpg",
 }
 
+const APPROVED_1956_DRIVER_PHOTOS: Record<string, string> = {
+  "juan manuel fangio": "/drivers/1950/juan_fangio_1950.jpg",
+  "juan fangio": "/drivers/1950/juan_fangio_1950.jpg",
+  "stirling moss": "/drivers/1954/stirling_moss_1954.jpg",
+  "jean behra": "/drivers/1952/jean_behra_1952.jpg",
+  "louis rosier": "/drivers/1950/louis_rosier_1950.jpg",
+  "luigi villoresi": "/drivers/1952/luigi_villoresi_1952.jpg",
+}
+
 const HISTORICAL_DRIVER_PHOTOS: Record<string, string> = {
   "Nelson Piquet": "/drivers/piquet_1987.jpg",
   "Ayrton Senna": "/drivers/senna.jpg",
@@ -5375,6 +5384,9 @@ export function driverPhoto(
   }
   if (season === 1955) {
     return APPROVED_1955_DRIVER_PHOTOS[norm] ?? null
+  }
+  if (season === 1956) {
+    return APPROVED_1956_DRIVER_PHOTOS[norm] ?? null
   }
   if (
     (norm.includes("piquet") || norm.includes("fittipaldi")) &&

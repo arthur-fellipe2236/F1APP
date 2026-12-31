@@ -389,6 +389,66 @@ test("Cobertura dos 11 pilotos aprovados de 1955 e exclusão dos 6 pendentes/blo
   assert.equal(driverPhoto("Prince Bira", 1954, null, "f1"), "/drivers/1950/prince_bira_1950.jpg")
 })
 
+test("Cobertura dos 5 pilotos aprovados de 1956 e exclusão dos 16 pendentes/bloqueados", () => {
+  const expected1956: Array<[string, string]> = [
+    ["Juan Fangio", "/drivers/1950/juan_fangio_1950.jpg"],
+    ["Juan Manuel Fangio", "/drivers/1950/juan_fangio_1950.jpg"],
+    ["Stirling Moss", "/drivers/1954/stirling_moss_1954.jpg"],
+    ["Jean Behra", "/drivers/1952/jean_behra_1952.jpg"],
+    ["Louis Rosier", "/drivers/1950/louis_rosier_1950.jpg"],
+    ["Luigi Villoresi", "/drivers/1952/luigi_villoresi_1952.jpg"],
+  ]
+
+  const uniqueAssets = new Set(expected1956.map(([, p]) => p))
+  assert.equal(uniqueAssets.size, 5)
+
+  for (const [name, expectedPath] of expected1956) {
+    assert.equal(driverPhoto(name, 1956, null, "f1"), expectedPath)
+    assert.equal(fs.existsSync(path.join(publicDir, expectedPath)), true, `${expectedPath} deve existir`)
+  }
+
+  // 14 pendentes + 2 bloqueados + 6 excluídos de Indianápolis permanecem sem retrato em 1956
+  for (const excluded of [
+    "Peter Collins",
+    "Eugenio Castellotti",
+    "Paul Frère",
+    "Paco Godia",
+    "Jack Fairman",
+    "Luigi Musso",
+    "Mike Hawthorn",
+    "Ron Flockhart",
+    "Alfonso de Portago",
+    "Cesare Perdisa",
+    "Harry Schell",
+    "Horace Gould",
+    "Hernando da Silva Ramos",
+    "Olivier Gendebien",
+    "Gerino Gerini",
+    "Chico Landi",
+    "Pat Flaherty",
+    "Sam Hanks",
+    "Don Freeland",
+    "Johnnie Parsons",
+    "Dick Rathmann",
+    "Paul Russo",
+  ]) {
+    assert.equal(driverPhoto(excluded, 1956, null, "f1"), null, `${excluded} deve permanecer sem retrato em 1956`)
+  }
+
+  const attr1956 = fs.readFileSync(path.join(publicDir, "drivers/ATTRIBUTION_1956.md"), "utf8")
+  assert.match(attr1956, /1958-08-18/)
+  assert.match(attr1956, /1950-07-23/)
+  assert.match(attr1956, /CC BY-SA 3\.0 nl/)
+
+  // 1950–1955 preservados
+  assert.equal(driverPhoto("Juan Manuel Fangio", 1950, null, "f1"), "/drivers/1950/juan_fangio_1950.jpg")
+  assert.equal(driverPhoto("Juan Manuel Fangio", 1951, null, "f1"), "/drivers/1951/juan_fangio_1951.jpg")
+  assert.equal(driverPhoto("Juan Manuel Fangio", 1952, null, "f1"), null)
+  assert.equal(driverPhoto("Hermann Lang", 1953, null, "f1"), "/drivers/1953/hermann_lang_1953.jpg")
+  assert.equal(driverPhoto("Prince Bira", 1954, null, "f1"), "/drivers/1950/prince_bira_1950.jpg")
+  assert.equal(driverPhoto("Carlos Menditeguy", 1955, null, "f1"), "/drivers/1955/carlos_menditeguy_1955.jpg")
+})
+
 test("compare.tsx usa driverPhoto centralizado sem bypass direto de headshot_url", () => {
   const compareSrc = fs.readFileSync(path.join(srcDir, "pages/compare.tsx"), "utf8")
   assert.match(compareSrc, /driverPhoto\(/)
