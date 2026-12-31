@@ -5300,6 +5300,20 @@ const APPROVED_1956_DRIVER_PHOTOS: Record<string, string> = {
   "luigi villoresi": "/drivers/1952/luigi_villoresi_1952.jpg",
 }
 
+const APPROVED_1957_DRIVER_PHOTOS: Record<string, string> = {
+  "juan manuel fangio": "/drivers/1950/juan_fangio_1950.jpg",
+  "juan fangio": "/drivers/1950/juan_fangio_1950.jpg",
+  "stirling moss": "/drivers/1954/stirling_moss_1954.jpg",
+  "jean behra": "/drivers/1952/jean_behra_1952.jpg",
+  "maurice trintignant": "/drivers/1952/maurice_trintignant_1952.jpg",
+  "carlos menditeguy": "/drivers/1955/carlos_menditeguy_1955.jpg",
+  "josé froilán gonzález": "/drivers/1951/jose_froilan_gonzalez_1951.jpg",
+  "jose froilan gonzalez": "/drivers/1951/jose_froilan_gonzalez_1951.jpg",
+  "froilán gonzález": "/drivers/1951/jose_froilan_gonzalez_1951.jpg",
+  "froilan gonzalez": "/drivers/1951/jose_froilan_gonzalez_1951.jpg",
+  "masten gregory": "/drivers/1957/masten_gregory_1957.jpg",
+}
+
 const HISTORICAL_DRIVER_PHOTOS: Record<string, string> = {
   "Nelson Piquet": "/drivers/piquet_1987.jpg",
   "Ayrton Senna": "/drivers/senna.jpg",
@@ -5387,6 +5401,9 @@ export function driverPhoto(
   }
   if (season === 1956) {
     return APPROVED_1956_DRIVER_PHOTOS[norm] ?? null
+  }
+  if (season === 1957) {
+    return APPROVED_1957_DRIVER_PHOTOS[norm] ?? null
   }
   if (
     (norm.includes("piquet") || norm.includes("fittipaldi")) &&
