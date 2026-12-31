@@ -5249,6 +5249,29 @@ const APPROVED_1953_DRIVER_PHOTOS: Record<string, string> = {
   "oscar alfredo galvez": "/drivers/1953/oscar_galvez_1953.jpg",
 }
 
+const APPROVED_1954_DRIVER_PHOTOS: Record<string, string> = {
+  "juan manuel fangio": "/drivers/1950/juan_fangio_1950.jpg",
+  "juan fangio": "/drivers/1950/juan_fangio_1950.jpg",
+  "josé froilán gonzález": "/drivers/1951/jose_froilan_gonzalez_1951.jpg",
+  "jose froilan gonzalez": "/drivers/1951/jose_froilan_gonzalez_1951.jpg",
+  "froilán gonzález": "/drivers/1951/jose_froilan_gonzalez_1951.jpg",
+  "froilan gonzalez": "/drivers/1951/jose_froilan_gonzalez_1951.jpg",
+  "maurice trintignant": "/drivers/1952/maurice_trintignant_1952.jpg",
+  "nino farina": "/drivers/1950/nino_farina_1950.jpg",
+  "giuseppe farina": "/drivers/1950/nino_farina_1950.jpg",
+  "onofre marimón": "/drivers/1953/onofre_marimon_1953.jpg",
+  "onofre marimon": "/drivers/1953/onofre_marimon_1953.jpg",
+  "prince bira": "/drivers/1950/prince_bira_1950.jpg",
+  "birabongse bhanudej": "/drivers/1950/prince_bira_1950.jpg",
+  "b bira": "/drivers/1950/prince_bira_1950.jpg",
+  "luigi villoresi": "/drivers/1952/luigi_villoresi_1952.jpg",
+  "alberto ascari": "/drivers/1950/alberto_ascari_1950.jpg",
+  "jean behra": "/drivers/1952/jean_behra_1952.jpg",
+  "karl kling": "/drivers/1954/karl_kling_1954.jpg",
+  "roberto mieres": "/drivers/1954/roberto_mieres_1954.jpg",
+  "stirling moss": "/drivers/1954/stirling_moss_1954.jpg",
+}
+
 const HISTORICAL_DRIVER_PHOTOS: Record<string, string> = {
   "Nelson Piquet": "/drivers/piquet_1987.jpg",
   "Ayrton Senna": "/drivers/senna.jpg",
@@ -5327,6 +5350,9 @@ export function driverPhoto(
   }
   if (season === 1953) {
     return APPROVED_1953_DRIVER_PHOTOS[norm] ?? null
+  }
+  if (season === 1954) {
+    return APPROVED_1954_DRIVER_PHOTOS[norm] ?? null
   }
   if (
     (norm.includes("piquet") || norm.includes("fittipaldi")) &&
