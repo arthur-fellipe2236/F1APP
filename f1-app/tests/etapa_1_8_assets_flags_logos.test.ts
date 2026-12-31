@@ -130,12 +130,12 @@ test("Cobertura dos 11 pilotos pontuadores aprovados de 1950 e exclusão dos 5 s
     ["Juan Fangio", "/drivers/1950/juan_fangio_1950.jpg"],
     ["Luigi Fagioli", "/drivers/1950/luigi_fagioli_1950.jpg"],
     ["Louis Rosier", "/drivers/1950/louis_rosier_1950.jpg"],
-    ["Alberto Ascari", "/drivers/1950/alberto_ascari_1950.jpg"],
+    ["Alberto Ascari", "/drivers/1950/alberto_ascari_1950_cutout.png"],
     ["Prince Bira", "/drivers/1950/prince_bira_1950.jpg"],
-    ["Louis Chiron", "/drivers/1950/louis_chiron_1950.jpg"],
+    ["Louis Chiron", "/drivers/1950/louis_chiron_1950_cutout.png"],
     ["Reg Parnell", "/drivers/1950/reg_parnell_1950.jpg"],
-    ["Yves Giraud-Cabantous", "/drivers/1950/yves_cabantous_1950.jpg"],
-    ["Yves Cabantous", "/drivers/1950/yves_cabantous_1950.jpg"],
+    ["Yves Giraud-Cabantous", "/drivers/1950/yves_cabantous_1950_cutout.png"],
+    ["Yves Cabantous", "/drivers/1950/yves_cabantous_1950_cutout.png"],
     ["Raymond Sommer", "/drivers/1950/raymond_sommer_1950_cutout.png"],
     ["Philippe Étancelin", "/drivers/1950/philippe_etancelin_1950.jpg"],
     ["Philippe Etancelin", "/drivers/1950/philippe_etancelin_1950.jpg"],
@@ -166,9 +166,9 @@ test("Cobertura dos 8 pilotos pontuadores aprovados de 1951 e isolamento de 1950
     ["Jose Froilan Gonzalez", "/drivers/1951/jose_froilan_gonzalez_1951.jpg"],
     ["Reg Parnell", "/drivers/1951/reg_parnell_1951.jpg"],
     ["Louis Rosier", "/drivers/1951/louis_rosier_1951.jpg"],
-    ["Yves Giraud-Cabantous", "/drivers/1951/yves_cabantous_1951.jpg"],
-    ["Yves Cabantous", "/drivers/1951/yves_cabantous_1951.jpg"],
-    ["Alberto Ascari", "/drivers/1950/alberto_ascari_1950.jpg"],
+    ["Yves Giraud-Cabantous", "/drivers/1950/yves_cabantous_1950_cutout.png"],
+    ["Yves Cabantous", "/drivers/1950/yves_cabantous_1950_cutout.png"],
+    ["Alberto Ascari", "/drivers/1950/alberto_ascari_1950_cutout.png"],
     ["Nino Farina", "/drivers/1950/nino_farina_1950.jpg"],
     ["Giuseppe Farina", "/drivers/1950/nino_farina_1950.jpg"],
     ["Luigi Fagioli", "/drivers/1950/luigi_fagioli_1950.jpg"],
@@ -197,7 +197,7 @@ test("Cobertura dos 8 pilotos pontuadores aprovados de 1951 e isolamento de 1950
 
 test("Cobertura dos 7 pilotos aprovados de 1952 e exclusão dos 9 pendentes/bloqueados", () => {
   const expected1952: Array<[string, string]> = [
-    ["Alberto Ascari", "/drivers/1950/alberto_ascari_1950.jpg"],
+    ["Alberto Ascari", "/drivers/1950/alberto_ascari_1950_cutout.png"],
     ["Nino Farina", "/drivers/1950/nino_farina_1950.jpg"],
     ["Giuseppe Farina", "/drivers/1950/nino_farina_1950.jpg"],
     ["José Froilán González", "/drivers/1951/jose_froilan_gonzalez_1951.jpg"],
@@ -242,7 +242,7 @@ test("Cobertura dos 7 pilotos aprovados de 1952 e exclusão dos 9 pendentes/bloq
 
 test("Cobertura dos 9 pilotos aprovados de 1953 e exclusão dos 3 pendentes/bloqueados", () => {
   const expected1953: Array<[string, string]> = [
-    ["Alberto Ascari", "/drivers/1950/alberto_ascari_1950.jpg"],
+    ["Alberto Ascari", "/drivers/1950/alberto_ascari_1950_cutout.png"],
     ["Juan Fangio", "/drivers/1950/juan_fangio_1950.jpg"],
     ["Juan Manuel Fangio", "/drivers/1950/juan_fangio_1950.jpg"],
     ["Nino Farina", "/drivers/1950/nino_farina_1950.jpg"],
@@ -254,8 +254,8 @@ test("Cobertura dos 9 pilotos aprovados de 1953 e exclusão dos 3 pendentes/bloq
     ["Onofre Marimón", "/drivers/1953/onofre_marimon_1953.jpg"],
     ["Onofre Marimon", "/drivers/1953/onofre_marimon_1953.jpg"],
     ["Hermann Lang", "/drivers/1953/hermann_lang_1953.jpg"],
-    ["Oscar Gálvez", "/drivers/1953/oscar_galvez_1953.jpg"],
-    ["Oscar Alfredo Gálvez", "/drivers/1953/oscar_galvez_1953.jpg"],
+    ["Oscar Gálvez", "/drivers/1953/oscar_galvez_1953_cutout.png"],
+    ["Oscar Alfredo Gálvez", "/drivers/1953/oscar_galvez_1953_cutout.png"],
   ]
 
   const uniqueAssets = new Set(expected1953.map(([, p]) => p))
@@ -295,7 +295,7 @@ test("Cobertura dos 12 pilotos aprovados de 1954 e exclusão dos 8 pendentes/blo
     ["Onofre Marimón", "/drivers/1953/onofre_marimon_1953.jpg"],
     ["Prince Bira", "/drivers/1950/prince_bira_1950.jpg"],
     ["Luigi Villoresi", "/drivers/1952/luigi_villoresi_1952.jpg"],
-    ["Alberto Ascari", "/drivers/1950/alberto_ascari_1950.jpg"],
+    ["Alberto Ascari", "/drivers/1950/alberto_ascari_1950_cutout.png"],
     ["Jean Behra", "/drivers/1952/jean_behra_1952_cutout.png"],
     ["Karl Kling", "/drivers/1954/karl_kling_1954.jpg"],
     ["Roberto Mieres", "/drivers/1954/roberto_mieres_1954_cutout.png"],

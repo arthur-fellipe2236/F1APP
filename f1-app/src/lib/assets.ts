@@ -5188,14 +5188,14 @@ const APPROVED_1950_DRIVER_PHOTOS: Record<string, string> = {
   "juan fangio": "/drivers/1950/juan_fangio_1950.jpg",
   "luigi fagioli": "/drivers/1950/luigi_fagioli_1950.jpg",
   "louis rosier": "/drivers/1950/louis_rosier_1950.jpg",
-  "alberto ascari": "/drivers/1950/alberto_ascari_1950.jpg",
+  "alberto ascari": "/drivers/1950/alberto_ascari_1950_cutout.png",
   "prince bira": "/drivers/1950/prince_bira_1950.jpg",
   "birabongse bhanudej": "/drivers/1950/prince_bira_1950.jpg",
   "b bira": "/drivers/1950/prince_bira_1950.jpg",
-  "louis chiron": "/drivers/1950/louis_chiron_1950.jpg",
+  "louis chiron": "/drivers/1950/louis_chiron_1950_cutout.png",
   "reg parnell": "/drivers/1950/reg_parnell_1950.jpg",
-  "yves giraud-cabantous": "/drivers/1950/yves_cabantous_1950.jpg",
-  "yves cabantous": "/drivers/1950/yves_cabantous_1950.jpg",
+  "yves giraud-cabantous": "/drivers/1950/yves_cabantous_1950_cutout.png",
+  "yves cabantous": "/drivers/1950/yves_cabantous_1950_cutout.png",
   "raymond sommer": "/drivers/1950/raymond_sommer_1950_cutout.png",
   "philippe étancelin": "/drivers/1950/philippe_etancelin_1950.jpg",
   "philippe etancelin": "/drivers/1950/philippe_etancelin_1950.jpg",
@@ -5210,16 +5210,16 @@ const APPROVED_1951_DRIVER_PHOTOS: Record<string, string> = {
   "froilan gonzalez": "/drivers/1951/jose_froilan_gonzalez_1951.jpg",
   "reg parnell": "/drivers/1951/reg_parnell_1951.jpg",
   "louis rosier": "/drivers/1951/louis_rosier_1951.jpg",
-  "yves giraud-cabantous": "/drivers/1951/yves_cabantous_1951.jpg",
-  "yves cabantous": "/drivers/1951/yves_cabantous_1951.jpg",
-  "alberto ascari": "/drivers/1950/alberto_ascari_1950.jpg",
+  "yves giraud-cabantous": "/drivers/1950/yves_cabantous_1950_cutout.png",
+  "yves cabantous": "/drivers/1950/yves_cabantous_1950_cutout.png",
+  "alberto ascari": "/drivers/1950/alberto_ascari_1950_cutout.png",
   "nino farina": "/drivers/1950/nino_farina_1950.jpg",
   "giuseppe farina": "/drivers/1950/nino_farina_1950.jpg",
   "luigi fagioli": "/drivers/1950/luigi_fagioli_1950.jpg",
 }
 
 const APPROVED_1952_DRIVER_PHOTOS: Record<string, string> = {
-  "alberto ascari": "/drivers/1950/alberto_ascari_1950.jpg",
+  "alberto ascari": "/drivers/1950/alberto_ascari_1950_cutout.png",
   "nino farina": "/drivers/1950/nino_farina_1950.jpg",
   "giuseppe farina": "/drivers/1950/nino_farina_1950.jpg",
   "josé froilán gonzález": "/drivers/1951/jose_froilan_gonzalez_1951.jpg",
@@ -5233,7 +5233,7 @@ const APPROVED_1952_DRIVER_PHOTOS: Record<string, string> = {
 }
 
 const APPROVED_1953_DRIVER_PHOTOS: Record<string, string> = {
-  "alberto ascari": "/drivers/1950/alberto_ascari_1950.jpg",
+  "alberto ascari": "/drivers/1950/alberto_ascari_1950_cutout.png",
   "juan manuel fangio": "/drivers/1950/juan_fangio_1950.jpg",
   "juan fangio": "/drivers/1950/juan_fangio_1950.jpg",
   "nino farina": "/drivers/1950/nino_farina_1950.jpg",
@@ -5247,10 +5247,10 @@ const APPROVED_1953_DRIVER_PHOTOS: Record<string, string> = {
   "onofre marimón": "/drivers/1953/onofre_marimon_1953.jpg",
   "onofre marimon": "/drivers/1953/onofre_marimon_1953.jpg",
   "hermann lang": "/drivers/1953/hermann_lang_1953.jpg",
-  "oscar gálvez": "/drivers/1953/oscar_galvez_1953.jpg",
-  "oscar galvez": "/drivers/1953/oscar_galvez_1953.jpg",
-  "oscar alfredo gálvez": "/drivers/1953/oscar_galvez_1953.jpg",
-  "oscar alfredo galvez": "/drivers/1953/oscar_galvez_1953.jpg",
+  "oscar gálvez": "/drivers/1953/oscar_galvez_1953_cutout.png",
+  "oscar galvez": "/drivers/1953/oscar_galvez_1953_cutout.png",
+  "oscar alfredo gálvez": "/drivers/1953/oscar_galvez_1953_cutout.png",
+  "oscar alfredo galvez": "/drivers/1953/oscar_galvez_1953_cutout.png",
 }
 
 const APPROVED_1954_DRIVER_PHOTOS: Record<string, string> = {
@@ -5269,7 +5269,7 @@ const APPROVED_1954_DRIVER_PHOTOS: Record<string, string> = {
   "birabongse bhanudej": "/drivers/1950/prince_bira_1950.jpg",
   "b bira": "/drivers/1950/prince_bira_1950.jpg",
   "luigi villoresi": "/drivers/1952/luigi_villoresi_1952.jpg",
-  "alberto ascari": "/drivers/1950/alberto_ascari_1950.jpg",
+  "alberto ascari": "/drivers/1950/alberto_ascari_1950_cutout.png",
   "jean behra": "/drivers/1952/jean_behra_1952_cutout.png",
   "karl kling": "/drivers/1954/karl_kling_1954.jpg",
   "roberto mieres": "/drivers/1954/roberto_mieres_1954_cutout.png",
