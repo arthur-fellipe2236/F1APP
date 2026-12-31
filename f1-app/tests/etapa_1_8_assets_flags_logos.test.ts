@@ -278,6 +278,58 @@ test("Cobertura dos 9 pilotos aprovados de 1953 e exclusão dos 3 pendentes/bloq
   assert.equal(driverPhoto("Juan Manuel Fangio", 1952, null, "f1"), null)
 })
 
+test("Cobertura dos 12 pilotos aprovados de 1954 e exclusão dos 8 pendentes/bloqueados", () => {
+  const expected1954: Array<[string, string]> = [
+    ["Juan Fangio", "/drivers/1950/juan_fangio_1950.jpg"],
+    ["Juan Manuel Fangio", "/drivers/1950/juan_fangio_1950.jpg"],
+    ["José Froilán González", "/drivers/1951/jose_froilan_gonzalez_1951.jpg"],
+    ["Maurice Trintignant", "/drivers/1952/maurice_trintignant_1952.jpg"],
+    ["Nino Farina", "/drivers/1950/nino_farina_1950.jpg"],
+    ["Onofre Marimón", "/drivers/1953/onofre_marimon_1953.jpg"],
+    ["Prince Bira", "/drivers/1950/prince_bira_1950.jpg"],
+    ["Luigi Villoresi", "/drivers/1952/luigi_villoresi_1952.jpg"],
+    ["Alberto Ascari", "/drivers/1950/alberto_ascari_1950.jpg"],
+    ["Jean Behra", "/drivers/1952/jean_behra_1952.jpg"],
+    ["Karl Kling", "/drivers/1954/karl_kling_1954.jpg"],
+    ["Roberto Mieres", "/drivers/1954/roberto_mieres_1954.jpg"],
+    ["Stirling Moss", "/drivers/1954/stirling_moss_1954.jpg"],
+  ]
+
+  const uniqueAssets = new Set(expected1954.map(([, p]) => p))
+  assert.equal(uniqueAssets.size, 12)
+
+  for (const [name, expectedPath] of expected1954) {
+    assert.equal(driverPhoto(name, 1954, null, "f1"), expectedPath)
+    assert.equal(fs.existsSync(path.join(publicDir, expectedPath)), true, `${expectedPath} deve existir`)
+  }
+
+  // 8 pendentes/bloqueados + não elegíveis permanecem sem retrato em 1954
+  for (const excluded of [
+    "Mike Hawthorn",
+    "Hans Herrmann",
+    "Sergio Mantovani",
+    "Robert Manzon",
+    "Élie Bayol",
+    "Luigi Musso",
+    "Umberto Maglioli",
+    "André Pilette",
+    "Bill Vukovich",
+    "Jimmy Bryan",
+  ]) {
+    assert.equal(driverPhoto(excluded, 1954, null, "f1"), null, `${excluded} deve permanecer sem retrato em 1954`)
+  }
+
+  const attr1954 = fs.readFileSync(path.join(publicDir, "drivers/ATTRIBUTION_1954.md"), "utf8")
+  assert.match(attr1954, /1958-08-18/)
+  assert.match(attr1954, /PD-Denmark50/)
+
+  // 1950–1953 preservados
+  assert.equal(driverPhoto("Juan Manuel Fangio", 1950, null, "f1"), "/drivers/1950/juan_fangio_1950.jpg")
+  assert.equal(driverPhoto("Juan Manuel Fangio", 1951, null, "f1"), "/drivers/1951/juan_fangio_1951.jpg")
+  assert.equal(driverPhoto("Juan Manuel Fangio", 1952, null, "f1"), null)
+  assert.equal(driverPhoto("Hermann Lang", 1953, null, "f1"), "/drivers/1953/hermann_lang_1953.jpg")
+})
+
 test("compare.tsx usa driverPhoto centralizado sem bypass direto de headshot_url", () => {
   const compareSrc = fs.readFileSync(path.join(srcDir, "pages/compare.tsx"), "utf8")
   assert.match(compareSrc, /driverPhoto\(/)
