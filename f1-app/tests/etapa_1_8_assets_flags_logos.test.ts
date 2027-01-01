@@ -126,14 +126,14 @@ test("Cobertura dos 11 pilotos pontuadores aprovados de 1950 e exclusão dos 5 s
   const expected1950: Array<[string, string]> = [
     ["Giuseppe Farina", "/drivers/1950/nino_farina_1950_cutout.png"],
     ["Nino Farina", "/drivers/1950/nino_farina_1950_cutout.png"],
-    ["Juan Manuel Fangio", "/drivers/1950/juan_fangio_1950.jpg"],
-    ["Juan Fangio", "/drivers/1950/juan_fangio_1950.jpg"],
+    ["Juan Manuel Fangio", "/drivers/1950/juan_fangio_1950_cutout.png"],
+    ["Juan Fangio", "/drivers/1950/juan_fangio_1950_cutout.png"],
     ["Luigi Fagioli", "/drivers/1950/luigi_fagioli_1950_cutout.png"],
     ["Louis Rosier", "/drivers/1950/louis_rosier_1950.jpg"],
     ["Alberto Ascari", "/drivers/1950/alberto_ascari_1950_cutout.png"],
     ["Prince Bira", "/drivers/1950/prince_bira_1950.jpg"],
     ["Louis Chiron", "/drivers/1950/louis_chiron_1950_cutout.png"],
-    ["Reg Parnell", "/drivers/1950/reg_parnell_1950.jpg"],
+    ["Reg Parnell", "/drivers/1950/reg_parnell_1950_cutout.png"],
     ["Yves Giraud-Cabantous", "/drivers/1950/yves_cabantous_1950_cutout.png"],
     ["Yves Cabantous", "/drivers/1950/yves_cabantous_1950_cutout.png"],
     ["Raymond Sommer", "/drivers/1950/raymond_sommer_1950_cutout.png"],
@@ -160,11 +160,11 @@ test("Cobertura dos 11 pilotos pontuadores aprovados de 1950 e exclusão dos 5 s
 
 test("Cobertura dos 8 pilotos pontuadores aprovados de 1951 e isolamento de 1950", () => {
   const expected1951: Array<[string, string]> = [
-    ["Juan Manuel Fangio", "/drivers/1951/juan_fangio_1951.jpg"],
-    ["Juan Fangio", "/drivers/1951/juan_fangio_1951.jpg"],
+    ["Juan Manuel Fangio", "/drivers/1950/juan_fangio_1950_cutout.png"],
+    ["Juan Fangio", "/drivers/1950/juan_fangio_1950_cutout.png"],
     ["José Froilán González", "/drivers/1951/jose_froilan_gonzalez_1951_cutout.png"],
     ["Jose Froilan Gonzalez", "/drivers/1951/jose_froilan_gonzalez_1951_cutout.png"],
-    ["Reg Parnell", "/drivers/1951/reg_parnell_1951.jpg"],
+    ["Reg Parnell", "/drivers/1950/reg_parnell_1950_cutout.png"],
     ["Louis Rosier", "/drivers/1951/louis_rosier_1951.jpg"],
     ["Yves Giraud-Cabantous", "/drivers/1950/yves_cabantous_1950_cutout.png"],
     ["Yves Cabantous", "/drivers/1950/yves_cabantous_1950_cutout.png"],
@@ -192,7 +192,7 @@ test("Cobertura dos 8 pilotos pontuadores aprovados de 1951 e isolamento de 1950
   assert.equal(fs.existsSync(path.join(publicDir, "drivers/ATTRIBUTION_1951.md")), true)
 
   // 1950 preservado integralmente
-  assert.equal(driverPhoto("Juan Manuel Fangio", 1950, null, "f1"), "/drivers/1950/juan_fangio_1950.jpg")
+  assert.equal(driverPhoto("Juan Manuel Fangio", 1950, null, "f1"), "/drivers/1950/juan_fangio_1950_cutout.png")
 })
 
 test("Cobertura dos 7 pilotos aprovados de 1952 e exclusão dos 9 pendentes/bloqueados", () => {
@@ -236,15 +236,15 @@ test("Cobertura dos 7 pilotos aprovados de 1952 e exclusão dos 9 pendentes/bloq
   assert.equal(fs.existsSync(path.join(publicDir, "drivers/ATTRIBUTION_1952.md")), true)
 
   // 1950 e 1951 preservados
-  assert.equal(driverPhoto("Juan Manuel Fangio", 1950, null, "f1"), "/drivers/1950/juan_fangio_1950.jpg")
-  assert.equal(driverPhoto("Juan Manuel Fangio", 1951, null, "f1"), "/drivers/1951/juan_fangio_1951.jpg")
+  assert.equal(driverPhoto("Juan Manuel Fangio", 1950, null, "f1"), "/drivers/1950/juan_fangio_1950_cutout.png")
+  assert.equal(driverPhoto("Juan Manuel Fangio", 1951, null, "f1"), "/drivers/1950/juan_fangio_1950_cutout.png")
 })
 
 test("Cobertura dos 9 pilotos aprovados de 1953 e exclusão dos 3 pendentes/bloqueados", () => {
   const expected1953: Array<[string, string]> = [
     ["Alberto Ascari", "/drivers/1950/alberto_ascari_1950_cutout.png"],
-    ["Juan Fangio", "/drivers/1950/juan_fangio_1950.jpg"],
-    ["Juan Manuel Fangio", "/drivers/1950/juan_fangio_1950.jpg"],
+    ["Juan Fangio", "/drivers/1950/juan_fangio_1950_cutout.png"],
+    ["Juan Manuel Fangio", "/drivers/1950/juan_fangio_1950_cutout.png"],
     ["Nino Farina", "/drivers/1950/nino_farina_1950_cutout.png"],
     ["Giuseppe Farina", "/drivers/1950/nino_farina_1950_cutout.png"],
     ["Luigi Villoresi", "/drivers/1952/luigi_villoresi_1952.jpg"],
@@ -280,15 +280,15 @@ test("Cobertura dos 9 pilotos aprovados de 1953 e exclusão dos 3 pendentes/bloq
   assert.equal(fs.existsSync(path.join(publicDir, "drivers/ATTRIBUTION_1953.md")), true)
 
   // 1950, 1951 e 1952 preservados
-  assert.equal(driverPhoto("Juan Manuel Fangio", 1950, null, "f1"), "/drivers/1950/juan_fangio_1950.jpg")
-  assert.equal(driverPhoto("Juan Manuel Fangio", 1951, null, "f1"), "/drivers/1951/juan_fangio_1951.jpg")
+  assert.equal(driverPhoto("Juan Manuel Fangio", 1950, null, "f1"), "/drivers/1950/juan_fangio_1950_cutout.png")
+  assert.equal(driverPhoto("Juan Manuel Fangio", 1951, null, "f1"), "/drivers/1950/juan_fangio_1950_cutout.png")
   assert.equal(driverPhoto("Juan Manuel Fangio", 1952, null, "f1"), null)
 })
 
 test("Cobertura dos 12 pilotos aprovados de 1954 e exclusão dos 8 pendentes/bloqueados", () => {
   const expected1954: Array<[string, string]> = [
-    ["Juan Fangio", "/drivers/1950/juan_fangio_1950.jpg"],
-    ["Juan Manuel Fangio", "/drivers/1950/juan_fangio_1950.jpg"],
+    ["Juan Fangio", "/drivers/1950/juan_fangio_1950_cutout.png"],
+    ["Juan Manuel Fangio", "/drivers/1950/juan_fangio_1950_cutout.png"],
     ["José Froilán González", "/drivers/1951/jose_froilan_gonzalez_1951_cutout.png"],
     ["Maurice Trintignant", "/drivers/1952/maurice_trintignant_1952_cutout.png"],
     ["Nino Farina", "/drivers/1950/nino_farina_1950_cutout.png"],
@@ -331,16 +331,16 @@ test("Cobertura dos 12 pilotos aprovados de 1954 e exclusão dos 8 pendentes/blo
   assert.match(attr1954, /PD-Denmark50/)
 
   // 1950–1953 preservados
-  assert.equal(driverPhoto("Juan Manuel Fangio", 1950, null, "f1"), "/drivers/1950/juan_fangio_1950.jpg")
-  assert.equal(driverPhoto("Juan Manuel Fangio", 1951, null, "f1"), "/drivers/1951/juan_fangio_1951.jpg")
+  assert.equal(driverPhoto("Juan Manuel Fangio", 1950, null, "f1"), "/drivers/1950/juan_fangio_1950_cutout.png")
+  assert.equal(driverPhoto("Juan Manuel Fangio", 1951, null, "f1"), "/drivers/1950/juan_fangio_1950_cutout.png")
   assert.equal(driverPhoto("Juan Manuel Fangio", 1952, null, "f1"), null)
   assert.equal(driverPhoto("Hermann Lang", 1953, null, "f1"), "/drivers/1953/hermann_lang_1953_cutout.png")
 })
 
 test("Cobertura dos 11 pilotos aprovados de 1955 e exclusão dos 6 pendentes/bloqueados", () => {
   const expected1955: Array<[string, string]> = [
-    ["Juan Fangio", "/drivers/1950/juan_fangio_1950.jpg"],
-    ["Juan Manuel Fangio", "/drivers/1950/juan_fangio_1950.jpg"],
+    ["Juan Fangio", "/drivers/1950/juan_fangio_1950_cutout.png"],
+    ["Juan Manuel Fangio", "/drivers/1950/juan_fangio_1950_cutout.png"],
     ["Stirling Moss", "/drivers/1954/stirling_moss_1954_cutout.png"],
     ["Maurice Trintignant", "/drivers/1952/maurice_trintignant_1952_cutout.png"],
     ["Nino Farina", "/drivers/1950/nino_farina_1950_cutout.png"],
@@ -389,8 +389,8 @@ test("Cobertura dos 11 pilotos aprovados de 1955 e exclusão dos 6 pendentes/blo
   assert.match(attr1955, /El Gráfico \(Edição nº 1805\)/)
 
   // 1950–1954 preservados
-  assert.equal(driverPhoto("Juan Manuel Fangio", 1950, null, "f1"), "/drivers/1950/juan_fangio_1950.jpg")
-  assert.equal(driverPhoto("Juan Manuel Fangio", 1951, null, "f1"), "/drivers/1951/juan_fangio_1951.jpg")
+  assert.equal(driverPhoto("Juan Manuel Fangio", 1950, null, "f1"), "/drivers/1950/juan_fangio_1950_cutout.png")
+  assert.equal(driverPhoto("Juan Manuel Fangio", 1951, null, "f1"), "/drivers/1950/juan_fangio_1950_cutout.png")
   assert.equal(driverPhoto("Juan Manuel Fangio", 1952, null, "f1"), null)
   assert.equal(driverPhoto("Hermann Lang", 1953, null, "f1"), "/drivers/1953/hermann_lang_1953_cutout.png")
   assert.equal(driverPhoto("Prince Bira", 1954, null, "f1"), "/drivers/1950/prince_bira_1950.jpg")
@@ -398,8 +398,8 @@ test("Cobertura dos 11 pilotos aprovados de 1955 e exclusão dos 6 pendentes/blo
 
 test("Cobertura dos 5 pilotos aprovados de 1956 e exclusão dos 16 pendentes/bloqueados", () => {
   const expected1956: Array<[string, string]> = [
-    ["Juan Fangio", "/drivers/1950/juan_fangio_1950.jpg"],
-    ["Juan Manuel Fangio", "/drivers/1950/juan_fangio_1950.jpg"],
+    ["Juan Fangio", "/drivers/1950/juan_fangio_1950_cutout.png"],
+    ["Juan Manuel Fangio", "/drivers/1950/juan_fangio_1950_cutout.png"],
     ["Stirling Moss", "/drivers/1954/stirling_moss_1954_cutout.png"],
     ["Jean Behra", "/drivers/1952/jean_behra_1952_cutout.png"],
     ["Louis Rosier", "/drivers/1950/louis_rosier_1950.jpg"],
@@ -448,8 +448,8 @@ test("Cobertura dos 5 pilotos aprovados de 1956 e exclusão dos 16 pendentes/blo
   assert.match(attr1956, /CC BY-SA 3\.0 nl/)
 
   // 1950–1955 preservados
-  assert.equal(driverPhoto("Juan Manuel Fangio", 1950, null, "f1"), "/drivers/1950/juan_fangio_1950.jpg")
-  assert.equal(driverPhoto("Juan Manuel Fangio", 1951, null, "f1"), "/drivers/1951/juan_fangio_1951.jpg")
+  assert.equal(driverPhoto("Juan Manuel Fangio", 1950, null, "f1"), "/drivers/1950/juan_fangio_1950_cutout.png")
+  assert.equal(driverPhoto("Juan Manuel Fangio", 1951, null, "f1"), "/drivers/1950/juan_fangio_1950_cutout.png")
   assert.equal(driverPhoto("Juan Manuel Fangio", 1952, null, "f1"), null)
   assert.equal(driverPhoto("Hermann Lang", 1953, null, "f1"), "/drivers/1953/hermann_lang_1953_cutout.png")
   assert.equal(driverPhoto("Prince Bira", 1954, null, "f1"), "/drivers/1950/prince_bira_1950.jpg")
@@ -458,8 +458,8 @@ test("Cobertura dos 5 pilotos aprovados de 1956 e exclusão dos 16 pendentes/blo
 
 test("Cobertura dos 7 pilotos aprovados de 1957 e exclusão dos 10 pendentes/bloqueados", () => {
   const expected1957: Array<[string, string]> = [
-    ["Juan Fangio", "/drivers/1950/juan_fangio_1950.jpg"],
-    ["Juan Manuel Fangio", "/drivers/1950/juan_fangio_1950.jpg"],
+    ["Juan Fangio", "/drivers/1950/juan_fangio_1950_cutout.png"],
+    ["Juan Manuel Fangio", "/drivers/1950/juan_fangio_1950_cutout.png"],
     ["Stirling Moss", "/drivers/1954/stirling_moss_1954_cutout.png"],
     ["Jean Behra", "/drivers/1952/jean_behra_1952_cutout.png"],
     ["Maurice Trintignant", "/drivers/1952/maurice_trintignant_1952_cutout.png"],
@@ -505,8 +505,8 @@ test("Cobertura dos 7 pilotos aprovados de 1957 e exclusão dos 10 pendentes/blo
   assert.match(attr1957, /1958-08-18/)
 
   // 1950–1956 preservados
-  assert.equal(driverPhoto("Juan Manuel Fangio", 1950, null, "f1"), "/drivers/1950/juan_fangio_1950.jpg")
-  assert.equal(driverPhoto("Juan Manuel Fangio", 1951, null, "f1"), "/drivers/1951/juan_fangio_1951.jpg")
+  assert.equal(driverPhoto("Juan Manuel Fangio", 1950, null, "f1"), "/drivers/1950/juan_fangio_1950_cutout.png")
+  assert.equal(driverPhoto("Juan Manuel Fangio", 1951, null, "f1"), "/drivers/1950/juan_fangio_1950_cutout.png")
   assert.equal(driverPhoto("Juan Manuel Fangio", 1952, null, "f1"), null)
   assert.equal(driverPhoto("Hermann Lang", 1953, null, "f1"), "/drivers/1953/hermann_lang_1953_cutout.png")
   assert.equal(driverPhoto("Prince Bira", 1954, null, "f1"), "/drivers/1950/prince_bira_1950.jpg")
@@ -519,8 +519,8 @@ test("Cobertura dos 6 pilotos aprovados de 1958 e exclusão dos 10 pendentes/blo
     ["Stirling Moss", "/drivers/1954/stirling_moss_1954_cutout.png"],
     ["Maurice Trintignant", "/drivers/1952/maurice_trintignant_1952_cutout.png"],
     ["Jean Behra", "/drivers/1952/jean_behra_1952_cutout.png"],
-    ["Juan Fangio", "/drivers/1950/juan_fangio_1950.jpg"],
-    ["Juan Manuel Fangio", "/drivers/1950/juan_fangio_1950.jpg"],
+    ["Juan Fangio", "/drivers/1950/juan_fangio_1950_cutout.png"],
+    ["Juan Manuel Fangio", "/drivers/1950/juan_fangio_1950_cutout.png"],
     ["Jack Brabham", "/drivers/1958/jack_brabham_1958_cutout.png"],
     ["Jo Bonnier", "/drivers/1958/jo_bonnier_1958_cutout.png"],
     ["Joakim Bonnier", "/drivers/1958/jo_bonnier_1958_cutout.png"],
@@ -563,8 +563,8 @@ test("Cobertura dos 6 pilotos aprovados de 1958 e exclusão dos 10 pendentes/blo
   assert.match(attr1958, /official/)
 
   // 1950–1957 preservados
-  assert.equal(driverPhoto("Juan Manuel Fangio", 1950, null, "f1"), "/drivers/1950/juan_fangio_1950.jpg")
-  assert.equal(driverPhoto("Juan Manuel Fangio", 1951, null, "f1"), "/drivers/1951/juan_fangio_1951.jpg")
+  assert.equal(driverPhoto("Juan Manuel Fangio", 1950, null, "f1"), "/drivers/1950/juan_fangio_1950_cutout.png")
+  assert.equal(driverPhoto("Juan Manuel Fangio", 1951, null, "f1"), "/drivers/1950/juan_fangio_1950_cutout.png")
   assert.equal(driverPhoto("Juan Manuel Fangio", 1952, null, "f1"), null)
   assert.equal(driverPhoto("Hermann Lang", 1953, null, "f1"), "/drivers/1953/hermann_lang_1953_cutout.png")
   assert.equal(driverPhoto("Prince Bira", 1954, null, "f1"), "/drivers/1950/prince_bira_1950.jpg")
@@ -621,8 +621,8 @@ test("Cobertura dos 9 pilotos aprovados de 1959 e exclusão dos 6 pendentes/bloq
   assert.match(attr1959, /1966/)
 
   // 1950–1958 preservados
-  assert.equal(driverPhoto("Juan Manuel Fangio", 1950, null, "f1"), "/drivers/1950/juan_fangio_1950.jpg")
-  assert.equal(driverPhoto("Juan Manuel Fangio", 1951, null, "f1"), "/drivers/1951/juan_fangio_1951.jpg")
+  assert.equal(driverPhoto("Juan Manuel Fangio", 1950, null, "f1"), "/drivers/1950/juan_fangio_1950_cutout.png")
+  assert.equal(driverPhoto("Juan Manuel Fangio", 1951, null, "f1"), "/drivers/1950/juan_fangio_1950_cutout.png")
   assert.equal(driverPhoto("Juan Manuel Fangio", 1952, null, "f1"), null)
   assert.equal(driverPhoto("Hermann Lang", 1953, null, "f1"), "/drivers/1953/hermann_lang_1953_cutout.png")
   assert.equal(driverPhoto("Prince Bira", 1954, null, "f1"), "/drivers/1950/prince_bira_1950.jpg")
