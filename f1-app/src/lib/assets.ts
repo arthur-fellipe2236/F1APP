@@ -5184,8 +5184,8 @@ export function getTeamStandingsOrder(name: string | null | undefined, season?: 
 const APPROVED_1950_DRIVER_PHOTOS: Record<string, string> = {
   "giuseppe farina": "/drivers/1950/nino_farina_1950_cutout.png",
   "nino farina": "/drivers/1950/nino_farina_1950_cutout.png",
-  "juan manuel fangio": "/drivers/1950/juan_fangio_1950.jpg",
-  "juan fangio": "/drivers/1950/juan_fangio_1950.jpg",
+  "juan manuel fangio": "/drivers/1950/juan_fangio_1950_cutout.png",
+  "juan fangio": "/drivers/1950/juan_fangio_1950_cutout.png",
   "luigi fagioli": "/drivers/1950/luigi_fagioli_1950_cutout.png",
   "louis rosier": "/drivers/1950/louis_rosier_1950.jpg",
   "alberto ascari": "/drivers/1950/alberto_ascari_1950_cutout.png",
@@ -5193,7 +5193,7 @@ const APPROVED_1950_DRIVER_PHOTOS: Record<string, string> = {
   "birabongse bhanudej": "/drivers/1950/prince_bira_1950.jpg",
   "b bira": "/drivers/1950/prince_bira_1950.jpg",
   "louis chiron": "/drivers/1950/louis_chiron_1950_cutout.png",
-  "reg parnell": "/drivers/1950/reg_parnell_1950.jpg",
+  "reg parnell": "/drivers/1950/reg_parnell_1950_cutout.png",
   "yves giraud-cabantous": "/drivers/1950/yves_cabantous_1950_cutout.png",
   "yves cabantous": "/drivers/1950/yves_cabantous_1950_cutout.png",
   "raymond sommer": "/drivers/1950/raymond_sommer_1950_cutout.png",
@@ -5202,13 +5202,13 @@ const APPROVED_1950_DRIVER_PHOTOS: Record<string, string> = {
 }
 
 const APPROVED_1951_DRIVER_PHOTOS: Record<string, string> = {
-  "juan manuel fangio": "/drivers/1951/juan_fangio_1951.jpg",
-  "juan fangio": "/drivers/1951/juan_fangio_1951.jpg",
+  "juan manuel fangio": "/drivers/1950/juan_fangio_1950_cutout.png",
+  "juan fangio": "/drivers/1950/juan_fangio_1950_cutout.png",
   "josé froilán gonzález": "/drivers/1951/jose_froilan_gonzalez_1951_cutout.png",
   "jose froilan gonzalez": "/drivers/1951/jose_froilan_gonzalez_1951_cutout.png",
   "froilán gonzález": "/drivers/1951/jose_froilan_gonzalez_1951_cutout.png",
   "froilan gonzalez": "/drivers/1951/jose_froilan_gonzalez_1951_cutout.png",
-  "reg parnell": "/drivers/1951/reg_parnell_1951.jpg",
+  "reg parnell": "/drivers/1950/reg_parnell_1950_cutout.png",
   "louis rosier": "/drivers/1951/louis_rosier_1951.jpg",
   "yves giraud-cabantous": "/drivers/1950/yves_cabantous_1950_cutout.png",
   "yves cabantous": "/drivers/1950/yves_cabantous_1950_cutout.png",
@@ -5234,8 +5234,8 @@ const APPROVED_1952_DRIVER_PHOTOS: Record<string, string> = {
 
 const APPROVED_1953_DRIVER_PHOTOS: Record<string, string> = {
   "alberto ascari": "/drivers/1950/alberto_ascari_1950_cutout.png",
-  "juan manuel fangio": "/drivers/1950/juan_fangio_1950.jpg",
-  "juan fangio": "/drivers/1950/juan_fangio_1950.jpg",
+  "juan manuel fangio": "/drivers/1950/juan_fangio_1950_cutout.png",
+  "juan fangio": "/drivers/1950/juan_fangio_1950_cutout.png",
   "nino farina": "/drivers/1950/nino_farina_1950_cutout.png",
   "giuseppe farina": "/drivers/1950/nino_farina_1950_cutout.png",
   "luigi villoresi": "/drivers/1952/luigi_villoresi_1952.jpg",
@@ -5254,8 +5254,8 @@ const APPROVED_1953_DRIVER_PHOTOS: Record<string, string> = {
 }
 
 const APPROVED_1954_DRIVER_PHOTOS: Record<string, string> = {
-  "juan manuel fangio": "/drivers/1950/juan_fangio_1950.jpg",
-  "juan fangio": "/drivers/1950/juan_fangio_1950.jpg",
+  "juan manuel fangio": "/drivers/1950/juan_fangio_1950_cutout.png",
+  "juan fangio": "/drivers/1950/juan_fangio_1950_cutout.png",
   "josé froilán gonzález": "/drivers/1951/jose_froilan_gonzalez_1951_cutout.png",
   "jose froilan gonzalez": "/drivers/1951/jose_froilan_gonzalez_1951_cutout.png",
   "froilán gonzález": "/drivers/1951/jose_froilan_gonzalez_1951_cutout.png",
@@ -5277,8 +5277,8 @@ const APPROVED_1954_DRIVER_PHOTOS: Record<string, string> = {
 }
 
 const APPROVED_1955_DRIVER_PHOTOS: Record<string, string> = {
-  "juan manuel fangio": "/drivers/1950/juan_fangio_1950.jpg",
-  "juan fangio": "/drivers/1950/juan_fangio_1950.jpg",
+  "juan manuel fangio": "/drivers/1950/juan_fangio_1950_cutout.png",
+  "juan fangio": "/drivers/1950/juan_fangio_1950_cutout.png",
   "stirling moss": "/drivers/1954/stirling_moss_1954_cutout.png",
   "maurice trintignant": "/drivers/1952/maurice_trintignant_1952_cutout.png",
   "nino farina": "/drivers/1950/nino_farina_1950_cutout.png",
@@ -5296,8 +5296,8 @@ const APPROVED_1955_DRIVER_PHOTOS: Record<string, string> = {
 }
 
 const APPROVED_1956_DRIVER_PHOTOS: Record<string, string> = {
-  "juan manuel fangio": "/drivers/1950/juan_fangio_1950.jpg",
-  "juan fangio": "/drivers/1950/juan_fangio_1950.jpg",
+  "juan manuel fangio": "/drivers/1950/juan_fangio_1950_cutout.png",
+  "juan fangio": "/drivers/1950/juan_fangio_1950_cutout.png",
   "stirling moss": "/drivers/1954/stirling_moss_1954_cutout.png",
   "jean behra": "/drivers/1952/jean_behra_1952_cutout.png",
   "louis rosier": "/drivers/1950/louis_rosier_1950.jpg",
@@ -5305,8 +5305,8 @@ const APPROVED_1956_DRIVER_PHOTOS: Record<string, string> = {
 }
 
 const APPROVED_1957_DRIVER_PHOTOS: Record<string, string> = {
-  "juan manuel fangio": "/drivers/1950/juan_fangio_1950.jpg",
-  "juan fangio": "/drivers/1950/juan_fangio_1950.jpg",
+  "juan manuel fangio": "/drivers/1950/juan_fangio_1950_cutout.png",
+  "juan fangio": "/drivers/1950/juan_fangio_1950_cutout.png",
   "stirling moss": "/drivers/1954/stirling_moss_1954_cutout.png",
   "jean behra": "/drivers/1952/jean_behra_1952_cutout.png",
   "maurice trintignant": "/drivers/1952/maurice_trintignant_1952_cutout.png",
@@ -5322,8 +5322,8 @@ const APPROVED_1958_DRIVER_PHOTOS: Record<string, string> = {
   "stirling moss": "/drivers/1954/stirling_moss_1954_cutout.png",
   "maurice trintignant": "/drivers/1952/maurice_trintignant_1952_cutout.png",
   "jean behra": "/drivers/1952/jean_behra_1952_cutout.png",
-  "juan manuel fangio": "/drivers/1950/juan_fangio_1950.jpg",
-  "juan fangio": "/drivers/1950/juan_fangio_1950.jpg",
+  "juan manuel fangio": "/drivers/1950/juan_fangio_1950_cutout.png",
+  "juan fangio": "/drivers/1950/juan_fangio_1950_cutout.png",
   "jack brabham": "/drivers/1958/jack_brabham_1958_cutout.png",
   "jo bonnier": "/drivers/1958/jo_bonnier_1958_cutout.png",
   "joakim bonnier": "/drivers/1958/jo_bonnier_1958_cutout.png",
