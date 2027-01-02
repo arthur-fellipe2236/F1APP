@@ -23,6 +23,7 @@ import { useApi } from "@/hooks/use-api"
 import { useSeasonsState } from "@/hooks/use-seasons"
 import { resolveSeasonReset } from "@/lib/season-utils"
 import { isDriverSeasonChampion, resolveConfirmedChampionsForSeason } from "@/lib/champions"
+import { filterDriverCardsForSeason } from "@/lib/driver-cards"
 import { displayTeamName } from "@/lib/assets"
 import { api, type Driver, type DriverStanding } from "@/lib/api"
 import { resolveRosterEmptyMessage } from "@/lib/roster-status"
@@ -185,6 +186,11 @@ export function DriversPage() {
     return d
   }, [drivers.data, series, seasonParam, teamNames])
 
+  const cardDrivers = useMemo(
+    () => filterDriverCardsForSeason(driversData, seasonParam, series, standingsByDriverId),
+    [driversData, seasonParam, series, standingsByDriverId],
+  )
+
   const columns = useMemo<TableColumn<Driver>[]>(
     () => [
       {
@@ -330,7 +336,7 @@ export function DriversPage() {
               </div>
             ))}
           </div>
-        ) : driversData.length === 0 ? (
+        ) : cardDrivers.length === 0 ? (
           <div className="border border-border/70 bg-card p-8 text-center text-sm text-muted-foreground">
             {resolveRosterEmptyMessage(
               drivers.data?.meta,
@@ -339,7 +345,7 @@ export function DriversPage() {
           </div>
         ) : (
           <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
-            {driversData.map((driver) => {
+            {cardDrivers.map((driver) => {
               const resolvedTeamName =
                 driver.team_name ?? (driver.team_id ? (teamNames.get(driver.team_id) ?? null) : null)
               const driverStanding = standingsByDriverId.get(driver.id) ?? null
