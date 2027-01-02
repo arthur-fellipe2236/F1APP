@@ -63,6 +63,7 @@ export function DriverCollectibleCard({
         : (mediaUrl(rawPhoto, 960) ?? rawPhoto)
       : null
   const isWiki = Boolean(resolvedPhoto && resolvedPhoto.includes("wikimedia"))
+  const isEditorialFullBleed = Boolean(resolvedPhoto && resolvedPhoto.includes("_editorial.jpg"))
   const isTall2026Cutout = Boolean(
     resolvedPhoto &&
       (resolvedPhoto.includes("/common/f1/2026/") ||
@@ -140,12 +141,12 @@ export function DriverCollectibleCard({
                   filter: `drop-shadow(0 10px 20px color-mix(in srgb, ${accentColor} 32%, rgba(0,0,0,0.65)))`,
                 }}
                 className={cn(
-                  "h-full max-h-full w-auto max-w-full transition-transform duration-300",
+                  "h-full max-h-full transition-transform duration-300",
                   isTall2026Cutout
-                    ? "origin-top translate-y-[4px] scale-[2.55] object-contain object-top"
-                    : isWiki
-                      ? "object-cover object-top"
-                      : "origin-bottom scale-[1.02] object-contain object-bottom",
+                    ? "w-auto max-w-full origin-top translate-y-[4px] scale-[2.55] object-contain object-top"
+                    : isWiki || isEditorialFullBleed
+                      ? "w-full object-cover object-top"
+                      : "w-auto max-w-full origin-bottom scale-[1.02] object-contain object-bottom",
                 )}
               />
             </div>

@@ -5182,13 +5182,13 @@ export function getTeamStandingsOrder(name: string | null | undefined, season?: 
 }
 
 const APPROVED_1950_DRIVER_PHOTOS: Record<string, string> = {
-  "giuseppe farina": "/drivers/1950/nino_farina_1950_cutout.png",
-  "nino farina": "/drivers/1950/nino_farina_1950_cutout.png",
-  "juan manuel fangio": "/drivers/1950/juan_fangio_1950_cutout.png",
-  "juan fangio": "/drivers/1950/juan_fangio_1950_cutout.png",
-  "luigi fagioli": "/drivers/1950/luigi_fagioli_1950_cutout.png",
-  "louis rosier": "/drivers/1950/louis_rosier_1950.jpg",
-  "alberto ascari": "/drivers/1950/alberto_ascari_1950_cutout.png",
+  "giuseppe farina": "/drivers/1950/nino_farina_1950_editorial.jpg",
+  "nino farina": "/drivers/1950/nino_farina_1950_editorial.jpg",
+  "juan manuel fangio": "/drivers/1950/juan_fangio_1950_editorial.jpg",
+  "juan fangio": "/drivers/1950/juan_fangio_1950_editorial.jpg",
+  "luigi fagioli": "/drivers/1950/luigi_fagioli_1950_editorial.jpg",
+  "louis rosier": "/drivers/1950/louis_rosier_1950_editorial.jpg",
+  "alberto ascari": "/drivers/1950/alberto_ascari_1950_editorial.jpg",
   "prince bira": "/drivers/1950/prince_bira_1950.jpg",
   "birabongse bhanudej": "/drivers/1950/prince_bira_1950.jpg",
   "b bira": "/drivers/1950/prince_bira_1950.jpg",
